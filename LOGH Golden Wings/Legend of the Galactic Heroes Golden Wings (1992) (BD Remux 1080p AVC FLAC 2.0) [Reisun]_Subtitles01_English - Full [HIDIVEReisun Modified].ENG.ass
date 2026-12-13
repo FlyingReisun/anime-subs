@@ -1,0 +1,736 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,3.5,1.3,2,200,200,60,1
+Style: Default-Alt,Gandhi Sans,66,&H00FFFFFF,&H000000FF,&H0062291F,&H96000000,-1,0,0,0,100,100,0,0,1,3.5,1.3,2,200,200,60,1
+Style: Signs,DF King Gothic AR10,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,23,23,30,1
+Style: Ending-Lyrics,Corbel,72,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,3.6,1.3,2,200,200,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 0,0:00:05.29,0:00:09.96,Default,,0,0,0,,{\i1}The two of them appeared\N to me as if in a dream.
+Dialogue: 0,0:00:09.96,0:00:12.67,Default,,0,0,0,,{\i1}Like angels with golden wings.
+Dialogue: 0,0:00:32.29,0:00:34.96,Default,,0,0,0,,Wait for me, Reinhard!
+Dialogue: 0,0:00:35.50,0:00:39.04,Default,,0,0,0,,Come on! It's dangerous to run like that!
+Dialogue: 0,0:00:39.04,0:00:40.90,Default,,0,0,0,,I said wait for me!
+Dialogue: 0,0:00:41.96,0:00:43.54,Default,,0,0,0,,Oh, Reinhard!
+Dialogue: 0,0:00:48.54,0:00:49.88,Default,,0,0,0,,Mutter!
+Dialogue: 0,0:00:50.73,0:00:52.74,Default,,0,0,0,,See? This is what happens.
+Dialogue: 0,0:00:56.71,0:00:58.79,Default,,0,0,0,,Look out!
+Dialogue: 0,0:01:04.08,0:01:05.75,Default,,0,0,0,,Run!
+Dialogue: 0,0:01:09.71,0:01:11.13,Default,,0,0,0,,Mutter!
+Dialogue: 0,0:01:11.13,0:01:12.84,Default,,0,0,0,,Claribel!
+Dialogue: 0,0:01:16.54,0:01:17.93,Default,,0,0,0,,Claribel!
+Dialogue: 0,0:01:21.16,0:01:23.33,Default,,0,0,0,,Mutter!
+Dialogue: 0,0:01:29.36,0:01:32.37,Default,,0,0,0,,You may as well forget about it.\NYou're facing a tough opponent.
+Dialogue: 0,0:01:32.37,0:01:34.77,Default,,0,0,0,,It was the son of a high noble.
+Dialogue: 0,0:01:34.77,0:01:37.45,Default,,0,0,0,,They'll probably hush the entire accident up.
+Dialogue: 0,0:01:38.48,0:01:41.08,Default,,0,0,0,,They're making a fool of me,\Nbecause I'm a destitute noble!
+Dialogue: 0,0:01:42.81,0:01:44.09,Default,,0,0,0,,Mutter...
+Dialogue: 0,0:01:44.09,0:01:45.63,Default,,0,0,0,,Where is Mutter?
+Dialogue: 0,0:01:46.46,0:01:49.40,Default,,0,0,0,,Mutter! Mutter isn't here!
+Dialogue: 0,0:01:49.40,0:01:50.67,Default,,0,0,0,,Nowhere!
+Dialogue: 0,0:01:50.67,0:01:52.17,Default,,0,0,0,,Reinhard!
+Dialogue: 0,0:01:52.54,0:01:55.47,Default,,0,0,0,,Mutter! Mutter!
+Dialogue: 0,0:01:55.47,0:01:57.59,Default,,0,0,0,,Don't cry, Reinhard.
+Dialogue: 0,0:01:57.59,0:02:01.21,Default,,0,0,0,,Mutter may be gone,\Nbut I'll always be here for you.
+Dialogue: 0,0:02:01.21,0:02:04.71,Default,,0,0,0,,So, don't cry, Reinhard.
+Dialogue: 0,0:02:04.71,0:02:06.04,Default,,0,0,0,,Don't cry.
+Dialogue: 0,0:02:25.25,0:02:28.04,Default,,0,0,0,,{\i1}It was the end of the eighth century\Nof the Universal Calendar,
+Dialogue: 0,0:02:28.04,0:02:30.64,Default,,0,0,0,,{\i1}the end of the fifth century\N of the Reich Calendar.
+Dialogue: 0,0:02:30.64,0:02:33.63,Default,,0,0,0,,{\i1}The war between the Galactic Empire\Nand the Free Planets Alliance
+Dialogue: 0,0:02:33.63,0:02:35.63,Default,,0,0,0,,{\i1}had been raging for 150 years,
+Dialogue: 0,0:02:35.63,0:02:39.79,Default,,0,0,0,,{\i1}the long days of chaos having caused\Nhuman civilization to stagnate.
+Dialogue: 0,0:02:40.66,0:02:43.65,Default,,0,0,0,,{\i1}With the Alliance having lost\Nthe ideals of its founders
+Dialogue: 0,0:02:43.65,0:02:48.03,Default,,0,0,0,,{\i1}and the Empire now lacking\N discipline and control,
+Dialogue: 0,0:02:48.03,0:02:51.19,Default,,0,0,0,,{\i1}the two seemed locked in an endless war of mutual antagonism.
+Dialogue: 0,0:02:57.41,0:02:59.99,Default,,0,0,0,,Sieg Kaiser! Sieg Reich!
+Dialogue: 0,0:02:59.99,0:03:03.13,Default,,0,0,0,,Sieg Kaiser! Sieg Reich!
+Dialogue: 0,0:03:03.13,0:03:05.79,Default,,0,0,0,,Sieg Kaiser! Sieg Reich!
+Dialogue: 0,0:03:05.79,0:03:08.63,Default,,0,0,0,,Sieg Kaiser! Sieg Reich!
+Dialogue: 0,0:03:09.59,0:03:11.43,Default,,0,0,0,,Look at them making such a big deal.
+Dialogue: 0,0:03:11.43,0:03:13.03,Default,,0,0,0,,It was just a local insurrection.
+Dialogue: 0,0:03:13.03,0:03:14.61,Default,,0,0,0,,What's wrong with that?
+Dialogue: 0,0:03:14.61,0:03:16.47,Default,,0,0,0,,The boy was returned safely, after all.
+Dialogue: 0,0:03:30.16,0:03:31.96,Default,,0,0,0,,Hey, look!
+Dialogue: 0,0:03:31.96,0:03:34.48,Default,,0,0,0,,It's Marchioness Beenemünde.
+Dialogue: 0,0:03:34.48,0:03:36.83,Default,,0,0,0,,My, isn't she beautiful?
+Dialogue: 0,0:03:36.83,0:03:40.07,Default,,0,0,0,,Just what you'd expect of the Kaiser's favorite.
+Dialogue: 0,0:03:40.07,0:03:41.99,Default,,0,0,0,,Is that the Kaiser?
+Dialogue: 0,0:04:12.58,0:04:13.57,Default,,0,0,0,,Father!
+Dialogue: 0,0:04:14.21,0:04:16.79,Default,,0,0,0,,There's somebody in\N the empty house next door.
+Dialogue: 0,0:04:16.79,0:04:18.86,Default,,0,0,0,,Some destitute nobles are moving in.
+Dialogue: 0,0:04:18.86,0:04:20.79,Default,,0,0,0,,Destitute nobles?
+Dialogue: 0,0:04:35.46,0:04:36.09,Default,,0,0,0,,Who are you?!
+Dialogue: 0,0:04:38.25,0:04:39.30,Default,,0,0,0,,W-Well...
+Dialogue: 0,0:04:40.58,0:04:41.39,Default,,0,0,0,,What's your name?
+Dialogue: 0,0:04:42.16,0:04:44.85,Default,,0,0,0,,S-Siegfried Kircheis.
+Dialogue: 0,0:04:44.85,0:04:46.55,Default,,0,0,0,,Siegfried?
+Dialogue: 0,0:04:46.55,0:04:48.40,Default,,0,0,0,,A common name, isn't it?
+Dialogue: 0,0:04:48.40,0:04:49.56,Default,,0,0,0,,Did you come to spy on us?
+Dialogue: 0,0:04:49.99,0:04:52.04,Default,,0,0,0,,I-I didn't mean to.
+Dialogue: 0,0:04:53.21,0:04:56.15,Default,,0,0,0,,But Kircheis is a good family name, isn't it?
+Dialogue: 0,0:04:56.15,0:04:57.99,Default,,0,0,0,,It has a refreshing feel to it.
+Dialogue: 0,0:04:58.41,0:05:01.54,Default,,0,0,0,,Yes, like a wind that\N blows through the highlands.
+Dialogue: 0,0:05:01.54,0:05:05.21,Default,,0,0,0,,From now on, I'll call you Kircheis.
+Dialogue: 0,0:05:05.76,0:05:06.20,Default,,0,0,0,,But...
+Dialogue: 0,0:05:06.73,0:05:09.67,Default,,0,0,0,,You came to make friends with me, right?
+Dialogue: 0,0:05:10.76,0:05:13.33,Default,,0,0,0,,I'm Reinhard von Müsel.
+Dialogue: 0,0:05:13.33,0:05:14.17,Default,,0,0,0,,How do you do?
+Dialogue: 0,0:05:21.39,0:05:22.96,Default,,0,0,0,,H-How do you do?
+Dialogue: 0,0:05:27.96,0:05:29.27,Default,,0,0,0,,Reinhard?
+Dialogue: 0,0:05:31.89,0:05:34.25,Default,,0,0,0,,Oh, Sister, let me introduce you.
+Dialogue: 0,0:05:34.25,0:05:36.35,Default,,0,0,0,,This is Siegfried Kircheis.
+Dialogue: 0,0:05:36.35,0:05:37.02,Default,,0,0,0,,Oh!
+Dialogue: 0,0:05:37.53,0:05:39.03,Default,,0,0,0,,I'm Annerose.
+Dialogue: 0,0:05:39.03,0:05:41.96,Default,,0,0,0,,Sieg, be good friends\Nwith my little brother, won't you?
+Dialogue: 0,0:05:45.62,0:05:47.16,Default,,0,0,0,,Y-Yes.
+Dialogue: 0,0:06:06.72,0:06:09.64,Default,,0,0,0,,Sieg, be good friends\Nwith my little brother, won't you?
+Dialogue: 0,0:06:09.64,0:06:13.77,Default,,0,0,0,,From now on, I'll call you Kircheis.
+Dialogue: 0,0:06:15.56,0:06:17.13,Default,,0,0,0,,It's so broken down.
+Dialogue: 0,0:06:17.96,0:06:19.46,Default,,0,0,0,,Is this even safe?
+Dialogue: 0,0:06:19.93,0:06:22.50,Default,,0,0,0,,Don't shake it so much.\N It's dangerous, Reinhard.
+Dialogue: 0,0:06:23.12,0:06:28.03,Default,,0,0,0,,They say a home can be anywhere,\Nas long as the people in it love each other.
+Dialogue: 0,0:06:28.71,0:06:33.36,Default,,0,0,0,,It's a little large for only three people,\Nbut I think it's a lovely house.
+Dialogue: 0,0:06:33.36,0:06:35.63,Default,,0,0,0,,I want to decorate it with flowers everywhere!
+Dialogue: 0,0:06:40.58,0:06:41.82,Default,,0,0,0,,Oh, how lovely!
+Dialogue: 0,0:06:41.82,0:06:43.88,Default,,0,0,0,,What are the flowers for, Sieg?
+Dialogue: 0,0:06:46.54,0:06:47.85,Default,,0,0,0,,Who did this?!
+Dialogue: 0,0:06:48.22,0:06:50.29,Default,,0,0,0,,Who picked my precious orchids?!
+Dialogue: 0,0:07:34.21,0:07:34.98,Default,,0,0,0,,Why, you!
+Dialogue: 0,0:07:40.53,0:07:42.17,Default,,0,0,0,,Here we go!
+Dialogue: 0,0:07:49.00,0:07:50.33,Default,,0,0,0,,Honestly!
+Dialogue: 0,0:08:08.60,0:08:09.80,Default,,0,0,0,,Reinhard, wait up!
+Dialogue: 0,0:08:09.80,0:08:12.27,Default,,0,0,0,,My sister's baking a really delicious cake.
+Dialogue: 0,0:08:12.27,0:08:13.88,Default,,0,0,0,,You don't get any unless you beat me!
+Dialogue: 0,0:08:13.88,0:08:14.60,Default,,0,0,0,,All right, then!
+Dialogue: 0,0:08:14.98,0:08:16.25,Default,,0,0,0,,Come on, hurry!
+Dialogue: 0,0:08:21.26,0:08:22.96,Default,,0,0,0,,Are you Reinhard?
+Dialogue: 0,0:08:22.96,0:08:23.86,Default,,0,0,0,,Rejoice!
+Dialogue: 0,0:08:23.86,0:08:28.63,Default,,0,0,0,,Your sister has been summoned to the\N imperial palace to serve His Majesty the Kaiser.
+Dialogue: 0,0:08:32.16,0:08:34.97,Default,,0,0,0,,Father, what's the meaning of this?!
+Dialogue: 0,0:08:34.97,0:08:36.91,Default,,0,0,0,,Why is Sister being sent to the imperial palace?!
+Dialogue: 0,0:08:43.25,0:08:44.96,Default,,0,0,0,,You sold Sister, didn't you?!
+Dialogue: 0,0:08:45.35,0:08:46.58,Default,,0,0,0,,Reinhard!
+Dialogue: 0,0:08:51.25,0:08:54.06,Default,,0,0,0,,I can't refuse a command by the imperial court.
+Dialogue: 0,0:08:54.58,0:08:57.60,Default,,0,0,0,,Better to get some money for it.
+Dialogue: 0,0:08:57.60,0:08:58.77,Default,,0,0,0,,No!
+Dialogue: 0,0:09:10.46,0:09:13.17,Default,,0,0,0,,Annerose agreed to do it.
+Dialogue: 0,0:09:22.25,0:09:23.58,Default,,0,0,0,,Sister...
+Dialogue: 0,0:09:25.61,0:09:27.38,Default,,0,0,0,,Sister, why?
+Dialogue: 0,0:09:29.33,0:09:30.67,Default,,0,0,0,,Sister!
+Dialogue: 0,0:09:31.05,0:09:33.21,Default,,0,0,0,,Sister! Sister!
+Dialogue: 0,0:09:35.55,0:09:37.01,Default,,0,0,0,,Reinhard!
+Dialogue: 0,0:10:25.75,0:10:28.98,Default,,0,0,0,,I only knew you a short time,\Nbut thank you for everything.
+Dialogue: 0,0:11:05.87,0:11:07.10,Default,,0,0,0,,Hello, Kircheis.
+Dialogue: 0,0:11:08.12,0:11:10.57,Default,,0,0,0,,Reinhard, what's this?
+Dialogue: 0,0:11:11.29,0:11:12.53,Default,,0,0,0,,I'm going to be a soldier.
+Dialogue: 0,0:11:14.08,0:11:16.40,Default,,0,0,0,,So that I can become independent\Nas soon as possible.
+Dialogue: 0,0:11:16.40,0:11:19.17,Default,,0,0,0,,I'll get promoted and then free my sister.
+Dialogue: 0,0:11:19.90,0:11:23.50,Default,,0,0,0,,Please, Kircheis, come to military\Npreparatory school with me.
+Dialogue: 0,0:11:24.62,0:11:28.63,Default,,0,0,0,,It's full of nothing but awful sons of noblemen.
+Dialogue: 0,0:11:29.14,0:11:30.21,Default,,0,0,0,,Me, be a soldier?
+Dialogue: 0,0:11:32.51,0:11:34.67,Default,,0,0,0,,Come with me, Kircheis.
+Dialogue: 0,0:11:35.83,0:11:37.50,Default,,0,0,0,,You're all I have.
+Dialogue: 0,0:11:38.29,0:11:41.60,Default,,0,0,0,,Let's seize the power to take my sister back!
+Dialogue: 0,0:11:46.66,0:11:47.56,Default,,0,0,0,,Sure.
+Dialogue: 0,0:12:01.29,0:12:05.37,Default,,0,0,0,,Hey, look, Reinhard von Müsel's\Ntop of the class again.
+Dialogue: 0,0:12:05.37,0:12:07.13,Default,,0,0,0,,It's preferential treatment, isn't it?
+Dialogue: 0,0:12:07.13,0:12:10.58,Default,,0,0,0,,Because his big sister's the Kaiser's favorite.
+Dialogue: 0,0:12:10.58,0:12:14.05,Default,,0,0,0,,Right! Of course he does well\Nwhen his promotion's promised to him.
+Dialogue: 0,0:12:14.05,0:12:16.26,Default,,0,0,0,,Some guys have all the luck.
+Dialogue: 0,0:12:18.68,0:12:19.47,Default,,0,0,0,,Why, you!
+Dialogue: 0,0:12:30.08,0:12:30.77,Default,,0,0,0,,Lord Reinhard!
+Dialogue: 0,0:12:40.90,0:12:42.50,Default,,0,0,0,,You're bleeding.
+Dialogue: 0,0:12:44.98,0:12:47.33,Default,,0,0,0,,How dare they say I'm lucky?!
+Dialogue: 0,0:12:47.91,0:12:50.86,Default,,0,0,0,,Was I lucky to have the Kaiser\Nsteal my sister from me?
+Dialogue: 0,0:12:50.86,0:12:54.30,Default,,0,0,0,,Lucky to have a father\Nwho'd sell his own daughter?!
+Dialogue: 0,0:12:54.79,0:12:56.13,Default,,0,0,0,,Lord Reinhard...
+Dialogue: 0,0:12:56.58,0:12:58.25,Default,,0,0,0,,Look at them, Kircheis.
+Dialogue: 0,0:12:58.76,0:13:02.22,Default,,0,0,0,,They didn't get their position themselves.
+Dialogue: 0,0:13:04.00,0:13:05.36,Default,,0,0,0,,They're shameless people,
+Dialogue: 0,0:13:05.36,0:13:09.10,Default,,0,0,0,,not at all shy about how their power and wealth is simply tied to their bloodline,
+Dialogue: 0,0:13:09.10,0:13:11.54,Default,,0,0,0,,and inherited from their parents!
+Dialogue: 0,0:13:12.61,0:13:16.48,Default,,0,0,0,,The universe doesn't exist\Nto be ruled by people like that!
+Dialogue: 0,0:13:16.87,0:13:18.51,Default,,0,0,0,,Lord Reinhard...
+Dialogue: 0,0:13:18.51,0:13:20.07,Default,,0,0,0,,That's right, Kircheis!
+Dialogue: 0,0:13:20.07,0:13:23.41,Default,,0,0,0,,Those people haven't a single reason\Nto put themselves above anyone!
+Dialogue: 0,0:13:30.21,0:13:35.29,Default,,0,0,0,,You have been granted permission to visit\Nthe home of your sister, Countess Grünewald.
+Dialogue: 0,0:13:36.25,0:13:38.92,Default,,0,0,0,,You expect me to be grateful\Nto see my own sister?
+Dialogue: 0,0:13:39.76,0:13:42.28,Default,,0,0,0,,To the one who stole her from me?
+Dialogue: 0,0:13:42.28,0:13:43.26,Default,,0,0,0,,Lord Reinhard!
+Dialogue: 0,0:13:47.14,0:13:49.68,Default,,0,0,0,,Reinhard! Sieg!
+Dialogue: 0,0:13:50.18,0:13:51.42,Default,,0,0,0,,Sister!
+Dialogue: 0,0:13:57.21,0:13:59.83,Default,,0,0,0,,I'm glad you both came.
+Dialogue: 0,0:13:59.83,0:14:01.11,Default,,0,0,0,,I've been waiting.
+Dialogue: 0,0:14:01.89,0:14:05.03,Default,,0,0,0,,Once you graduate, you'll be\N sent to the front, won't you?
+Dialogue: 0,0:14:05.57,0:14:08.53,Default,,0,0,0,,Yes, I'll perform heroic deeds and be promoted.
+Dialogue: 0,0:14:08.53,0:14:11.46,Default,,0,0,0,,And then I'll get you away\Nfrom this place as soon as I can.
+Dialogue: 0,0:14:12.18,0:14:13.42,Default,,0,0,0,,I swear it!
+Dialogue: 0,0:14:37.56,0:14:38.76,Default,,0,0,0,,Oh, how lovely!
+Dialogue: 0,0:14:38.76,0:14:40.82,Default,,0,0,0,,What are the flowers for, Sieg?
+Dialogue: 0,0:14:42.14,0:14:43.54,Default,,0,0,0,,I grew them.
+Dialogue: 0,0:14:44.66,0:14:45.28,Default,,0,0,0,,Sieg.
+Dialogue: 0,0:14:46.37,0:14:48.84,Default,,0,0,0,,Thank you for being\Nsuch a good friend to Reinhard.
+Dialogue: 0,0:14:48.84,0:14:53.38,Default,,0,0,0,,That's all right! As long as I'm with him,\NI swear I'll protect Lord Reinhard.
+Dialogue: 0,0:14:57.01,0:14:59.42,Default,,0,0,0,,Take care of Reinhard, won't you?
+Dialogue: 0,0:15:06.29,0:15:07.63,Default,,0,0,0,,Y-Yes.
+Dialogue: 0,0:15:10.79,0:15:12.44,Default,,0,0,0,,We're going to be late for curfew!
+Dialogue: 0,0:15:12.44,0:15:13.35,Default,,0,0,0,,Let's take a shortcut!
+Dialogue: 0,0:15:13.35,0:15:14.56,Default,,0,0,0,,This way!
+Dialogue: 0,0:15:29.96,0:15:33.29,Default,,0,0,0,,L-Lord Reinhard, a-are you all right?
+Dialogue: 0,0:15:52.81,0:15:54.04,Default,,0,0,0,,Kircheis...
+Dialogue: 0,0:15:55.64,0:15:57.91,Default,,0,0,0,,Haven't you thought about it?
+Dialogue: 0,0:15:57.91,0:16:02.58,Default,,0,0,0,,The Goldenbaum Dynasty didn't\Nspring into existence with humanity.
+Dialogue: 0,0:16:02.58,0:16:05.92,Default,,0,0,0,,Rudolf founded it, only five hundred years ago.
+Dialogue: 0,0:16:06.83,0:16:13.00,Default,,0,0,0,,Before that, there was no empire,\N and the Goldenbaum family were just citizens.
+Dialogue: 0,0:16:13.62,0:16:17.36,Default,,0,0,0,,Originally, Rudolf was just\Nan upstart man of ambition,
+Dialogue: 0,0:16:17.36,0:16:21.75,Default,,0,0,0,,and then he rode the current of the times\Nto become a sacred, inviolable kaiser.
+Dialogue: 0,0:16:23.26,0:16:24.83,Default,,0,0,0,,Lord Reinhard...
+Dialogue: 0,0:16:24.83,0:16:26.17,Default,,0,0,0,,Kircheis.
+Dialogue: 0,0:16:27.18,0:16:30.92,Default,,0,0,0,,Do you think that what was possible\Nfor Rudolf is impossible for me?
+Dialogue: 0,0:16:32.87,0:16:35.27,Default,,0,0,0,,Lord Reinhard, saying things like that is...
+Dialogue: 0,0:16:35.84,0:16:36.91,Default,,0,0,0,,It's okay.
+Dialogue: 0,0:16:36.91,0:16:39.21,Default,,0,0,0,,Kircheis, I've only told you.
+Dialogue: 0,0:16:39.21,0:16:40.48,Default,,0,0,0,,Look, Kircheis!
+Dialogue: 0,0:16:41.16,0:16:43.37,Default,,0,0,0,,What are people doing?
+Dialogue: 0,0:16:43.37,0:16:46.88,Default,,0,0,0,,What do they do as they advance\Ninto the vastness of space?
+Dialogue: 0,0:16:46.88,0:16:51.57,Default,,0,0,0,,They create a privileged class who build luxurious\Npalaces while trampling the poor underfoot,
+Dialogue: 0,0:16:51.57,0:16:55.45,Default,,0,0,0,,their faces wearing an expression that says,\N"Of course I can take what's precious to you!"
+Dialogue: 0,0:16:56.10,0:16:58.07,Default,,0,0,0,,They're corrupt!
+Dialogue: 0,0:16:58.07,0:17:00.29,Default,,0,0,0,,This whole empire is corrupt!
+Dialogue: 0,0:17:00.29,0:17:01.96,Default,,0,0,0,,Lord Reinhard...
+Dialogue: 0,0:17:02.37,0:17:04.94,Default,,0,0,0,,With my own hands,\NI will bring down the noble society...
+Dialogue: 0,0:17:04.94,0:17:06.42,Default,,0,0,0,,bring down the Goldenbaum Dynasty...
+Dialogue: 0,0:17:06.78,0:17:08.38,Default,,0,0,0,,bring down the Kaiser!
+Dialogue: 0,0:17:10.50,0:17:12.39,Default,,0,0,0,,Come with me, Kircheis.
+Dialogue: 0,0:17:13.62,0:17:15.69,Default,,0,0,0,,And together, we'll take the universe!
+Dialogue: 0,0:17:15.69,0:17:17.13,Default,,0,0,0,,And then, when we have the power,
+Dialogue: 0,0:17:17.13,0:17:20.77,Default,,0,0,0,,we'll make those who stole\Nwhat was precious to us pay!
+Dialogue: 0,0:17:21.33,0:17:24.23,Default,,0,0,0,,{\i1}He might be able to pull it off.
+Dialogue: 0,0:17:25.43,0:17:27.94,Default,,0,0,0,,Please, win the universe, Lord Reinhard.
+Dialogue: 0,0:17:39.37,0:17:43.67,Default,,0,0,0,,{\i1}That year, having graduated from\Nthe military preparatory school,
+Dialogue: 0,0:17:43.67,0:17:48.38,Default,,0,0,0,,{\i1\t(2937,4689,\c&H090909&\3c&H090909&\4c&H090909&)}Reinhard and Kircheis were posted\Nto front line base B-III on Kapche-Lanka.
+Dialogue: 0,0:17:55.50,0:17:58.97,Default,,0,0,0,,Why won't His Majesty let me see him?
+Dialogue: 0,0:17:58.97,0:18:00.39,Default,,0,0,0,,Why?
+Dialogue: 0,0:18:00.39,0:18:02.60,Default,,0,0,0,,Please, calm yourself, Lady Beenemünde!
+Dialogue: 0,0:18:02.94,0:18:04.44,Default,,0,0,0,,Oh, leave me be!
+Dialogue: 0,0:18:04.44,0:18:07.19,Default,,0,0,0,,I was the one who was\Nalways at His Majesty's side!
+Dialogue: 0,0:18:07.19,0:18:10.61,Default,,0,0,0,,I was waited upon by noted craftsmen!
+Dialogue: 0,0:18:10.61,0:18:12.75,Default,,0,0,0,,And now that woman...
+Dialogue: 0,0:18:12.75,0:18:18.51,Default,,0,0,0,,Some low-grade noble, assuming the name of Countess Grünewald,
+Dialogue: 0,0:18:18.51,0:18:21.41,Default,,0,0,0,,taking my place at His Majesty's side\Nbecause she has a pretty face!
+Dialogue: 0,0:18:21.41,0:18:24.86,Default,,0,0,0,,She's stolen everything I've managed to acquire!
+Dialogue: 0,0:18:24.86,0:18:25.88,Default,,0,0,0,,I won't have it!
+Dialogue: 0,0:18:25.88,0:18:27.63,Default,,0,0,0,,I'll make her pay!
+Dialogue: 0,0:19:00.16,0:19:03.09,Default,,0,0,0,,Hey, I heard we're getting a new captain.
+Dialogue: 0,0:19:03.09,0:19:05.87,Default,,0,0,0,,Really? They're changing captains, huh?
+Dialogue: 0,0:19:05.87,0:19:08.51,Default,,0,0,0,,Let's hope this one's worth a damn.
+Dialogue: 0,0:19:08.51,0:19:11.34,Default,,0,0,0,,Dunno, word is he's a noble.
+Dialogue: 0,0:19:11.34,0:19:13.72,Default,,0,0,0,,What? Another nobleman?
+Dialogue: 0,0:19:13.72,0:19:15.92,Default,,0,0,0,,Of all the lousy luck!
+Dialogue: 0,0:19:17.79,0:19:18.97,Default,,0,0,0,,Ten-hut!
+Dialogue: 0,0:19:24.64,0:19:28.98,Default,,0,0,0,,I am Lt. Commander Reinhard von Müsel,
+Dialogue: 0,0:19:28.98,0:19:31.23,Default,,0,0,0,,here to take command\N of the destroyer Ermeland!
+Dialogue: 0,0:19:31.66,0:19:34.74,Default,,0,0,0,,And I'm Sublieutenant Siegfried Kircheis,\Nhis executive officer.
+Dialogue: 0,0:19:35.25,0:19:37.43,Default,,0,0,0,,Hey, is that seriously our captain?
+Dialogue: 0,0:19:37.43,0:19:38.70,Default,,0,0,0,,He's still a kid!
+Dialogue: 0,0:19:39.50,0:19:41.33,Default,,0,0,0,,I look forward to serving with you.
+Dialogue: 0,0:19:50.62,0:19:53.46,Default,,0,0,0,,What the hell are the higher-ups thinking?!
+Dialogue: 0,0:19:53.46,0:19:56.80,Default,,0,0,0,,They made some kid who still hasn't been\Nweaned off his mother's tit a captain?!
+Dialogue: 0,0:19:56.80,0:19:58.34,Default,,0,0,0,,This is a joke!
+Dialogue: 0,0:19:58.34,0:20:00.67,Default,,0,0,0,,What do they think we do here on the front?!
+Dialogue: 0,0:20:00.67,0:20:03.56,Default,,0,0,0,,Seriously, is a face that pretty fit for doing this?
+Dialogue: 0,0:20:04.12,0:20:07.13,Default,,0,0,0,,He's not fit! There's no way he is!
+Dialogue: 0,0:20:07.13,0:20:09.31,Default,,0,0,0,,I can't breathe! Don't get so agitated!
+Dialogue: 0,0:20:10.39,0:20:13.98,Default,,0,0,0,,We're going to die this time!\NWe're all going to die!
+Dialogue: 0,0:20:16.23,0:20:17.67,Default,,0,0,0,,Master Chief Harstad.
+Dialogue: 0,0:20:23.87,0:20:26.31,Default,,0,0,0,,This is our planned training course for today.
+Dialogue: 0,0:20:26.31,0:20:29.37,Default,,0,0,0,,Please make ready to launch at 1400 hours.
+Dialogue: 0,0:20:32.58,0:20:34.50,Default,,0,0,0,,Yes, XO, sir.
+Dialogue: 0,0:20:34.85,0:20:36.00,Default,,0,0,0,,Well, then...
+Dialogue: 0,0:20:36.00,0:20:37.26,Default,,0,0,0,,Hold it.
+Dialogue: 0,0:20:37.89,0:20:40.62,Default,,0,0,0,,You must have heard me.\N You letting me off?
+Dialogue: 0,0:20:40.62,0:20:43.60,Default,,0,0,0,,I can understand how you feel, Master Chief.
+Dialogue: 0,0:20:43.60,0:20:47.11,Default,,0,0,0,,Besides, once Lt. Commander Müsel\Ndemonstrates his abilities,
+Dialogue: 0,0:20:47.11,0:20:48.94,Default,,0,0,0,,you'll take back what you said.
+Dialogue: 0,0:20:48.94,0:20:53.57,Default,,0,0,0,,Oh? He's going to demonstrate\N his abilities to me?
+Dialogue: 0,0:20:54.04,0:20:55.54,Default,,0,0,0,,Yes, most certainly.
+Dialogue: 0,0:20:55.54,0:20:58.46,Default,,0,0,0,,Well, aren't you full of confidence?
+Dialogue: 0,0:20:58.46,0:21:03.95,Default,,0,0,0,,Okay then, why don't I start by\Nseeing the XO's abilities?
+Dialogue: 0,0:21:08.37,0:21:09.92,Default,,0,0,0,,Take this!
+Dialogue: 0,0:21:13.00,0:21:15.50,Default,,0,0,0,,Well then, Master Chief, please see that it's done.
+Dialogue: 0,0:21:27.64,0:21:28.88,Default,,0,0,0,,Kircheis.
+Dialogue: 0,0:21:31.47,0:21:33.19,Default,,0,0,0,,So, how's everyone taking it?
+Dialogue: 0,0:21:33.19,0:21:35.29,Default,,0,0,0,,Yes, sir. Nothing out of the ordinary.
+Dialogue: 0,0:21:37.29,0:21:39.63,Default,,0,0,0,,Did something happen, Kircheis?
+Dialogue: 0,0:21:41.68,0:21:43.58,Default,,0,0,0,,No, sir, it was nothing.
+Dialogue: 0,0:21:44.89,0:21:46.62,Default,,0,0,0,,You don't waste any time,\N do you, you devil?
+Dialogue: 0,0:21:53.62,0:21:56.11,Default,,0,0,0,,{\i1}Universal Calendar 792,
+Dialogue: 0,0:21:56.11,0:21:58.76,Default,,0,0,0,,{\i1}Reich Calendar 483:
+Dialogue: 0,0:21:58.76,0:22:05.43,Default,,0,0,0,,{\i1}The Free Planets Alliance dispatched its Fifth\NExpeditionary Force to attack Iserlohn Fortress,
+Dialogue: 0,0:22:05.43,0:22:07.78,Default,,0,0,0,,{\i1}the Galactic Empire's most vital stronghold.
+Dialogue: 0,0:22:07.78,0:22:09.84,Default,,0,0,0,,{\i1}The fleet numbered fifty thousand vessels.
+Dialogue: 0,0:22:09.84,0:22:14.86,Default,,0,0,0,,{\i1}It was a fleet so vast that the previous\Nfour expeditions couldn't even compare.
+Dialogue: 0,0:22:14.86,0:22:20.88,Default,,0,0,0,,Four times in the past our forces made\Ndirect attacks on Iserlohn Fortress,
+Dialogue: 0,0:22:20.88,0:22:22.70,Default,,0,0,0,,and four times they were defeated.
+Dialogue: 0,0:22:24.46,0:22:26.96,Default,,0,0,0,,We are forced to record their dishonor.
+Dialogue: 0,0:22:26.96,0:22:31.08,Default,,0,0,0,,This expedition aims\N to break that losing streak,
+Dialogue: 0,0:22:31.08,0:22:33.96,Default,,0,0,0,,so I will not allow us to add to it!
+Dialogue: 0,0:22:33.96,0:22:38.63,Default,,0,0,0,,All right, Lt. Commander Yang, brief us on\Nthe operations plan we discussed the other day.
+Dialogue: 0,0:22:39.50,0:22:40.55,Default,,0,0,0,,Yes, sir.
+Dialogue: 0,0:22:44.25,0:22:49.29,Default,,0,0,0,,So, looking over the previous four battles,\None basic tactic of the Imperial military is constant.
+Dialogue: 0,0:22:49.29,0:22:52.26,Default,,0,0,0,,In short, after going to battle\Non the fortress' periphery,
+Dialogue: 0,0:22:52.26,0:22:58.15,Default,,0,0,0,,they temporarily fall back in order to lure us\Ninto range of their main weapon, Thor's Hammer.
+Dialogue: 0,0:22:58.62,0:23:03.79,Default,,0,0,0,,And so, the objective of this operation is to\Nuse that tactic against the Imperial forces.
+Dialogue: 0,0:23:08.58,0:23:10.68,Default,,0,0,0,,Nice job, Lt. Commander Yang.
+Dialogue: 0,0:23:10.68,0:23:12.54,Default,,0,0,0,,Hi there, Sublieutenant Attenborough.
+Dialogue: 0,0:23:13.12,0:23:14.46,Default,,0,0,0,,Want some coffee?
+Dialogue: 0,0:23:15.01,0:23:16.57,Default,,0,0,0,,I'll pass.
+Dialogue: 0,0:23:16.57,0:23:19.84,Default,,0,0,0,,It's unfair to the extreme that\Nthey have coffee but no tea here.
+Dialogue: 0,0:23:19.84,0:23:22.22,Default,,0,0,0,,Even if they had tea, it'd probably taste awful.
+Dialogue: 0,0:23:22.22,0:23:24.08,Default,,0,0,0,,That's also true.
+Dialogue: 0,0:23:24.08,0:23:29.12,Default,,0,0,0,,By the way, my commanders said\Nwe're using a novel plan in this attack.
+Dialogue: 0,0:23:29.12,0:23:30.80,Default,,0,0,0,,Is it your plan, Lt. Commander Yang?
+Dialogue: 0,0:23:30.80,0:23:34.17,Default,,0,0,0,,I doubt it. There's no way\N they'd support my plan.
+Dialogue: 0,0:23:35.59,0:23:37.56,Default,,0,0,0,,The Hero of El Facil shows his humility.
+Dialogue: 0,0:23:37.56,0:23:39.61,Default,,0,0,0,,Hero, huh?
+Dialogue: 0,0:23:39.61,0:23:42.22,Default,,0,0,0,,Well, everyone's free\N to call people what they like.
+Dialogue: 0,0:23:42.22,0:23:46.82,Default,,0,0,0,,So, Lt. Commander Yang, in your eyes,\Nhow do our prospects for victory look?
+Dialogue: 0,0:23:49.19,0:23:51.79,Default,,0,0,0,,I see. Same as usual, huh?
+Dialogue: 0,0:23:52.40,0:23:55.54,Default,,0,0,0,,This is one prediction I hope I'm wrong about.
+Dialogue: 0,0:23:55.54,0:23:58.98,Default,,0,0,0,,I doubt that fortress can\Nbe beaten with a frontal attack.
+Dialogue: 0,0:23:58.98,0:24:01.42,Default,,0,0,0,,Do you have some other kind of plan, then?
+Dialogue: 0,0:24:01.96,0:24:03.15,Default,,0,0,0,,Kind of.
+Dialogue: 0,0:24:03.15,0:24:08.25,Default,,0,0,0,,When I consider how worthless war is,\Nthey just sort of pop into my head.
+Dialogue: 0,0:24:09.77,0:24:11.54,Default,,0,0,0,,And this really is worthless.
+Dialogue: 0,0:24:25.16,0:24:28.07,Default,,0,0,0,,What? A military police unit from\Nthe Ministry of Military Affairs?
+Dialogue: 0,0:24:28.79,0:24:32.69,Default,,0,0,0,,I'm Gregor von Kulmbach of the MMA\NMilitary Police Regiment.
+Dialogue: 0,0:24:32.69,0:24:37.00,Default,,0,0,0,,I'm here to do a confidential investigation\Nof Lt. Commander Reinhard von Müsel.
+Dialogue: 0,0:24:37.62,0:24:41.13,Default,,0,0,0,,I'd like to ask for your cooperation,\NCaptain Lennenkampf.
+Dialogue: 0,0:24:41.83,0:24:44.96,Default,,0,0,0,,Of Lt. Commander Müsel?\N Well, what's your investigation about?
+Dialogue: 0,0:24:45.44,0:24:48.74,Default,,0,0,0,,It's a classified matter,\Nso I can't go into any detail.
+Dialogue: 0,0:24:48.74,0:24:52.18,Default,,0,0,0,,Let's just say that I was ordered to do so\Nby someone in the imperial court.
+Dialogue: 0,0:24:52.61,0:24:54.35,Default,,0,0,0,,The court, eh?
+Dialogue: 0,0:24:54.35,0:24:58.16,Default,,0,0,0,,It's true that Lt. Commander Müsel's rise\Nhas been unusually quick.
+Dialogue: 0,0:24:58.16,0:25:00.82,Default,,0,0,0,,Still, he only holds the rank of\Nlieutenant commander,
+Dialogue: 0,0:25:00.82,0:25:02.44,Default,,0,0,0,,and he's only sixteen years old.
+Dialogue: 0,0:25:02.44,0:25:06.38,Default,,0,0,0,,Indeed, he's a mere lieutenant commander now.
+Dialogue: 0,0:25:06.38,0:25:09.44,Default,,0,0,0,,However, while his older sister\Nis the Countess Grünewald,
+Dialogue: 0,0:25:09.44,0:25:11.98,Default,,0,0,0,,she only received that title six years ago.
+Dialogue: 0,0:25:11.98,0:25:14.66,Default,,0,0,0,,A favor granted to her by His Majesty.
+Dialogue: 0,0:25:14.66,0:25:20.08,Default,,0,0,0,,It's fascinating to imagine what position\Nthat boy may climb to six years hence.
+Dialogue: 0,0:25:20.71,0:25:23.25,Default,,0,0,0,,Whatever insight you may have into the future,
+Dialogue: 0,0:25:23.25,0:25:25.20,Default,,0,0,0,,here and now, we're on the front lines.
+Dialogue: 0,0:25:25.20,0:25:31.30,Default,,0,0,0,,I'll ask you not to bring any court intrigues here\Nthat might cause internal discord.
+Dialogue: 0,0:25:32.68,0:25:34.15,Default,,0,0,0,,I'll keep that in mind,
+Dialogue: 0,0:25:34.15,0:25:39.29,Default,,0,0,0,,though I'll ask that you, too, not do anything\Nthat might interfere with my duties here.
+Dialogue: 0,0:25:40.29,0:25:43.94,Default,,0,0,0,,After all, I do have someone\Nof great esteem guarding my back.
+Dialogue: 0,0:25:47.29,0:25:49.82,Default,,0,0,0,,Kircheis, I got a letter from my sister.
+Dialogue: 0,0:25:49.82,0:25:51.22,Default,,0,0,0,,Let's read it together in my quarters.
+Dialogue: 0,0:25:51.22,0:25:52.12,Default,,0,0,0,,You sure you want me to?
+Dialogue: 0,0:25:52.12,0:25:53.38,Default,,0,0,0,,It's for both of us. {original: "We're a pair!" which doesn't make sense in response to Kircheis' question. CA: "It's addressed to both of us."}
+Dialogue: 0,0:25:53.38,0:25:55.34,Default,,0,0,0,,What? A radar satellite's been destroyed?
+Dialogue: 0,0:25:55.34,0:25:59.29,Default,,0,0,0,,Yeah, those republican rebels\Napparently attacked us again.
+Dialogue: 0,0:25:59.29,0:26:02.79,Default,,0,0,0,,Well, no matter how many times they come,\Nthey'll get the same results.
+Dialogue: 0,0:26:05.96,0:26:07.88,Default,,0,0,0,,What do you think, Kircheis?
+Dialogue: 0,0:26:08.43,0:26:09.80,Default,,0,0,0,,Let's see...
+Dialogue: 0,0:26:09.80,0:26:12.19,Default,,0,0,0,,Looking at the results our forces\Nhave managed till now,
+Dialogue: 0,0:26:12.19,0:26:15.41,Default,,0,0,0,,there's a high probability\Nthat they'll use the same plan.
+Dialogue: 0,0:26:15.41,0:26:18.92,Default,,0,0,0,,If I were the enemy commander,\NI'd use that against us.
+Dialogue: 0,0:26:19.66,0:26:20.80,Default,,0,0,0,,I see.
+Dialogue: 0,0:26:20.80,0:26:23.39,Default,,0,0,0,,You mean you'd charge into\Nyour opponent's retreat?
+Dialogue: 0,0:26:23.39,0:26:29.48,Default,,0,0,0,,If you get both parties jumbled together and prevent the use of Thor's Hammer,
+Dialogue: 0,0:26:29.48,0:26:31.69,Default,,0,0,0,,there's a chance they could\Nclose in on the fortress.
+Dialogue: 0,0:26:31.69,0:26:32.90,Default,,0,0,0,,Well done.
+Dialogue: 0,0:26:32.90,0:26:36.95,Default,,0,0,0,,While I'd like to think our calcified commanders are as sharp as you,
+Dialogue: 0,0:26:36.95,0:26:38.79,Default,,0,0,0,,if we make any mistakes,\Nthen this battle will end up...
+Dialogue: 0,0:26:38.79,0:26:41.75,Default,,0,0,0,,And what would you do\N about it, Lord Reinhard?
+Dialogue: 0,0:26:41.75,0:26:44.26,Default,,0,0,0,,Were I in command,\NI'd smash through their center,
+Dialogue: 0,0:26:44.26,0:26:48.19,Default,,0,0,0,,then perform a two-stage deployment to their rear\Nto prevent their launching a parallel pursuit.
+Dialogue: 0,0:26:48.19,0:26:52.80,Default,,0,0,0,,Then I'd drive them into the\Nfiring range of Thor's Hammer.
+Dialogue: 0,0:26:58.62,0:27:01.23,Default,,0,0,0,,Sorry, my hand slipped.
+Dialogue: 0,0:27:01.23,0:27:05.31,Default,,0,0,0,,I guess all that loud chattering\Nof yours surprised me.
+Dialogue: 0,0:27:06.41,0:27:09.25,Default,,0,0,0,,Since when did they turn this place\Ninto an amusement park?
+Dialogue: 0,0:27:10.75,0:27:13.49,Default,,0,0,0,,A sixteen-year-old lieutenant commander, huh?
+Dialogue: 0,0:27:13.49,0:27:17.81,Default,,0,0,0,,You'll be a real prize for the Alliance\Nif they ever capture you.
+Dialogue: 0,0:27:17.81,0:27:20.13,Default,,0,0,0,,Maybe they'll put him in a zoo.
+Dialogue: 0,0:27:20.13,0:27:23.67,Default,,0,0,0,,I'll bet they don't have\N a teenaged field officer!
+Dialogue: 0,0:27:24.91,0:27:26.25,Default,,0,0,0,,Lord Reinhard...
+Dialogue: 0,0:27:26.64,0:27:27.84,Default,,0,0,0,,I know!
+Dialogue: 0,0:27:27.84,0:27:30.50,Default,,0,0,0,,As if I'd waste my time on those morons.
+Dialogue: 0,0:27:32.54,0:27:35.71,Default,,0,0,0,,Says the destitute noble\Nwith no standing in the court.
+Dialogue: 0,0:27:35.71,0:27:40.38,Default,,0,0,0,,He's only here because\Nhis sister seduced the Kaiser!
+Dialogue: 0,0:27:41.00,0:27:43.97,Default,,0,0,0,,Anything to help her little brother get ahead.
+Dialogue: 0,0:27:43.97,0:27:47.56,Default,,0,0,0,,Every night, she's in\N the Kaiser's arms! "Ooh! Aah!"
+Dialogue: 0,0:27:48.79,0:27:50.47,Default,,0,0,0,,Don't try and stop me, Kircheis!
+Dialogue: 0,0:27:50.47,0:27:52.55,Default,,0,0,0,,How dare they insult my sister?!
+Dialogue: 0,0:27:52.55,0:27:53.82,Default,,0,0,0,,I won't!
+Dialogue: 0,0:27:58.75,0:27:59.20,Default,,0,0,0,,Hey!
+Dialogue: 0,0:28:01.60,0:28:03.16,Default,,0,0,0,,Hey! News! I got news!
+Dialogue: 0,0:28:03.16,0:28:08.69,Default,,0,0,0,,That lieutenant commander in charge\Nof our destroyer is in the brig!
+Dialogue: 0,0:28:08.69,0:28:09.76,Default,,0,0,0,,What?
+Dialogue: 0,0:28:09.76,0:28:10.96,Default,,0,0,0,,Seriously?
+Dialogue: 0,0:28:10.96,0:28:12.30,Default,,0,0,0,,Along with the XO!
+Dialogue: 0,0:28:12.30,0:28:14.30,Default,,0,0,0,,They were in a fight with five officers!
+Dialogue: 0,0:28:14.30,0:28:16.33,Default,,0,0,0,,Wow, that's amazing!
+Dialogue: 0,0:28:18.08,0:28:19.97,Default,,0,0,0,,Good for them!
+Dialogue: 0,0:28:19.97,0:28:24.79,Default,,0,0,0,,Those boys having pretty faces doesn't mean they don't have a wild side, huh?
+Dialogue: 0,0:28:24.79,0:28:27.50,Default,,0,0,0,,Okay, everyone!\N Here's to the both of them!
+Dialogue: 0,0:28:27.50,0:28:28.60,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:28:29.26,0:28:31.80,Default,,0,0,0,,{\i1}Please forgive me, Lady Annerose.
+Dialogue: 0,0:28:31.80,0:28:36.07,Default,,0,0,0,,{\i1}Even with me at his side,\NLord Reinhard ended up in detention.
+Dialogue: 0,0:28:36.07,0:28:40.71,Default,,0,0,0,,Sheesh! You're always the one holding me back, and you threw the first punch.
+Dialogue: 0,0:28:42.54,0:28:46.54,Default,,0,0,0,,Lt. Commander Müsel,\NCaptain Lennenkampf wishes to see you.
+Dialogue: 0,0:28:49.41,0:28:55.00,Default,,0,0,0,,{\t(5365,5573,\c&H0A0A0B&\3c&H0A0A0B&\4c&H0A0A0B&)}Lt. Commander Müsel, please cooperate with\NMP Lt. Commander Kulmbach in his investigation.
+Dialogue: 0,0:28:57.25,0:29:01.47,Default,,0,0,0,,In July of last year, a battle with rebels calling themselves the Alliance military
+Dialogue: 0,0:29:01.47,0:29:05.14,Default,,0,0,0,,occurred at Base B-III on Kapche-Lanka.
+Dialogue: 0,0:29:05.75,0:29:09.63,Default,,0,0,0,,The fierce battle lasted for three hours\Nand ended in victory for our forces.
+Dialogue: 0,0:29:09.63,0:29:12.94,Default,,0,0,0,,However, Captain Herder, the commander\Nof the base, was killed in action.
+Dialogue: 0,0:29:13.56,0:29:15.47,Default,,0,0,0,,You, an ensign at the time,
+Dialogue: 0,0:29:15.47,0:29:19.60,Default,,0,0,0,,apparently made a great contribution\Nto the base's defense during the attack.
+Dialogue: 0,0:29:19.60,0:29:21.17,Default,,0,0,0,,That's kind of you to say.
+Dialogue: 0,0:29:21.75,0:29:25.87,Default,,0,0,0,,However, what actually happened\Nwas quite different, wasn't it?
+Dialogue: 0,0:29:27.15,0:29:29.42,Default,,0,0,0,,That's the concern.
+Dialogue: 0,0:29:41.33,0:29:42.87,Default,,0,0,0,,Captain Herder?
+Dialogue: 0,0:29:42.87,0:29:45.97,Default,,0,0,0,,It's Countess Grünewald who's to blame for this,
+Dialogue: 0,0:29:45.97,0:29:49.18,Default,,0,0,0,,for monopolizing His Majesty's affections.
+Dialogue: 0,0:29:49.18,0:29:52.25,Default,,0,0,0,,It's bought you\N Marchioness Beenemünde's wrath.
+Dialogue: 0,0:29:53.81,0:29:56.27,Default,,0,0,0,,Marchioness Beenemünde?
+Dialogue: 0,0:29:57.62,0:30:00.01,Default,,0,0,0,,Blame your sister for this...
+Dialogue: 0,0:30:00.01,0:30:01.24,Default,,0,0,0,,that whore!
+Dialogue: 0,0:30:01.62,0:30:03.53,Default,,0,0,0,,How dare you call my sister that?!
+Dialogue: 0,0:30:10.87,0:30:11.91,Default,,0,0,0,,Kircheis!
+Dialogue: 0,0:30:12.83,0:30:14.38,Default,,0,0,0,,Lord Reinhard, are you all right?
+Dialogue: 0,0:30:21.69,0:30:24.37,Default,,0,0,0,,Spare me! I didn't want to do it!
+Dialogue: 0,0:30:24.37,0:30:26.30,Default,,0,0,0,,I couldn't disobey my orders!
+Dialogue: 0,0:30:26.30,0:30:30.11,Default,,0,0,0,,Were you also ordered to insult my sister?
+Dialogue: 0,0:30:30.11,0:30:32.27,Default,,0,0,0,,Repeat what you just said to me!
+Dialogue: 0,0:30:39.62,0:30:40.57,Default,,0,0,0,,Say it!
+Dialogue: 0,0:30:49.39,0:30:52.50,Default,,0,0,0,,Well? Any ideas?
+Dialogue: 0,0:30:54.10,0:30:57.14,Default,,0,0,0,,Do you doubt the military's official report?
+Dialogue: 0,0:30:57.14,0:31:00.35,Default,,0,0,0,,I just want to make it more complete.
+Dialogue: 0,0:31:00.35,0:31:04.84,Default,,0,0,0,,I hope you'll cooperate and not cause me\Nany unnecessary suspicions.
+Dialogue: 0,0:31:04.84,0:31:07.22,Default,,0,0,0,,Pardon me, Lt. Commander Kulmbach,
+Dialogue: 0,0:31:07.22,0:31:11.67,Default,,0,0,0,,but on whose orders are you investigating\Na matter that's already been settled?
+Dialogue: 0,0:31:11.67,0:31:13.00,Default,,0,0,0,,That's classified.
+Dialogue: 0,0:31:13.72,0:31:16.79,Default,,0,0,0,,{\i1}Is he another one of\NMarchioness Beenemünde's agents?
+Dialogue: 0,0:31:18.06,0:31:23.26,Default,,0,0,0,,Sublieutenant Kircheis, seeing as how the military has a shameful suspicion
+Dialogue: 0,0:31:23.26,0:31:26.50,Default,,0,0,0,,that Captain Herder was killed by his own forces and not in an enemy attack,
+Dialogue: 0,0:31:26.50,0:31:29.04,Default,,0,0,0,,we must clear this up fairly.
+Dialogue: 0,0:31:29.04,0:31:30.32,Default,,0,0,0,,What have you to say?
+Dialogue: 0,0:31:30.32,0:31:35.00,Default,,0,0,0,,I will not answer unless directly ordered to\Nby Lt. Commander Müsel.
+Dialogue: 0,0:31:35.58,0:31:36.73,Default,,0,0,0,,You insolent little...
+Dialogue: 0,0:31:36.73,0:31:38.46,Default,,0,0,0,,Restrain Sublieutenant Kircheis!
+Dialogue: 0,0:31:43.89,0:31:46.13,Default,,0,0,0,,Rebel fleet, approaching fortress!
+Dialogue: 0,0:31:46.13,0:31:48.00,Default,,0,0,0,,Take your battle stations immediately!
+Dialogue: 0,0:31:48.00,0:31:50.36,Default,,0,0,0,,Repeat: Rebel fleet, approaching fortress!
+Dialogue: 0,0:31:50.36,0:31:52.17,Default,,0,0,0,,Take your battle stations immediately!
+Dialogue: 0,0:31:53.89,0:31:55.96,Default,,0,0,0,,Kircheis, we've been ordered to sortie!
+Dialogue: 0,0:31:55.96,0:31:57.50,Default,,0,0,0,,Aye, sir!
+Dialogue: 0,0:31:58.72,0:32:03.28,Default,,0,0,0,,Lt. Commander Kulmbach, due to the emergency,\Nthe investigation will have to wait.
+Dialogue: 0,0:32:03.28,0:32:04.32,Default,,0,0,0,,Excuse us.
+Dialogue: 0,0:32:04.32,0:32:05.78,Default,,0,0,0,,Wait! You brat!
+Dialogue: 0,0:32:10.08,0:32:12.45,Default,,0,0,0,,That was close, Lord Reinhard!
+Dialogue: 0,0:32:12.45,0:32:13.67,Default,,0,0,0,,For the both of us.
+Dialogue: 0,0:32:14.13,0:32:17.42,Default,,0,0,0,,You think that man is\NCaptain Herder's replacement?
+Dialogue: 0,0:32:17.42,0:32:18.42,Default,,0,0,0,,Probably.
+Dialogue: 0,0:32:18.89,0:32:22.89,Default,,0,0,0,,Enemy fleet 10.6 light seconds\Nfrom fortress and closing!
+Dialogue: 0,0:32:22.89,0:32:24.84,Default,,0,0,0,,We've got video from the scout ship!
+Dialogue: 0,0:32:26.93,0:32:28.85,Default,,0,0,0,,Th-This is...
+Dialogue: 0,0:32:28.85,0:32:30.15,Default,,0,0,0,,Enemy fleet numbers forty—
+Dialogue: 0,0:32:30.15,0:32:31.75,Default,,0,0,0,,Correction: Fifty thousand!
+Dialogue: 0,0:32:33.50,0:32:34.68,Default,,0,0,0,,What?!
+Dialogue: 0,0:32:36.31,0:32:38.90,Default,,0,0,0,,The rebels calling themselves\N the Alliance military
+Dialogue: 0,0:32:38.90,0:32:42.44,Default,,0,0,0,,are closing on this fortress\Nwith a fleet of fifty thousand ships!
+Dialogue: 0,0:32:42.44,0:32:46.11,Default,,0,0,0,,All ships in the garrison fleet are to engage
+Dialogue: 0,0:32:46.11,0:32:48.71,Default,,0,0,0,,and then lure them into range\N of the fortress' main cannon!
+Dialogue: 0,0:32:48.71,0:32:50.75,Default,,0,0,0,,Do not accept any offers of surrender!
+Dialogue: 0,0:32:50.75,0:32:55.29,Default,,0,0,0,,Annihilate them, so that they know\Nthe glory of His Majesty the Kaiser!
+Dialogue: 0,0:32:51.36,0:32:52.20,Default-Alt,,0,0,0,,Hurry!
+Dialogue: 0,0:32:55.29,0:32:56.96,Default,,0,0,0,,All ships: Move out!
+Dialogue: 0,0:32:57.43,0:33:00.71,Default,,0,0,0,,Looks like the higher-ups\Nare rolling out the usual plan.
+Dialogue: 0,0:33:01.81,0:33:03.23,Default,,0,0,0,,Those blockheads.
+Dialogue: 0,0:33:03.23,0:33:06.37,Default,,0,0,0,,Do they really think the same trick\N will keep working?
+Dialogue: 0,0:33:06.37,0:33:10.88,Default,,0,0,0,,Anyway, this is an excellent chance to observe\Nthe tactics of their side and our own.
+Dialogue: 0,0:33:10.88,0:33:12.04,Default,,0,0,0,,You're right.
+Dialogue: 0,0:33:19.68,0:33:20.65,Default,,0,0,0,,Lt. Commander Müsel.
+Dialogue: 0,0:33:21.60,0:33:23.11,Default,,0,0,0,,Lt. Commander Kulmbach!
+Dialogue: 0,0:33:26.06,0:33:28.57,Default,,0,0,0,,We'll be joining you aboard the Ermeland.
+Dialogue: 0,0:33:28.57,0:33:30.86,Default,,0,0,0,,I've already gotten permission\N from Captain Lennenkampf. {unreadable without scene bleed}
+Dialogue: 0,0:33:30.86,0:33:32.00,Default,,0,0,0,,What?!
+Dialogue: 0,0:33:32.00,0:33:33.95,Default,,0,0,0,,Is this also part of your investigation?
+Dialogue: 0,0:33:34.50,0:33:35.91,Default,,0,0,0,,You could say that.
+Dialogue: 0,0:33:42.47,0:33:44.88,Default,,0,0,0,,Lord Reinhard, please be careful.
+Dialogue: 0,0:33:44.88,0:33:48.21,Default,,0,0,0,,If Lt. Commander Kulmbach\Nis Captain Herder's replacement,
+Dialogue: 0,0:33:48.21,0:33:51.75,Default,,0,0,0,,then he'll wait for a chance aboard\Nthe ship and try to kill you!
+Dialogue: 0,0:33:51.75,0:33:52.72,Default,,0,0,0,,I know.
+Dialogue: 0,0:33:52.72,0:33:55.75,Default,,0,0,0,,But if I refuse, it will just cause trouble.
+Dialogue: 0,0:33:55.75,0:33:57.79,Default,,0,0,0,,He'll probably end up learning the truth.
+Dialogue: 0,0:33:57.79,0:33:59.46,Default,,0,0,0,,But Lord Reinhard!
+Dialogue: 0,0:34:00.22,0:34:02.72,Default,,0,0,0,,Don't get so upset, Kircheis.
+Dialogue: 0,0:34:02.72,0:34:06.56,Default,,0,0,0,,At any rate, even I can't watch my own back.
+Dialogue: 0,0:34:06.56,0:34:10.16,Default,,0,0,0,,That's why I need you to do it for me.
+Dialogue: 0,0:34:10.16,0:34:10.53,Default,,0,0,0,,Yes, sir.
+Dialogue: 0,0:34:11.19,0:34:12.49,Default,,0,0,0,,As it should be.
+Dialogue: 0,0:34:13.51,0:34:16.91,Default,,0,0,0,,Because I trust you more than I trust myself.
+Dialogue: 0,0:34:46.76,0:34:48.28,Default,,0,0,0,,Are you kidding me?!
+Dialogue: 0,0:34:48.28,0:34:51.54,Default,,0,0,0,,They expect us to engage\N that many ships head-on?!
+Dialogue: 0,0:35:01.26,0:35:04.42,Default,,0,0,0,,Rebel forces have now come into range\Nof our battleships' main guns.
+Dialogue: 0,0:35:07.10,0:35:07.79,Default,,0,0,0,,Feuer!
+Dialogue: 0,0:35:20.64,0:35:21.78,Default,,0,0,0,,It's begun.
+Dialogue: 0,0:35:21.78,0:35:22.81,Default,,0,0,0,,Yes.
+Dialogue: 0,0:35:23.39,0:35:26.33,Default,,0,0,0,,Lt. Commander Müsel,\Nrather than just spectate,
+Dialogue: 0,0:35:26.33,0:35:29.46,Default,,0,0,0,,why not try to sink a giant battleship or two?
+Dialogue: 0,0:35:29.93,0:35:33.67,Default,,0,0,0,,This seems to be your first time\N at the front, Lt. Commander Kulmbach.
+Dialogue: 0,0:35:33.67,0:35:34.93,Default,,0,0,0,,What? What do you mean by that?
+Dialogue: 0,0:35:34.93,0:35:38.05,Default,,0,0,0,,I was just thinking that someone who suggests\Nthat a destroyer engage a giant battleship
+Dialogue: 0,0:35:38.05,0:35:41.79,Default,,0,0,0,,is someone who's had an easy life\Nwith no combat experience.
+Dialogue: 0,0:35:41.79,0:35:44.33,Default,,0,0,0,,Y-You little brat,\N I won't take that from you!
+Dialogue: 0,0:35:50.64,0:35:53.21,Default,,0,0,0,,Wh-What are you doing?!\NHow dare you point a gun at me?!
+Dialogue: 0,0:35:53.93,0:35:55.17,Default,,0,0,0,,Forgive me.
+Dialogue: 0,0:35:55.68,0:36:00.18,Default,,0,0,0,,But I'll ask that you be careful not to\Ndischarge your weapon while aboard this ship.
+Dialogue: 0,0:36:32.72,0:36:34.44,Default,,0,0,0,,Enemy destroyer, approaching!
+Dialogue: 0,0:36:34.44,0:36:36.92,Default,,0,0,0,,Right-low, 12:35!\N Declination: 18 degrees!
+Dialogue: 0,0:36:36.92,0:36:38.98,Default,,0,0,0,,Right! Deploy mines!
+Dialogue: 0,0:36:38.98,0:36:40.67,Default,,0,0,0,,Ready to fire laser cannons!
+Dialogue: 0,0:36:40.67,0:36:42.43,Default,,0,0,0,,Drive the enemy ship into the mines!
+Dialogue: 0,0:36:52.06,0:36:55.11,Default,,0,0,0,,Come about, 25 degrees\Nto starboard, then full speed!
+Dialogue: 0,0:37:04.31,0:37:06.04,Default,,0,0,0,,Target lock on enemy destroyer!
+Dialogue: 0,0:37:07.10,0:37:08.04,Default,,0,0,0,,Fire!
+Dialogue: 0,0:37:08.68,0:37:09.79,Default,,0,0,0,,Mines!
+Dialogue: 0,0:37:18.22,0:37:20.38,Default,,0,0,0,,Yahoo! We did it!
+Dialogue: 0,0:37:25.06,0:37:27.46,Default,,0,0,0,,Kircheis, I think the time has come.
+Dialogue: 0,0:37:27.46,0:37:30.63,Default,,0,0,0,,Right, they'll be ordering us to fall back soon.
+Dialogue: 0,0:37:32.01,0:37:35.46,Default,,0,0,0,,I'd rather not die needlessly\Njust to make Thor's Hammer look good.
+Dialogue: 0,0:37:40.51,0:37:41.72,Default,,0,0,0,,All ships: Fall back!
+Dialogue: 0,0:37:41.72,0:37:45.16,Default,,0,0,0,,Lure the rebels into\N firing range of Thor's Hammer!
+Dialogue: 0,0:37:58.66,0:38:00.75,Default,,0,0,0,,Enemy fleet has begun its withdrawal.
+Dialogue: 0,0:38:00.75,0:38:02.73,Default,,0,0,0,,Right! All ships: Full speed ahead!
+Dialogue: 0,0:38:02.73,0:38:04.40,Default,,0,0,0,,Stick to the enemy like a tail!
+Dialogue: 0,0:38:04.40,0:38:04.76,Default,,0,0,0,,Aye, aye!
+Dialogue: 0,0:38:30.18,0:38:33.54,Default,,0,0,0,,The ships of the garrison fleet\Nare running for all they're worth.
+Dialogue: 0,0:38:33.54,0:38:34.92,Default,,0,0,0,,Prepare to fire the main gun!
+Dialogue: 0,0:38:34.92,0:38:37.13,Default,,0,0,0,,Aye, sir! Preparing to fire Thor's Hammer!
+Dialogue: 0,0:38:55.39,0:38:57.13,Default,,0,0,0,,Energy charging, complete!
+Dialogue: 0,0:38:58.25,0:38:59.65,Default,,0,0,0,,W-We have a problem!
+Dialogue: 0,0:38:59.65,0:39:01.93,Default,,0,0,0,,There's no distance between\Nthe enemy and our forces!
+Dialogue: 0,0:39:01.93,0:39:04.17,Default,,0,0,0,,Both fleets are mixed together in a free-for-all!
+Dialogue: 0,0:39:04.89,0:39:07.33,Default,,0,0,0,,Wh-What?! That's impossible!
+Dialogue: 0,0:39:07.33,0:39:10.03,Default,,0,0,0,,That means we can't fire\NThor's Hammer, doesn't it?!
+Dialogue: 0,0:39:10.03,0:39:13.12,Default,,0,0,0,,What's our fleet doing?! Useless dolts!
+Dialogue: 0,0:39:36.26,0:39:39.77,Default,,0,0,0,,That's it! Keep up the melee\Nand drive toward the fortress!
+Dialogue: 0,0:39:41.06,0:39:43.96,Default,,0,0,0,,Our plan's working perfectly!
+Dialogue: 0,0:39:43.96,0:39:47.76,Default,,0,0,0,,Those guys in the fortress must be freaking out\Nover not being able to fire their main gun!
+Dialogue: 0,0:39:47.76,0:39:48.91,Default,,0,0,0,,That would be nice.
+Dialogue: 0,0:39:49.39,0:39:50.39,Default,,0,0,0,,Huh?
+Dialogue: 0,0:39:50.39,0:39:53.79,Default,,0,0,0,,There's no guarantee that\Nthey won't fire the main gun.
+Dialogue: 0,0:39:54.35,0:39:55.57,Default,,0,0,0,,But you're not saying they'd...
+Dialogue: 0,0:39:55.57,0:39:57.50,Default,,0,0,0,,Even they'd never shoot their own people!
+Dialogue: 0,0:40:09.43,0:40:11.33,Default,,0,0,0,,As we thought, the enemy's come.
+Dialogue: 0,0:40:11.33,0:40:13.06,Default,,0,0,0,,They took advantage of that plan.
+Dialogue: 0,0:40:13.06,0:40:16.44,Default,,0,0,0,,I can see them now in the fortress,\Nrunning around in a panic.
+Dialogue: 0,0:40:20.51,0:40:22.94,Default,,0,0,0,,Lt. Commander Müsel,\N what are you waiting for?!
+Dialogue: 0,0:40:22.94,0:40:25.88,Default,,0,0,0,,If we get caught in this fracas,\Nwe'll never make it back to the fortress!
+Dialogue: 0,0:40:25.88,0:40:27.49,Default,,0,0,0,,Hurry up and return to base! Hurry!
+Dialogue: 0,0:40:36.06,0:40:38.88,Default,,0,0,0,,{\i1}D-Damn you, boy!\N Are you making a fool of me?!
+Dialogue: 0,0:40:38.88,0:40:40.63,Default,,0,0,0,,{\i1}Don't think this is over!
+Dialogue: 0,0:40:48.51,0:40:50.75,Default,,0,0,0,,Enemy fleet, approaching fortress perimeter!
+Dialogue: 0,0:41:01.14,0:41:03.75,Default,,0,0,0,,Our fleet vanguard is pressing in on the fortress!
+Dialogue: 0,0:41:03.75,0:41:06.69,Default,,0,0,0,,Good! Have all ships launch\Ntheir fighter squadrons!
+Dialogue: 0,0:41:07.51,0:41:10.66,Default,,0,0,0,,Our first close range attack\Non the fortress is about to begin!
+Dialogue: 0,0:41:11.75,0:41:14.13,Default,,0,0,0,,Spartanian Squadron 1: Launch!
+Dialogue: 0,0:41:15.35,0:41:16.33,Default,,0,0,0,,Go!
+Dialogue: 0,0:41:18.39,0:41:20.79,Default,,0,0,0,,Spartanian Squadron 3: Launch!
+Dialogue: 0,0:41:41.35,0:41:44.11,Default,,0,0,0,,Damn the rebels!\NThey must be proud of themselves.
+Dialogue: 0,0:41:44.11,0:41:49.04,Default,,0,0,0,,Show them that this fortress is invincible\Neven without using Thor's Hammer!
+Dialogue: 0,0:41:58.64,0:42:00.33,Default,,0,0,0,,Launch Walküre squadrons!
+Dialogue: 0,0:42:00.33,0:42:02.25,Default,,0,0,0,,Swat those annoying flies out of the sky!
+Dialogue: 0,0:42:33.78,0:42:35.18,Default,,0,0,0,,We made it back alive!
+Dialogue: 0,0:42:35.18,0:42:37.08,Default,,0,0,0,,We're lucky!
+Dialogue: 0,0:42:37.08,0:42:39.29,Default,,0,0,0,,It's thanks to you, Captain Blondie!
+Dialogue: 0,0:42:53.64,0:42:55.04,Default,,0,0,0,,We've nearly got them!
+Dialogue: 0,0:42:55.04,0:42:57.21,Default,,0,0,0,,One more push, and the fortress will fall!
+Dialogue: 0,0:42:57.21,0:42:59.64,Default,,0,0,0,,Begin infiltration of the unmanned scout ships!
+Dialogue: 0,0:43:04.62,0:43:06.27,Default,,0,0,0,,Enemy ships, entering our airspace!
+Dialogue: 0,0:43:06.27,0:43:07.44,Default,,0,0,0,,What?!
+Dialogue: 0,0:43:18.85,0:43:20.54,Default,,0,0,0,,More coming!\N Two ships on the same vector!
+Dialogue: 0,0:43:28.39,0:43:30.38,Default,,0,0,0,,Block D-4: Come in!
+Dialogue: 0,0:43:30.38,0:43:32.25,Default,,0,0,0,,Block D-4: Come in!
+Dialogue: 0,0:43:33.60,0:43:36.46,Default,,0,0,0,,Block G-2, destroyed!\NRequesting permission to evacuate!
+Dialogue: 0,0:43:36.46,0:43:39.35,Default,,0,0,0,,Block G-2, destroyed!\NRequesting permission to evacuate!
+Dialogue: 0,0:43:42.81,0:43:46.14,Default,,0,0,0,,All personnel in block R-9: Evacuate at once!
+Dialogue: 0,0:43:46.14,0:43:49.33,Default,,0,0,0,,All personnel in block R-9: Evacuate at once!
+Dialogue: 0,0:43:57.39,0:43:59.63,Default,,0,0,0,,Damn the rebels! How dare they?!
+Dialogue: 0,0:44:00.10,0:44:01.33,Default,,0,0,0,,I'm going to see how bad things are!
+Dialogue: 0,0:44:01.33,0:44:02.83,Default,,0,0,0,,Kircheis, handle things here!
+Dialogue: 0,0:44:03.22,0:44:04.12,Default,,0,0,0,,Lord Reinhard!
+Dialogue: 0,0:44:13.97,0:44:15.38,Default,,0,0,0,,{\i1}Kulmbach's gone...
+Dialogue: 0,0:44:17.01,0:44:19.05,Default,,0,0,0,,{\i1}Oh, no, Lord Reinhard!
+Dialogue: 0,0:44:37.11,0:44:38.83,Default,,0,0,0,,Damn you, Kulmbach!
+Dialogue: 0,0:45:11.06,0:45:13.17,Default,,0,0,0,,It's no use! We can't hold out!
+Dialogue: 0,0:45:16.37,0:45:18.61,Default,,0,0,0,,{\i1}Impossible, this fortress...
+Dialogue: 0,0:45:18.61,0:45:20.67,Default,,0,0,0,,{\i1}Iserlohn Fortress is falling?
+Dialogue: 0,0:45:20.67,0:45:23.23,Default,,0,0,0,,{\i1}And to have it happen under my command!
+Dialogue: 0,0:45:23.23,0:45:25.83,Default,,0,0,0,,{\i1}I... I won't stand for it!
+Dialogue: 0,0:45:25.83,0:45:27.66,Default,,0,0,0,,Prepare to fire Thor's Hammer!
+Dialogue: 0,0:45:27.66,0:45:30.37,Default,,0,0,0,,B-But Your Excellency, what about our forces?!
+Dialogue: 0,0:45:30.37,0:45:31.67,Default,,0,0,0,,I don't care!
+Dialogue: 0,0:45:31.67,0:45:34.55,Default,,0,0,0,,I... I mean, it's an unavoidable sacrifice!
+Dialogue: 0,0:45:34.55,0:45:37.50,Default,,0,0,0,,If this fortress should\Nfall into the republicans' hands,
+Dialogue: 0,0:45:37.50,0:45:42.15,Default,,0,0,0,,it will lead directly to the ruin of\Nour sacred, inviolable Galactic Empire!
+Dialogue: 0,0:45:42.15,0:45:44.75,Default,,0,0,0,,Can we afford to sacrifice so much?!
+Dialogue: 0,0:45:46.51,0:45:47.89,Default,,0,0,0,,Prepare to fire!
+Dialogue: 0,0:45:55.21,0:45:58.38,Default,,0,0,0,,I appreciate your treatment of me\Naboard your ship, Lt. Commander Müsel.
+Dialogue: 0,0:46:00.14,0:46:02.03,Default,,0,0,0,,You mean to kill me here?
+Dialogue: 0,0:46:03.35,0:46:05.58,Default,,0,0,0,,They've ordered this section to be evacuated.
+Dialogue: 0,0:46:05.58,0:46:08.60,Default,,0,0,0,,An accidental death will\Nwrap this up most expediently.
+Dialogue: 0,0:46:08.60,0:46:13.46,Default,,0,0,0,,The sight of your sister, wailing and moaning,\Nshould satisfy a certain person.
+Dialogue: 0,0:46:13.74,0:46:17.00,Default,,0,0,0,,So, you bastard, you {\i1}are{\i0} working for\NMarchioness Beenemünde!
+Dialogue: 0,0:46:17.00,0:46:18.28,Default,,0,0,0,,Indeed.
+Dialogue: 0,0:46:18.28,0:46:23.43,Default,,0,0,0,,But now, even beyond my duty,\NI personally cannot allow you to live.
+Dialogue: 0,0:46:26.26,0:46:28.67,Default,,0,0,0,,Thor's Hammer, ready to fire!
+Dialogue: 0,0:46:29.18,0:46:31.08,Default,,0,0,0,,50 seconds to discharge!
+Dialogue: 0,0:46:38.71,0:46:40.21,Default,,0,0,0,,40 seconds...
+Dialogue: 0,0:46:46.43,0:46:47.83,Default,,0,0,0,,30 seconds...
+Dialogue: 0,0:46:52.39,0:46:54.13,Default,,0,0,0,,Emergency! It's Thor's Hammer!
+Dialogue: 0,0:46:54.60,0:46:56.36,Default,,0,0,0,,Im-Impossible!
+Dialogue: 0,0:46:56.36,0:46:58.92,Default,,0,0,0,,A huge number of our ships are still out there!
+Dialogue: 0,0:46:59.85,0:47:01.25,Default,,0,0,0,,20 seconds...
+Dialogue: 0,0:47:05.43,0:47:07.00,Default,,0,0,0,,{\i1}It's not broken.
+Dialogue: 0,0:47:07.00,0:47:07.80,Default,,0,0,0,,{\i1}Please, display!
+Dialogue: 0,0:47:09.01,0:47:11.27,Default,,0,0,0,,Go to Valhalla, and curse your sister!
+Dialogue: 0,0:47:11.35,0:47:12.48,Default,,0,0,0,,{\an8}10...
+Dialogue: 0,0:47:11.58,0:47:12.73,Default,,0,0,0,,{\i1}Please!
+Dialogue: 0,0:47:12.48,0:47:13.69,Default,,0,0,0,,{\an8}9...
+Dialogue: 0,0:47:13.69,0:47:14.75,Default,,0,0,0,,{\an8}8...
+Dialogue: 0,0:47:14.75,0:47:15.85,Default,,0,0,0,,{\an8}7...
+Dialogue: 0,0:47:15.85,0:47:17.04,Default,,0,0,0,,{\an8}6...
+Dialogue: 0,0:47:17.04,0:47:18.24,Default,,0,0,0,,{\an8}5...
+Dialogue: 0,0:47:18.24,0:47:19.36,Default,,0,0,0,,{\an8}4...
+Dialogue: 0,0:47:19.36,0:47:20.44,Default,,0,0,0,,{\an8}3...
+Dialogue: 0,0:47:20.44,0:47:21.48,Default,,0,0,0,,{\an8}2...
+Dialogue: 0,0:47:21.48,0:47:22.78,Default,,0,0,0,,{\an8}1...
+Dialogue: 0,0:47:23.22,0:47:24.24,Default,,0,0,0,,Feuer!
+Dialogue: 0,0:48:05.89,0:48:06.78,Default,,0,0,0,,Lord Reinhard!
+Dialogue: 0,0:48:06.78,0:48:07.95,Default,,0,0,0,,Kircheis!
+Dialogue: 0,0:48:25.51,0:48:27.42,Default,,0,0,0,,Lord Reinhard!
+Dialogue: 0,0:48:41.60,0:48:43.81,Default,,0,0,0,,It... It can't be!
+Dialogue: 0,0:48:43.81,0:48:45.28,Default,,0,0,0,,They fired on their own forces?!
+Dialogue: 0,0:48:54.83,0:48:57.17,Default,,0,0,0,,Wh-What a...
+Dialogue: 0,0:49:03.72,0:49:06.09,Default,,0,0,0,,Ready Thor's Hammer for a second shot!
+Dialogue: 0,0:49:20.81,0:49:22.52,Default,,0,0,0,,A fine predicament, Lt. Commander Müsel.
+Dialogue: 0,0:49:24.56,0:49:27.08,Default,,0,0,0,,Sublieutenant Kircheis, let go of his hand.
+Dialogue: 0,0:49:27.08,0:49:29.42,Default,,0,0,0,,Do that, and nothing bad will happen to you.
+Dialogue: 0,0:49:30.14,0:49:35.15,Default,,0,0,0,,I can put in a good word for you with Marchioness Beenemünde and guarantee your future.
+Dialogue: 0,0:49:35.15,0:49:38.42,Default,,0,0,0,,You really are good with a gun.
+Dialogue: 0,0:49:38.42,0:49:41.22,Default,,0,0,0,,Being complimented by you\Ndoesn't make me happy!
+Dialogue: 0,0:49:41.22,0:49:42.79,Default,,0,0,0,,You refuse, then?
+Dialogue: 0,0:49:42.79,0:49:44.88,Default,,0,0,0,,Who makes a deal with a dog?!
+Dialogue: 0,0:49:45.39,0:49:47.26,Default,,0,0,0,,Then I'll make you let him go!
+Dialogue: 0,0:49:49.72,0:49:50.96,Default,,0,0,0,,Kircheis!
+Dialogue: 0,0:49:55.62,0:49:56.96,Default,,0,0,0,,Damn you!
+Dialogue: 0,0:50:03.58,0:50:05.15,Default,,0,0,0,,Stop it, you coward!
+Dialogue: 0,0:50:05.15,0:50:06.48,Default,,0,0,0,,Don't lay a hand on Kircheis!
+Dialogue: 0,0:50:18.10,0:50:20.79,Default,,0,0,0,,It's your job to eliminate me, isn't it?!
+Dialogue: 0,0:50:22.14,0:50:25.11,Default,,0,0,0,,Very well, as you wish.
+Dialogue: 0,0:50:25.11,0:50:27.00,Default,,0,0,0,,I'm tired of looking at your arrogant face!
+Dialogue: 0,0:50:27.00,0:50:28.46,Default,,0,0,0,,No!
+Dialogue: 0,0:50:30.18,0:50:32.68,Default,,0,0,0,,If you die, then Lady Annerose will be...
+Dialogue: 0,0:50:32.68,0:50:33.34,Default,,0,0,0,,Quiet!
+Dialogue: 0,0:50:34.47,0:50:35.51,Default,,0,0,0,,Lord Reinhard!
+Dialogue: 0,0:50:35.98,0:50:38.47,Default,,0,0,0,,Kircheis!
+Dialogue: 0,0:50:48.21,0:50:49.82,Default,,0,0,0,,You don't know when to just die!
+Dialogue: 0,0:51:39.16,0:51:40.42,Default,,0,0,0,,{\an8}10...
+Dialogue: 0,0:51:39.16,0:51:41.93,Default,,0,0,0,,Kircheis, speak to me!
+Dialogue: 0,0:51:40.42,0:51:41.58,Default,,0,0,0,,{\an8}9...
+Dialogue: 0,0:51:41.58,0:51:42.65,Default,,0,0,0,,{\an8}8...
+Dialogue: 0,0:51:41.93,0:51:43.10,Default,,0,0,0,,Kircheis!
+Dialogue: 0,0:51:42.65,0:51:43.75,Default,,0,0,0,,{\an8}7...
+Dialogue: 0,0:51:43.75,0:51:44.92,Default,,0,0,0,,{\an8}6...
+Dialogue: 0,0:51:44.92,0:51:46.09,Default,,0,0,0,,{\an8}5...
+Dialogue: 0,0:51:46.09,0:51:46.97,Default,,0,0,0,,{\an8}4...
+Dialogue: 0,0:51:46.97,0:51:48.32,Default,,0,0,0,,{\an8}3...
+Dialogue: 0,0:51:46.97,0:51:49.59,Default,,0,0,0,,Don't die, Kircheis!
+Dialogue: 0,0:51:48.32,0:51:49.36,Default,,0,0,0,,{\an8}2...
+Dialogue: 0,0:51:49.36,0:51:50.42,Default,,0,0,0,,{\an8}1...
+Dialogue: 0,0:52:04.56,0:52:07.71,Default,,0,0,0,,It is with pleasure that I\N announce this to our forces!
+Dialogue: 0,0:52:07.71,0:52:10.07,Default,,0,0,0,,The republican scum\Nwho don't know their own limits
+Dialogue: 0,0:52:10.07,0:52:14.51,Default,,0,0,0,,were met with a suitable punishment\Nfor their arrogance and have withdrawn.
+Dialogue: 0,0:52:14.51,0:52:19.92,Default,,0,0,0,,By the grace of the great god Odin\Nand the power of His Imperial Majesty,
+Dialogue: 0,0:52:20.81,0:52:23.86,Default,,0,0,0,,I ask that we recover our remaining forces,
+Dialogue: 0,0:52:23.86,0:52:31.13,Default,,0,0,0,,and then all of us raise a toast to our victory and in praise of the might of the Kaiser!
+Dialogue: 0,0:52:40.06,0:52:41.85,Default,,0,0,0,,Lt. Commander Yang,
+Dialogue: 0,0:52:41.85,0:52:47.19,Default,,0,0,0,,it looks like I've ended up\Nonly adding to our long streak of shame.
+Dialogue: 0,0:52:48.64,0:52:49.88,Default,,0,0,0,,Lt. Commander Yang...
+Dialogue: 0,0:52:51.06,0:52:52.65,Default,,0,0,0,,Take care of the rest.
+Dialogue: 0,0:52:55.35,0:52:59.43,Default,,0,0,0,,{\i1}Iserlohn most likely can't be\Ncaptured from the outside.
+Dialogue: 0,0:52:59.43,0:53:01.62,Default,,0,0,0,,{\i1}To bring it down...
+Dialogue: 0,0:53:18.58,0:53:19.92,Default,,0,0,0,,Lord Reinhard...
+Dialogue: 0,0:53:21.06,0:53:21.68,Default,,0,0,0,,Kircheis!
+Dialogue: 0,0:53:23.01,0:53:24.42,Default,,0,0,0,,You're all right?
+Dialogue: 0,0:53:25.89,0:53:27.29,Default,,0,0,0,,Y-Yes...
+Dialogue: 0,0:53:28.22,0:53:29.46,Default,,0,0,0,,Thank God.
+Dialogue: 0,0:53:32.39,0:53:34.22,Default,,0,0,0,,You're cruel...
+Dialogue: 0,0:53:34.22,0:53:36.46,Default,,0,0,0,,Cruel, Kircheis!
+Dialogue: 0,0:53:37.10,0:53:39.83,Default,,0,0,0,,Have you any, any idea at all...
+Dialogue: 0,0:53:40.51,0:53:43.27,Default,,0,0,0,,how worried you made me?
+Dialogue: 0,0:53:43.27,0:53:44.88,Default,,0,0,0,,It's cruel!
+Dialogue: 0,0:53:49.64,0:53:52.71,Default,,0,0,0,,Yes, forgive me, Lord Reinhard.
+Dialogue: 0,0:53:53.10,0:53:57.33,Default,,0,0,0,,Kircheis, promise me that you'll\Nalways be at my side from now on.
+Dialogue: 0,0:53:58.01,0:54:00.22,Default,,0,0,0,,Yes, Lord Reinhard.
+Dialogue: 0,0:54:00.22,0:54:03.29,Default,,0,0,0,,If you ever leave me or get yourself killed, I'll never forgive you.
+Dialogue: 0,0:54:04.06,0:54:06.63,Default,,0,0,0,,Promise you won't die before I do!
+Dialogue: 0,0:54:11.60,0:54:14.06,Default,,0,0,0,,Why are you silent, Kircheis?!
+Dialogue: 0,0:54:15.31,0:54:19.03,Default,,0,0,0,,Because it's not fair, Lord Reinhard,
+Dialogue: 0,0:54:20.06,0:54:22.46,Default,,0,0,0,,saying I'm the only one who can't die first.
+Dialogue: 0,0:54:24.18,0:54:25.99,Default,,0,0,0,,So let it be unfair!
+Dialogue: 0,0:54:26.76,0:54:28.17,Default,,0,0,0,,Promise me!
+Dialogue: 0,0:54:28.17,0:54:30.46,Default,,0,0,0,,Promise you won't leave me or die!
+Dialogue: 0,0:54:33.81,0:54:34.88,Default,,0,0,0,,I do.
+Dialogue: 0,0:54:35.39,0:54:37.71,Default,,0,0,0,,That's a promise. Don't forget it.
+Dialogue: 0,0:54:37.71,0:54:39.82,Default,,0,0,0,,Yes, Lord Reinhard.
+Dialogue: 0,0:54:39.82,0:54:41.58,Default,,0,0,0,,We'll stay together, as far as we can go.
+Dialogue: 0,0:54:44.31,0:54:47.38,Default,,0,0,0,,Yes, together, as far as we can go.
+Dialogue: 0,0:54:48.18,0:54:50.93,Default,,0,0,0,,Till you and I can take back that day.
+Dialogue: 0,0:54:52.10,0:54:54.85,Default,,0,0,0,,Yes, till we take back that day.
+Dialogue: 0,0:55:55.31,0:55:59.75,Default,,0,0,0,,{\i1}That day, one of the\Ngolden-winged angels that I met
+Dialogue: 0,0:55:59.75,0:56:04.88,Default,,0,0,0,,{\i1}spread his wings wide\Nto soar into the endless universe.
+Dialogue: 0,0:56:10.79,0:56:13.33,Default,,0,0,0,,{\i1}Reich Calendar 483:
+Dialogue: 0,0:56:13.33,0:56:17.63,Default,,0,0,0,,{\i1}Lt. Commander Reinhard von Müsel\Nand Sublieutenant Siegfried Kircheis,
+Dialogue: 0,0:56:17.63,0:56:19.41,Default,,0,0,0,,{\i1}both sixteen years of age.
+Dialogue: 0,0:56:19.41,0:56:23.28,Default,,0,0,0,,{\i1}Reinhard succeeded to the lineage\Nof a renowned count
+Dialogue: 0,0:56:23.28,0:56:25.86,Default,,0,0,0,,{\i1}and assumed the name of\NReinhard von Lohengramm,
+Dialogue: 0,0:56:25.86,0:56:31.46,Default,,0,0,0,,{\i1}needing only another four years until he was\Ngranted the rank of imperial fleet admiral.
+Dialogue: 0,0:56:32.08,0:56:43.50,Signs,,0,0,0,,{\shad2\bord0\blur1.1\fs84\move(555,1050,555,-8500,-100,80000)\c&HE5EFE9&\4c&H335647&\fscx92}Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:56:32.41,0:56:44.46,Signs,,0,0,0,,{\c&HF8EDF6&\shad3\bord0\blur1.2\fs150\move(665,1330,665,-7980,100,77101)\4c&H335647&\fscx100}Golden Wings
+Dialogue: 0,0:56:47.23,0:56:50.69,Ending-Lyrics,,0,0,0,,{\fad(200,500)}The dawn sky
+Dialogue: 0,0:56:50.69,0:56:57.94,Ending-Lyrics,,0,0,0,,{\fad(200,700)}Wraps itself around your sleeping face
+Dialogue: 0,0:57:00.15,0:57:06.86,Ending-Lyrics,,0,0,0,,{\fad(200,500)}You're so close to me now
+Dialogue: 0,0:57:06.86,0:57:11.37,Ending-Lyrics,,0,0,0,,{\fad(200,700)}And yet still so far away
+Dialogue: 0,0:57:13.18,0:57:19.79,Ending-Lyrics,,0,0,0,,{\fad(200,500)}Sleepless, I wander in the dark
+Dialogue: 0,0:57:19.79,0:57:24.55,Ending-Lyrics,,0,0,0,,{\fad(200,700)}And then I realize
+Dialogue: 0,0:57:26.00,0:57:29.36,Ending-Lyrics,,0,0,0,,{\fad(200,500)}The hand I gripped so tightly
+Dialogue: 0,0:57:29.36,0:57:36.14,Ending-Lyrics,,0,0,0,,{\fad(200,700)}Has a warmth that never fades
+Dialogue: 0,0:57:38.75,0:57:45.50,Ending-Lyrics,,0,0,0,,{\fad(200,500)}Don't go anywhere
+Dialogue: 0,0:57:45.50,0:57:49.90,Ending-Lyrics,,0,0,0,,{\fad(200,700)}I want you to stay
+Dialogue: 0,0:57:52.00,0:57:56.74,Ending-Lyrics,,0,0,0,,{\fad(200,700)}These feelings alone
+Dialogue: 0,0:57:58.53,0:58:03.54,Ending-Lyrics,,0,0,0,,{\fad(200,700)}Are the dream we both shared
+Dialogue: 0,0:58:08.29,0:58:14.93,Ending-Lyrics,,0,0,0,,{\fad(200,500)}How much more sadness will there be?
+Dialogue: 0,0:58:14.93,0:58:19.14,Ending-Lyrics,,0,0,0,,{\fad(200,700)}When I tremble
+Dialogue: 0,0:58:20.98,0:58:27.53,Ending-Lyrics,,0,0,0,,{\fad(200,500)}I think I know a love
+Dialogue: 0,0:58:27.53,0:58:31.61,Ending-Lyrics,,0,0,0,,{\fad(200,700)}That lives without hurting anyone
+Dialogue: 0,0:58:33.63,0:58:40.54,Ending-Lyrics,,0,0,0,,{\fad(200,500)}No matter how much my tears
+Dialogue: 0,0:58:40.54,0:58:47.13,Ending-Lyrics,,0,0,0,,{\fad(200,500)}May overflow
+Dialogue: 0,0:58:47.13,0:58:53.53,Ending-Lyrics,,0,0,0,,{\fad(200,500)}What I want to protect
+Dialogue: 0,0:58:53.53,0:58:58.06,Ending-Lyrics,,0,0,0,,{\fad(200,800)}Is the dream we both shared

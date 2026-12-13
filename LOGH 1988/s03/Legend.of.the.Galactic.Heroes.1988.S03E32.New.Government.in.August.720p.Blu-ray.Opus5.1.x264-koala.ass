@@ -1,0 +1,599 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 3
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,47,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.7,1.12,2,65,65,40,0
+Style: Signs,Quadraat-Bold,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:01:31.20,0:01:32.74,Default,,0,0,0,,{\i1}Universal Calendar 800,
+Dialogue: 10,0:01:32.74,0:01:35.58,Default,,0,0,0,,{\i1}Neue Reich Calendar 2, the end of July:
+Dialogue: 10,0:01:35.58,0:01:38.33,Default,,0,0,0,,{\i1}Kaiser Reinhard's order to relocate the capital to Fezzan
+Dialogue: 10,0:01:38.33,0:01:40.96,Default,,0,0,0,,{\i1}was transmitted to Iserlohn Fortress as well.
+Dialogue: 10,0:01:45.88,0:01:48.34,Default,,0,0,0,,Putting aside the future, for now,
+Dialogue: 10,0:01:48.34,0:01:55.30,Default,,0,0,0,,Kaiser Reinhard seems to be dealing with the Iserlohn issue based on his personal feelings.
+Dialogue: 10,0:01:55.64,0:01:57.76,Default,,0,0,0,,At both the political and strategic level,
+Dialogue: 10,0:01:57.76,0:02:00.73,Default,,0,0,0,,ever since Admiral Yang passed away, he seems to have lost his motivation.
+Dialogue: 10,0:02:01.31,0:02:02.64,Default,,0,0,0,,Doesn't it look that way?
+Dialogue: 10,0:02:03.27,0:02:05.02,Default,,0,0,0,,It certainly does.
+Dialogue: 10,0:02:05.02,0:02:10.74,Default,,0,0,0,,I see, so Iserlohn Fortress without Yang Wen-li is just a pebble on the frontier, huh?
+Dialogue: 10,0:02:10.74,0:02:13.11,Default,,0,0,0,,Except that's not actually true.
+Dialogue: 10,0:02:13.53,0:02:17.62,Default,,0,0,0,,In the first place, at least since the Free Planets Alliance was extinguished,
+Dialogue: 10,0:02:17.62,0:02:20.75,Default,,0,0,0,,Iserlohn Fortress has lost its strategic value.
+Dialogue: 10,0:02:20.75,0:02:24.17,Default,,0,0,0,,And if the capital moves to Fezzan, it will become all the more clear,
+Dialogue: 10,0:02:25.17,0:02:30.13,Default,,0,0,0,,{\q2}but the Fezzan Corridor will become the new \Ncentralized linking artery for the unified Empire.
+Dialogue: 10,0:02:31.00,0:02:34.59,Default,,0,0,0,,The development into frontier sectors will continue from the Fezzan Corridor,
+Dialogue: 10,0:02:35.18,0:02:40.06,Default,,0,0,0,,and the expansion of human society itself will have Fezzan as its center, right?
+Dialogue: 10,0:02:40.64,0:02:43.52,Default,,0,0,0,,History and society will continue to move on without Iserlohn.
+Dialogue: 10,0:02:43.52,0:02:47.52,Default,,0,0,0,,I believe that building up that sort of paradigm is the Kaiser's true plot.
+Dialogue: 10,0:02:47.90,0:02:50.78,Default,,0,0,0,,Well, it may be obvious for the Kaiser to think that.
+Dialogue: 10,0:02:51.69,0:02:55.49,Default,,0,0,0,,What's surprising for me is to see you're able to read that.
+Dialogue: 10,0:02:56.07,0:02:58.45,Default,,0,0,0,,Your strategic sense is fantastic.
+Dialogue: 10,0:02:58.45,0:02:59.74,Default,,0,0,0,,In the first place,
+Dialogue: 10,0:02:59.74,0:03:03.41,Default,,0,0,0,,the Kaiser's personal military expedition to Iserlohn was itself a product of his emotions.
+Dialogue: 10,0:03:04.08,0:03:08.75,Default,,0,0,0,,{\q2}The reason the Kaiser was so stubborn about the \NIserlohn Corridor was not because of the fortress,
+Dialogue: 10,0:03:08.75,0:03:10.38,Default,,0,0,0,,but because Admiral Yang was here.
+Dialogue: 10,0:03:10.38,0:03:12.38,Default,,0,0,0,,Well, that's how it is.
+Dialogue: 10,0:03:12.80,0:03:17.97,Default,,0,0,0,,With Yang's death, the Kaiser went back to being a cool-headed strategist.
+Dialogue: 10,0:03:17.97,0:03:20.64,Default,,0,0,0,,So, how will things develop from now on?
+Dialogue: 10,0:03:21.18,0:03:24.06,Default,,0,0,0,,This is more a hope than a prediction, but…
+Dialogue: 10,0:03:24.43,0:03:26.52,Default,,0,0,0,,Oh my, even your way of speaking is becoming like Yang's.
+Dialogue: 10,0:03:28.15,0:03:30.69,Default,,0,0,0,,Admiral Yang always said
+Dialogue: 10,0:03:30.69,0:03:36.32,Default,,0,0,0,,{\q2}it was the existence of differing political and \Nmilitary powers at the ends of the Iserlohn Corridor
+Dialogue: 10,0:03:36.32,0:03:40.32,Default,,0,0,0,,that gave this fortress its strategic merit.
+Dialogue: 10,0:03:41.53,0:03:43.45,Default,,0,0,0,,Right, I've heard that, too.
+Dialogue: 10,0:03:43.87,0:03:50.42,Default,,0,0,0,,Ironically, the reason that Iserlohn is peaceful now is because it lost that strategic value.
+Dialogue: 10,0:03:50.42,0:03:51.92,Default,,0,0,0,,When that value returns…
+Dialogue: 10,0:03:51.92,0:03:54.76,Default,,0,0,0,,in other words, when a division appears in the Empire,
+Dialogue: 10,0:03:54.76,0:03:56.97,Default,,0,0,0,,it will be a turning point for Iserlohn, right?
+Dialogue: 10,0:03:58.51,0:04:01.68,Default,,0,0,0,,At any rate, I don't think the situation will change so quickly.
+Dialogue: 10,0:04:02.43,0:04:06.39,Default,,0,0,0,,Ahle Heinessen's long march of 10,000 light years took fifty years.
+Dialogue: 10,0:04:06.39,0:04:08.85,Default,,0,0,0,,We should be prepared for that much time to pass.
+Dialogue: 10,0:04:09.40,0:04:13.44,Default,,0,0,0,,In fifty years, I'll be about ninety.
+Dialogue: 10,0:04:13.44,0:04:14.82,Default,,0,0,0,,If I'm still alive, that is.
+Dialogue: 10,0:04:17.90,0:04:22.53,Default,,0,0,0,,Still, you and Mrs. Yang did well, taking on such disadvantageous roles.
+Dialogue: 10,0:04:23.74,0:04:25.04,Default,,0,0,0,,They're saying that Mrs. Yang
+Dialogue: 10,0:04:25.04,0:04:29.83,Default,,0,0,0,,is using her husband's fame to create her own political position and authority.
+Dialogue: 10,0:04:31.08,0:04:33.88,Default,,0,0,0,,If you fail, you'll of course be met with a tempest of jeers,
+Dialogue: 10,0:04:33.88,0:04:36.76,Default,,0,0,0,,and if you succeed, they'll say it was because of what Yang left behind,
+Dialogue: 10,0:04:36.76,0:04:39.59,Default,,0,0,0,,and because you snatched up Yang's ideas.
+Dialogue: 10,0:04:40.43,0:04:44.18,Default,,0,0,0,,I don't care what they say, \Nas long as I succeed.
+Dialogue: 10,0:04:48.52,0:04:52.69,Default,,0,0,0,,{\i1}In this way, throughout July, all of the deserters departed from Iserlohn Fortress.
+Dialogue: 10,0:04:53.40,0:04:56.78,Default,,0,0,0,,{\i1}The remaining personnel totaled 944,087 people.
+Dialogue: 10,0:04:56.78,0:05:03.07,Default,,0,0,0,,{\i1}Among them were 612,906 men and 331,181 women.
+Dialogue: 10,0:05:03.07,0:05:06.79,Default,,0,0,0,,{\i1}Over half of those women were the families of the men, so there were few who were single.
+Dialogue: 10,0:05:07.41,0:05:12.25,Default,,0,0,0,,The sex ratio of our population is imbalanced, \Nwhich may be hard to avoid,
+Dialogue: 10,0:05:12.25,0:05:14.13,Default,,0,0,0,,but it will someday become an issue, right?
+Dialogue: 10,0:05:14.13,0:05:16.13,Default,,0,0,0,,It definitely will.
+Dialogue: 10,0:05:16.13,0:05:18.71,Default,,0,0,0,,About half the men are failures,
+Dialogue: 10,0:05:18.71,0:05:23.51,Default,,0,0,0,,and personally, I don't think I want to work with losers like them.
+Dialogue: 10,0:05:23.51,0:05:25.68,Default,,0,0,0,,Who are you calling losers?
+Dialogue: 10,0:05:25.68,0:05:27.52,Default,,0,0,0,,I wonder who I could mean?
+Dialogue: 10,0:05:29.02,0:05:33.65,Default,,0,0,0,,Still, it's not like we can establish a country in a single stroke.
+Dialogue: 10,0:05:33.65,0:05:37.19,Default,,0,0,0,,In the end, we can't help but leave behind an army organization.
+Dialogue: 10,0:05:37.19,0:05:39.99,Default,,0,0,0,,Commandant, we'll need to think more on this.
+Dialogue: 10,0:05:42.36,0:05:43.41,Default,,0,0,0,,{\i1}Meanwhile,
+Dialogue: 10,0:05:43.41,0:05:47.33,Default,,0,0,0,,{\i1}Fleet Admiral Oskar von Reuenthal had arrived in Heinessen, the former capital of the Alliance,
+Dialogue: 10,0:05:47.33,0:05:49.41,Default,,0,0,0,,{\i1}to assume his post as governor-general of Neue Land.
+Dialogue: 10,0:05:49.41,0:05:53.54,Default,,0,0,0,,{\i1}He established his new regime in the confiscated Eufonia Hotel
+Dialogue: 10,0:05:53.54,0:05:56.09,Default,,0,0,0,,{\i1}and began overseeing governmental and military affairs.
+Dialogue: 10,0:05:56.38,0:06:00.26,Default,,0,0,0,,{\i1}As the rank of Neue Land governor-general was equal to that of each ministry director,
+Dialogue: 10,0:06:00.26,0:06:03.30,Default,,0,0,0,,{\i1}the forces under his command totaled 35,800 ships
+Dialogue: 10,0:06:03.30,0:06:06.35,Default,,0,0,0,,{\i1}and 5,336,400 soldiers and officers.
+Dialogue: 10,0:06:06.76,0:06:10.39,Default,,0,0,0,,{\i1}These forces were officially known as the Neue Land Security Forces,
+Dialogue: 10,0:06:10.39,0:06:12.89,Default,,0,0,0,,{\i1}but based on the personal name of the commander-in-chief,
+Dialogue: 10,0:06:12.89,0:06:14.81,Default,,0,0,0,,{\i1}they were also unofficially referred to as the Reuenthal Forces.
+Dialogue: 10,0:06:14.81,0:06:18.02,Default,,0,0,0,,{\i1}Reuenthal used his authority to divide the military and government affairs
+Dialogue: 10,0:06:18.02,0:06:20.36,Default,,0,0,0,,{\i1}among his various lieutenants.
+Dialogue: 10,0:06:20.36,0:06:24.86,Default,,0,0,0,,{\i1}Admiral Bergengrün, who had the position of commissioner of the military,
+Dialogue: 10,0:06:24.86,0:06:27.58,Default,,0,0,0,,{\i1}was also given the position of governor proxy.
+Dialogue: 10,0:06:27.58,0:06:31.29,Default,,0,0,0,,{\i1}Grillparzer and Knappstein were dissatisfied with this assignment.
+Dialogue: 10,0:06:31.29,0:06:36.29,Default,,0,0,0,,{\q2\i1}They were also admirals, but they were \Nbeneath Bergengrün despite holding equal rank.
+Dialogue: 10,0:06:36.29,0:06:38.84,Default,,0,0,0,,{\i1}Furthermore, though it was temporary,
+Dialogue: 10,0:06:38.84,0:06:41.17,Default,,0,0,0,,{\i1}they were at one point under Reinhard's direct supervision,
+Dialogue: 10,0:06:41.17,0:06:44.68,Default,,0,0,0,,{\i1}so they also had a sense of superiority to Bergengrün.
+Dialogue: 10,0:06:45.26,0:06:46.93,Default,,0,0,0,,{\i1}Vice Admiral Ritschel,
+Dialogue: 10,0:06:46.93,0:06:50.14,Default,,0,0,0,,{\i1}who had served under Steinmetz in the Gandharva garrison fleet as secretary-general,
+Dialogue: 10,0:06:50.77,0:06:53.81,Default,,0,0,0,,{\i1}had bought information on the state of the former Alliance,
+Dialogue: 10,0:06:53.81,0:06:55.56,Default,,0,0,0,,{\i1}and was made vice commissioner.
+Dialogue: 10,0:06:55.56,0:06:59.57,Default,,0,0,0,,{\i1}Though this was a lower rank, it was unrelated to the complaints of the admirals.
+Dialogue: 10,0:06:59.57,0:07:01.73,Default,,0,0,0,,{\i1}Based on Kaiser Reinhard's political recommendation,
+Dialogue: 10,0:07:01.73,0:07:05.70,Default,,0,0,0,,{\i1}the post of civil affairs director was given to the technocrat Julius Elsheimer,
+Dialogue: 10,0:07:05.70,0:07:09.20,Default,,0,0,0,,{\i1}who in quick succession had held the consecutive positions
+Dialogue: 10,0:07:09.20,0:07:13.04,Default,,0,0,0,,{\q2\i1}of vice minister of the Ministry of the Interior, \Nand vice minister of the Ministry of Civil Affairs.
+Dialogue: 10,0:07:13.50,0:07:18.08,Default,,0,0,0,,{\q2\i1}While it was pure coincidence, Elsheimer was \Nthe husband of High Admiral Lutz's younger sister.
+Dialogue: 10,0:07:18.50,0:07:20.80,Default,,0,0,0,,{\i1}Finally, to serve under Elsheimer
+Dialogue: 10,0:07:20.80,0:07:24.13,Default,,0,0,0,,{\i1}and give advice regarding the internal circumstances of the former Alliance,
+Dialogue: 10,0:07:24.13,0:07:28.47,Default,,0,0,0,,{\i1}Job Trünicht was dispatched as senior counsel.
+Dialogue: 10,0:07:29.18,0:07:31.93,Default,,0,0,0,,The Kaiser has made quite a strange assignment.
+Dialogue: 10,0:07:31.93,0:07:34.56,Default,,0,0,0,,After Yang Wen-li's unforeseen death,
+Dialogue: 10,0:07:34.56,0:07:38.40,Default,,0,0,0,,{\q2}he's having the former sovereign of the Alliance \Nreturn home as an Imperial subordinate.
+Dialogue: 10,0:07:38.40,0:07:42.90,Default,,0,0,0,,It looks ironic in light of democratic republicanism, don't you think?
+Dialogue: 10,0:07:42.90,0:07:44.57,Default,,0,0,0,,Don't you understand?
+Dialogue: 10,0:07:44.57,0:07:50.03,Default,,0,0,0,,The Kaiser is simply having fun making this impudent man lose face.
+Dialogue: 10,0:07:51.74,0:07:53.12,Default,,0,0,0,,Well, whatever.
+Dialogue: 10,0:07:53.12,0:07:56.41,Default,,0,0,0,,We can put Trünicht's ability and knowledge to use.
+Dialogue: 10,0:07:56.91,0:07:59.79,Default,,0,0,0,,We'll put his personality out of bounds for now.
+Dialogue: 10,0:07:59.79,0:08:04.46,Default,,0,0,0,,{\i1}It's officially recorded that Reuenthal said he would "use him without trusting him."
+Dialogue: 10,0:08:04.96,0:08:09.43,Default,,0,0,0,,{\i1}Reuenthal intended to pass prompt judgment on Trünicht
+Dialogue: 10,0:08:09.43,0:08:11.80,Default,,0,0,0,,{\i1}if he did or said anything suspicious or turbulent.
+Dialogue: 10,0:08:11.80,0:08:14.39,Default,,0,0,0,,{\i1}And to create an excuse for judging him,
+Dialogue: 10,0:08:14.39,0:08:18.44,Default,,0,0,0,,{\i1}he accepted this unpleasant assignment, or so it was said.
+Dialogue: 10,0:08:18.44,0:08:23.15,Default,,0,0,0,,{\i1}A greater problem at the time was the men and officers who had deserted Iserlohn Fortress,
+Dialogue: 10,0:08:23.15,0:08:26.11,Default,,0,0,0,,{\i1}and were now seeking to return home to Heinessen.
+Dialogue: 10,0:08:26.11,0:08:27.70,Default,,0,0,0,,What are your thoughts?
+Dialogue: 10,0:08:27.70,0:08:32.45,Default,,0,0,0,,{\q2}They say they've deserted, but is it really all \Nright to give an unconditional pardon to a group
+Dialogue: 10,0:08:32.45,0:08:35.12,Default,,0,0,0,,that illegally occupied Iserlohn Fortress and opposed the Kaiser?
+Dialogue: 10,0:08:37.37,0:08:41.50,Default,,0,0,0,,I understand how you feel, \Nbut things can't be decided that easily.
+Dialogue: 10,0:08:41.83,0:08:46.63,Default,,0,0,0,,It would be a logistical impossibility to try and detain more than a million men and women.
+Dialogue: 10,0:08:46.96,0:08:51.14,Default,,0,0,0,,We also need to take into account the popular sentiment in the former Alliance.
+Dialogue: 10,0:08:51.14,0:08:54.18,Default,,0,0,0,,It would be foolish to increase their anxiety.
+Dialogue: 10,0:08:54.60,0:09:00.69,Default,,0,0,0,,{\i1}In the end, Reuenthal granted the civilians and non-combatants complete freedom,
+Dialogue: 10,0:09:00.69,0:09:04.15,Default,,0,0,0,,{\q2\i1\fscx95}while the officers and soldiers were allowed to return \Nhome after having their names and identities registered.
+Dialogue: 10,0:09:04.15,0:09:08.69,Default,,0,0,0,,{\q2\i1}But the military and public officials in the El \NFacil Independent Government were fingerprinted,
+Dialogue: 10,0:09:08.69,0:09:12.16,Default,,0,0,0,,{\i1}and had to make an appearance once a month before the Generalgouvernement
+Dialogue: 10,0:09:12.16,0:09:14.45,Default,,0,0,0,,{\i1}in order to have their registration cards renewed.
+Dialogue: 10,0:09:14.95,0:09:18.62,Default,,0,0,0,,{\i1}Reuenthal had implemented these measures, but what caused him to rethink them
+Dialogue: 10,0:09:18.62,0:09:23.33,Default,,0,0,0,,{\i1}was the discovery of Vice Admiral Murai's name on the list of senior officials.
+Dialogue: 10,0:09:23.33,0:09:26.42,Default,,0,0,0,,While he is renowned as Yang Wen-li's chief of staff,
+Dialogue: 10,0:09:26.92,0:09:30.88,Default,,0,0,0,,he himself broke away and led the deserters.
+Dialogue: 10,0:09:30.88,0:09:35.05,Default,,0,0,0,,It could also be said that there are as many deserters as there are due to his actions.
+Dialogue: 10,0:09:35.05,0:09:38.39,Default,,0,0,0,,Has he given up on Iserlohn now that it's lost Yang?
+Dialogue: 10,0:09:38.39,0:09:41.31,Default,,0,0,0,,I don't think that the human spirit is eternal or anything of the sort,
+Dialogue: 10,0:09:41.31,0:09:42.65,Default,,0,0,0,,but while I'm speaking for someone else,
+Dialogue: 10,0:09:42.65,0:09:45.36,Default,,0,0,0,,I can't imagine it would feel pleasant, to commit that sort of betrayal.
+Dialogue: 10,0:09:46.11,0:09:47.36,Default,,0,0,0,,Do you think so?
+Dialogue: 10,0:09:47.78,0:09:51.86,Default,,0,0,0,,But try thinking back to the end of the Lippstadt War.
+Dialogue: 10,0:09:52.66,0:09:56.70,Default,,0,0,0,,Why did the Kaiser have you usher an assassin in before his eyes?
+Dialogue: 10,0:09:56.70,0:09:58.74,Default,,0,0,0,,Don't you think that fact is worth bearing in mind?
+Dialogue: 10,0:10:00.08,0:10:03.25,Default,,0,0,0,,Th-Then should we have Murai arrested?
+Dialogue: 10,0:10:03.25,0:10:05.67,Default,,0,0,0,,No, there's no need to go that far.
+Dialogue: 10,0:10:05.67,0:10:07.92,Default,,0,0,0,,Just keep him under surveillance for now.
+Dialogue: 10,0:10:08.55,0:10:09.38,Default,,0,0,0,,Sir!
+Dialogue: 10,0:10:13.88,0:10:19.35,Default,,0,0,0,,{\i1}In any case, Reuenthal did not want to severely punish the Iserlohn deserters.
+Dialogue: 10,0:10:19.72,0:10:22.81,Default,,0,0,0,,{\i1}Due to the praise for the deceased Yang Wen-li,
+Dialogue: 10,0:10:22.81,0:10:24.60,Default,,0,0,0,,{\i1}he also included the possibility
+Dialogue: 10,0:10:24.60,0:10:28.73,Default,,0,0,0,,{\q2\i1\fscx96}of eliciting the criticism of the former Alliance citizens \Ntoward those who discarded Yang into his calculations.
+Dialogue: 10,0:10:30.19,0:10:33.03,Default,,0,0,0,,The new governor is a shrewd one.
+Dialogue: 10,0:10:33.99,0:10:35.20,Default,,0,0,0,,Why do you say that?
+Dialogue: 10,0:10:35.20,0:10:39.79,Default,,0,0,0,,A Generalgouvernement supported "Memorial Service of Admiral Yang Wen-li," it says!
+Dialogue: 10,0:10:39.79,0:10:42.83,Default,,0,0,0,,He's aiming for a two or threefold political effect.
+Dialogue: 10,0:10:43.83,0:10:47.59,Default,,0,0,0,,{\i1}Among the influx of deserters coming to Heinessen from Iserlohn,
+Dialogue: 10,0:10:47.59,0:10:50.59,Default,,0,0,0,,{\i1}there was a group of three who purported to be virtuous civilians.
+Dialogue: 10,0:10:51.55,0:10:56.22,Default,,0,0,0,,{\i1}This was the group of Boris Konev, who was a former Fezzanese independent merchant,
+Dialogue: 10,0:10:56.22,0:10:58.05,Default,,0,0,0,,{\i1}and also Yang Wen-li's good friend.
+Dialogue: 10,0:10:58.68,0:11:01.10,Default,,0,0,0,,They say that even Fezzan, \Nthe former nation of free merchants,
+Dialogue: 10,0:11:01.10,0:11:03.52,Default,,0,0,0,,has fallen to being the stronghold of the Imperial government,
+Dialogue: 10,0:11:03.52,0:11:05.27,Default,,0,0,0,,and I can't say it had a long life.
+Dialogue: 10,0:11:05.27,0:11:08.40,Default,,0,0,0,,Still, to make Fezzan the political and military center
+Dialogue: 10,0:11:08.40,0:11:11.03,Default,,0,0,0,,as well as the link in terms of economic traffic…
+Dialogue: 10,0:11:11.03,0:11:14.57,Default,,0,0,0,,Kaiser Reinhard certainly isn't just a simple military man.
+Dialogue: 10,0:11:14.57,0:11:17.07,Default,,0,0,0,,That's why I can't stand him.
+Dialogue: 10,0:11:17.07,0:11:22.79,Default,,0,0,0,,{\q2}His face is so good he should be satisfied with \Nthat and dole out his talents and abilities to others.
+Dialogue: 10,0:11:24.87,0:11:26.25,Default,,0,0,0,,What is it, Captain?
+Dialogue: 10,0:11:32.05,0:11:32.84,Default,,0,0,0,,What's wrong?
+Dialogue: 10,0:11:33.26,0:11:37.76,Default,,0,0,0,,Last year, I went to that good-for-nothing Terra with Julian and the others, right?
+Dialogue: 10,0:11:38.09,0:11:41.35,Default,,0,0,0,,I remember seeing that face in a gloomy underground temple while there.
+Dialogue: 10,0:11:41.35,0:11:43.72,Default,,0,0,0,,I think he was a bishop or maybe an archbishop…
+Dialogue: 10,0:11:48.73,0:11:50.65,Default,,0,0,0,,You mean the Church of Terra?
+Dialogue: 10,0:11:50.65,0:11:52.65,Default,,0,0,0,,And he should have been quite an elite at that.
+Dialogue: 10,0:11:53.03,0:11:57.57,Default,,0,0,0,,Which means that may be the group that had Yang Wen-li assassinated.
+Dialogue: 10,0:11:58.66,0:12:00.82,Default,,0,0,0,,That's a very real possibility.
+Dialogue: 10,0:12:00.82,0:12:04.54,Default,,0,0,0,,The people on the scene were just living murder weapons, after all.
+Dialogue: 10,0:12:04.54,0:12:08.83,Default,,0,0,0,,The ones pulling their strings were definitely somewhere else raising a toast.
+Dialogue: 10,0:12:10.92,0:12:16.72,Default,,0,0,0,,And the Terraists we dragged back to Iserlohn killed themselves without speaking a word,
+Dialogue: 10,0:12:16.72,0:12:18.96,Default,,0,0,0,,so we didn't learn anything about the people behind things.
+Dialogue: 10,0:12:18.96,0:12:20.64,Default,,0,0,0,,It's not that they didn't say anything,
+Dialogue: 10,0:12:20.64,0:12:23.68,Default,,0,0,0,,but that the people responsible didn't know anything in the first place, right?
+Dialogue: 10,0:12:24.22,0:12:28.35,Default,,0,0,0,,And that's even after Colonel Baghdash used truth drugs on them.
+Dialogue: 10,0:12:28.35,0:12:32.56,Default,,0,0,0,,Yeah, then they should have just executed them right away.
+Dialogue: 10,0:12:32.56,0:12:35.78,Default,,0,0,0,,When it comes down to it, Julian lacks decisiveness.
+Dialogue: 10,0:12:35.78,0:12:39.07,Default,,0,0,0,,Well, it's pretty rough, killing someone outside of the battlefield.
+Dialogue: 10,0:12:40.61,0:12:44.24,Default,,0,0,0,,I think Julian has plenty of talent,
+Dialogue: 10,0:12:44.24,0:12:47.08,Default,,0,0,0,,but he needs to become a little more cunning overall.
+Dialogue: 10,0:12:47.08,0:12:49.71,Default,,0,0,0,,He can't beat the Kaiser with just ideals and good sense.
+Dialogue: 10,0:12:50.25,0:12:52.00,Default,,0,0,0,,So, your pet theory's made an appearance, Captain?
+Dialogue: 10,0:12:52.50,0:12:54.92,Default,,0,0,0,,Still, he's doing well despite being so young.
+Dialogue: 10,0:12:54.92,0:12:58.97,Default,,0,0,0,,Isn't he praiseworthy for trying to carry on Admiral Yang's great exploits?
+Dialogue: 10,0:12:59.47,0:13:02.39,Default,,0,0,0,,What if he just keeps using Yang as a manual?
+Dialogue: 10,0:13:02.39,0:13:03.93,Default,,0,0,0,,Yang is dead!
+Dialogue: 10,0:13:04.60,0:13:06.22,Default,,0,0,0,,And Yang's a bastard himself.
+Dialogue: 10,0:13:06.22,0:13:08.48,Default,,0,0,0,,If he fell in a decisive battle with the Kaiser that would be one thing,
+Dialogue: 10,0:13:08.48,0:13:10.94,Default,,0,0,0,,but what's with that disappointing death?
+Dialogue: 10,0:13:10.94,0:13:12.19,Default,,0,0,0,,It wasn't his fault.
+Dialogue: 10,0:13:12.19,0:13:14.36,Default,,0,0,0,,The crime belongs entirely to the Church of Terra.
+Dialogue: 10,0:13:14.73,0:13:16.15,Default,,0,0,0,,I know that.
+Dialogue: 10,0:13:16.15,0:13:18.32,Default,,0,0,0,,And that's why we're tailing them like this, right?
+Dialogue: 10,0:13:22.70,0:13:24.37,Default,,0,0,0,,If I remember right, that estate is…
+Dialogue: 10,0:13:25.08,0:13:27.20,Default,,0,0,0,,It's the former residence of the prior council chairman,
+Dialogue: 10,0:13:27.20,0:13:32.21,Default,,0,0,0,,and the soon-to-be-returning senior counsel, Job Trünicht.
+Dialogue: 10,0:13:38.59,0:13:40.09,Default,,0,0,0,,Well, now…
+Dialogue: 10,0:13:40.51,0:13:44.39,Default,,0,0,0,,It seems you're able to see some pretty interesting plays on Heinessen too, right?
+Dialogue: 10,0:13:44.39,0:13:46.22,Default,,0,0,0,,Should we stay and watch for a while?
+Dialogue: 10,0:13:51.69,0:13:55.90,Default,,0,0,0,,{\i1}Admiral, I'm doing something {\i1}pretty ridiculous, aren't I?
+Dialogue: 10,0:13:55.90,0:13:59.65,Default,,0,0,0,,{\i1}No matter how much I split up the roles, \NI know that more than anyone.
+Dialogue: 10,0:14:00.11,0:14:02.32,Default,,0,0,0,,{\i1}I can't do the sort of things you could, Admiral.
+Dialogue: 10,0:14:03.57,0:14:10.41,Default,,0,0,0,,{\i1}All I can do is dig through my memories to ask what you would do.
+Dialogue: 10,0:14:11.04,0:14:14.46,Default,,0,0,0,,{\i1}Still, I can't believe that you died so soon…
+Dialogue: 10,0:14:15.54,0:14:19.38,Default,,0,0,0,,Good, fine people die pointlessly,
+Dialogue: 10,0:14:19.38,0:14:22.51,Default,,0,0,0,,from war, and from terrorism.
+Dialogue: 10,0:14:22.51,0:14:26.26,Default,,0,0,0,,That's the true crime of them both.
+Dialogue: 10,0:14:26.26,0:14:27.60,Default,,0,0,0,,{\i1}I know that.
+Dialogue: 10,0:14:27.60,0:14:30.43,Default,,0,0,0,,{\i1}No, I tried to understand that, but…
+Dialogue: 10,0:14:30.43,0:14:34.90,Default,,0,0,0,,{\i1}I can't believe that you were killed by some pointless reactionary terrorism, Admiral!
+Dialogue: 10,0:14:35.40,0:14:38.61,Default,,0,0,0,,{\i1}If I think that I want your death to have meaning,
+Dialogue: 10,0:14:38.61,0:14:41.32,Default,,0,0,0,,{\i1}does that mean that I'm recognizing the benefits of terrorism?
+Dialogue: 10,0:14:41.32,0:14:45.78,Default,,0,0,0,,{\i1}Do I become one of those survivors who violates the dignity of the dead for political reasons?!
+Dialogue: 10,0:14:47.41,0:14:50.79,Default,,0,0,0,,But we need you, Admiral.
+Dialogue: 10,0:14:50.79,0:14:55.62,Default,,0,0,0,,To protect the modest sprout of democratic republicanism that you left behind,
+Dialogue: 10,0:14:55.62,0:14:58.34,Default,,0,0,0,,we need to ask for the cooperation of the dead.
+Dialogue: 10,0:14:59.17,0:15:00.88,Default,,0,0,0,,Great, in the end,
+Dialogue: 10,0:15:00.88,0:15:04.59,Default,,0,0,0,,it's a democratic republican government that needs to rely on personal renown, huh?
+Dialogue: 10,0:15:04.59,0:15:06.05,Default,,0,0,0,,It's ironic…
+Dialogue: 10,0:15:06.55,0:15:09.14,Default,,0,0,0,,We were finally able to find
+Dialogue: 10,0:15:09.14,0:15:14.02,Default,,0,0,0,,the personification of democracy that you were seeking.
+Dialogue: 10,0:15:14.48,0:15:16.98,Default,,0,0,0,,In other words, me, in death?
+Dialogue: 10,0:15:16.98,0:15:20.82,Default,,0,0,0,,We can only make the ideals that you held reality
+Dialogue: 10,0:15:20.82,0:15:24.40,Default,,0,0,0,,by magnifying the pretenses that you hated while you were alive, Admiral.
+Dialogue: 10,0:15:24.74,0:15:30.08,Default,,0,0,0,,Now that Kaiser Reinhard has almost completely unified space under his autocracy,
+Dialogue: 10,0:15:30.08,0:15:31.74,Default,,0,0,0,,the ideals of democratic republicanism
+Dialogue: 10,0:15:31.74,0:15:36.04,Default,,0,0,0,,must become the "democratic ideals that the hero Yang Wen-li championed"
+Dialogue: 10,0:15:36.04,0:15:39.00,Default,,0,0,0,,in order to survive inside the raging stream of despotic government.
+Dialogue: 10,0:15:40.59,0:15:44.09,Default,,0,0,0,,At any rate, you died undefeated.
+Dialogue: 10,0:15:44.09,0:15:47.89,Default,,0,0,0,,Even Kaiser Reinhard couldn't defeat you,
+Dialogue: 10,0:15:47.89,0:15:48.72,Default,,0,0,0,,and he never will.
+Dialogue: 10,0:15:52.18,0:15:56.89,Default,,0,0,0,,But I think I wanted you to live,
+Dialogue: 10,0:15:57.39,0:15:59.65,Default,,0,0,0,,even if you lost again and again!
+Dialogue: 10,0:16:02.73,0:16:03.90,Default,,0,0,0,,Admiral!
+Dialogue: 10,0:16:16.96,0:16:17.96,Default,,0,0,0,,Come in.
+Dialogue: 10,0:16:24.50,0:16:25.84,Default,,0,0,0,,You look tired.
+Dialogue: 10,0:16:25.84,0:16:27.59,Default,,0,0,0,,A little.
+Dialogue: 10,0:16:27.59,0:16:29.34,Default,,0,0,0,,But I'm surprised you noticed.
+Dialogue: 10,0:16:29.34,0:16:31.97,Default,,0,0,0,,Carrying out your own plan
+Dialogue: 10,0:16:31.97,0:16:36.27,Default,,0,0,0,,{\q2}and dealing with things under the scope of the \Nauthority you're given are completely different.
+Dialogue: 10,0:16:40.60,0:16:44.52,Default,,0,0,0,,{\q2}From now on, we'll have to create the principles \Nthat govern our conduct by ourselves.
+Dialogue: 10,0:16:46.28,0:16:49.70,Default,,0,0,0,,I will, and you will, too, Julian.
+Dialogue: 10,0:16:50.45,0:16:52.91,Default,,0,0,0,,Right, that's certainly true.
+Dialogue: 10,0:17:05.05,0:17:06.76,Default,,0,0,0,,Drink this.
+Dialogue: 10,0:17:09.42,0:17:10.80,Default,,0,0,0,,Th-Thanks.
+Dialogue: 10,0:17:16.43,0:17:19.02,Default,,0,0,0,,It's the Kreutzer family's traditional fatigue restorative.
+Dialogue: 10,0:17:24.61,0:17:28.94,Default,,0,0,0,,It's medicine, not food, so of course it tastes bad.
+Dialogue: 10,0:17:32.45,0:17:34.45,Default,,0,0,0,,The ingredients and the formula are a secret.
+Dialogue: 10,0:17:34.45,0:17:36.87,Default,,0,0,0,,It's meant to tranquilize the person who drinks it.
+Dialogue: 10,0:17:44.75,0:17:47.84,Default,,0,0,0,,All the sensible people have left,
+Dialogue: 10,0:17:47.84,0:17:51.22,Default,,0,0,0,,so now Iserlohn's just a big open space.
+Dialogue: 10,0:17:52.09,0:17:54.18,Default,,0,0,0,,But you didn't leave?
+Dialogue: 10,0:17:54.18,0:17:57.76,Default,,0,0,0,,Unfortunately, I don't like moving.
+Dialogue: 10,0:17:57.76,0:18:00.93,Default,,0,0,0,,And also, I respect Mrs. Yang.
+Dialogue: 10,0:18:00.93,0:18:03.19,Default,,0,0,0,,I want to be of use to her, I think.
+Dialogue: 10,0:18:05.44,0:18:07.07,Default,,0,0,0,,I mean, that's obvious, right?
+Dialogue: 10,0:18:07.07,0:18:11.11,Default,,0,0,0,,If I looked at her and didn't think that,
+Dialogue: 10,0:18:11.11,0:18:13.07,Default,,0,0,0,,then I'd be a disgrace to all women.
+Dialogue: 10,0:18:13.99,0:18:15.53,Default,,0,0,0,,It's the same for men.
+Dialogue: 10,0:18:16.28,0:18:20.25,Default,,0,0,0,,For Frederica, it was a year, and for my mom it was just three days…
+Dialogue: 10,0:18:20.25,0:18:22.00,Default,,0,0,0,,That's all the time they spent with those men.
+Dialogue: 10,0:18:23.75,0:18:27.34,Default,,0,0,0,,I asked Frederica a rude question.
+Dialogue: 10,0:18:27.34,0:18:29.96,Default,,0,0,0,,"What do you like about Admiral Yang?" I asked.
+Dialogue: 10,0:18:31.42,0:18:35.76,Default,,0,0,0,,I wasn't worthy of the proud look on her face at the time.
+Dialogue: 10,0:18:35.76,0:18:37.26,Default,,0,0,0,,She said,
+Dialogue: 10,0:18:37.26,0:18:41.22,Default,,0,0,0,,{\q2}"Why don't you also try looking at the man trying \Nto carry out the responsibilities given to him,
+Dialogue: 10,0:18:41.22,0:18:42.93,Default,,0,0,0,,right before your eyes?"
+Dialogue: 10,0:18:44.23,0:18:46.98,Default,,0,0,0,,I'd prefer it if I didn't have to carry them out.
+Dialogue: 10,0:18:46.98,0:18:50.36,Default,,0,0,0,,But I also can't ask someone to take my place.
+Dialogue: 10,0:18:50.94,0:18:53.99,Default,,0,0,0,,You seem to think of yourself as inexperienced,
+Dialogue: 10,0:18:53.99,0:18:58.37,Default,,0,0,0,,and that may be true for now, \Nbut that's nothing to be ashamed of.
+Dialogue: 10,0:18:58.37,0:19:01.87,Default,,0,0,0,,As for me, I'd say I haven't found it too unpleasant, being the resident newbie.
+Dialogue: 10,0:19:02.33,0:19:05.46,Default,,0,0,0,,{\i1}She certainly is Vice Admiral Schönkopf's daughter.
+Dialogue: 10,0:19:06.25,0:19:08.59,Default,,0,0,0,,Frederica really is remarkable,
+Dialogue: 10,0:19:08.59,0:19:11.88,Default,,0,0,0,,but that may lead to men taking advantage of her.
+Dialogue: 10,0:19:11.88,0:19:13.72,Default,,0,0,0,,I'm not talking about Admiral Yang,
+Dialogue: 10,0:19:13.72,0:19:16.76,Default,,0,0,0,,but irresponsible men who take advantage of a woman's tolerance are the worst!
+Dialogue: 10,0:19:22.22,0:19:25.23,Default,,0,0,0,,Good grief, rather than father and daughter making up,
+Dialogue: 10,0:19:25.23,0:19:28.65,Default,,0,0,0,,things with those two seem to have ended up in a half-formed friendship.
+Dialogue: 10,0:19:28.65,0:19:30.98,Default,,0,0,0,,Just what's going on?
+Dialogue: 10,0:19:30.98,0:19:32.36,Default,,0,0,0,,Is that girl just fickle?
+Dialogue: 10,0:19:34.03,0:19:37.57,Default,,0,0,0,,Certain boorish people may not realize this, but that's how the hearts of women work.
+Dialogue: 10,0:19:37.57,0:19:39.03,Default,,0,0,0,,So pompous!
+Dialogue: 10,0:19:39.03,0:19:40.87,Default,,0,0,0,,Well, you know,
+Dialogue: 10,0:19:40.87,0:19:44.50,Default,,0,0,0,,while pretty women may come to me even if I don't do anything,
+Dialogue: 10,0:19:44.50,0:19:47.54,Default,,0,0,0,,Julian's definitely inherited Admiral Yang's fate.
+Dialogue: 10,0:19:48.04,0:19:50.04,Default,,0,0,0,,Which is a big difference from a certain someone else…
+Dialogue: 10,0:19:50.46,0:19:52.96,Default,,0,0,0,,I'm telling you, you're all alone.
+Dialogue: 10,0:19:52.96,0:19:55.76,Default,,0,0,0,,I'm not like you, who will take anything he can lay his hands on.
+Dialogue: 10,0:19:55.76,0:19:59.05,Default,,0,0,0,,You shouldn't be jealous, Admiral Attenborough.
+Dialogue: 10,0:19:59.05,0:20:01.10,Default,,0,0,0,,When it comes to women, \Nthe only thing below a one is a zero.
+Dialogue: 10,0:20:01.10,0:20:03.72,Default,,0,0,0,,There's no such thing as decimals.
+Dialogue: 10,0:20:03.72,0:20:05.35,Default,,0,0,0,,Who are you calling jealous?!
+Dialogue: 10,0:20:05.35,0:20:09.19,Default,,0,0,0,,There are people out there in the world with different values than you.
+Dialogue: 10,0:20:09.19,0:20:13.15,Default,,0,0,0,,Like fellows who start a revolution on nothing but style and capriciousness?
+Dialogue: 10,0:20:21.49,0:20:22.58,Default,,0,0,0,,Well, whatever.
+Dialogue: 10,0:20:22.58,0:20:28.58,Default,,0,0,0,,It's good the young folks are getting along, \Nas that shows mental growth.
+Dialogue: 10,0:20:28.96,0:20:32.79,Default,,0,0,0,,Seriously, a youth devoted solely to revolution would be dreary,
+Dialogue: 10,0:20:32.79,0:20:34.05,Default,,0,0,0,,so that's just fine.
+Dialogue: 10,0:20:34.75,0:20:36.01,Default,,0,0,0,,Hey, you!
+Dialogue: 10,0:20:43.14,0:20:47.39,Default,,0,0,0,,In regards to our official name, \Nif we take the name of a commonwealth,
+Dialogue: 10,0:20:47.39,0:20:51.40,Default,,0,0,0,,{\q2}we risk losing the path to compromise and mending \Nour relationship with the Imperial government.
+Dialogue: 10,0:20:51.90,0:20:54.52,Default,,0,0,0,,And with that, the relationships between the nation, the government, and the military
+Dialogue: 10,0:20:54.52,0:20:55.86,Default,,0,0,0,,will become that much more complex, right?
+Dialogue: 10,0:20:56.61,0:21:00.32,Default,,0,0,0,,Isn't there a name suitable for a small organization like ours?
+Dialogue: 10,0:21:05.41,0:21:06.91,Default,,0,0,0,,The Iserlohn Commune!
+Dialogue: 10,0:21:06.91,0:21:09.41,Default,,0,0,0,,Doesn't that have a nice ring to it?
+Dialogue: 10,0:21:09.41,0:21:10.46,Default,,0,0,0,,Rejected!
+Dialogue: 10,0:21:10.46,0:21:11.96,Default,,0,0,0,,Why?
+Dialogue: 10,0:21:11.96,0:21:15.71,Default,,0,0,0,,Please don't use your poor taste when casting judgment.
+Dialogue: 10,0:21:15.71,0:21:16.96,Default,,0,0,0,,In terms of history,
+Dialogue: 10,0:21:16.96,0:21:20.76,Default,,0,0,0,,every revolution that's taken the name of "commune" has failed halfway through.
+Dialogue: 10,0:21:21.34,0:21:25.68,Default,,0,0,0,,I don't want to add Iserlohn to the graveyard of democratic republican governments.
+Dialogue: 10,0:21:27.39,0:21:30.48,Default,,0,0,0,,There's no point to just picking a deliberately original name.
+Dialogue: 10,0:21:30.48,0:21:33.31,Default,,0,0,0,,Admiral Yang hated things like that.
+Dialogue: 10,0:21:33.31,0:21:35.07,Default,,0,0,0,,It doesn't have to be permanent,
+Dialogue: 10,0:21:35.07,0:21:37.36,Default,,0,0,0,,but how about the Iserlohn Republican Government?
+Dialogue: 10,0:21:38.65,0:21:41.74,Default,,0,0,0,,{\i1}In the end, this extremely safe name was adopted.
+Dialogue: 10,0:21:41.74,0:21:45.16,Default,,0,0,0,,{\i1}Whether or not the annals of history would find it captivating
+Dialogue: 10,0:21:45.16,0:21:47.12,Default,,0,0,0,,{\i1}would depend on what came next.
+Dialogue: 10,0:21:47.12,0:21:51.37,Default,,0,0,0,,{\i1}However, to differentiate it from the El Facil Independent Government,
+Dialogue: 10,0:21:51.37,0:21:55.13,Default,,0,0,0,,{\i1}at the time, there were many who referred to it as the "New Government in August."
+Dialogue: 10,0:21:55.13,0:21:57.09,Default,,0,0,0,,{\i1}Putting aside the departments of the organization,
+Dialogue: 10,0:21:57.09,0:21:59.30,Default,,0,0,0,,{\i1}the personnel assignments were still largely undecided.
+Dialogue: 10,0:21:59.30,0:22:02.22,Default,,0,0,0,,{\i1}And yet, Julian was not all that pessimistic.
+Dialogue: 10,0:22:02.22,0:22:07.01,Default,,0,0,0,,{\i1}Among the people that Ahle Heinessen, founder of the Free Planets Alliance,
+Dialogue: 10,0:22:07.01,0:22:10.56,Default,,0,0,0,,{\i1}brought with him on his long march roughly three hundred years ago,
+Dialogue: 10,0:22:10.56,0:22:12.56,Default,,0,0,0,,{\i1}there was not a single noted politician.
+Dialogue: 10,0:22:13.10,0:22:14.73,Default,,0,0,0,,{\i1}With their anti-autocracy thoughts,
+Dialogue: 10,0:22:14.73,0:22:17.61,Default,,0,0,0,,{\i1}these anonymous people had withstood long years of abuse and repression,
+Dialogue: 10,0:22:17.61,0:22:19.65,Default,,0,0,0,,{\i1}as well as a trip that lasted for a half-century of suffering,
+Dialogue: 10,0:22:19.65,0:22:22.32,Default,,0,0,0,,{\i1}and yet they accomplished the great enterprise of founding a nation,
+Dialogue: 10,0:22:22.32,0:22:26.03,Default,,0,0,0,,{\i1}even though none of them were renowned great men to begin with.
+Dialogue: 10,0:22:26.45,0:22:29.49,Default,,0,0,0,,Ahle Heinessen and Yang Wen-li's portraits will be hung side by side in four places:
+Dialogue: 10,0:22:29.49,0:22:32.91,Default,,0,0,0,,the General Meeting Hall, the Central Committee Room, the chairman's office,
+Dialogue: 10,0:22:32.91,0:22:36.21,Default,,0,0,0,,and the Revolutionary Forces Headquarters.
+Dialogue: 10,0:22:36.21,0:22:38.00,Default,,0,0,0,,They'll be banned in other public places.
+Dialogue: 10,0:22:38.67,0:22:40.96,Default,,0,0,0,,We mustn't let it become hero worship.
+Dialogue: 10,0:22:40.96,0:22:44.26,Default,,0,0,0,,{\q2}Admiral Yang would feel embarrassed to be placed \Nalongside the founder of the country, right?
+Dialogue: 10,0:22:44.26,0:22:45.76,Default,,0,0,0,,He'd say he wasn't suited for it.
+Dialogue: 10,0:22:46.22,0:22:49.47,Default,,0,0,0,,I'm sure he wants to sleep soundly in Valhalla or the next world,
+Dialogue: 10,0:22:50.39,0:22:55.94,Default,,0,0,0,,{\q2}but we need to have him at least watch over us \Nuntil we see the work he left behind through.
+Dialogue: 10,0:22:59.57,0:23:02.15,Default,,0,0,0,,{\i1}And so, the date of Universal Calendar 800,
+Dialogue: 10,0:23:02.15,0:23:05.45,Default,,0,0,0,,{\i1}Neue Reich Calendar 2, August 8th was reached.
+Dialogue: 10,0:23:08.70,0:23:12.37,Default,,0,0,0,,{\i1}It had been 61 days since the death of Yang Wen-li.
+Dialogue: 10,0:23:21.38,0:23:24.84,Default,,0,0,0,,{\i1}You'll watch over us, won't you, Dear?
+Dialogue: 10,0:23:32.81,0:23:35.85,Default,,0,0,0,,I, Frederica Greenhill Yang,
+Dialogue: 10,0:23:35.85,0:23:39.98,Default,,0,0,0,,{\q2}based on the consensus of opinions by the people \Nsupporting this democratic republican government,
+Dialogue: 10,0:23:39.98,0:23:41.23,Default,,0,0,0,,hereby make this declaration.
+Dialogue: 10,0:23:41.98,0:23:43.94,Default,,0,0,0,,We have established the Iserlohn Republican Government.
+Dialogue: 10,0:23:45.20,0:23:49.49,Default,,0,0,0,,Freedom, equality, and public sovereignty were ideals that began with Ahle Heinessen,
+Dialogue: 10,0:23:49.49,0:23:53.16,Default,,0,0,0,,and we shall continue to fight in order to realize those ideals.
+Dialogue: 10,0:23:54.04,0:23:56.75,Default,,0,0,0,,I'm grateful that in this disadvantageous and unfortunate situation,
+Dialogue: 10,0:23:56.75,0:24:01.13,Default,,0,0,0,,you are all helping to nurture this sprout of a democratic republican government.
+Dialogue: 10,0:24:02.55,0:24:04.21,Default,,0,0,0,,Thank you.
+Dialogue: 10,0:24:04.21,0:24:07.13,Default,,0,0,0,,And when everything is over,
+Dialogue: 10,0:24:07.13,0:24:12.72,Default,,0,0,0,,I like to think that I'll be able to thank you again.
+Dialogue: 10,0:24:17.14,0:24:19.02,Default,,0,0,0,,Long live the Iserlohn Republican Government!
+Dialogue: 10,0:24:19.48,0:24:21.48,Default,,0,0,0,,Fuck Kaiser Reinhard!
+Dialogue: 10,0:24:21.48,0:24:25.57,Default,,0,0,0,,Long live the Iserlohn Republican Government!
+Dialogue: 10,0:24:25.94,0:24:29.28,Default,,0,0,0,,Fuck Kaiser Reinhard!
+Dialogue: 10,0:24:32.87,0:24:37.16,Default,,0,0,0,,{\1c&H000000&\t(101,602,\1c&HFFFFFF&)}Liberty stands for freedom!
+Dialogue: 10,0:24:37.16,0:24:42.38,Default,,0,0,0,,Oh, hail the flag that set us free!
+Dialogue: 10,0:24:42.93,0:24:47.30,Default,,0,0,0,,Standing righteous symbolic of strength,
+Dialogue: 10,0:24:47.30,0:24:52.18,Default,,0,0,0,,our hopes for freedom to be!
+Dialogue: 10,0:24:53.05,0:24:57.06,Default,,0,0,0,,My friends not so far away,
+Dialogue: 10,0:24:57.06,0:25:01.94,Default,,0,0,0,,rulers will reunite hand in hand!
+Dialogue: 10,0:25:01.94,0:25:07.03,Default,,0,0,0,,Oh, hail! Liberty bell!
+Dialogue: 10,0:25:07.03,0:25:12.50,Default,,0,0,0,,True freedom for all men!
+Dialogue: 10,0:25:13.28,0:25:14.78,Default,,0,0,0,,{\i1}Universal Calendar 800,
+Dialogue: 10,0:25:14.78,0:25:17.58,Default,,0,0,0,,{\i1}Neue Reich Calendar 2, August 8th:
+Dialogue: 10,0:25:17.58,0:25:20.67,Default,,0,0,0,,{\i1}The Iserlohn Republican Government was born.
+Dialogue: 10,0:25:20.67,0:25:25.80,Default,,0,0,0,,{\i1}In comparing their population to that of the Empire, it was 42 billion to 940,000.
+Dialogue: 10,0:25:25.80,0:25:29.76,Default,,0,0,0,,{\i1}Meaning only 1/425,000th of the population of humanity
+Dialogue: 10,0:25:29.76,0:25:32.72,Default,,0,0,0,,{\i1}flew the flag of democratic republicanism.
+Dialogue: 10,0:25:33.18,0:25:37.35,Default,,0,0,0,,Fighting hard for the future,
+Dialogue: 10,0:25:37.35,0:25:42.69,Default,,0,0,0,,the promise of a better day!
+Dialogue: 10,0:25:43.19,0:25:47.28,Default,,0,0,0,,For tomorrow we drink from the cup,
+Dialogue: 10,0:25:47.28,0:25:52.28,Default,,0,0,0,,the wine we fought for today!
+Dialogue: 10,0:25:53.04,0:25:57.29,Default,,0,0,0,,My friends, let us sing a song!
+Dialogue: 10,0:25:57.29,0:26:02.21,Default,,0,0,0,,Sing along, ring a bell, liberty!
+Dialogue: 10,0:26:02.21,0:26:07.34,Default,,0,0,0,,Oh, hail! Liberty bell!
+Dialogue: 10,0:26:07.34,0:26:12.47,Default,,0,0,0,,True freedom for all men!
+Dialogue: 10,0:26:13.97,0:26:20.56,Default,,0,0,0,,{\i1}The Lohengramm Dynasty's Galactic Empire had not completely united the universe.
+Dialogue: 10,0:26:21.39,0:26:23.63,Default,,0,0,0,,{\i1}Whether Yang Wen-li's sudden death
+Dialogue: 10,0:26:23.63,0:26:27.98,Default,,0,0,0,,{\i1}had contributed by hastening or delaying this
+Dialogue: 10,0:26:27.98,0:26:32.34,Default,,0,0,0,,{\i1}remained unknown to any of the survivors.
+Dialogue: 10,0:26:36.20,0:26:38.87,Default,,0,0,0,,Universal Calendar 800, Neue Reich Calendar 2:
+Dialogue: 10,0:26:38.87,0:26:43.08,Default,,0,0,0,,Having annexed Alliance space and lost his longstanding foe Yang Wen-li,
+Dialogue: 10,0:26:43.08,0:26:45.42,Default,,0,0,0,,Kaiser Reinhard's objective for the future seems to have vanished.
+Dialogue: 10,0:26:46.17,0:26:50.63,Default,,0,0,0,,While recalling the old days with his master, Mittermeier is tormented by a vague anxiety.
+Dialogue: 10,0:26:50.63,0:26:56.18,Default,,0,0,0,,Is it the movements of his friend Reuenthal who has become the governor of Neue Land?
+Dialogue: 10,0:26:56.68,0:27:00.01,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes, Episode 87:
+Dialogue: 10,0:27:00.01,0:27:01.64,Default,,0,0,0,,"Premonition of a Storm"!
+Dialogue: 10,0:27:01.64,0:27:04.73,Default,,0,0,0,,Another page turns in the history of the galaxy.
+Dialogue: 2,0:00:07.11,0:00:07.15,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HF9&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.15,0:00:07.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HEE&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.20,0:00:07.24,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HE4&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.24,0:00:07.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HD9&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.28,0:00:07.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HCF&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.32,0:00:07.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HC4&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.36,0:00:07.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HBA&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.40,0:00:07.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HAF&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.45,0:00:07.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HA4&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.49,0:00:07.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H9A&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.53,0:00:07.57,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H8F&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.57,0:00:07.61,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H84&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.61,0:00:07.65,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H7A&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.65,0:00:07.70,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H6F&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.70,0:00:07.74,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H65&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.74,0:00:07.78,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H5A&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.78,0:00:07.82,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H50&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.82,0:00:07.86,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H45&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.86,0:00:07.90,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H3A&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.90,0:00:07.95,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H30&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.95,0:00:07.99,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H25&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.99,0:00:08.03,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H1B&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.03,0:00:08.06,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H12&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.06,0:00:08.09,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H0A&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.09,0:00:08.13,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H01&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.13,0:00:11.16,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H00&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.16,0:00:11.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H01&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.20,0:00:11.23,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H1E&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.23,0:00:11.26,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H3C&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.26,0:00:11.30,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H5A&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.30,0:00:11.33,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H77&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.33,0:00:11.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H95&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.36,0:00:11.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HB2&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.40,0:00:11.43,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HD0&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.43,0:00:11.46,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HED&\4a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.11,0:00:07.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HF1&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.32,0:00:07.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.12\c&H000000&\1a&HFF&\3a&HBE&\blur0.97}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.36,0:00:07.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.27\c&H000000&\1a&HFF&\3a&HB4&\blur0.93}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.40,0:00:07.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.43\c&H000000&\1a&HFF&\3a&HA9&\blur0.89}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.45,0:00:07.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.59\c&H000000&\1a&HFF&\3a&H9F&\blur0.85}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.49,0:00:07.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.75\c&H000000&\1a&HFF&\3a&H95&\blur0.81}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.53,0:00:07.57,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.91\c&H000000&\1a&HFF&\3a&H8B&\blur0.77}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.57,0:00:07.61,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.06\c&H000000&\1a&HFF&\3a&H80&\blur0.73}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.61,0:00:07.65,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.23\c&H000000&\1a&HFF&\3a&H76&\blur0.69}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.65,0:00:07.70,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.38\c&H000000&\1a&HFF&\3a&H6C&\blur0.66}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.70,0:00:07.74,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.54\c&H000000&\1a&HFF&\3a&H62&\blur0.61}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.74,0:00:11.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H57&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.20,0:00:11.23,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.65\c&H000000&\1a&HFF&\3a&H1F&\blur0.65}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.23,0:00:11.26,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.7\c&H000000&\1a&HFF&\3a&H3E&\blur0.7}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.26,0:00:11.30,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.75\c&H000000&\1a&HFF&\3a&H5D&\blur0.75}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.30,0:00:11.33,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.8\c&H000000&\1a&HFF&\3a&H7B&\blur0.8}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.33,0:00:11.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.85\c&H000000&\1a&HFF&\3a&H9A&\blur0.85}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.36,0:00:11.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.9\c&H000000&\1a&HFF&\3a&HB8&\blur0.9}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.40,0:00:11.43,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.95\c&H000000&\1a&HFF&\3a&HD7&\blur0.95}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.43,0:00:11.46,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HF5&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.11,0:00:07.15,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.96\c&H000000&\1a&HFF&\3a&HF1&\blur1.14}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.15,0:00:07.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.9\c&H000000&\1a&HFF&\3a&HE7&\blur1.41}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.20,0:00:07.24,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.83\c&H000000&\1a&HFF&\3a&HDC&\blur1.68}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.24,0:00:07.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.76\c&H000000&\1a&HFF&\3a&HD2&\blur1.95}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.28,0:00:07.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.7\c&H000000&\1a&HFF&\3a&HC8&\blur2.21}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.32,0:00:07.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.63\c&H000000&\1a&HFF&\3a&HBE&\blur2.49}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.36,0:00:07.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.56\c&H000000&\1a&HFF&\3a&HB4&\blur2.75}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.40,0:00:07.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.5\c&H000000&\1a&HFF&\3a&HA9&\blur3.02}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.45,0:00:07.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.43\c&H000000&\1a&HFF&\3a&H9F&\blur3.29}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.49,0:00:07.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.36\c&H000000&\1a&HFF&\3a&H95&\blur3.55}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.53,0:00:07.57,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.29\c&H000000&\1a&HFF&\3a&H8B&\blur3.82}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.57,0:00:07.61,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.23\c&H000000&\1a&HFF&\3a&H80&\blur4.09}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.61,0:00:07.65,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.16\c&H000000&\1a&HFF&\3a&H76&\blur4.36}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.65,0:00:07.70,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.09\c&H000000&\1a&HFF&\3a&H6C&\blur4.63}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.70,0:00:07.74,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3.03\c&H000000&\1a&HFF&\3a&H62&\blur4.9}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.74,0:00:07.78,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H57&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.78,0:00:07.82,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H4D&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.82,0:00:07.86,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H43&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.86,0:00:07.90,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H39&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.90,0:00:07.95,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H2E&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.95,0:00:07.99,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H24&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.99,0:00:08.03,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H1A&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.03,0:00:08.06,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H12&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.06,0:00:08.09,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H09&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.09,0:00:08.13,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H01&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.13,0:00:11.16,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H00&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.16,0:00:11.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H01&\blur4.99}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.20,0:00:11.23,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H1F&\blur4.49}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.23,0:00:11.26,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H3E&\blur3.98}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.26,0:00:11.30,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H5D&\blur3.49}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.30,0:00:11.33,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H7B&\blur2.99}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.33,0:00:11.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H9A&\blur2.48}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.36,0:00:11.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HB8&\blur1.99}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.40,0:00:11.43,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HD7&\blur1.49}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.43,0:00:11.46,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HF5&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:26:25.81,0:26:25.86,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HED&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:25.86,0:26:25.90,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HE3&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:25.90,0:26:25.94,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HD9&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:25.94,0:26:25.97,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HD1&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:25.97,0:26:26.00,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HC9&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.00,0:26:26.04,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HC1&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.04,0:26:26.07,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HBA&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.07,0:26:26.10,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HB2&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.10,0:26:26.14,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HAA&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.14,0:26:26.17,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HA2&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.17,0:26:26.20,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H9A&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.20,0:26:26.24,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H92&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.24,0:26:26.27,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H8A&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.27,0:26:26.30,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H82&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.30,0:26:26.34,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H7A&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.34,0:26:26.37,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H73&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.37,0:26:26.40,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H6B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.40,0:26:26.44,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H63&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.44,0:26:26.47,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H5B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.47,0:26:26.50,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H53&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.50,0:26:26.54,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H4B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.54,0:26:26.57,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H43&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.57,0:26:26.60,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H3B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.60,0:26:26.64,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H33&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.64,0:26:26.67,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H2B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.67,0:26:26.70,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H24&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.70,0:26:26.74,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H1C&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.74,0:26:26.77,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H14&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.77,0:26:26.82,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H0A&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:26.82,0:26:32.84,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H00&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:32.84,0:26:32.88,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H12&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:32.88,0:26:32.91,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H24&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:32.91,0:26:32.94,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H37&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:32.94,0:26:32.98,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H49&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:32.98,0:26:33.01,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H5B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:33.01,0:26:33.04,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H6D&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:33.04,0:26:33.08,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H80&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:33.08,0:26:33.11,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&H92&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:33.11,0:26:33.14,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HA4&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:33.14,0:26:33.18,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HB6&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:33.18,0:26:33.21,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HC9&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:33.21,0:26:33.24,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HDB&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:33.24,0:26:33.28,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\alpha&HED&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:25.81,0:26:25.86,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.2\c&H000000&\1a&HFF&\3a&HEC&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:25.86,0:26:25.90,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.21\c&H000000&\1a&HFF&\3a&HE2&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:25.90,0:26:25.94,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.22\c&H000000&\1a&HFF&\3a&HD8&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:25.94,0:26:25.97,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.22\c&H000000&\1a&HFF&\3a&HD0&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:25.97,0:26:26.00,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.23\c&H000000&\1a&HFF&\3a&HC9&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.00,0:26:26.04,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.24\c&H000000&\1a&HFF&\3a&HC1&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.04,0:26:26.07,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.24\c&H000000&\1a&HFF&\3a&HB9&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.07,0:26:26.10,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.25\c&H000000&\1a&HFF&\3a&HB1&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.10,0:26:26.14,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.26\c&H000000&\1a&HFF&\3a&HA9&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.14,0:26:26.17,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.26\c&H000000&\1a&HFF&\3a&HA1&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.17,0:26:26.20,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.27\c&H000000&\1a&HFF&\3a&H99&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.20,0:26:26.24,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.28\c&H000000&\1a&HFF&\3a&H92&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.24,0:26:26.27,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.28\c&H000000&\1a&HFF&\3a&H8A&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.27,0:26:26.30,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.29\c&H000000&\1a&HFF&\3a&H82&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.30,0:26:26.34,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.3\c&H000000&\1a&HFF&\3a&H7A&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.34,0:26:26.37,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.3\c&H000000&\1a&HFF&\3a&H72&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.37,0:26:26.40,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.31\c&H000000&\1a&HFF&\3a&H6A&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.40,0:26:26.44,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.32\c&H000000&\1a&HFF&\3a&H62&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.44,0:26:26.47,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.32\c&H000000&\1a&HFF&\3a&H5A&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.47,0:26:26.50,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.33\c&H000000&\1a&HFF&\3a&H53&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.50,0:26:26.54,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.34\c&H000000&\1a&HFF&\3a&H4B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.54,0:26:26.57,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.34\c&H000000&\1a&HFF&\3a&H43&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.57,0:26:26.60,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.35\c&H000000&\1a&HFF&\3a&H3B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.60,0:26:26.64,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.36\c&H000000&\1a&HFF&\3a&H33&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.64,0:26:26.67,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.36\c&H000000&\1a&HFF&\3a&H2B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.67,0:26:26.70,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.37\c&H000000&\1a&HFF&\3a&H23&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.70,0:26:26.74,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.38\c&H000000&\1a&HFF&\3a&H1C&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.74,0:26:26.77,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.38\c&H000000&\1a&HFF&\3a&H14&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.77,0:26:26.82,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.39\c&H000000&\1a&HFF&\3a&H0A&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:26.82,0:26:32.84,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.4\c&H000000&\1a&HFF&\3a&H00&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:32.84,0:26:32.88,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.38\c&H000000&\1a&HFF&\3a&H12&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:32.88,0:26:32.91,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.37\c&H000000&\1a&HFF&\3a&H24&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:32.91,0:26:32.94,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.35\c&H000000&\1a&HFF&\3a&H37&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:32.94,0:26:32.98,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.34\c&H000000&\1a&HFF&\3a&H49&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:32.98,0:26:33.01,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.32\c&H000000&\1a&HFF&\3a&H5B&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:33.01,0:26:33.04,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.31\c&H000000&\1a&HFF&\3a&H6D&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:33.04,0:26:33.08,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.29\c&H000000&\1a&HFF&\3a&H80&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:33.08,0:26:33.11,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.28\c&H000000&\1a&HFF&\3a&H92&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:33.11,0:26:33.14,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.26\c&H000000&\1a&HFF&\3a&HA4&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:33.14,0:26:33.18,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.25\c&H000000&\1a&HFF&\3a&HB6&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:33.18,0:26:33.21,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.23\c&H000000&\1a&HFF&\3a&HC9&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:33.21,0:26:33.24,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.21\c&H000000&\1a&HFF&\3a&HDB&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 0,0:26:33.24,0:26:33.28,Signs,,0,0,0,,{\an7\pos(100,185)\fs48\fsp0.2\bord2.2\c&H000000&\1a&HFF&\3a&HED&\4a&HFF&\blur0.6}New Government in August
+Dialogue: 1,0:26:35.16,0:26:40.12,Signs,,0,0,0,,{\pos(480,280)\fnAlexandria\fs110\b1\4a&HFF&\blur0.5}NEXT EPISODE
+Dialogue: 0,0:26:35.16,0:26:40.12,Signs,,0,0,0,,{\pos(480,280)\fnAlexandria\fs110\b1\bord2\c&H000000&\blur0.5}NEXT EPISODE
+Dialogue: 1,0:26:55.18,0:27:05.19,Signs,,0,0,0,,{\pos(480,275)\fs34\b1\blur0.5}Next Legend of the Galactic Heroes
+Dialogue: 0,0:26:55.18,0:27:05.19,Signs,,0,0,0,,{\pos(480,275)\fs34\b1\bord2\c&H000000&\blur0.5}Next Legend of the Galactic Heroes
+Dialogue: 1,0:26:55.18,0:27:05.19,Signs,,0,0,0,,{\pos(480,470)\fs60\b1\blur0.5}Premonition of a Storm
+Dialogue: 0,0:26:55.18,0:27:05.19,Signs,,0,0,0,,{\pos(480,470)\fs60\b1\bord2\c&H000000&\blur0.5}Premonition of a Storm

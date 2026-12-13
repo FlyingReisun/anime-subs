@@ -1,0 +1,370 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Default-Alt,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H0062291F,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Signs,Quadraat-Bold,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0.1,2,10,10,10,1
+Style: Ending-Lyrics,Crap-AOSL,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,17,1
+Style: Ending-Romaji,Crap-AOSL,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 10,0:01:42.74,0:01:47.07,Default,,0,0,0,,{\i1}In the nearly five century history of the Goldenbaum Dynasty's Galactic Empire,
+Dialogue: 10,0:01:47.07,0:01:49.57,Default,,0,0,0,,{\i1}there have been a similar number of victories and defeats,
+Dialogue: 10,0:01:49.57,0:01:52.07,Default,,0,0,0,,{\i1}as well as honor and disgrace.
+Dialogue: 10,0:01:53.03,0:01:57.56,Default,,0,0,0,,{\i1}Counted among the records that would never be written in golden letters
+Dialogue: 10,0:01:57.56,0:02:01.86,Default,,0,0,0,,{\i1}were the defeat in the Dagon Stellar Region\N in Reich Calendar 331,
+Dialogue: 10,0:02:03.39,0:02:07.57,Default,,0,0,0,,{\i1}the defeat in Shandarua Stellar Region in 387,
+Dialogue: 10,0:02:08.78,0:02:12.95,Default,,0,0,0,,{\i1}the rebellion of the soldiers under Admiral Telemann in 408,
+Dialogue: 10,0:02:13.44,0:02:17.37,Default,,0,0,0,,{\i1}the defection of Admiral Siegmeister in 419,
+Dialogue: 10,0:02:17.99,0:02:21.09,Default,,0,0,0,,{\i1}the defeat in the Forseti Stellar Region\N in the same year,
+Dialogue: 10,0:02:21.62,0:02:26.96,Default,,0,0,0,,{\i1}the murder of Admiral Michaelsen in 442,
+Dialogue: 10,0:02:26.96,0:02:32.99,Default,,0,0,0,,{\i1}and the loss in Arlesheim Stellar Region in 483.
+Dialogue: 10,0:02:38.36,0:02:41.06,Default,,0,0,0,,{\i1}The Imperial forces\N under Vice Admiral Keyserling
+Dialogue: 10,0:02:41.06,0:02:43.89,Default,,0,0,0,,{\i1}were attempting to cleverly detect the movements of the Alliance forces,
+Dialogue: 10,0:02:43.89,0:02:47.19,Default,,0,0,0,,{\i1}and waited for their chance to launch\N an effective surprise attack.
+Dialogue: 10,0:02:48.94,0:02:51.55,Default,,0,0,0,,{\i1}But before that chance came,
+Dialogue: 10,0:02:51.55,0:02:55.49,Default,,0,0,0,,{\i1}the Imperial forces ignored their commander's orders and began firing blindly.
+Dialogue: 10,0:03:04.15,0:03:07.04,Default,,0,0,0,,{\i1}The counterattack by the Alliance led to a rout of the Imperial forces
+Dialogue: 10,0:03:07.04,0:03:09.15,Default,,0,0,0,,{\i1}that reduced them\N to an unsightly stampede.
+Dialogue: 10,0:03:09.15,0:03:13.02,Default,,0,0,0,,{\i1}And they became the unilateral victims as the Alliance forces chased them down.
+Dialogue: 10,0:03:15.82,0:03:18.76,Default,,0,0,0,,{\i1}A fleet that should have stayed concealed in order to launch a surprise attack
+Dialogue: 10,0:03:18.76,0:03:21.52,Default,,0,0,0,,{\i1}had made their position known to the enemy,
+Dialogue: 10,0:03:21.52,0:03:23.47,Default,,0,0,0,,{\i1}so this was a predictable result.
+Dialogue: 10,0:03:24.74,0:03:27.90,Default,,0,0,0,,{\i1}The casualties among the Keyserling Fleet exceeded 60%.
+Dialogue: 10,0:03:29.44,0:03:32.57,Default,,0,0,0,,{\i1}It was a one-sided failure that led to a one-sided defeat.
+Dialogue: 10,0:03:32.57,0:03:34.78,Default,,0,0,0,,{\i1}This battle, where the reason for the losers' defeat was clear, {bad timing}
+Dialogue: 10,0:03:34.78,0:03:36.78,Default,,0,0,0,,{\i1}while there was no obvious reason\N for the winners' victory, {bad timing}
+Dialogue: 10,0:03:36.78,0:03:40.11,Default,,0,0,0,,{\i1}was a huge blow to the self-respect\N of the Imperial forces.
+Dialogue: 10,0:03:43.45,0:03:46.64,Default,,0,0,0,,{\i1}Keyserling returned home in utter defeat
+Dialogue: 10,0:03:46.64,0:03:49.17,Default,,0,0,0,,{\i1}to face the defendant's seat\N in a military tribunal.
+Dialogue: 10,0:03:49.95,0:03:51.65,Default,,0,0,0,,{\i1}Keyserling's incompetence,
+Dialogue: 10,0:03:51.65,0:03:55.82,Default,,0,0,0,,{\i1}especially his lack of leadership in failing to calm his frenzied subordinates,
+Dialogue: 10,0:03:55.82,0:03:57.76,Default,,0,0,0,,{\i1}was the target for blame.
+Dialogue: 10,0:03:58.44,0:04:02.73,Default,,0,0,0,,{\i1}The responsibility for their frenzied,\N blind firing and extremely chaotic stampede
+Dialogue: 10,0:04:02.73,0:04:04.86,Default,,0,0,0,,{\i1}was passed to their commander,
+Dialogue: 10,0:04:04.86,0:04:08.17,Default,,0,0,0,,{\i1}so it was inevitable that the blame\N settled on Keyserling.
+Dialogue: 10,0:04:09.86,0:04:15.03,Default,,0,0,0,,{\i1}He received amnesty when Kaiser Friedrich IV\N recovered from a serious illness.
+Dialogue: 10,0:04:15.03,0:04:20.14,Default,,0,0,0,,{\i1}Keyserling's punishment was limited to a demotion to rear admiral and retirement from the military.
+Dialogue: 10,0:04:20.14,0:04:24.29,Default,,0,0,0,,{\i1}However, the honor of Keyserling, who had remained firmly silent in the defendant's seat,
+Dialogue: 10,0:04:24.29,0:04:26.21,Default,,0,0,0,,{\i1}was forever harmed.
+Dialogue: 10,0:04:49.90,0:04:52.90,Default,,0,0,0,,Attention all passengers:
+Dialogue: 10,0:04:54.36,0:05:01.28,Default,,0,0,0,,This ship will shortly arrive at the man-made satellite Kreuznach III over Soest.
+Dialogue: 10,0:05:02.24,0:05:07.52,Default,,0,0,0,,There are countless facilities for leisure and resort on Kreuznach III,
+Dialogue: 10,0:05:07.52,0:05:12.49,Default,,0,0,0,,waiting to make your vacation\N a memorable one.
+Dialogue: 10,0:05:13.38,0:05:16.94,Default,,0,0,0,,Departing passengers,\N please make ready to disembark.
+Dialogue: 10,0:05:18.36,0:05:19.74,Default,,0,0,0,,A vacation, huh?
+Dialogue: 10,0:05:25.28,0:05:28.18,Default,,0,0,0,,What? You aren't going, Lord Reinhard?
+Dialogue: 10,0:05:28.60,0:05:31.35,Default,,0,0,0,,No, I'll be coming three days later.
+Dialogue: 10,0:05:31.35,0:05:34.86,Default,,0,0,0,,So, you go on without me on the day we originally planned.
+Dialogue: 10,0:05:34.86,0:05:40.32,Default,,0,0,0,,Then I'll stay on Odin as well,\N and accompany you, Lord Reinhard.
+Dialogue: 10,0:05:40.32,0:05:43.78,Default,,0,0,0,,There are also preparations to make for our departure for the front early next year.
+Dialogue: 10,0:05:43.78,0:05:46.83,Default,,0,0,0,,The preparations have been going better than expected, haven't they?
+Dialogue: 10,0:05:47.32,0:05:50.71,Default,,0,0,0,,But the admirals that will be\N under us this time
+Dialogue: 10,0:05:50.71,0:05:54.15,Default,,0,0,0,,most certainly don't think well of you, Lord Reinhard.
+Dialogue: 10,0:05:54.57,0:05:59.38,Default,,0,0,0,,Merkatz, Staden, Fogel, Fahrenheit, and Erlache, is it?
+Dialogue: 10,0:06:00.13,0:06:03.44,Default,,0,0,0,,In the military, some may\N not oppose you openly,
+Dialogue: 10,0:06:03.44,0:06:06.01,Default,,0,0,0,,but if they only pretend to follow\N while plotting betrayal,
+Dialogue: 10,0:06:06.01,0:06:07.31,Default,,0,0,0,,the mission won't be successful.
+Dialogue: 10,0:06:07.89,0:06:11.57,Default,,0,0,0,,If they go out on the field of battle, they'll have no choice but to follow me.
+Dialogue: 10,0:06:12.15,0:06:13.48,Default,,0,0,0,,Of that, I am certain.
+Dialogue: 10,0:06:13.98,0:06:15.48,Default,,0,0,0,,You needn't worry.
+Dialogue: 10,0:06:15.48,0:06:18.90,Default,,0,0,0,,That isn't an issue for the time being.
+Dialogue: 10,0:06:19.57,0:06:21.22,Default,,0,0,0,,That's true, but...
+Dialogue: 10,0:06:21.22,0:06:23.20,Default,,0,0,0,,By the way, what is this\N sudden business of yours?
+Dialogue: 10,0:06:23.20,0:06:26.74,Default,,0,0,0,,The truth is, the matter of my succeeding to a count's title has been decided.
+Dialogue: 10,0:06:27.15,0:06:30.49,Default,,0,0,0,,Along with the promotion to\N high admiral at the start of the year,
+Dialogue: 10,0:06:30.49,0:06:34.96,Default,,0,0,0,,I will become His Excellency Count Reinhard von Lohengramm.
+Dialogue: 10,0:06:34.96,0:06:39.38,Default,,0,0,0,,So, I'll need to pay a visit to the graves of the former Lohengramm household.
+Dialogue: 10,0:06:40.21,0:06:42.55,Default,,0,0,0,,You're casting away\N the Müsel family name?
+Dialogue: 10,0:06:42.55,0:06:43.82,Default,,0,0,0,,Müsel!
+Dialogue: 10,0:06:43.82,0:06:48.18,Default,,0,0,0,,Müsel is the name of that man\N who sold his own daughter to the Kaiser!
+Dialogue: 10,0:06:48.18,0:06:49.49,Default,,0,0,0,,I have no attachment to it!
+Dialogue: 10,0:06:50.19,0:06:51.60,Default,,0,0,0,,Lord Reinhard...
+Dialogue: 10,0:06:52.69,0:06:57.36,Default,,0,0,0,,{\i1}I still don't understand everything about him.
+Dialogue: 10,0:06:57.36,0:07:01.03,Default,,0,0,0,,The Lohengramm family is a distinguished one\N dating back to the founding of the nation.
+Dialogue: 10,0:07:01.03,0:07:04.20,Default,,0,0,0,,In other words, they once suppressed civilian uprisings,
+Dialogue: 10,0:07:04.20,0:07:08.53,Default,,0,0,0,,persecuted non-resisting women and children, and killed those guilty of thought crimes.
+Dialogue: 10,0:07:09.16,0:07:11.23,Default,,0,0,0,,Historic criminals.
+Dialogue: 10,0:07:11.23,0:07:14.44,Default,,0,0,0,,However, the name Lohengramm has a nice ring to it.
+Dialogue: 10,0:07:14.44,0:07:16.44,Default,,0,0,0,,Far better than that of Müsel.
+Dialogue: 10,0:07:17.65,0:07:19.11,Default,,0,0,0,,So, that's that.
+Dialogue: 10,0:07:19.11,0:07:21.49,Default,,0,0,0,,Enjoy some time off without me for once.
+Dialogue: 10,0:07:21.49,0:07:23.63,Default,,0,0,0,,At any rate, it will only be two or three days.
+Dialogue: 10,0:07:23.63,0:07:28.39,Default,,0,0,0,,Besides, if I rely on you too much,\N my sister will scold me.
+Dialogue: 10,0:07:30.30,0:07:33.83,Default,,0,0,0,,{\t(2569,3528,\alpha&HFF&)}Then I'll take you up on that.
+Dialogue: 10,0:09:30.44,0:09:31.99,Default,,0,0,0,,Do you already have a place to stay?
+Dialogue: 10,0:09:31.99,0:09:33.82,Default,,0,0,0,,I know a good hotel for you.
+Dialogue: 10,0:09:33.82,0:09:35.32,Default,,0,0,0,,Hey there, Mister!
+Dialogue: 10,0:09:35.99,0:09:37.49,Default,,0,0,0,,You want to do it plenty?
+Dialogue: 10,0:09:37.49,0:09:38.99,Default,,0,0,0,,I can make it cheap.
+Dialogue: 10,0:09:39.82,0:09:43.82,Default,,0,0,0,,Come on, if you want to get rich quick,\N try Casino Schwarz Stein!
+Dialogue: 10,0:09:43.82,0:09:45.98,Default,,0,0,0,,Come on, try your luck! Try your luck!
+Dialogue: 10,0:09:47.94,0:09:50.94,Default,,0,0,0,,Don't you want to come play,\N you handsome fellow?
+Dialogue: 10,0:09:56.69,0:10:01.25,Default,,0,0,0,,The specialty of Kreuznach, dog racing,\N is right around this corner!
+Dialogue: 10,0:10:05.94,0:10:08.59,Default,,0,0,0,,You've got a nice body, Mister.
+Dialogue: 10,0:10:08.59,0:10:10.11,Default,,0,0,0,,Do you play sports?
+Dialogue: 10,0:10:10.11,0:10:12.97,Default,,0,0,0,,We've got a flying ball court\N you can borrow.
+Dialogue: 10,0:10:13.57,0:10:15.14,Default,,0,0,0,,Cheap, cheap!
+Dialogue: 10,0:10:15.14,0:10:17.56,Default,,0,0,0,,We've got name brand merchandise cheap!
+Dialogue: 10,0:10:17.56,0:10:18.89,Default,,0,0,0,,They're the real deal!
+Dialogue: 10,0:10:20.47,0:10:24.14,Default,,0,0,0,,{\i1}Sure enough, this sort of place\N just isn't to my tastes.
+Dialogue: 10,0:10:24.14,0:10:26.86,Default,,0,0,0,,{\i1}I guess it's just my poor person's mentality,
+Dialogue: 10,0:10:26.86,0:10:29.32,Default,,0,0,0,,{\i1}that I can't enjoy a place\N that's made for pleasure.
+Dialogue: 10,0:10:44.53,0:10:47.86,Default,,0,0,0,,Siegfried Kircheis,\N Commander, Imperial Military.
+Dialogue: 10,0:10:47.86,0:10:49.03,Default,,0,0,0,,I'm on vacation.
+Dialogue: 10,0:10:49.03,0:10:50.92,Default,,0,0,0,,I have a reservation for five days.
+Dialogue: 10,0:10:54.43,0:10:57.80,Default,,0,0,0,,I beg your pardon, but you seem very young for a commander.
+Dialogue: 10,0:10:58.90,0:11:00.40,Default,,0,0,0,,I hear that often.
+Dialogue: 10,0:11:02.11,0:11:03.44,Default,,0,0,0,,{\i1}I'm not surprised.
+Dialogue: 10,0:11:03.44,0:11:05.60,Default,,0,0,0,,{\i1}It would be one thing\N if I were a young noble,
+Dialogue: 10,0:11:05.60,0:11:08.19,Default,,0,0,0,,{\i1}but it's unprecedented success\N for a commoner.
+Dialogue: 10,0:11:08.19,0:11:12.06,Default,,0,0,0,,{\i1}I wonder what sort of face he'd make if I told him that I'll be a captain soon.
+Dialogue: 10,0:11:13.07,0:11:15.24,Default,,0,0,0,,You'll be in room 1204.
+Dialogue: 10,0:11:15.24,0:11:16.74,Default,,0,0,0,,Please, enjoy your stay.
+Dialogue: 10,0:11:16.74,0:11:17.32,Default,,0,0,0,,Thank you.
+Dialogue: 10,0:12:41.94,0:12:43.11,Default,,0,0,0,,Amazing...
+Dialogue: 10,0:12:44.28,0:12:46.31,Default,,0,0,0,,Bravo!
+Dialogue: 10,0:12:44.28,0:12:46.31,Default-Alt,,0,0,0,,Amazing!
+Dialogue: 10,0:12:47.65,0:12:51.32,Default,,0,0,0,,It seems that you've saved\N my life, young man.
+Dialogue: 10,0:12:51.32,0:12:54.15,Default,,0,0,0,,I must give you my thanks.
+Dialogue: 10,0:12:55.84,0:12:58.57,Default,,0,0,0,,I'm Baron Keyserling.
+Dialogue: 10,0:12:58.57,0:13:03.55,Default,,0,0,0,,I'm deeply grateful that you took it\N upon yourself to save a stranger like myself.
+Dialogue: 10,0:13:04.24,0:13:05.93,Default,,0,0,0,,{\i1}Keyserling?
+Dialogue: 10,0:13:05.93,0:13:08.98,Default,,0,0,0,,{\i1}This man is the retired\N Rear Admiral Keyserling?
+Dialogue: 10,0:13:09.86,0:13:12.90,Default,,0,0,0,,I'm greatly obliged by your kind words.
+Dialogue: 10,0:13:12.90,0:13:16.90,Default,,0,0,0,,I'm Commander Siegfried Kircheis,\N Imperial Military.
+Dialogue: 10,0:13:17.62,0:13:19.82,Default,,0,0,0,,You certainly are young for a commander.
+Dialogue: 10,0:13:19.82,0:13:22.82,Default,,0,0,0,,R-Right, I get that often.
+Dialogue: 10,0:13:34.67,0:13:37.53,Default,,0,0,0,,{\i1}Retired Rear Admiral\N Michael von Keyserling...
+Dialogue: 10,0:13:39.15,0:13:42.02,Default,,0,0,0,,{\i1}Head of a barony,\N and a former vice admiral.
+Dialogue: 10,0:13:42.02,0:13:46.81,Default,,0,0,0,,{\i1}Implicated in the crushing defeat at the Battle of Arlesheim Stellar Region three years ago,
+Dialogue: 10,0:13:46.81,0:13:50.43,Default,,0,0,0,,{\i1}he was demoted to rear admiral\N and forced into retirement, as I recall.
+Dialogue: 10,0:13:51.40,0:13:52.75,Default,,0,0,0,,{\i1}I heard that the cause of the defeat
+Dialogue: 10,0:13:52.75,0:13:56.94,Default,,0,0,0,,{\i1}was due to a lack of leadership by\N the commandant, Vice Admiral Keyserling.
+Dialogue: 10,0:13:56.94,0:14:02.36,Default,,0,0,0,,{\i1}But I can't imagine him as being as incompetent and lacking in character as he's said to be.
+Dialogue: 10,0:14:04.16,0:14:06.95,Default,,0,0,0,,Commander Siegfried Kircheis.
+Dialogue: 10,0:14:06.95,0:14:11.29,Default,,0,0,0,,I'm sorry to impose, but we have two or three things we'd like to ask you,
+Dialogue: 10,0:14:11.29,0:14:15.90,Default,,0,0,0,,so could I trouble you\N to accompany me to the station?
+Dialogue: 10,0:14:16.49,0:14:18.49,Default,,0,0,0,,Very well, you can ask away.
+Dialogue: 10,0:14:19.07,0:14:20.96,Default,,0,0,0,,Thank you for your assistance!
+Dialogue: 10,0:14:22.97,0:14:25.39,Default,,0,0,0,,Hey there, you red-headed beanpole!
+Dialogue: 10,0:14:25.97,0:14:26.90,Default,,0,0,0,,You're strong!
+Dialogue: 10,0:14:26.90,0:14:29.31,Default,,0,0,0,,Wish I had bet 100 marks on you.
+Dialogue: 10,0:14:29.94,0:14:31.49,Default,,0,0,0,,{\i1}Too bad.
+Dialogue: 10,0:14:32.49,0:14:35.73,Default,,0,0,0,,{\i1}Good grief, have I been poisoned by the atmosphere of merriment here?
+Dialogue: 10,0:14:36.11,0:14:37.32,Default,,0,0,0,,What is it?
+Dialogue: 10,0:14:37.32,0:14:39.94,Default,,0,0,0,,{\t(1641,2601,\c&H000000&\3c&H000000&\4c&H000000&)}Nothing, let's go.
+Dialogue: 10,0:14:56.29,0:14:59.34,Default,,0,0,0,,You're Commander Kircheis, right?
+Dialogue: 10,0:14:59.34,0:15:01.13,Default,,0,0,0,,You've done us quite a service.
+Dialogue: 10,0:15:01.90,0:15:06.07,Default,,0,0,0,,I'm Police Superintendent Hoffmann,\N in charge of maintaining public order here.
+Dialogue: 10,0:15:08.72,0:15:13.98,Default,,0,0,0,,I can't thank you enough for saving us from our own carelessness, Commander.
+Dialogue: 10,0:15:14.56,0:15:17.44,Default,,0,0,0,,No, I just happened to be there by chance.
+Dialogue: 10,0:15:18.06,0:15:20.28,Default,,0,0,0,,Well then, let's give our thanks to chance.
+Dialogue: 10,0:15:20.82,0:15:25.15,Default,,0,0,0,,By the way, we detected drugs in that man's saliva.
+Dialogue: 10,0:15:25.74,0:15:27.03,Default,,0,0,0,,I thought so.
+Dialogue: 10,0:15:27.03,0:15:28.07,Default,,0,0,0,,You thought so?
+Dialogue: 10,0:15:28.07,0:15:32.54,Default,,0,0,0,,Well, I got the impression that he seemed strangely insensitive to pain.
+Dialogue: 10,0:15:33.16,0:15:34.74,Default,,0,0,0,,That's some keen insight.
+Dialogue: 10,0:15:34.74,0:15:38.88,Default,,0,0,0,,It was the narcotic thyoxine, which has been rampant throughout the military
+Dialogue: 10,0:15:38.88,0:15:40.50,Default,,0,0,0,,and frontier for fifteen years.
+Dialogue: 10,0:15:41.21,0:15:45.88,Default,,0,0,0,,That man lost all sense of reason and attacked that old man—
+Dialogue: 10,0:15:45.88,0:15:49.80,Default,,0,0,0,,or rather, Baron Keyserling, under the drug's influence.
+Dialogue: 10,0:15:51.01,0:15:55.10,Default,,0,0,0,,So, why are you telling me all this?
+Dialogue: 10,0:15:55.10,0:15:56.98,Default,,0,0,0,,Aren't these secrets\N from your investigation?
+Dialogue: 10,0:15:58.07,0:15:59.90,Default,,0,0,0,,No, the truth is...
+Dialogue: 10,0:16:00.30,0:16:03.11,Default,,0,0,0,,There are quite a few things that are difficult for the police to handle
+Dialogue: 10,0:16:03.11,0:16:05.90,Default,,0,0,0,,when it's a crime involving a soldier.
+Dialogue: 10,0:16:06.69,0:16:07.45,Default,,0,0,0,,A soldier?
+Dialogue: 10,0:16:07.86,0:16:12.16,Default,,0,0,0,,According to his ID,\N he's an active duty spaceman, {heichou}
+Dialogue: 10,0:16:12.16,0:16:14.12,Default,,0,0,0,,and therein lies our predicament.
+Dialogue: 10,0:16:14.12,0:16:18.00,Default,,0,0,0,,It means, of course, that there's a farm\N cultivating a crop of drug addicts
+Dialogue: 10,0:16:18.00,0:16:19.88,Default,,0,0,0,,somewhere in the vicinity.
+Dialogue: 10,0:16:20.32,0:16:25.92,Default,,0,0,0,,So, you think there's an organized illegal drug ring in the military?
+Dialogue: 10,0:16:27.99,0:16:29.84,Default,,0,0,0,,Right, an organization.
+Dialogue: 10,0:16:30.45,0:16:33.36,Default,,0,0,0,,This is more than one person's work.
+Dialogue: 10,0:16:33.36,0:16:36.48,Default,,0,0,0,,There are those who synthesize the drugs, those who sell them,
+Dialogue: 10,0:16:36.48,0:16:38.77,Default,,0,0,0,,and those who profit.
+Dialogue: 10,0:16:39.56,0:16:42.19,Default,,0,0,0,,Their shared profit is massive,
+Dialogue: 10,0:16:42.19,0:16:46.03,Default,,0,0,0,,their combined might is strong, and they're tight lipped.
+Dialogue: 10,0:16:48.32,0:16:49.99,Default,,0,0,0,,{\i1}What is he getting at?
+Dialogue: 10,0:16:49.99,0:16:52.62,Default,,0,0,0,,{\i1}He's using strangely theatrical expressions.
+Dialogue: 10,0:16:53.07,0:16:58.16,Default,,0,0,0,,In particular, it's hard to expose drug trafficking being done in the military.
+Dialogue: 10,0:16:58.82,0:17:03.96,Default,,0,0,0,,We civilian police have been holding back\N from making an appeal
+Dialogue: 10,0:17:03.96,0:17:06.09,Default,,0,0,0,,to the military police for assistance.
+Dialogue: 10,0:17:06.63,0:17:11.01,Default,,0,0,0,,Soldiers, they say,\N should be left to other soldiers.
+Dialogue: 10,0:17:11.69,0:17:16.18,Default,,0,0,0,,I see, so you want me to assist with your search for the narcotics ring?
+Dialogue: 10,0:17:17.36,0:17:18.85,Default,,0,0,0,,Yes, that's exactly right.
+Dialogue: 10,0:17:18.85,0:17:20.44,Default,,0,0,0,,Superintendent, I...
+Dialogue: 10,0:17:20.44,0:17:23.07,Default,,0,0,0,,I've come here on vacation.
+Dialogue: 10,0:17:23.07,0:17:28.11,Default,,0,0,0,,This is a very rare chance, so I was hoping to put my social responsibilities aside
+Dialogue: 10,0:17:28.11,0:17:30.20,Default,,0,0,0,,and devote myself to recreation.
+Dialogue: 10,0:17:30.74,0:17:32.57,Default,,0,0,0,,I understand!
+Dialogue: 10,0:17:32.57,0:17:36.08,Default,,0,0,0,,Asking you to do this is unfair, and an imposition on you.
+Dialogue: 10,0:17:36.08,0:17:38.37,Default,,0,0,0,,I'm reluctant to do it, but at this point,
+Dialogue: 10,0:17:39.00,0:17:42.37,Default,,0,0,0,,I'm willing to ignore the trouble I'm causing someone else
+Dialogue: 10,0:17:42.37,0:17:45.78,Default,,0,0,0,,in order to break this case\N completely open.
+Dialogue: 10,0:17:47.78,0:17:51.28,Default,,0,0,0,,Are you saying I've no right to refuse?
+Dialogue: 10,0:17:51.82,0:17:53.01,Default,,0,0,0,,Of course you do!
+Dialogue: 10,0:17:53.68,0:17:56.65,Default,,0,0,0,,However, I'd like you to please not exercise that right.
+Dialogue: 10,0:17:56.65,0:17:58.64,Default,,0,0,0,,I realize I'm making\N an unreasonable request.
+Dialogue: 10,0:17:59.47,0:18:02.53,Default,,0,0,0,,But this is the advent\N of a golden opportunity.
+Dialogue: 10,0:18:02.53,0:18:03.69,Default,,0,0,0,,A golden opportunity? {unreadable if snapped to keyframe}
+Dialogue: 10,0:18:03.69,0:18:07.44,Default,,0,0,0,,The boss of a large-scale\N thyoxine smuggling ring
+Dialogue: 10,0:18:07.44,0:18:10.24,Default,,0,0,0,,has been reported here on Kreuznach III.
+Dialogue: 10,0:18:11.32,0:18:15.91,Default,,0,0,0,,If you're asserting that much, have you confirmed his identity?
+Dialogue: 10,0:18:16.38,0:18:17.70,Default,,0,0,0,,Not at all.
+Dialogue: 10,0:18:17.70,0:18:21.86,Default,,0,0,0,,Now, you'd be right to sneer at that, but I have a basis for believing so.
+Dialogue: 10,0:18:21.86,0:18:23.50,Default,,0,0,0,,We actually have an informant.
+Dialogue: 10,0:18:24.17,0:18:26.38,Default,,0,0,0,,And we're certain of this.
+Dialogue: 10,0:18:26.38,0:18:31.34,Default,,0,0,0,,We thought that perhaps there was some shadow lurking behind this information.
+Dialogue: 10,0:18:31.34,0:18:32.76,Default,,0,0,0,,For example... {looks worse when snapped to keyframe}
+Dialogue: 10,0:18:32.76,0:18:37.60,Default,,0,0,0,,Maybe this information is being used to concentrate the police force on this satellite.
+Dialogue: 10,0:18:38.35,0:18:41.43,Default,,0,0,0,,And then we'd be shorthanded elsewhere,
+Dialogue: 10,0:18:41.43,0:18:46.52,Default,,0,0,0,,and the criminals could calmly devote themselves to pursuing their own profits.
+Dialogue: 10,0:18:47.69,0:18:52.94,Default,,0,0,0,,The boss of an illegal thyoxine ring is staying on Kreuznach III.
+Dialogue: 10,0:18:53.44,0:18:54.78,Default,,0,0,0,,Please believe me.
+Dialogue: 10,0:18:56.82,0:18:57.91,Default,,0,0,0,,That's it?
+Dialogue: 10,0:18:58.41,0:18:59.33,Default,,0,0,0,,That's it.
+Dialogue: 10,0:19:00.53,0:19:04.25,Default,,0,0,0,,So, in the end, you believed it?
+Dialogue: 10,0:19:04.69,0:19:06.57,Default,,0,0,0,,To be honest,
+Dialogue: 10,0:19:06.57,0:19:09.92,Default,,0,0,0,,it would be more accurate to say\N that we had no choice but to believe it.
+Dialogue: 10,0:19:10.63,0:19:14.57,Default,,0,0,0,,As I'm sure you know, thyoxine doesn't occur naturally,
+Dialogue: 10,0:19:14.57,0:19:17.34,Default,,0,0,0,,and is instead a drug that needs to be synthesized in a factory.
+Dialogue: 10,0:19:17.89,0:19:21.47,Default,,0,0,0,,It has a remarkable effect on the pleasure centers of the nervous system,
+Dialogue: 10,0:19:21.47,0:19:22.78,Default,,0,0,0,,as well as remarkable toxicity.
+Dialogue: 10,0:19:22.78,0:19:28.77,Default,,0,0,0,,Especially when it comes to its teratogenic and psychedelic effects.
+Dialogue: 10,0:19:29.49,0:19:30.44,Default,,0,0,0,,Teratogenic?
+Dialogue: 10,0:19:30.94,0:19:35.15,Default,,0,0,0,,It affects not only the addicts themselves, but also their children.
+Dialogue: 10,0:19:35.82,0:19:38.87,Default,,0,0,0,,A picture is worth a thousand words, so may I ask that you look at this?
+Dialogue: 10,0:19:43.20,0:19:47.11,Default,,0,0,0,,This baby's parents were both addicts.
+Dialogue: 10,0:19:47.11,0:19:50.24,Default,,0,0,0,,The father picked up the vice\N while in the military,
+Dialogue: 10,0:19:50.24,0:19:52.25,Default,,0,0,0,,and brought it back to his home.
+Dialogue: 10,0:19:52.75,0:19:55.07,Default,,0,0,0,,After that, the mother committed suicide,
+Dialogue: 10,0:19:55.07,0:19:57.93,Default,,0,0,0,,and the father was sent to a mental hospital.
+Dialogue: 10,0:19:57.93,0:20:03.44,Default,,0,0,0,,Well, we have no choice but to overlook the folly of man to some degree.
+Dialogue: 10,0:20:03.44,0:20:06.89,Default,,0,0,0,,The bread called man is kneaded together
+Dialogue: 10,0:20:06.89,0:20:10.11,Default,,0,0,0,,from the flour of morals\N and the water of desires.
+Dialogue: 10,0:20:10.75,0:20:13.49,Default,,0,0,0,,If there's too much flour,\N it will be bone dry,
+Dialogue: 10,0:20:13.49,0:20:17.03,Default,,0,0,0,,and if there's too much water, it will easily collapse and be unable to hold its shape.
+Dialogue: 10,0:20:17.03,0:20:23.58,Default,,0,0,0,,And so this little satellite exists\N to supply the dry bread with water.
+Dialogue: 10,0:20:23.58,0:20:26.32,Default,,0,0,0,,You're free to have affairs, gamble, drink, or get in a brawl,
+Dialogue: 10,0:20:26.32,0:20:32.25,Default,,0,0,0,,but we need to draw a line when it comes to narcotics.
+Dialogue: 10,0:20:32.25,0:20:35.78,Default,,0,0,0,,Better a thin line than no line at all.
+Dialogue: 10,0:20:36.78,0:20:38.15,Default,,0,0,0,,I understand.
+Dialogue: 10,0:20:38.15,0:20:41.68,Default,,0,0,0,,I'll do whatever I can to help.
+Dialogue: 10,0:20:41.68,0:20:44.22,Default,,0,0,0,,Oh, so you'll help us?
+Dialogue: 10,0:20:45.11,0:20:46.64,Default,,0,0,0,,Then we'll rely on you!
+Dialogue: 10,0:20:47.36,0:20:51.19,Default,,0,0,0,,{\i1}Did I play right into\N this superintendent's hands?
+Dialogue: 10,0:20:51.69,0:20:53.86,Default,,0,0,0,,{\i1}Well, no matter.
+Dialogue: 10,0:20:53.86,0:20:57.32,Default,,0,0,0,,{\i1}This is more worthwhile than idling away on vacation, isn't it?
+Dialogue: 10,0:20:57.74,0:21:00.74,Default,,0,0,0,,To be honest, once I've got\N this case cleaned up,
+Dialogue: 10,0:21:00.74,0:21:03.07,Default,,0,0,0,,I intend to retire sometime next year.
+Dialogue: 10,0:21:03.95,0:21:08.00,Default,,0,0,0,,I've got a married son and three grandchildren waiting for me back on my home planet.
+Dialogue: 10,0:21:08.00,0:21:13.32,Default,,0,0,0,,I intend to spend my time bothering them, eating lunch with my grandchildren,
+Dialogue: 10,0:21:13.32,0:21:17.46,Default,,0,0,0,,reading a collection of ghost stories at night, and going to visit my late wife.
+Dialogue: 10,0:21:17.46,0:21:19.09,Default,,0,0,0,,Do you like ghost stories?
+Dialogue: 10,0:21:19.09,0:21:20.19,Default,,0,0,0,,Yes!
+Dialogue: 10,0:21:20.19,0:21:23.36,Default,,0,0,0,,Right, have you read it, Commander?
+Dialogue: 10,0:21:23.36,0:21:26.03,Default,,0,0,0,,The book called\N "Nightmare Frontier Route"?
+Dialogue: 10,0:21:26.03,0:21:27.36,Default,,0,0,0,,Ah, no...
+Dialogue: 10,0:21:27.86,0:21:29.86,Default,,0,0,0,,It's a good one!
+Dialogue: 10,0:21:29.86,0:21:31.53,Default,,0,0,0,,A collection of short stories,
+Dialogue: 10,0:21:31.53,0:21:34.94,Default,,0,0,0,,and in my humble opinion\N it's the masterpiece of the century.
+Dialogue: 10,0:21:34.94,0:21:36.53,Default,,0,0,0,,You should read it, Commander.
+Dialogue: 10,0:21:36.53,0:21:39.16,Default,,0,0,0,,It's an especially perfect fit for when you're traveling.
+Dialogue: 10,0:21:40.11,0:21:41.28,Default,,0,0,0,,Right.
+Dialogue: 10,0:21:46.11,0:21:47.78,Default,,0,0,0,,{\i1}Hot chocolate, huh?
+Dialogue: 10,0:21:59.53,0:22:02.68,Default,,0,0,0,,{\an8\i1}And just as it will be meaningful to remove those pedigreed nobles {an8 here so it doesn't obstruct his face}
+Dialogue: 10,0:22:02.68,0:22:07.39,Default,,0,0,0,,{\an8\i1}who have rotted to incompetence from their position of privilege,
+Dialogue: 10,0:22:07.39,0:22:11.44,Default,,0,0,0,,{\an8\i1}there should be similar meaning\N in removing those who have profited
+Dialogue: 10,0:22:11.44,0:22:17.28,Default,,0,0,0,,{\an8\i1}by destroying the bodies and minds\N of others across generations.
+Dialogue: 10,0:22:18.65,0:22:21.11,Default,,0,0,0,,{\i1}Reich Calendar 486,
+Dialogue: 10,0:22:21.11,0:22:24.45,Default,,0,0,0,,{\i1}Universal Calendar 795, November:
+Dialogue: 10,0:22:24.45,0:22:29.24,Default,,0,0,0,,{\i1}Siegfried Kircheis came to the artificial resort of Kreuznach III
+Dialogue: 10,0:22:29.24,0:22:34.33,Default,,0,0,0,,{\i1}for a vacation he did not particularly want.
+Dialogue: 10,0:22:34.33,0:22:37.90,Default,,0,0,0,,{\i1}There he became\N embroiled in a criminal case
+Dialogue: 10,0:22:37.90,0:22:40.27,Default,,0,0,0,,{\i1}that he did not desire at all.
+Dialogue: 10,0:24:51.85,0:24:56.43,Default,,0,0,0,,Having come alone to Kreuznach III\N for an undesired vacation,
+Dialogue: 10,0:24:56.43,0:24:58.69,Default,,0,0,0,,Kircheis becomes entangled\N in a criminal case.
+Dialogue: 10,0:24:58.69,0:25:03.07,Default,,0,0,0,,Just after he agrees to help expose\N a secret thyoxine smuggling organization,
+Dialogue: 10,0:25:03.07,0:25:06.15,Default,,0,0,0,,the hand of that criminal group\N closes in on him.
+Dialogue: 10,0:25:06.57,0:25:09.49,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes Gaiden:
+Dialogue: 10,0:25:09.49,0:25:12.07,Default,,0,0,0,,Disgrace, Kapitel II.
+Dialogue: 10,0:25:12.07,0:25:15.27,Default,,0,0,0,,Imbue the time that was lost\N with your longing.
+Dialogue: 0,0:00:14.08,0:00:20.42,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\blur0.5\fs36\c&H000000&\1a&HFF&\t(1455,1500,\1a&H00&)\t(5240,5285,\1a&HFF&)}Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:00:14.08,0:00:20.42,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\bord0\blur0.5\fs36\shad0.1\4a&HFF&}Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:04:29.83,0:04:37.30,Signs,,0,0,0,,{\pos(230,207)\fad(970,970)\blur0.4\c&H000000&\1a&HFF&\t(925,970,\1a&H00&)\t(6500,6545,\1a&HFF&)}Disgrace
+Dialogue: 1,0:04:29.83,0:04:37.30,Signs,,0,0,0,,{\pos(230,207)\fad(970,970)\bord0\blur0.4\c&HC9C9C9&\shad0.1\4a&HFF&}Disgrace
+Dialogue: 0,0:04:29.83,0:04:37.30,Signs,,0,0,0,,{\pos(762,575)\fad(970,970)\blur0.4\c&H000000&\1a&HFF&\t(925,970,\1a&H00&)\t(6500,6545,\1a&HFF&)}Kapitel I
+Dialogue: 1,0:04:29.83,0:04:37.30,Signs,,0,0,0,,{\pos(762,575)\fad(970,970)\bord0\blur0.4\c&HCBCBCB&\shad0.1\4a&HFF&}Kapitel I
+Dialogue: 0,0:22:38.84,0:22:42.35,Signs,,0,0,0,,{\pos(544,586)\fad(920,1040)\blur0.6\fnArial\fscy170\bord2.5\c&H000000&\1a&HFF&\t(875,920,\1a&H00&)\t(2470,2515,\1a&HFF&)}To be continued next time.
+Dialogue: 1,0:22:38.84,0:22:42.35,Signs,,0,0,0,,{\pos(544,586)\fad(920,1040)\blur0.6\fnArial\fscy170\bord0\c&HF3F3F0&\shad0.1\4a&HFF&}To be continued next time.
+Dialogue: 0,0:24:46.13,0:24:51.14,Signs,,0,0,0,,{\pos(483,320)\blur0.5\fnAlexandria\b1\bord3\fs80\c&H000000&}NEXT EPISODE
+Dialogue: 1,0:24:46.13,0:24:51.14,Signs,,0,0,0,,{\pos(483,320)\blur0.5\fnAlexandria\b1\bord0\fs80\shad0.1\4a&HFF&}NEXT EPISODE
+Dialogue: 0,0:25:06.15,0:25:16.16,Signs,,0,0,0,,{\pos(491,240)\blur0.5\c&H000000&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:25:06.15,0:25:16.16,Signs,,0,0,0,,{\pos(491,240)\bord0\blur0.5\shad0.1\4a&HFF&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:25:06.15,0:25:16.16,Signs,,0,0,0,,{\pos(480,535)\blur0.5\c&H000000&}Disgrace, Kapitel II
+Dialogue: 1,0:25:06.15,0:25:16.16,Signs,,0,0,0,,{\pos(480,535)\bord0\blur0.5\shad0.1\4a&HFF&}Disgrace, Kapitel II
+Dialogue: 0,0:22:52.36,0:23:01.36,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8560,8605,\1a&HFF&)}When I feel empty and want to throw my life away
+Dialogue: 1,0:22:52.36,0:23:01.36,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}When I feel empty and want to throw my life away
+Dialogue: 0,0:23:01.36,0:23:09.01,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(7210,7255,\1a&HFF&)}And when I even want to die
+Dialogue: 1,0:23:01.36,0:23:09.01,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}And when I even want to die
+Dialogue: 0,0:23:09.67,0:23:18.49,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8380,8425,\1a&HFF&)}Or even when it's barely scratched
+Dialogue: 1,0:23:09.67,0:23:18.49,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Or even when it's barely scratched
+Dialogue: 0,0:23:18.49,0:23:28.29,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(9360,9405,\1a&HFF&)}My body heals in almost no time
+Dialogue: 1,0:23:18.49,0:23:28.29,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}My body heals in almost no time
+Dialogue: 0,0:23:29.55,0:23:38.15,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8160,8205,\1a&HFF&)}When I feel I can't find meaning in my life
+Dialogue: 1,0:23:29.55,0:23:38.15,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}When I feel I can't find meaning in my life
+Dialogue: 0,0:23:38.15,0:23:45.88,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(7290,7335,\1a&HFF&)}And assume it has value
+Dialogue: 1,0:23:38.15,0:23:45.88,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}And assume it has value
+Dialogue: 0,0:23:46.57,0:23:53.82,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6810,6855,\1a&HFF&)}This body chooses to go on living
+Dialogue: 1,0:23:46.57,0:23:53.82,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}This body chooses to go on living
+Dialogue: 0,0:23:54.15,0:24:03.19,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8600,8645,\1a&HFF&)}It's the mystery of life
+Dialogue: 1,0:23:54.15,0:24:03.19,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}It's the mystery of life
+Dialogue: 0,0:24:06.59,0:24:13.44,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6410,6455,\1a&HFF&)}When I die, I'm sure
+Dialogue: 1,0:24:06.59,0:24:13.44,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}When I die, I'm sure
+Dialogue: 0,0:24:13.44,0:24:17.28,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(3400,3445,\1a&HFF&)}I won't think about
+Dialogue: 1,0:24:13.44,0:24:17.28,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}I won't think about
+Dialogue: 0,0:24:17.28,0:24:22.41,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4690,4735,\1a&HFF&)}The things that I accomplished
+Dialogue: 1,0:24:17.28,0:24:22.41,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}The things that I accomplished
+Dialogue: 0,0:24:23.48,0:24:29.94,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6020,6065,\1a&HFF&)}When I die, all I want is to go quietly
+Dialogue: 1,0:24:23.48,0:24:29.94,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}When I die, all I want is to go quietly
+Dialogue: 0,0:24:29.94,0:24:41.96,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(11580,11625,\1a&HFF&)}With a smile upon my face
+Dialogue: 1,0:24:29.94,0:24:41.96,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}With a smile upon my face
+Dialogue: 0,0:22:52.36,0:23:01.36,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8560,8605,\1a&HFF&)}Munashisa ni inochi sutesaritai to
+Dialogue: 1,0:22:52.36,0:23:01.36,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Munashisa ni inochi sutesaritai to
+Dialogue: 0,0:23:01.36,0:23:09.01,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(7210,7255,\1a&HFF&)}Shinitai to omou toki sae
+Dialogue: 1,0:23:01.36,0:23:09.01,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Shinitai to omou toki sae
+Dialogue: 0,0:23:09.67,0:23:18.49,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8380,8425,\1a&HFF&)}Kono karada wa kasurikizu sae
+Dialogue: 1,0:23:09.67,0:23:18.49,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Kono karada wa kasurikizu sae
+Dialogue: 0,0:23:18.49,0:23:28.29,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(9360,9405,\1a&HFF&)}Toki wo okazu iyasou to shiteru
+Dialogue: 1,0:23:18.49,0:23:28.29,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Toki wo okazu iyasou to shiteru
+Dialogue: 0,0:23:29.55,0:23:38.15,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8160,8205,\1a&HFF&)}Jinsei ni imi ga mitsukaranai to
+Dialogue: 1,0:23:29.55,0:23:38.15,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Jinsei ni imi ga mitsukaranai to
+Dialogue: 0,0:23:38.15,0:23:45.88,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(7290,7335,\1a&HFF&)}Kai nai to kimekondemo
+Dialogue: 1,0:23:38.15,0:23:45.88,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Kai nai to kimekondemo
+Dialogue: 0,0:23:46.57,0:23:53.82,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6810,6855,\1a&HFF&)}Kono karada wa ikiru koto wo
+Dialogue: 1,0:23:46.57,0:23:53.82,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Kono karada wa ikiru koto wo
+Dialogue: 0,0:23:54.15,0:24:03.19,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8600,8645,\1a&HFF&)}Erabi totteiru inochi no fushigi
+Dialogue: 1,0:23:54.15,0:24:03.19,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Erabi totteiru inochi no fushigi
+Dialogue: 0,0:24:06.59,0:24:13.44,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6410,6455,\1a&HFF&)}Watashi ga yuku toki ni wa kitto
+Dialogue: 1,0:24:06.59,0:24:13.44,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Watashi ga yuku toki ni wa kitto
+Dialogue: 0,0:24:13.44,0:24:17.28,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(3400,3445,\1a&HFF&)}Yaritogeta koto
+Dialogue: 1,0:24:13.44,0:24:17.28,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Yaritogeta koto
+Dialogue: 0,0:24:17.28,0:24:22.41,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4690,4735,\1a&HFF&)}Omoi ukabe wa shinai
+Dialogue: 1,0:24:17.28,0:24:22.41,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Omoi ukabe wa shinai
+Dialogue: 0,0:24:23.48,0:24:29.94,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6020,6065,\1a&HFF&)}Watashi ga yuku toki ni wa sotto
+Dialogue: 1,0:24:23.48,0:24:29.94,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Watashi ga yuku toki ni wa sotto
+Dialogue: 0,0:24:29.94,0:24:41.96,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(11580,11625,\1a&HFF&)}Sono omokage hohoemu dake de ii
+Dialogue: 1,0:24:29.94,0:24:41.96,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Sono omokage hohoemu dake de ii

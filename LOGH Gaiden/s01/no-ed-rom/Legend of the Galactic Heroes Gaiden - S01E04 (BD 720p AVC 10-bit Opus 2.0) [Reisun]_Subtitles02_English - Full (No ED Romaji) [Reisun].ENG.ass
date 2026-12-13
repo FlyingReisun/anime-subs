@@ -1,0 +1,301 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Signs,Quadraat-Bold,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0.1,2,10,10,10,1
+Style: Ending-Lyrics,Crap-AOSL,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,17,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 10,0:01:57.85,0:02:01.56,Default,,0,0,0,,I believe Lieutenant Fugenberch went out after you two.
+Dialogue: 10,0:02:02.31,0:02:03.81,Default,,0,0,0,,I wasn't aware.
+Dialogue: 10,0:02:03.81,0:02:08.11,Default,,0,0,0,,Perhaps he encountered\N the enemy on the way, as we did?
+Dialogue: 10,0:02:08.11,0:02:10.99,Default,,0,0,0,,Though we were fortunate enough to defeat the enemy.
+Dialogue: 10,0:02:12.78,0:02:14.82,Default,,0,0,0,,But why, sir?
+Dialogue: 10,0:02:15.32,0:02:18.33,Default,,0,0,0,,We were ordered to carry out\N a solo reconnaissance.
+Dialogue: 10,0:02:18.33,0:02:20.83,Default,,0,0,0,,I don't recall any talk of backup.
+Dialogue: 10,0:02:23.54,0:02:26.71,Default,,0,0,0,,In the end, I was uneasy\N leaving it up to just the two of you.
+Dialogue: 10,0:02:27.79,0:02:29.63,Default,,0,0,0,,But apparently that was unnecessary.
+Dialogue: 10,0:02:30.34,0:02:32.30,Default,,0,0,0,,More importantly, Commandant,
+Dialogue: 10,0:02:32.30,0:02:36.18,Default,,0,0,0,,using the data we obtained from the enemy tank's navigation data,
+Dialogue: 10,0:02:36.18,0:02:39.18,Default,,0,0,0,,we should be able to pinpoint the location of the enemy base.
+Dialogue: 10,0:02:39.18,0:02:42.93,Default,,0,0,0,,Why don't we make\N a surprise attack ourselves?
+Dialogue: 10,0:02:43.43,0:02:44.44,Default,,0,0,0,,From our side?
+Dialogue: 10,0:02:45.10,0:02:49.52,Default,,0,0,0,,The enemy deployed the bulk\N of its forces in this surprise attack.
+Dialogue: 10,0:02:50.02,0:02:54.15,Default,,0,0,0,,Having lost this, the enemy base\N should be undermanned at the moment.
+Dialogue: 10,0:02:54.78,0:02:58.16,Default,,0,0,0,,However, the damage\N we incurred was hardly trivial.
+Dialogue: 10,0:02:58.16,0:03:03.45,Default,,0,0,0,,Perhaps, but while the trick of immobilizing the computer controls of the enemy tanks
+Dialogue: 10,0:03:03.45,0:03:05.75,Default,,0,0,0,,works for the moment,
+Dialogue: 10,0:03:05.75,0:03:08.13,Default,,0,0,0,,they'll change the code on us soon enough.
+Dialogue: 10,0:03:08.71,0:03:12.13,Default,,0,0,0,,In that sense, I don't believe we should let this opportunity pass.
+Dialogue: 10,0:03:17.05,0:03:19.60,Default,,0,0,0,,{\i1}Does he not suspect anything?
+Dialogue: 10,0:03:21.31,0:03:24.56,Default,,0,0,0,,{\i1}Was Fugenberch really done in\N by the enemy?
+Dialogue: 10,0:03:25.60,0:03:28.81,Default,,0,0,0,,{\i1}That means I still have a chance.
+Dialogue: 10,0:03:29.94,0:03:31.73,Default,,0,0,0,,What do you think, Captain?
+Dialogue: 10,0:03:33.44,0:03:36.32,Default,,0,0,0,,{\i1}Then during combat would be ideal...
+Dialogue: 10,0:03:39.07,0:03:43.33,Default,,0,0,0,,Very well, we shall form a company at once and head for the enemy base.
+Dialogue: 10,0:03:44.79,0:03:47.50,Default,,0,0,0,,You two shall accompany us as guides.
+Dialogue: 10,0:03:48.25,0:03:49.25,Default,,0,0,0,,Yes, sir!
+Dialogue: 10,0:04:09.85,0:04:11.19,Default,,0,0,0,,How did it go?
+Dialogue: 10,0:04:12.40,0:04:14.69,Default,,0,0,0,,He fell for it, all right.
+Dialogue: 10,0:04:14.69,0:04:17.36,Default,,0,0,0,,He'll most likely use\N the confusion on the battlefield
+Dialogue: 10,0:04:17.36,0:04:20.24,Default,,0,0,0,,to try and carry out his initial objective.
+Dialogue: 10,0:04:20.24,0:04:21.82,Default,,0,0,0,,That will be our chance.
+Dialogue: 10,0:04:22.37,0:04:26.33,Default,,0,0,0,,But to use yourself as bait like this,
+Dialogue: 10,0:04:26.33,0:04:28.46,Default,,0,0,0,,seems much too dangerous.
+Dialogue: 10,0:04:28.87,0:04:32.25,Default,,0,0,0,,That's why I want you to watch my back.
+Dialogue: 10,0:04:32.25,0:04:35.67,Default,,0,0,0,,Then I can risk any kind of danger.
+Dialogue: 10,0:04:36.01,0:04:37.47,Default,,0,0,0,,Still...
+Dialogue: 10,0:04:37.47,0:04:39.76,Default,,0,0,0,,I'm prepared for some risk.
+Dialogue: 10,0:04:40.47,0:04:43.39,Default,,0,0,0,,Unless we make Herder give himself away\N and have solid evidence,
+Dialogue: 10,0:04:43.39,0:04:45.85,Default,,0,0,0,,we can't get to Beenemünde.
+Dialogue: 10,0:04:45.85,0:04:47.14,Default,,0,0,0,,We've no choice.
+Dialogue: 10,0:04:47.64,0:04:50.81,Default,,0,0,0,,All right, then I will protect you at all costs.
+Dialogue: 10,0:04:51.23,0:04:52.56,Default,,0,0,0,,I'm counting on you.
+Dialogue: 10,0:05:55.88,0:05:58.50,Default,,0,0,0,,We have determined that\N the base belonging to the insurgents
+Dialogue: 10,0:05:58.50,0:06:04.89,Default,,0,0,0,,who fancy themselves as Free Planets Alliance supporters is located at a point 54ºN, 126ºW.
+Dialogue: 10,0:06:04.89,0:06:07.31,Default,,0,0,0,,This location is in the mountains,
+Dialogue: 10,0:06:07.31,0:06:11.48,Default,,0,0,0,,with a steep incline on one side,\N a cliff on the other,
+Dialogue: 10,0:06:11.48,0:06:15.73,Default,,0,0,0,,and corridors that open up to the east\N and west to allow tank passage.
+Dialogue: 10,0:06:15.73,0:06:19.48,Default,,0,0,0,,Given that our objective is to completely annihilate the insurgents,
+Dialogue: 10,0:06:19.48,0:06:23.24,Default,,0,0,0,,we can't invade from one side and let them flee from the other.
+Dialogue: 10,0:06:24.82,0:06:27.45,Default,,0,0,0,,So, we will split into two groups
+Dialogue: 10,0:06:27.45,0:06:29.54,Default,,0,0,0,,and attack the enemy base\N from both the east and the west.
+Dialogue: 10,0:06:29.54,0:06:31.54,Default,,0,0,0,,Commander Martial will lead one,
+Dialogue: 10,0:06:32.46,0:06:35.83,Default,,0,0,0,,and I will personally command the other.
+Dialogue: 10,0:06:39.84,0:06:42.80,Default,,0,0,0,,We have lost quite a number of our tanks,
+Dialogue: 10,0:06:43.17,0:06:47.18,Default,,0,0,0,,but the enemy has definitely incurred an even greater loss.
+Dialogue: 10,0:06:47.18,0:06:50.22,Default,,0,0,0,,We won't let this military advantage in our favor pass us by,
+Dialogue: 10,0:06:50.22,0:06:54.14,Default,,0,0,0,,and will rid this planet of enemy forces in one fell swoop.
+Dialogue: 10,0:06:54.14,0:06:56.35,Default,,0,0,0,,I expect a strong fight from you all.
+Dialogue: 10,0:06:57.02,0:06:58.31,Default,,0,0,0,,Yes, sir!
+Dialogue: 10,0:07:00.98,0:07:02.82,Default,,0,0,0,,What's up with the captain?
+Dialogue: 10,0:07:02.82,0:07:04.82,Default,,0,0,0,,He seems awfully fired up.
+Dialogue: 10,0:07:05.15,0:07:09.12,Default,,0,0,0,,He usually stays cooped up on base\N because he hates the cold.
+Dialogue: 10,0:07:09.12,0:07:11.83,Default,,0,0,0,,I wouldn't say "fired up."
+Dialogue: 10,0:07:11.83,0:07:16.08,Default,,0,0,0,,More likely he has to get results to make up for the damage from the enemy's surprise attack,
+Dialogue: 10,0:07:16.08,0:07:18.17,Default,,0,0,0,,or he'll have to answer\N to people back home.
+Dialogue: 10,0:07:18.17,0:07:20.17,Default,,0,0,0,,That's why he's so desperate.
+Dialogue: 10,0:07:20.17,0:07:23.17,Default,,0,0,0,,Sucks for us to have to get roped into that.
+Dialogue: 10,0:07:23.17,0:07:24.42,Default,,0,0,0,,Tell me about it.
+Dialogue: 10,0:07:43.61,0:07:45.11,Default,,0,0,0,,What's the matter?
+Dialogue: 10,0:07:45.11,0:07:47.45,Default,,0,0,0,,The captain is calling for you, Ensign Müsel.
+Dialogue: 10,0:07:55.58,0:07:57.83,Default,,0,0,0,,Ensign Müsel, reporting for duty.
+Dialogue: 10,0:07:58.58,0:08:00.63,Default,,0,0,0,,Come in and close that hatch.
+Dialogue: 10,0:08:17.18,0:08:18.31,Default,,0,0,0,,What is it?
+Dialogue: 10,0:08:18.81,0:08:22.23,Default,,0,0,0,,Radio transmissions would alert the enemy of our location,
+Dialogue: 10,0:08:22.23,0:08:24.32,Default,,0,0,0,,so I had you come in person.
+Dialogue: 10,0:08:24.32,0:08:27.82,Default,,0,0,0,,I was looking at the map you two obtained and realized something.
+Dialogue: 10,0:08:29.32,0:08:32.03,Default,,0,0,0,,The cliff south of the enemy base.
+Dialogue: 10,0:08:33.41,0:08:37.33,Default,,0,0,0,,If they follow this route, can't they go down the mountain on foot?
+Dialogue: 10,0:08:38.41,0:08:40.79,Default,,0,0,0,,I can't deny that possibility.
+Dialogue: 10,0:08:41.08,0:08:42.25,Default,,0,0,0,,I thought so.
+Dialogue: 10,0:08:42.25,0:08:46.01,Default,,0,0,0,,As I said before, our objective\N is total annihilation.
+Dialogue: 10,0:08:46.38,0:08:50.97,Default,,0,0,0,,We need to block off\N all possible enemy escape routes.
+Dialogue: 10,0:08:51.51,0:08:54.47,Default,,0,0,0,,That's why I want you\N and Warrant Officer Kircheis
+Dialogue: 10,0:08:54.47,0:08:57.77,Default,,0,0,0,,to go around from the foot\N of the mountain to cut this route off.
+Dialogue: 10,0:08:57.77,0:08:59.56,Default,,0,0,0,,Just the two of us?
+Dialogue: 10,0:09:00.31,0:09:03.19,Default,,0,0,0,,As you know, we can't afford\N to spare any men.
+Dialogue: 10,0:09:06.32,0:09:07.65,Default,,0,0,0,,Aye, aye, sir.
+Dialogue: 10,0:09:08.07,0:09:10.57,Default,,0,0,0,,I repeat myself, no radio communication.
+Dialogue: 10,0:09:10.57,0:09:12.78,Default,,0,0,0,,Send a messenger to make any reports.
+Dialogue: 10,0:09:13.20,0:09:17.70,Default,,0,0,0,,{\i1}So he plans to get me while Kircheis is away delivering a message.
+Dialogue: 10,0:09:24.08,0:09:25.59,Default,,0,0,0,,Understood, sir.
+Dialogue: 10,0:09:37.39,0:09:38.68,Default,,0,0,0,,Just as I expected.
+Dialogue: 10,0:09:38.68,0:09:41.19,Default,,0,0,0,,He gave orders for a separate assignment of our own.
+Dialogue: 10,0:09:41.19,0:09:41.94,Default,,0,0,0,,So...
+Dialogue: 10,0:09:42.56,0:09:46.61,Default,,0,0,0,,He probably intends to get me on my own and target me then.
+Dialogue: 10,0:09:47.27,0:09:48.69,Default,,0,0,0,,It's painfully obvious,
+Dialogue: 10,0:09:48.69,0:09:50.90,Default,,0,0,0,,but that moment will be our chance.
+Dialogue: 10,0:09:53.82,0:09:58.33,Default,,0,0,0,,We killed Fugenberch,\N but I'd like to take Herder alive.
+Dialogue: 10,0:09:58.33,0:10:02.58,Default,,0,0,0,,Then we'll make him admit that Beenemünde is the puppet master here.
+Dialogue: 10,0:10:02.58,0:10:08.34,Default,,0,0,0,,Unless we destroy the root cause of the evil, it may put my sister in peril.
+Dialogue: 10,0:10:09.30,0:10:12.68,Default,,0,0,0,,I doubt we can pull a confession out of him so easily though.
+Dialogue: 10,0:10:12.68,0:10:13.97,Default,,0,0,0,,True.
+Dialogue: 10,0:10:14.97,0:10:16.89,Default,,0,0,0,,That's why I have an idea.
+Dialogue: 10,0:10:55.18,0:10:56.18,Default,,0,0,0,,Open fire!
+Dialogue: 10,0:11:19.99,0:11:21.20,Default,,0,0,0,,It's begun.
+Dialogue: 10,0:11:21.74,0:11:24.04,Default,,0,0,0,,Ahead of schedule, as we expected.
+Dialogue: 10,0:11:24.04,0:11:25.04,Default,,0,0,0,,Let's hurry.
+Dialogue: 10,0:11:25.04,0:11:25.75,Default,,0,0,0,,Sure!
+Dialogue: 10,0:11:32.67,0:11:35.17,Default,,0,0,0,,{\i1}The Alliance forces resisted violently,
+Dialogue: 10,0:11:35.17,0:11:40.14,Default,,0,0,0,,{\i1}but without sufficient mobility, that didn't last long, and soon the resistance ceased.
+Dialogue: 10,0:11:47.27,0:11:48.23,Default,,0,0,0,,Move in!
+Dialogue: 10,0:11:52.65,0:11:53.98,Default,,0,0,0,,Move in!
+Dialogue: 10,0:12:29.56,0:12:31.52,Default,,0,0,0,,Right, we're here.
+Dialogue: 10,0:12:31.52,0:12:32.94,Default,,0,0,0,,Then we proceed as planned?
+Dialogue: 10,0:12:33.44,0:12:34.44,Default,,0,0,0,,Yes.
+Dialogue: 10,0:13:47.93,0:13:49.10,Default,,0,0,0,,You!
+Dialogue: 10,0:13:51.19,0:13:51.94,Default,,0,0,0,,Don't move!
+Dialogue: 10,0:13:52.64,0:13:56.40,Default,,0,0,0,,I knew you'd come at me\N amidst the confusion.
+Dialogue: 10,0:13:57.02,0:14:01.07,Default,,0,0,0,,You may have thought you caught me in a trap,\N but you're the one who fell into mine!
+Dialogue: 10,0:14:02.15,0:14:03.74,Default,,0,0,0,,Arrogant fool!
+Dialogue: 10,0:14:03.74,0:14:05.99,Default,,0,0,0,,What can you possibly do alone?!
+Dialogue: 10,0:14:10.66,0:14:12.66,Default,,0,0,0,,You shouldn't take me lightly!
+Dialogue: 10,0:14:13.75,0:14:16.71,Default,,0,0,0,,You may not realize it,\N but I have survived many a battle.
+Dialogue: 10,0:14:17.34,0:14:21.17,Default,,0,0,0,,A brat with no combat experience is no match for me!
+Dialogue: 10,0:14:22.55,0:14:26.22,Default,,0,0,0,,Over and over again,\N I've fought with my life on the line.
+Dialogue: 10,0:14:27.60,0:14:30.43,Default,,0,0,0,,That's how I finally made it to this position.
+Dialogue: 10,0:14:30.43,0:14:33.44,Default,,0,0,0,,But even then, I'm just\N a commandant on the front lines.
+Dialogue: 10,0:14:34.02,0:14:36.02,Default,,0,0,0,,I'm sick and tired of being on such a remote planet,
+Dialogue: 10,0:14:36.02,0:14:39.57,Default,,0,0,0,,on an icy world with no sun, unable to see my family,
+Dialogue: 10,0:14:40.19,0:14:43.70,Default,,0,0,0,,continuing to fight\N with no idea about tomorrow!
+Dialogue: 10,0:14:48.24,0:14:52.41,Default,,0,0,0,,If I kill you, I can finally return to the warm safety of home!
+Dialogue: 10,0:14:52.96,0:14:54.21,Default,,0,0,0,,How could someone like you,
+Dialogue: 10,0:14:54.21,0:14:58.09,Default,,0,0,0,,who's guaranteed advancement through the ranks thanks to your sister's influence...
+Dialogue: 10,0:14:59.25,0:15:00.42,Default,,0,0,0,,possibly understand?!
+Dialogue: 10,0:15:19.57,0:15:21.23,Default,,0,0,0,,You underestimate me!
+Dialogue: 10,0:15:40.71,0:15:42.55,Default,,0,0,0,,Hold it right there, brat!
+Dialogue: 10,0:16:03.82,0:16:06.49,Default,,0,0,0,,Are you all right, Lord Reinhard?
+Dialogue: 10,0:16:07.74,0:16:08.99,Default,,0,0,0,,Kircheis!
+Dialogue: 10,0:16:15.83,0:16:17.25,Default,,0,0,0,,I won't kill you.
+Dialogue: 10,0:16:17.25,0:16:19.12,Default,,0,0,0,,I need you to testify.
+Dialogue: 10,0:16:19.12,0:16:20.69,Default,,0,0,0,,Testify?
+Dialogue: 10,0:16:21.84,0:16:23.09,Default,,0,0,0,,That's right.
+Dialogue: 10,0:16:23.09,0:16:27.13,Default,,0,0,0,,That it was Marchioness Beenemünde who gave you your orders.
+Dialogue: 10,0:16:27.13,0:16:29.07,Default,,0,0,0,,What?! How do you...
+Dialogue: 10,0:16:30.64,0:16:33.31,Default,,0,0,0,,Fugenberch gave it away before he died.
+Dialogue: 10,0:16:33.31,0:16:38.19,Default,,0,0,0,,Though he condemned himself by getting carried away and blabbering too much.
+Dialogue: 10,0:16:40.06,0:16:42.61,Default,,0,0,0,,No, I won't testify to anything!
+Dialogue: 10,0:16:43.40,0:16:45.94,Default,,0,0,0,,There's no proof as long as I deny it!
+Dialogue: 10,0:16:45.94,0:16:48.15,Default,,0,0,0,,You can claim that's what\N you heard all you want,
+Dialogue: 10,0:16:48.15,0:16:51.87,Default,,0,0,0,,but who do you think they will believe at a court-martial,
+Dialogue: 10,0:16:52.45,0:16:55.86,Default,,0,0,0,,my testimony as a captain,\N or a lowly ensign's?!
+Dialogue: 10,0:16:56.37,0:16:58.54,Default,,0,0,0,,I have third-party testimony.
+Dialogue: 10,0:17:02.92,0:17:05.42,Default,,0,0,0,,You mean Warrant Officer Kircheis?
+Dialogue: 10,0:17:05.42,0:17:08.17,Default,,0,0,0,,He's like a servant to you.
+Dialogue: 10,0:17:08.17,0:17:10.26,Default,,0,0,0,,He's not qualified to testify!
+Dialogue: 10,0:17:10.72,0:17:12.01,Default,,0,0,0,,Not me.
+Dialogue: 10,0:17:22.65,0:17:24.48,Default,,0,0,0,,M-Martial!
+Dialogue: 10,0:17:24.48,0:17:25.82,Default,,0,0,0,,Why are you here?!
+Dialogue: 10,0:17:26.69,0:17:30.28,Default,,0,0,0,,I will have the commander\N testify to your words.
+Dialogue: 10,0:17:30.28,0:17:32.49,Default,,0,0,0,,That's why I had Kircheis bring him here.
+Dialogue: 10,0:17:33.24,0:17:35.62,Default,,0,0,0,,Let's see you deny it now, Captain!
+Dialogue: 10,0:17:39.71,0:17:42.54,Default,,0,0,0,,I am the brother of the lady currently in the Kaiser's favor.
+Dialogue: 10,0:17:42.54,0:17:46.59,Default,,0,0,0,,A plot against my life will most likely be punished at the same degree as high treason.
+Dialogue: 10,0:17:47.25,0:17:51.88,Default,,0,0,0,,Even Marchioness Beenemünde won't be able to avoid execution.
+Dialogue: 10,0:17:52.97,0:17:54.14,Default,,0,0,0,,High treason?!
+Dialogue: 10,0:17:56.56,0:17:58.06,Default,,0,0,0,,High treason...
+Dialogue: 10,0:17:59.64,0:18:01.52,Default,,0,0,0,,means death to the entire family!
+Dialogue: 10,0:18:18.08,0:18:18.91,Default,,0,0,0,,Herder!
+Dialogue: 10,0:18:33.88,0:18:35.18,Default,,0,0,0,,Damn it!
+Dialogue: 10,0:18:39.14,0:18:40.31,Default,,0,0,0,,Commander Martial!
+Dialogue: 10,0:18:42.10,0:18:46.61,Default,,0,0,0,,I trust you will bear witness\N to what Captain Herder said here?
+Dialogue: 10,0:18:57.78,0:19:04.46,Default,,0,0,0,,"While invading the enemy base,\N Captain Herder died honorably in battle."
+Dialogue: 10,0:19:05.50,0:19:09.34,Default,,0,0,0,,That is what will go down\N in the official records.
+Dialogue: 10,0:19:10.88,0:19:11.84,Default,,0,0,0,,Commander!
+Dialogue: 10,0:19:13.84,0:19:16.51,Default,,0,0,0,,As for wiping out the enemy base,
+Dialogue: 10,0:19:16.51,0:19:19.85,Default,,0,0,0,,I will report that both of you were instrumental to our victory.
+Dialogue: 10,0:19:20.51,0:19:25.06,Default,,0,0,0,,That should get you promoted and reassigned to a fleet, just like you wanted.
+Dialogue: 10,0:19:25.85,0:19:30.48,Default,,0,0,0,,Please be satisfied with that for now.
+Dialogue: 10,0:19:30.98,0:19:35.11,Default,,0,0,0,,That's about the best I can do.
+Dialogue: 10,0:19:38.45,0:19:39.78,Default,,0,0,0,,Lord Reinhard...
+Dialogue: 10,0:19:42.83,0:19:48.08,Default,,0,0,0,,{\i1}As Martial had said, Reinhard and Kircheis received transfer orders before long.
+Dialogue: 10,0:19:48.83,0:19:50.00,Default,,0,0,0,,{\i1}Half a year later,
+Dialogue: 10,0:19:50.00,0:19:54.09,Default,,0,0,0,,{\i1}the B-III Imperial military base would come under another attack from the Alliance military,
+Dialogue: 10,0:19:54.09,0:19:58.47,Default,,0,0,0,,{\i1}resulting in the deaths of everyone on base, including Commandant Martial.
+Dialogue: 10,0:20:03.77,0:20:06.23,Default,,0,0,0,,I'm sorry I failed you.
+Dialogue: 10,0:20:06.69,0:20:09.52,Default,,0,0,0,,No, you saved me\N from a dangerous situation.
+Dialogue: 10,0:20:09.52,0:20:10.73,Default,,0,0,0,,That's enough.
+Dialogue: 10,0:20:11.19,0:20:12.36,Default,,0,0,0,,Still...
+Dialogue: 10,0:20:14.44,0:20:17.28,Default,,0,0,0,,It wouldn't have mattered who you brought.
+Dialogue: 10,0:20:19.16,0:20:23.87,Default,,0,0,0,,There can't be many willing to get needlessly involved in a conflict within the palace.
+Dialogue: 10,0:20:26.83,0:20:28.54,Default,,0,0,0,,What's that?
+Dialogue: 10,0:20:28.54,0:20:30.21,Default,,0,0,0,,The next planet over.
+Dialogue: 10,0:20:30.96,0:20:35.51,Default,,0,0,0,,It's a huge gaseous planet that's gradually pulling this one towards it.
+Dialogue: 10,0:20:35.51,0:20:37.05,Default,,0,0,0,,Apparently, in tens of thousands of years,
+Dialogue: 10,0:20:37.05,0:20:42.43,Default,,0,0,0,,Kapche-Lanka will reach the Roche limit and disintegrate into tiny asteroids.
+Dialogue: 10,0:20:43.10,0:20:44.22,Default,,0,0,0,,It's called...
+Dialogue: 10,0:20:44.76,0:20:46.31,Default,,0,0,0,,I remember now.
+Dialogue: 10,0:20:46.31,0:20:48.19,Default,,0,0,0,,Legnica, isn't it?
+Dialogue: 10,0:20:48.64,0:20:49.81,Default,,0,0,0,,Yes.
+Dialogue: 10,0:20:51.35,0:20:57.69,Default,,0,0,0,,{\i1}Later, Reinhard would encounter the most formidable enemy of his life above that planet,
+Dialogue: 10,0:20:58.03,0:21:00.20,Default,,0,0,0,,{\i1}but he had no way of knowing that now.
+Dialogue: 10,0:21:01.03,0:21:05.20,Default,,0,0,0,,If we can get out into space,\N let's be content with that for now.
+Dialogue: 10,0:21:05.54,0:21:08.21,Default,,0,0,0,,Yes, let's go, Lord Reinhard.
+Dialogue: 10,0:21:08.21,0:21:12.21,Default,,0,0,0,,Right, off we go, Kircheis,\N into the great sea of the stars.
+Dialogue: 10,0:21:32.35,0:21:34.86,Default,,0,0,0,,What do you mean, "it failed"?!
+Dialogue: 10,0:21:35.61,0:21:40.24,Default,,0,0,0,,Now that Captain Herder has been killed in action, there's not much we can do.
+Dialogue: 10,0:21:40.24,0:21:46.74,Default,,0,0,0,,We must first search for a willing collaborator where the brat is being transferred.
+Dialogue: 10,0:21:46.74,0:21:48.25,Default,,0,0,0,,Of all the frustrating...
+Dialogue: 10,0:21:53.38,0:21:58.00,Default,,0,0,0,,I-I understand, but trustworthy individuals are difficult to find.
+Dialogue: 10,0:21:58.00,0:22:00.88,Default,,0,0,0,,If word were to get out...
+Dialogue: 10,0:22:01.55,0:22:06.01,Default,,0,0,0,,Would it not be better to send in somebody ourselves as an assassin?!
+Dialogue: 10,0:22:06.43,0:22:10.52,Default,,0,0,0,,Either way, we must choose who we use very carefully.
+Dialogue: 10,0:22:10.52,0:22:15.27,Default,,0,0,0,,Whatever the case, do away with that brat as quickly as possible!
+Dialogue: 10,0:22:15.27,0:22:20.03,Default,,0,0,0,,Then that harlot can die\N of grief and suffering!
+Dialogue: 10,0:22:20.74,0:22:21.53,Default,,0,0,0,,Do you not agree?!
+Dialogue: 10,0:22:21.53,0:22:23.28,Default,,0,0,0,,W-Well...
+Dialogue: 10,0:22:24.03,0:22:27.45,Default,,0,0,0,,That's right, I'll get them yet!
+Dialogue: 10,0:22:27.45,0:22:28.95,Default,,0,0,0,,That brat!
+Dialogue: 10,0:22:28.95,0:22:30.83,Default,,0,0,0,,And that harlot!
+Dialogue: 10,0:22:31.83,0:22:35.54,Default,,0,0,0,,{\i1}Following this, Marchioness Beenemünde's malicious schemes
+Dialogue: 10,0:22:35.54,0:22:40.34,Default,,0,0,0,,{\i1}would repeatedly plague\N Reinhard and Annerose.
+Dialogue: 10,0:22:41.01,0:22:47.35,Default,,0,0,0,,{\i1}It would be several years before Reinhard\N would succeed in removing this threat completely.
+Dialogue: 10,0:25:12.95,0:25:16.08,Default,,0,0,0,,Reich Calendar 482, August:
+Dialogue: 10,0:25:16.08,0:25:18.77,Default,,0,0,0,,Having proven themselves in battle on Kapche-Lanka,
+Dialogue: 10,0:25:18.77,0:25:23.96,Default,,0,0,0,,Reinhard and Kircheis successfully get transferred to space fleet duty, their position of choice.
+Dialogue: 10,0:25:23.96,0:25:26.59,Default,,0,0,0,,Their new assignment is aboard the destroyer Hamelin II.
+Dialogue: 10,0:25:26.59,0:25:29.41,Default,,0,0,0,,What awaits them on their new mission?
+Dialogue: 10,0:25:29.41,0:25:31.89,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes Gaiden:
+Dialogue: 10,0:25:31.89,0:25:33.97,Default,,0,0,0,,The Mutineer, Kapitel I.
+Dialogue: 10,0:25:33.97,0:25:36.39,Default,,0,0,0,,His soul unleashed,
+Dialogue: 10,0:25:36.39,0:25:40.39,Default,,0,0,0,,powerful wings now take off\N into the sea of stars.
+Dialogue: 0,0:00:14.12,0:00:20.46,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\blur0.5\fs36\c&H000000&\1a&HFF&\t(1455,1500,\1a&H00&)\t(5240,5285,\1a&HFF&)}Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:01:40.08,0:01:47.09,Signs,,0,0,0,,{\pos(267,215)\fad(970,970)\blur0.5\fs43\c&H000000&\1a&HFF&\t(925,970,\1a&H00&)\t(6010,6055,\1a&HFF&)}Silver-White Valley
+Dialogue: 0,0:01:40.08,0:01:47.09,Signs,,0,0,0,,{\pos(775,579)\fad(970,970)\blur0.5\fs43\c&H000000&\1a&HFF&\t(925,970,\1a&H00&)\t(6010,6055,\1a&HFF&)}Kapitel IV
+Dialogue: 0,0:25:11.32,0:25:16.33,Signs,,0,0,0,,{\pos(483,320)\blur0.6\fnAlexandria\fs76\b1\c&H000000&}NEXT EPISODE
+Dialogue: 0,0:25:31.34,0:25:41.35,Signs,,0,0,0,,{\pos(491,240)\blur0.7\c&H000000&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:25:31.34,0:25:41.35,Signs,,0,0,0,,{\pos(471,530)\blur0.7\c&H000000&\fs42}The Mutineer, Kapitel I
+Dialogue: 1,0:00:14.12,0:00:20.46,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\bord0\blur0.5\fs36\shad0.1\4a&HFF&}Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:01:40.08,0:01:47.09,Signs,,0,0,0,,{\pos(267,215)\fad(970,970)\bord0\blur0.5\fs43\shad0.1\4a&HFF&}Silver-White Valley
+Dialogue: 1,0:01:40.08,0:01:47.09,Signs,,0,0,0,,{\pos(775,579)\fad(970,970)\bord0\blur0.5\fs43\shad0.1\4a&HFF&}Kapitel IV
+Dialogue: 1,0:25:11.32,0:25:16.33,Signs,,0,0,0,,{\pos(483,320)\bord0\blur0.6\fnAlexandria\fs76\b1\shad0.1\4a&HFF&}NEXT EPISODE
+Dialogue: 1,0:25:31.34,0:25:41.35,Signs,,0,0,0,,{\pos(491,240)\bord0\blur0.7\shad0.1\4a&HFF&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:25:31.34,0:25:41.35,Signs,,0,0,0,,{\pos(471,530)\bord0\blur0.7\shad0.1\4a&HFF&\fs42}The Mutineer, Kapitel I
+Dialogue: 0,0:23:16.37,0:23:21.92,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(5050,5095,\1a&HFF&)}Pour light into the night sky
+Dialogue: 1,0:23:16.37,0:23:21.92,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}Pour light into the night sky
+Dialogue: 0,0:23:21.92,0:23:26.63,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4230,4275,\1a&HFF&)}Mysterious silvery curtain
+Dialogue: 1,0:23:21.92,0:23:26.63,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}Mysterious silvery curtain
+Dialogue: 0,0:23:26.89,0:23:31.43,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4040,4085,\1a&HFF&)}Dancing in the sky, the mystery of the aurora
+Dialogue: 1,0:23:26.89,0:23:31.43,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}Dancing in the sky, the mystery of the aurora
+Dialogue: 0,0:23:31.43,0:23:36.35,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4410,4455,\1a&HFF&)}The explanations of them likely to be revealed
+Dialogue: 1,0:23:31.43,0:23:36.35,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}The explanations of them likely to be revealed
+Dialogue: 0,0:23:37.23,0:23:42.44,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4710,4755,\1a&HFF&)}Even this wondrous life
+Dialogue: 1,0:23:37.23,0:23:42.44,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}Even this wondrous life
+Dialogue: 0,0:23:42.44,0:23:47.24,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4290,4335,\1a&HFF&)}That was once created
+Dialogue: 1,0:23:42.44,0:23:47.24,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}That was once created
+Dialogue: 0,0:23:47.36,0:23:52.16,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4270,4315,\1a&HFF&)}And given birth by two things
+Dialogue: 1,0:23:47.36,0:23:52.16,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}And given birth by two things
+Dialogue: 0,0:23:52.16,0:23:57.00,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4370,4415,\1a&HFF&)}Someone will find an explanation for that too
+Dialogue: 1,0:23:52.16,0:23:57.00,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}Someone will find an explanation for that too
+Dialogue: 0,0:23:57.79,0:24:02.46,Ending-Lyrics,,0,0,0,,{\fad(440,500)\blur0.5\c&H000000&\1a&HFF&\t(395,440,\1a&H00&)\t(4150,4195,\1a&HFF&)}How it ends up the way it does
+Dialogue: 1,0:23:57.79,0:24:02.46,Ending-Lyrics,,0,0,0,,{\fad(440,500)\bord0\blur0.5\4a&HFF&}How it ends up the way it does
+Dialogue: 0,0:24:02.50,0:24:07.34,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4320,4365,\1a&HFF&)}Will be worked out by clever people
+Dialogue: 1,0:24:02.50,0:24:07.34,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}Will be worked out by clever people
+Dialogue: 0,0:24:07.38,0:24:12.47,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4570,4615,\1a&HFF&)}But why is it that when I ask
+Dialogue: 1,0:24:07.38,0:24:12.47,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}But why is it that when I ask
+Dialogue: 0,0:24:12.47,0:24:17.64,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4640,4685,\1a&HFF&)}You usually ignore the question?
+Dialogue: 1,0:24:12.47,0:24:17.64,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}You usually ignore the question?
+Dialogue: 0,0:24:17.69,0:24:22.82,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4610,4655,\1a&HFF&)}Why is that?
+Dialogue: 1,0:24:17.69,0:24:22.82,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}Why is that?
+Dialogue: 0,0:24:22.90,0:24:30.16,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6740,6785,\1a&HFF&)}When I ask, you usually hesitate
+Dialogue: 1,0:24:22.90,0:24:30.16,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}When I ask, you usually hesitate
+Dialogue: 0,0:24:30.62,0:24:35.66,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4540,4585,\1a&HFF&)}To tell me why you came to love me
+Dialogue: 1,0:24:30.62,0:24:35.66,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}To tell me why you came to love me
+Dialogue: 0,0:24:35.66,0:24:40.67,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4470,4515,\1a&HFF&)}You don't have to explain
+Dialogue: 1,0:24:35.66,0:24:40.67,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}You don't have to explain
+Dialogue: 0,0:24:40.96,0:24:45.63,Ending-Lyrics,,0,0,0,,{\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4160,4205,\1a&HFF&)}Let your eyes remain a mystery
+Dialogue: 1,0:24:40.96,0:24:45.63,Ending-Lyrics,,0,0,0,,{\fad(500,500)\bord0\blur0.5\4a&HFF&}Let your eyes remain a mystery
+Dialogue: 0,0:24:45.63,0:24:53.68,Ending-Lyrics,,0,0,0,,{\fad(500,960)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(7120,7165,\1a&HFF&)}With the aurora dancing in them
+Dialogue: 1,0:24:45.63,0:24:53.68,Ending-Lyrics,,0,0,0,,{\fad(500,960)\bord0\blur0.5\4a&HFF&}With the aurora dancing in them

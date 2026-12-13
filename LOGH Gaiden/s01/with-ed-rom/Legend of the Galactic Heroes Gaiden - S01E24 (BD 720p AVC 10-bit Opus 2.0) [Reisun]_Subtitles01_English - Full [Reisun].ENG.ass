@@ -1,0 +1,509 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Default-Alt,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H0062291F,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Signs,Quadraat-Bold,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0.1,2,10,10,10,1
+Style: Ending-Lyrics,Crap-AOSL,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,17,1
+Style: Ending-Romaji,Crap-AOSL,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 10,0:01:45.16,0:01:47.21,Default,,0,0,0,,{\i1}Universal Calendar 794,
+Dialogue: 10,0:01:47.21,0:01:50.76,Default,,0,0,0,,{\i1}Reich Calendar 485, December 6th:
+Dialogue: 10,0:01:50.76,0:01:54.55,Default,,0,0,0,,{\i1}News of the death and two-rank special promotion\N of Hermann von Lüneburg to admiral
+Dialogue: 10,0:01:54.55,0:01:59.43,Default,,0,0,0,,{\i1}was conveyed to Reinhard,\N who had returned to Iserlohn Fortress
+Dialogue: 10,0:01:59.43,0:02:02.95,Default,,0,0,0,,{\i1}and was still waiting for orders, by way of Imperial Headquarters.
+Dialogue: 10,0:02:04.56,0:02:07.29,Default,,0,0,0,,I see, so Lüneburg is...
+Dialogue: 10,0:02:11.33,0:02:14.11,Default,,0,0,0,,{\i1}Lüneburg wouldn't be happy to be pitied.
+Dialogue: 10,0:02:14.11,0:02:17.83,Default,,0,0,0,,{\i1}But I also can't feel glad\N that someone in our way is gone.
+Dialogue: 10,0:02:19.08,0:02:21.37,Default,,0,0,0,,{\i1}Lord Reinhard feels the same, doesn't he?
+Dialogue: 10,0:02:22.41,0:02:26.50,Default,,0,0,0,,{\i1}The Sixth Battle of Iserlohn had become an unmitigated war of attrition.
+Dialogue: 10,0:02:26.50,0:02:28.41,Default,,0,0,0,,{\i1}Both sides lacked a trump card,
+Dialogue: 10,0:02:28.41,0:02:32.55,Default,,0,0,0,,{\i1}but if the battle merely kept going until both sides exhausted their fleets,
+Dialogue: 10,0:02:32.55,0:02:35.47,Default,,0,0,0,,{\i1}the Imperial forces would still control Iserlohn Fortress.
+Dialogue: 10,0:02:35.47,0:02:39.43,Default,,0,0,0,,{\i1}In that way, it could be said that\N the Alliance forces were at a disadvantage.
+Dialogue: 10,0:02:42.37,0:02:46.06,Default,,0,0,0,,Captain Yang, if you're a captain,\N then please act like one!
+Dialogue: 10,0:02:49.23,0:02:50.74,Default,,0,0,0,,{\i1}The initial operational plan
+Dialogue: 10,0:02:50.74,0:02:55.28,Default,,0,0,0,,{\i1}had been to quickly overwhelm an enemy unit with a surprise attack and then withdraw.
+Dialogue: 10,0:02:55.28,0:02:56.95,Default,,0,0,0,,{\i1}That's what Yang was thinking.
+Dialogue: 10,0:02:57.95,0:03:00.12,Default,,0,0,0,,This is the destroyer Elm III.
+Dialogue: 10,0:03:00.12,0:03:02.25,Default,,0,0,0,,We have sustained damage and are falling back to the rear.
+Dialogue: 10,0:03:02.25,0:03:05.29,Default,,0,0,0,,Additional: no losses among\N the captain or crew.
+Dialogue: 10,0:03:08.25,0:03:11.79,Default,,0,0,0,,{\i1}Of course, it was not a given that the operation\N was a complete failure at this time.
+Dialogue: 10,0:03:11.79,0:03:14.88,Default,,0,0,0,,{\i1}However, the slope of the path toward failure was growing steeper.
+Dialogue: 10,0:03:14.88,0:03:17.51,Default,,0,0,0,,{\i1}Military strength was falling due to damage,
+Dialogue: 10,0:03:17.51,0:03:21.12,Default,,0,0,0,,{\i1}the hospital ships were being filled to capacity with casualties,
+Dialogue: 10,0:03:21.12,0:03:24.35,Default,,0,0,0,,{\i1}and supplies were diminishing at a remarkable rate.
+Dialogue: 10,0:03:24.99,0:03:26.33,Default,,0,0,0,,You don't have any missiles?
+Dialogue: 10,0:03:26.33,0:03:27.99,Default,,0,0,0,,There's not enough food?
+Dialogue: 10,0:03:27.99,0:03:31.36,Default,,0,0,0,,Ah, well you see, if you use something, then it's gone.
+Dialogue: 10,0:03:31.36,0:03:33.19,Default,,0,0,0,,So, what do you want me to do about it?
+Dialogue: 10,0:03:33.19,0:03:34.95,Default,,0,0,0,,{\i1}Though he may have been\N angry and disgruntled,
+Dialogue: 10,0:03:34.95,0:03:38.16,Default,,0,0,0,,{\i1}Caselnes carried out his duties as a rear service staff officer.
+Dialogue: 10,0:03:38.16,0:03:40.66,Default,,0,0,0,,{\i1}Since Vice Admiral Cerebrese,
+Dialogue: 10,0:03:40.66,0:03:45.83,Default,,0,0,0,,{\i1}who was in charge of supply missions for the Alliance forces, had gone missing in action,
+Dialogue: 10,0:03:45.83,0:03:49.33,Default,,0,0,0,,{\i1}the burden that Caselnes took on in his stead was quite large.
+Dialogue: 10,0:03:50.46,0:03:52.27,Default,,0,0,0,,How about it, Mr. Operations Staff Officer?
+Dialogue: 10,0:03:52.27,0:03:55.42,Default,,0,0,0,,Does it look like the Imperial forces are going to let us win a lavish victory?
+Dialogue: 10,0:03:55.42,0:03:57.01,Default,,0,0,0,,No way.
+Dialogue: 10,0:03:57.01,0:03:59.72,Default,,0,0,0,,If the enemy has even\N a single sensible commander,
+Dialogue: 10,0:03:59.72,0:04:02.39,Default,,0,0,0,,we'll have to reunite in the afterlife.
+Dialogue: 10,0:04:03.06,0:04:05.35,Default,,0,0,0,,Do the Imperial forces have such a talented person?
+Dialogue: 10,0:04:05.35,0:04:10.56,Default,,0,0,0,,We once had great predecessors known as Lin Pao and Yusuf Topparol.
+Dialogue: 10,0:04:11.11,0:04:16.19,Default,,0,0,0,,After 150 years, the Imperial forces might have\N gotten hold of their reincarnations, right?
+Dialogue: 10,0:04:16.53,0:04:18.32,Default,,0,0,0,,That may be so.
+Dialogue: 10,0:04:18.32,0:04:20.16,Default,,0,0,0,,But then, no matter how great the ability,
+Dialogue: 10,0:04:20.16,0:04:23.16,Default,,0,0,0,,it needs to be accompanied by authority in order to bring about results.
+Dialogue: 10,0:04:23.16,0:04:27.16,Default,,0,0,0,,Right now, it seems the Imperial forces' brass are just as bad as the Alliance's.
+Dialogue: 10,0:04:27.16,0:04:30.83,Default,,0,0,0,,Still, it seems like there should be\N a slightly better way of doing things.
+Dialogue: 10,0:04:31.96,0:04:34.80,Default,,0,0,0,,You say that you hate war,
+Dialogue: 10,0:04:34.80,0:04:37.45,Default,,0,0,0,,but when someone commits a folly on the battlefield,
+Dialogue: 10,0:04:37.45,0:04:39.30,Default,,0,0,0,,you want to open your mouth\N right away, don't you?
+Dialogue: 10,0:04:39.84,0:04:42.43,Default,,0,0,0,,No, it's just that our headquarters seem to think that
+Dialogue: 10,0:04:42.43,0:04:47.77,Default,,0,0,0,,if they garner enough personal merit, we'll achieve victory in the end.
+Dialogue: 10,0:04:47.77,0:04:49.23,Default,,0,0,0,,But that won't work?
+Dialogue: 10,0:04:49.98,0:04:52.98,Default,,0,0,0,,If it did, there'd be no need to study tactics.
+Dialogue: 10,0:04:52.98,0:04:57.44,Default,,0,0,0,,In a sense, combat can be thought of as the act of verifying tactical theories.
+Dialogue: 10,0:04:57.44,0:05:01.41,Default,,0,0,0,,I'd say it's the economic behavior of supply and demand myself.
+Dialogue: 10,0:05:02.66,0:05:04.53,Default,,0,0,0,,{\i1}There was a group\N that felt differently than Yang,
+Dialogue: 10,0:05:04.53,0:05:09.87,Default,,0,0,0,,{\i1}and believed that battle was a stage\N for perfecting the art of personal exploits.
+Dialogue: 10,0:05:09.87,0:05:12.46,Default,,0,0,0,,{\i1}The Rosenritters were one example\N of that philosophy.
+Dialogue: 10,0:05:12.46,0:05:14.84,Default,,0,0,0,,{\i1}The only ones who exemplified it more
+Dialogue: 10,0:05:14.84,0:05:18.55,Default,,0,0,0,,{\i1}were the pilots of the single-seat Spartanian attack craft.
+Dialogue: 10,0:05:18.55,0:05:21.88,Default,,0,0,0,,History is written by those who survive.
+Dialogue: 10,0:05:21.88,0:05:23.55,Default,,0,0,0,,So, don't die easily.
+Dialogue: 10,0:05:23.97,0:05:24.85,Default,,0,0,0,,Oops!
+Dialogue: 10,0:05:25.81,0:05:29.98,Default,,0,0,0,,With reflexes like that, you've done well to survive this long.
+Dialogue: 10,0:05:30.89,0:05:34.27,Default,,0,0,0,,I've got the divine protection of a pretty angel, unlike you.
+Dialogue: 10,0:05:34.27,0:05:39.11,Default,,0,0,0,,My, are you sure you\N don't have plenty of angels?
+Dialogue: 10,0:05:39.11,0:05:41.24,Default,,0,0,0,,Was it a brunette angel last night?
+Dialogue: 10,0:05:44.45,0:05:46.99,Default,,0,0,0,,It's against military regulations to fly drunk.
+Dialogue: 10,0:05:46.99,0:05:48.62,Default,,0,0,0,,Says who?
+Dialogue: 10,0:05:48.62,0:05:50.25,Default,,0,0,0,,The military top brass?
+Dialogue: 10,0:05:50.25,0:05:53.37,Default,,0,0,0,,They must be a hell of a group, to wage war while sober.
+Dialogue: 10,0:05:53.37,0:05:55.04,Default,,0,0,0,,That's why they were able to get ahead.
+Dialogue: 10,0:05:56.20,0:05:57.46,Default,,0,0,0,,The preparations are complete!
+Dialogue: 10,0:05:57.46,0:05:59.01,Default,,0,0,0,,All right!
+Dialogue: 10,0:05:59.01,0:06:02.93,Default,,0,0,0,,Just as always, the one who shoots down\N the least will treat the other three!
+Dialogue: 10,0:06:02.93,0:06:04.20,Default,,0,0,0,,Yeah!
+Dialogue: 10,0:06:05.89,0:06:07.49,Default,,0,0,0,,This is for the toast when we get back.
+Dialogue: 10,0:06:07.49,0:06:08.83,Default,,0,0,0,,Hold on to it for me.
+Dialogue: 10,0:06:14.54,0:06:15.70,Default,,0,0,0,,Launch!
+Dialogue: 10,0:07:02.99,0:07:04.12,Default,,0,0,0,,Hey, get on that fire!
+Dialogue: 10,0:07:04.12,0:07:05.45,Default,,0,0,0,,Get a hose over here!
+Dialogue: 10,0:07:05.45,0:07:06.62,Default,,0,0,0,,Hey, move it!
+Dialogue: 10,0:07:07.91,0:07:08.99,Default,,0,0,0,,Hurry up and put out the fire!
+Dialogue: 10,0:07:08.99,0:07:09.49,Default,,0,0,0,,Yes, sir!
+Dialogue: 10,0:07:10.45,0:07:12.41,Default,,0,0,0,,This is the Fighter Group Three leader!
+Dialogue: 10,0:07:12.41,0:07:14.50,Default,,0,0,0,,We're outnumbered!
+Dialogue: 10,0:07:14.50,0:07:16.42,Default,,0,0,0,,Requesting reinforcements from HQ!
+Dialogue: 10,0:07:17.63,0:07:20.00,Default,,0,0,0,,What?! We don't have any reserve forces?!
+Dialogue: 10,0:07:20.00,0:07:21.84,Default,,0,0,0,,All right, I get it!
+Dialogue: 10,0:07:21.84,0:07:24.55,Default,,0,0,0,,Tell headquarters that I'll take care of the battle myself!
+Dialogue: 10,0:07:24.55,0:07:27.64,Default,,0,0,0,,What are those bastards hiding behind their safe walls doing?!
+Dialogue: 10,0:07:28.18,0:07:29.37,Default,,0,0,0,,I'm going out again!
+Dialogue: 10,0:07:29.37,0:07:31.64,Default,,0,0,0,,Get me repaired and rearmed, at once!
+Dialogue: 10,0:07:31.64,0:07:32.41,Default,,0,0,0,,Sir!
+Dialogue: 10,0:07:35.77,0:07:36.91,Default,,0,0,0,,How many did you get?
+Dialogue: 10,0:07:36.91,0:07:38.35,Default,,0,0,0,,Three. And you?
+Dialogue: 10,0:07:38.35,0:07:40.08,Default,,0,0,0,,I got three too. Konev?
+Dialogue: 10,0:07:40.08,0:07:42.19,Default,,0,0,0,,Three. What's up, Poplin?
+Dialogue: 10,0:07:42.19,0:07:43.91,Default,,0,0,0,,You haven't even gotten {\i1}one{\i0} yet?
+Dialogue: 10,0:07:43.91,0:07:45.99,Default,,0,0,0,,Looks like you're the only loser here.
+Dialogue: 10,0:07:52.37,0:07:58.00,Default,,0,0,0,,I'm the type who doesn't mind losing at all,\N but hates when others benefit from it.
+Dialogue: 10,0:07:58.00,0:08:00.74,Default,,0,0,0,,We call that the inferiority complex of the poor.
+Dialogue: 10,0:08:00.74,0:08:03.80,Default,,0,0,0,,The Poplin family seems to have failed when it came to raising their son.
+Dialogue: 10,0:08:03.80,0:08:04.46,Default,,0,0,0,,Just back off!
+Dialogue: 10,0:08:04.46,0:08:08.26,Default,,0,0,0,,{\i1}It was not their intent\N to toy with the lives of others.
+Dialogue: 10,0:08:08.26,0:08:13.06,Default,,0,0,0,,{\i1}They, too, were offering their lives\N to the transcendent ruler of the game.
+Dialogue: 10,0:08:13.06,0:08:17.29,Default,,0,0,0,,{\i1}When a superior pilot appeared on the side of the enemy forces,
+Dialogue: 10,0:08:17.29,0:08:20.15,Default,,0,0,0,,{\i1}they would go down in a fiery blaze along with their beloved ships.
+Dialogue: 10,0:08:20.15,0:08:21.77,Default,,0,0,0,,{\i1}That day would surely come at some point.
+Dialogue: 10,0:08:21.77,0:08:22.95,Default,,0,0,0,,{\i1}They believed that,
+Dialogue: 10,0:08:22.95,0:08:26.45,Default,,0,0,0,,{\i1}but they didn't want to lose the cheer in their lives before that day came.
+Dialogue: 10,0:08:27.03,0:08:29.41,Default,,0,0,0,,{\i1}Since the battle had temporarily become a free-for-all,
+Dialogue: 10,0:08:29.41,0:08:32.16,Default,,0,0,0,,{\i1}the Alliance forces should\N have used this situation
+Dialogue: 10,0:08:32.16,0:08:35.95,Default,,0,0,0,,{\i1}to withdraw the whole of their forces, while Thor's Hammer could not be used.
+Dialogue: 10,0:08:36.87,0:08:41.71,Default,,0,0,0,,{\i1}Chief of Staff Admiral Greenhill thought so, but it wasn't a simple plan to implement.
+Dialogue: 10,0:08:41.71,0:08:44.71,Default,,0,0,0,,{\i1}Most importantly, they would need to disengage their forces,
+Dialogue: 10,0:08:44.71,0:08:49.58,Default,,0,0,0,,{\i1}and one small mistake would give Thor's Hammer a chance to fire.
+Dialogue: 10,0:08:50.47,0:08:53.16,Default,,0,0,0,,{\i1}With great effort,\N the Alliance military regrouped.
+Dialogue: 10,0:08:53.16,0:08:54.99,Default,,0,0,0,,{\i1}A portion of their forces disengaged
+Dialogue: 10,0:08:54.99,0:08:58.89,Default,,0,0,0,,{\i1}and then circled around to the starboard edge of the corridor to flank the Imperial forces,
+Dialogue: 10,0:08:58.89,0:09:04.40,Default,,0,0,0,,{\i1}breaking into the firing range of Thor's Hammer\N and allowing the main fleet to retreat.
+Dialogue: 10,0:09:04.40,0:09:08.44,Default,,0,0,0,,{\i1}This meant that Captain Yang Wen-li's proposal was effectively adopted,
+Dialogue: 10,0:09:08.44,0:09:12.91,Default,,0,0,0,,{\i1}but Admiral Greenhill also used\N nimble wave attacks from their left wing
+Dialogue: 10,0:09:12.91,0:09:16.79,Default,,0,0,0,,{\i1}to successfully inflict some not inconsiderable damage to the Imperial forces.
+Dialogue: 10,0:09:16.79,0:09:19.12,Default,,0,0,0,,{\i1}The squadron of\N Rear Admiral Holland in particular
+Dialogue: 10,0:09:19.12,0:09:22.37,Default,,0,0,0,,{\i1}was extremely flexible\N in terms of fleet movement.
+Dialogue: 10,0:09:22.37,0:09:25.29,Default,,0,0,0,,{\i1}He broke into the Imperial formation three times, disrupting them,
+Dialogue: 10,0:09:25.29,0:09:28.42,Default,,0,0,0,,{\i1}and concentrating fire there, earned brilliant results
+Dialogue: 10,0:09:28.42,0:09:31.20,Default,,0,0,0,,{\i1}which rushed him toward great renown.
+Dialogue: 10,0:09:31.80,0:09:33.51,Default,,0,0,0,,{\i1}These results were more than enough
+Dialogue: 10,0:09:33.51,0:09:39.48,Default,,0,0,0,,{\i1}to wipe away the stigma of having been routed during the fight with Reinhard's fleet.
+Dialogue: 10,0:09:39.93,0:09:43.69,Default,,0,0,0,,{\i1}Imperial forces were kept\N from complete collapse
+Dialogue: 10,0:09:43.69,0:09:48.65,Default,,0,0,0,,{\i1}through the efforts of two young commodores who had just taken up posts at Iserlohn.
+Dialogue: 10,0:09:48.65,0:09:51.86,Default,,0,0,0,,{\i1}The commodores, twenty-seven-year-old Oskar von Reuenthal
+Dialogue: 10,0:09:51.86,0:09:55.57,Default,,0,0,0,,{\i1}and twenty-six-year-old\N Wolfgang Mittermeier,
+Dialogue: 10,0:09:55.57,0:10:00.08,Default,,0,0,0,,{\i1}did not have more than 160 gunboats and missile ships under their command,
+Dialogue: 10,0:10:00.08,0:10:03.15,Default,,0,0,0,,{\i1}but due to their ingenious deployments and agile operations,
+Dialogue: 10,0:10:03.15,0:10:05.50,Default,,0,0,0,,{\i1}they were able to achieve stunning results.
+Dialogue: 10,0:10:05.50,0:10:08.17,Default,,0,0,0,,{\i1}Of course, in the face of an overwhelming difference in military strength,
+Dialogue: 10,0:10:08.17,0:10:10.71,Default,,0,0,0,,{\i1}they could not continue\N their resistance for long.
+Dialogue: 10,0:10:10.71,0:10:16.66,Default,,0,0,0,,{\i1}After fifty minutes of toying with the enemy, the two young commodores quickly retreated.
+Dialogue: 10,0:10:16.66,0:10:21.85,Default,,0,0,0,,{\i1}A peculiarity of the Sixth Battle of Iserlohn,\N especially on the Imperial side,
+Dialogue: 10,0:10:21.85,0:10:24.02,Default,,0,0,0,,{\i1}was that young commanders under thirty
+Dialogue: 10,0:10:24.02,0:10:26.90,Default,,0,0,0,,{\i1}earned individual achievements and raised their military fame.
+Dialogue: 10,0:10:26.90,0:10:31.24,Default,,0,0,0,,{\i1}Of the older commanders, the only one who earned achievements worthy of his position and renown
+Dialogue: 10,0:10:31.24,0:10:34.57,Default,,0,0,0,,{\i1}was Admiral Willibald Joachim von Merkatz.
+Dialogue: 10,0:10:34.57,0:10:36.53,Default,,0,0,0,,What is headquarters doing?!
+Dialogue: 10,0:10:36.53,0:10:38.70,Default,,0,0,0,,That rebel army calling themselves the Alliance forces
+Dialogue: 10,0:10:38.70,0:10:42.04,Default,,0,0,0,,won't keep fighting in this sector forever!
+Dialogue: 10,0:10:42.04,0:10:45.62,Default,,0,0,0,,We should project part of our forces forward\N and cut off their path of retreat.
+Dialogue: 10,0:10:45.62,0:10:49.50,Default,,0,0,0,,No, even if we just pretend to do so,\N it will cause them to panic and retreat.
+Dialogue: 10,0:10:49.50,0:10:50.84,Default,,0,0,0,,Why haven't we done that?!
+Dialogue: 10,0:10:50.84,0:10:52.34,Default,,0,0,0,,Lord Reinhard...
+Dialogue: 10,0:10:52.34,0:10:55.12,Default,,0,0,0,,Kircheis, I simply cannot endure this.
+Dialogue: 10,0:10:55.12,0:10:58.30,Default,,0,0,0,,I realize this is none of my business,\N but I'm writing a report to headquarters!
+Dialogue: 10,0:10:59.51,0:11:02.77,Default,,0,0,0,,Don't worry, I'll choose my words carefully.
+Dialogue: 10,0:11:02.77,0:11:04.48,Default,,0,0,0,,Can I dictate it to you?
+Dialogue: 10,0:11:05.94,0:11:10.65,Default,,0,0,0,,{\i1}Reinhard presented a written report addressed to Commander-in-Chief Fleet Admiral Mückenberger.
+Dialogue: 10,0:11:10.65,0:11:14.74,Default,,0,0,0,,{\i1}As he promised Kircheis, it was quite formal,
+Dialogue: 10,0:11:14.74,0:11:17.11,Default,,0,0,0,,{\i1}but upon perusing it,\N the fleet admiral flew into a rage.
+Dialogue: 10,0:11:17.11,0:11:21.83,Default,,0,0,0,,So, that impertinent golden-haired brat thinks he can mouth off to his superiors, does he?!
+Dialogue: 10,0:11:21.83,0:11:25.54,Default,,0,0,0,,If he'd just shut up and follow orders,\N there'd be no trouble!
+Dialogue: 10,0:11:25.54,0:11:26.21,Default,,0,0,0,,{\i1}In hindsight,
+Dialogue: 10,0:11:26.21,0:11:31.00,Default,,0,0,0,,{\i1}this may have been when Fleet Admiral Mückenberger first became aware of Reinhard.
+Dialogue: 10,0:11:31.00,0:11:36.63,Default,,0,0,0,,{\q2\i1}However, as Mückenberger's bias against Reinhard\N was not such as to result in incompetence,
+Dialogue: 10,0:11:36.63,0:11:40.47,Default,,0,0,0,,{\i1}he could not help but acknowledge\N that this proposal followed the logic of war.
+Dialogue: 10,0:11:40.47,0:11:44.68,Default,,0,0,0,,{\i1}Thus, the fleet admiral dealt with the situation in a crafty manner.
+Dialogue: 10,0:11:45.06,0:11:49.40,Default,,0,0,0,,Allow me to inform you of the commander-in-chief's reply to your report:
+Dialogue: 10,0:11:49.40,0:11:53.36,Default,,0,0,0,,"There are doubts as to whether or not your proposal will succeed.
+Dialogue: 10,0:11:53.36,0:11:57.24,Default,,0,0,0,,If you have the will to carry out\N this operation yourself,
+Dialogue: 10,0:11:57.24,0:12:00.12,Default,,0,0,0,,headquarters will spare\N no effort in assisting you."
+Dialogue: 10,0:12:00.78,0:12:02.58,Default,,0,0,0,,That is all. What say you?
+Dialogue: 10,0:12:02.58,0:12:05.04,Default,,0,0,0,,{\i1}"Do it yourself," huh?
+Dialogue: 10,0:12:05.45,0:12:06.94,Default,,0,0,0,,Will you do it?
+Dialogue: 10,0:12:06.94,0:12:08.49,Default,,0,0,0,,What do you think, Kircheis?
+Dialogue: 10,0:12:08.49,0:12:10.67,Default,,0,0,0,,Please do, Lord Reinhard.
+Dialogue: 10,0:12:10.67,0:12:12.66,Default,,0,0,0,,So, you think so as well?
+Dialogue: 10,0:12:17.37,0:12:18.80,Default,,0,0,0,,Understood!
+Dialogue: 10,0:12:21.76,0:12:23.99,Default,,0,0,0,,All right, let him give it a try.
+Dialogue: 10,0:12:23.99,0:12:26.93,Default,,0,0,0,,If he fails, we'll think up another method.
+Dialogue: 10,0:12:26.93,0:12:31.44,Default,,0,0,0,,{\i1}Mückenberger's decision would affect many future situations.
+Dialogue: 10,0:12:31.44,0:12:33.61,Default,,0,0,0,,{\i1}Reinhard had his chance
+Dialogue: 10,0:12:33.61,0:12:38.49,Default,,0,0,0,,{\i1}and the time for the Sixth Battle of Iserlohn to be resolved had come.
+Dialogue: 10,0:12:40.95,0:12:43.87,Default,,0,0,0,,{\i1}The attitude of the Alliance forces had become somewhat pessimistic.
+Dialogue: 10,0:12:43.87,0:12:47.79,Default,,0,0,0,,{\i1}The prevailing opinion was that if their approach\N from December 7th to 8th were to fail,
+Dialogue: 10,0:12:47.79,0:12:53.12,Default,,0,0,0,,{\i1}they would need to evacuate from the corridor\N before they suffered fatal losses.
+Dialogue: 10,0:12:53.84,0:12:57.38,Default,,0,0,0,,It's Captain Yang's opinion that we should have already retreated.
+Dialogue: 10,0:12:57.38,0:12:59.95,Default,,0,0,0,,According to his proposal the other day...
+Dialogue: 10,0:12:59.95,0:13:02.25,Default,,0,0,0,,Can you hold on a minute, Chief of Staff?
+Dialogue: 10,0:13:02.25,0:13:07.43,Default,,0,0,0,,You're implying that Captain Yang has already designed an evacuation plan, is that correct?
+Dialogue: 10,0:13:07.43,0:13:09.14,Default,,0,0,0,,That's correct.
+Dialogue: 10,0:13:09.14,0:13:13.44,Default,,0,0,0,,Six years ago, he succeeded\N in evacuating El Facil.
+Dialogue: 10,0:13:13.44,0:13:17.65,Default,,0,0,0,,Would it not be wise to trust\N his insight and conceptual ability?
+Dialogue: 10,0:13:19.24,0:13:23.74,Default,,0,0,0,,There are many who think El Facil was nothing more than a fluke.
+Dialogue: 10,0:13:23.74,0:13:26.20,Default,,0,0,0,,Have you kept that point in mind?
+Dialogue: 10,0:13:26.20,0:13:28.04,Default,,0,0,0,,I recognize that.
+Dialogue: 10,0:13:28.04,0:13:31.37,Default,,0,0,0,,It's not as though I've simply swallowed his proposal wholesale.
+Dialogue: 10,0:13:31.37,0:13:36.20,Default,,0,0,0,,But during this operation as well, he has proven ingenious and skillful again and again.
+Dialogue: 10,0:13:37.42,0:13:38.13,Default,,0,0,0,,But—
+Dialogue: 10,0:13:37.62,0:13:39.01,Default-Alt,,0,0,0,,Report! {looks worse when snapped to keyframe, better to have it continuous}
+Dialogue: 10,0:13:39.01,0:13:41.84,Default,,0,0,0,,A unit of the Imperial forces has sortied from Iserlohn Fortress.
+Dialogue: 10,0:13:41.84,0:13:44.64,Default,,0,0,0,,It is estimated to be between 2,000 and 2,500 ships
+Dialogue: 10,0:13:44.64,0:13:48.81,Default,,0,0,0,,and is thought to be coming in at an incline behind our forces to cut off our retreat.
+Dialogue: 10,0:13:49.60,0:13:51.52,Default,,0,0,0,,That's bad.
+Dialogue: 10,0:13:52.10,0:13:54.86,Default,,0,0,0,,Did Captain Yang predict this as well?
+Dialogue: 10,0:13:54.86,0:13:57.82,Default,,0,0,0,,It was definitely among his many predictions.
+Dialogue: 10,0:13:59.94,0:14:02.78,Default,,0,0,0,,{\i1}By December 9th at 2200 hours,
+Dialogue: 10,0:14:02.78,0:14:06.03,Default,,0,0,0,,{\i1}the death toll on both sides had climbed into the range of 30,000.
+Dialogue: 10,0:14:06.58,0:14:11.41,Default,,0,0,0,,{\i1}If Thor's Hammer were used, the number of dead on the Alliance side would increase even further.
+Dialogue: 10,0:14:11.41,0:14:14.25,Default,,0,0,0,,{\i1}But if they managed\N to deplete the Imperial forces,
+Dialogue: 10,0:14:14.25,0:14:17.29,Default,,0,0,0,,{\i1}it could be argued that\N the Alliance had put up a good fight.
+Dialogue: 10,0:14:17.29,0:14:18.91,Default,,0,0,0,,{\i1}And if they returned safely,
+Dialogue: 10,0:14:18.91,0:14:22.17,Default,,0,0,0,,{\i1}the appraisal of Fleet Admiral Lobos' command ability would be better.
+Dialogue: 10,0:14:22.17,0:14:26.74,Default,,0,0,0,,{\i1}Even if Lobos factored that into his equation, it would be unwarranted to criticize him.
+Dialogue: 10,0:14:27.43,0:14:29.85,Default,,0,0,0,,All right, prepare to withdraw.
+Dialogue: 10,0:14:31.10,0:14:33.20,Default,,0,0,0,,{\i1}Despite Lobos' decision,
+Dialogue: 10,0:14:33.20,0:14:35.37,Default,,0,0,0,,{\i1}the various commanders of the Alliance units
+Dialogue: 10,0:14:35.37,0:14:38.57,Default,,0,0,0,,{\i1}were obsessed with crushing the enemy that had appeared before their very eyes.
+Dialogue: 10,0:14:38.57,0:14:41.40,Default,,0,0,0,,{\i1}And it was right before those eyes,\N as if challenging them,
+Dialogue: 10,0:14:41.40,0:14:44.03,Default,,0,0,0,,{\i1}that Reinhard's unit leapt forth.
+Dialogue: 10,0:14:44.36,0:14:45.86,Default,,0,0,0,,Attention all ships!
+Dialogue: 10,0:14:45.86,0:14:48.99,Default,,0,0,0,,You are to follow my standard precisely, without even a bit of deviation!
+Dialogue: 10,0:14:49.45,0:14:53.58,Default,,0,0,0,,If you obey my orders and instructions in their entirety, you will not regret it!
+Dialogue: 10,0:14:53.58,0:14:55.74,Default,,0,0,0,,There is no other path for you to follow.
+Dialogue: 10,0:14:55.74,0:14:57.08,Default,,0,0,0,,Keep that in mind!
+Dialogue: 10,0:14:57.71,0:14:58.83,Default,,0,0,0,,In other words,
+Dialogue: 10,0:14:58.83,0:15:04.22,Default,,0,0,0,,"Only I know how to get you home alive, so do as I say," huh?
+Dialogue: 10,0:15:04.54,0:15:05.43,Default,,0,0,0,,What shall we do?
+Dialogue: 10,0:15:06.05,0:15:08.99,Default,,0,0,0,,We can't go for some clumsy sabotage in this situation.
+Dialogue: 10,0:15:08.99,0:15:10.89,Default,,0,0,0,,We'll just have to do as we're told.
+Dialogue: 10,0:15:10.89,0:15:12.85,Default,,0,0,0,,But is that all right?
+Dialogue: 10,0:15:13.23,0:15:14.94,Default,,0,0,0,,We won't get anywhere by worrying.
+Dialogue: 10,0:15:14.94,0:15:18.27,Default,,0,0,0,,Well, by all accounts our commander has good looks,
+Dialogue: 10,0:15:18.27,0:15:20.82,Default,,0,0,0,,so let's pray that he has intelligence to go with them.
+Dialogue: 10,0:15:21.94,0:15:24.87,Default,,0,0,0,,{\i1}Reinhard's goal was to slip free of the brawl,
+Dialogue: 10,0:15:24.87,0:15:27.70,Default,,0,0,0,,{\i1}and pretend to cut off\N the retreat of the Alliance forces.
+Dialogue: 10,0:15:27.70,0:15:31.03,Default,,0,0,0,,{\i1}To that end, he paid no heed to the Alliance forces spreading out to the left and right,
+Dialogue: 10,0:15:31.03,0:15:33.41,Default,,0,0,0,,{\i1}and selected the weak points in the enemy's distribution,
+Dialogue: 10,0:15:33.41,0:15:35.91,Default,,0,0,0,,{\i1}seemingly catching them\N with a high speed sprint.
+Dialogue: 10,0:15:35.91,0:15:38.63,Default,,0,0,0,,{\i1}Of course, that caught the attention\N of the Alliance forces,
+Dialogue: 10,0:15:38.63,0:15:42.87,Default,,0,0,0,,{\i1}and the various ships came rushing to destroy this impudent small fleet.
+Dialogue: 10,0:15:42.87,0:15:44.26,Default,,0,0,0,,Don't let them get away! After them!
+Dialogue: 10,0:15:44.99,0:15:49.70,Default,,0,0,0,,{\q2\i1}Reinhard crushed the first wave with a simultaneous\N bombardment from an oblique line formation.
+Dialogue: 10,0:15:49.70,0:15:51.60,Default,,0,0,0,,{\i1}After they dodged the attack\N of the second wave,
+Dialogue: 10,0:15:51.60,0:15:53.66,Default,,0,0,0,,{\i1}the Alliance forces were largely in a frenzy,
+Dialogue: 10,0:15:53.66,0:15:56.10,Default,,0,0,0,,{\i1}and they followed after\N the small fleet in a daze.
+Dialogue: 10,0:15:56.10,0:15:57.35,Default,,0,0,0,,No!
+Dialogue: 10,0:15:57.35,0:16:01.57,Default,,0,0,0,,They can't cut off our path of retreat\N with a mere two thousand ships.
+Dialogue: 10,0:16:01.57,0:16:03.07,Default,,0,0,0,,It's a decoy.
+Dialogue: 10,0:16:03.07,0:16:07.82,Default,,0,0,0,,The Imperials' objective is to use their forces to scatter our assets.
+Dialogue: 10,0:16:08.32,0:16:12.03,Default,,0,0,0,,B-But even as a decoy,\N two thousand ships is too few.
+Dialogue: 10,0:16:12.03,0:16:14.87,Default,,0,0,0,,Don't you think it's someone's personal ploy to try and earn glory?
+Dialogue: 10,0:16:15.33,0:16:17.79,Default,,0,0,0,,First of all, odds are good that in the face of our forces' attack,
+Dialogue: 10,0:16:17.79,0:16:21.33,Default,,0,0,0,,they'll be unable to break through\N the free-for-all and will end up collapsing.
+Dialogue: 10,0:16:21.87,0:16:23.55,Default,,0,0,0,,{\i1}It may be a personal ploy, but even so,
+Dialogue: 10,0:16:23.55,0:16:28.47,Default,,0,0,0,,{\q2\i1}to make it look like an attempt to cut off our retreat,\N while breaking through the melee at high speed
+Dialogue: 10,0:16:28.47,0:16:32.87,Default,,0,0,0,,{\i1}is a level of tactical polish that certainly isn't common.
+Dialogue: 10,0:16:33.72,0:16:38.42,Default,,0,0,0,,{\i1}And furthermore, he's completely grasped the psychological weakness of a large army.
+Dialogue: 10,0:16:38.42,0:16:42.69,Default,,0,0,0,,{\i1}There's nothing more humiliating for a large force\N than to be toyed with by a small enemy unit.
+Dialogue: 10,0:16:42.69,0:16:45.49,Default,,0,0,0,,{\i1}When the forces get caught up in that feeling of disgrace,
+Dialogue: 10,0:16:45.49,0:16:47.49,Default,,0,0,0,,{\i1}they can make a mistake in their decisions,
+Dialogue: 10,0:16:47.49,0:16:50.66,Default,,0,0,0,,{\i1}which can lead to the overall collapse of the large fleet.
+Dialogue: 10,0:16:51.37,0:16:54.45,Default,,0,0,0,,{\i1}Yang did have a solution to this situation.
+Dialogue: 10,0:16:54.45,0:16:57.91,Default,,0,0,0,,{\i1}That was to retreat from the firing range of Thor's Hammer while engaged in the free-for-all,
+Dialogue: 10,0:16:57.91,0:17:02.38,Default,,0,0,0,,{\i1}allowing both sides to separate their forces,\N and then rapidly withdraw.
+Dialogue: 10,0:17:02.38,0:17:05.30,Default,,0,0,0,,{\i1}With an enthusiasm that was almost self-congratulatory,
+Dialogue: 10,0:17:05.30,0:17:08.59,Default,,0,0,0,,{\i1}Yang sent a report to\N Fleet Admiral Lobos for a second time.
+Dialogue: 10,0:17:08.59,0:17:11.39,Default,,0,0,0,,{\i1}But Lobos did not adopt this plan,
+Dialogue: 10,0:17:11.39,0:17:15.06,Default,,0,0,0,,{\i1}and didn't stop the units from chasing after Reinhard's forces.
+Dialogue: 10,0:17:15.06,0:17:18.27,Default,,0,0,0,,They've come after us, Kircheis, and fallen into our trap.
+Dialogue: 10,0:17:18.65,0:17:21.98,Default,,0,0,0,,Now our allies just need to do\N as planned and retreat.
+Dialogue: 10,0:17:22.44,0:17:26.53,Default,,0,0,0,,If they are beguiled by the great achievements before their eyes and engage in a pursuit,
+Dialogue: 10,0:17:26.53,0:17:28.61,Default,,0,0,0,,we'll be unable to use Thor's Hammer,
+Dialogue: 10,0:17:28.61,0:17:33.54,Default,,0,0,0,,and our small fleet faces a high risk of becoming isolated and being annihilated by the enemy.
+Dialogue: 10,0:17:34.83,0:17:37.74,Default,,0,0,0,,Merkatz is currently in command of the front line, is he not?
+Dialogue: 10,0:17:37.74,0:17:40.87,Default,,0,0,0,,He's a plain man, but reliably able.
+Dialogue: 10,0:17:40.87,0:17:44.96,Default,,0,0,0,,He has enough ability to grasp the situation,\N as well as the ability to lead.
+Dialogue: 10,0:17:44.96,0:17:46.09,Default,,0,0,0,,However...
+Dialogue: 10,0:17:46.80,0:17:48.58,Default,,0,0,0,,If he betrays my expectations,
+Dialogue: 10,0:17:48.58,0:17:52.05,Default,,0,0,0,,that incompetence shall save the Goldenbaum Dynasty.
+Dialogue: 10,0:17:52.05,0:17:54.76,Default,,0,0,0,,{\i1}He realized that was exceptionally ironic.
+Dialogue: 10,0:17:54.76,0:17:59.52,Default,,0,0,0,,{\i1}Reinhard was fighting with the goal of overthrowing the Goldenbaum Dynasty, after all.
+Dialogue: 10,0:17:59.89,0:18:02.52,Default,,0,0,0,,{\i1}However, the Imperial forces\N didn't realize this,
+Dialogue: 10,0:18:02.52,0:18:05.02,Default,,0,0,0,,{\i1}and thus, to cover the man who would later usurp the throne,
+Dialogue: 10,0:18:05.02,0:18:09.11,Default,,0,0,0,,{\i1}they used the gap created by the chaos in the chain of command of the Alliance forces to withdraw.
+Dialogue: 10,0:18:09.11,0:18:12.66,Default,,0,0,0,,All right, continue to fight and scatter the enemy even further!
+Dialogue: 10,0:18:18.20,0:18:20.24,Default,,0,0,0,,That's enough of chasing that unit.
+Dialogue: 10,0:18:20.74,0:18:23.08,Default,,0,0,0,,We now have a chance\N to withdraw from Iserlohn.
+Dialogue: 10,0:18:23.08,0:18:27.41,Default,,0,0,0,,But unless we maintain close combat\N with the Imperial forces,
+Dialogue: 10,0:18:27.41,0:18:30.01,Default,,0,0,0,,we'll fall prey to Thor's Hammer.
+Dialogue: 10,0:18:30.01,0:18:32.41,Default,,0,0,0,,Drag the enemy along\N while continuing to fight.
+Dialogue: 10,0:18:33.20,0:18:35.37,Default,,0,0,0,,{\i1}It's not my place to say anything.
+Dialogue: 10,0:18:38.85,0:18:43.81,Default,,0,0,0,,{\i1}But in reality, it was the Alliance forces who were pulled along while fighting.
+Dialogue: 10,0:18:43.81,0:18:46.02,Default,,0,0,0,,{\i1}With a small fleet of 2,000 ships,\N he's managed to
+Dialogue: 10,0:18:46.02,0:18:49.15,Default,,0,0,0,,{\i1}cleverly compete with the grand military might of the Alliance forces,
+Dialogue: 10,0:18:49.15,0:18:50.28,Default,,0,0,0,,{\i1}and even toy with them.
+Dialogue: 10,0:18:50.94,0:18:56.24,Default,,0,0,0,,{\i1}Is he just a cunning trickster capable of moving a fleet of only thousands of ships?
+Dialogue: 10,0:18:56.24,0:18:57.74,Default,,0,0,0,,{\i1}Or perhaps...
+Dialogue: 10,0:18:57.74,0:18:58.74,Default,,0,0,0,,{\i1}Perhaps...
+Dialogue: 10,0:18:58.74,0:19:01.20,Default,,0,0,0,,{\i1}Perhaps that unit commander
+Dialogue: 10,0:19:01.20,0:19:06.08,Default,,0,0,0,,{\i1}is the very man we let slip away into the corridor last month.
+Dialogue: 10,0:19:06.71,0:19:08.63,Default,,0,0,0,,...supposing we don't let\N this big fish get away {check if consistent with e22}
+Dialogue: 10,0:19:08.63,0:19:11.17,Default,,0,0,0,,because of our forces' unwillingness to move, it'll end well for us.
+Dialogue: 10,0:19:18.43,0:19:23.39,Default,,0,0,0,,{\i1}A chaotic pursuit battle occurred while\N the Alliance forces lacked unity of command.
+Dialogue: 10,0:19:23.81,0:19:28.15,Default,,0,0,0,,{\i1}And foolish as it may be, 30,000 ships truly did trail after a mere 2,000.
+Dialogue: 10,0:19:28.15,0:19:31.11,Default,,0,0,0,,{\i1}Compelled by the blood shed\N in a pointed and ingenious rear attack,
+Dialogue: 10,0:19:31.11,0:19:34.40,Default,,0,0,0,,{\i1}they raged all the more,\N as if to smash them apart.
+Dialogue: 10,0:19:34.40,0:19:36.03,Default,,0,0,0,,Don't let them escape!
+Dialogue: 10,0:19:36.03,0:19:38.04,Default,,0,0,0,,Look at Iserlohn Fortress!
+Dialogue: 10,0:19:40.62,0:19:43.20,Default,,0,0,0,,All units: Ascend rapidly!
+Dialogue: 10,0:19:43.20,0:19:45.27,Default,,0,0,0,,Make for the top of the corridor, full speed!
+Dialogue: 10,0:19:45.27,0:19:46.58,Default,,0,0,0,,Paste yourselves to the ceiling!
+Dialogue: 10,0:20:07.37,0:20:10.70,Default,,0,0,0,,Thousands of ships\N were annihilated in an instant!
+Dialogue: 10,0:20:10.70,0:20:11.82,Default,,0,0,0,,Second shot, incoming!
+Dialogue: 10,0:20:11.82,0:20:13.87,Default,,0,0,0,,All forces: Retreat!
+Dialogue: 10,0:20:14.78,0:20:17.29,Default,,0,0,0,,{\i1}December 10th, 1740 hours:
+Dialogue: 10,0:20:17.29,0:20:20.07,Default,,0,0,0,,{\i1}The Sixth Battle of Iserlohn Fortress
+Dialogue: 10,0:20:20.07,0:20:23.95,Default,,0,0,0,,{\i1}came to an end with the all out retreat of the Free Planets Alliance forces.
+Dialogue: 10,0:20:24.62,0:20:28.17,Default,,0,0,0,,{\i1}The Alliance forces' dead numbered 754,900.
+Dialogue: 10,0:20:28.17,0:20:31.88,Default,,0,0,0,,{\i1}For the Imperial forces, it was 368,800.
+Dialogue: 10,0:20:31.88,0:20:36.66,Default,,0,0,0,,{\i1}The Alliance forces had failed in their strategic goal of capturing Iserlohn Fortress,
+Dialogue: 10,0:20:36.66,0:20:39.18,Default,,0,0,0,,{\i1}and their losses were greater than those of the enemy.
+Dialogue: 10,0:20:39.72,0:20:43.05,Default,,0,0,0,,{\i1}All that remained was the tactical-level\N self-satisfaction of saying
+Dialogue: 10,0:20:43.05,0:20:45.64,Default,,0,0,0,,{\i1}"We fought evenly until\N Thor's Hammer was activated."
+Dialogue: 10,0:20:45.64,0:20:50.24,Default,,0,0,0,,{\i1}In exchange, a number of lives equal to the population of a city were lost.
+Dialogue: 10,0:20:52.41,0:20:54.32,Default,,0,0,0,,Hey, how about some coffee?
+Dialogue: 10,0:20:55.57,0:20:58.61,Default,,0,0,0,,Julian makes such delicious black tea
+Dialogue: 10,0:20:58.61,0:21:02.28,Default,,0,0,0,,that it only makes the military coffee taste even worse, so it's a problem.
+Dialogue: 10,0:21:02.74,0:21:05.58,Default,,0,0,0,,Doesn't that give you a big reason\N to return home alive?
+Dialogue: 10,0:21:05.58,0:21:06.74,Default,,0,0,0,,Be grateful for that.
+Dialogue: 10,0:21:07.29,0:21:08.29,Default,,0,0,0,,That's true.
+Dialogue: 10,0:21:08.91,0:21:11.04,Default,,0,0,0,,What's got you so down?
+Dialogue: 10,0:21:11.79,0:21:15.67,Default,,0,0,0,,It's just, I was thinking that if I had even a little more rank and authority,
+Dialogue: 10,0:21:15.67,0:21:18.33,Default,,0,0,0,,fewer people would have died.
+Dialogue: 10,0:21:19.22,0:21:20.76,Default,,0,0,0,,Just a little, though.
+Dialogue: 10,0:21:22.51,0:21:25.91,Default,,0,0,0,,You know, it seems that you're a lucky man.
+Dialogue: 10,0:21:26.39,0:21:28.39,Default,,0,0,0,,It was the same with El Facil,
+Dialogue: 10,0:21:28.39,0:21:32.31,Default,,0,0,0,,but when others earn shame,\N you work to make things a little better
+Dialogue: 10,0:21:32.31,0:21:33.95,Default,,0,0,0,,and get promoted.
+Dialogue: 10,0:21:35.11,0:21:38.61,Default,,0,0,0,,And didn't you work to earn a ton of points this time, too?
+Dialogue: 10,0:21:38.61,0:21:41.41,Default,,0,0,0,,When we get back, you'll most likely be promoted to commodore.
+Dialogue: 10,0:21:43.20,0:21:45.62,Default,,0,0,0,,{\i1}Is that what I want?
+Dialogue: 10,0:21:46.33,0:21:47.66,Default,,0,0,0,,Let's have a drink.
+Dialogue: 10,0:21:47.66,0:21:51.16,Default,,0,0,0,,Actually, my wife had me bring some prize brandy from her parents' home.
+Dialogue: 10,0:21:51.16,0:21:53.99,Default,,0,0,0,,She said it was for celebrating making it back alive after the battle ended.
+Dialogue: 10,0:21:54.50,0:21:55.71,Default,,0,0,0,,That sounds good.
+Dialogue: 10,0:21:55.71,0:21:56.96,Default,,0,0,0,,I'll take you up on it.
+Dialogue: 10,0:21:56.96,0:22:00.97,Default,,0,0,0,,Still, the thing to have in a wife is for her to be a superior officer's daughter, isn't it?
+Dialogue: 10,0:22:09.83,0:22:11.16,Default,,0,0,0,,Cheers!
+Dialogue: 10,0:22:12.41,0:22:13.44,Default,,0,0,0,,Hey, Linz.
+Dialogue: 10,0:22:14.10,0:22:15.36,Default,,0,0,0,,What is it, Commander?
+Dialogue: 10,0:22:15.36,0:22:16.91,Default,,0,0,0,,In specialization school,
+Dialogue: 10,0:22:16.91,0:22:20.36,Default,,0,0,0,,there was a song for soldiers leaving their lovers behind when departing for the front.
+Dialogue: 10,0:22:20.36,0:22:21.61,Default,,0,0,0,,Would you please sing that?
+Dialogue: 10,0:22:22.24,0:22:23.86,Default,,0,0,0,,"Night of Parting," you mean?
+Dialogue: 10,0:22:23.86,0:22:25.70,Default,,0,0,0,,I thought you hated it.
+Dialogue: 10,0:22:26.20,0:22:27.66,Default,,0,0,0,,I still hate it.
+Dialogue: 10,0:22:30.66,0:22:32.54,Default,,0,0,0,,I see, then let me sing it.
+Dialogue: 10,0:22:33.79,0:22:41.62,Default,,0,0,0,,Unable to bear our long parting
+Dialogue: 10,0:22:42.84,0:22:51.49,Default,,0,0,0,,Shall you drink from this wine cup
+Dialogue: 10,0:22:52.43,0:22:59.74,Default,,0,0,0,,On this single night like a gem
+Dialogue: 10,0:23:00.49,0:23:08.16,Default,,0,0,0,,If so, for the sake of you, who won't sing
+Dialogue: 10,0:23:09.95,0:23:17.49,Default,,0,0,0,,I'll wake from my dream of half a lifetime
+Dialogue: 10,0:23:18.24,0:23:25.91,Default,,0,0,0,,Looking from afar at the days\N that have passed
+Dialogue: 10,0:23:27.05,0:23:34.12,Default,,0,0,0,,This wine that your tears melted
+Dialogue: 10,0:23:35.08,0:23:43.45,Default,,0,0,0,,Into this evening is oh, so bitter
+Dialogue: 10,0:23:45.11,0:23:47.24,Default,,0,0,0,,What, does it end there?
+Dialogue: 10,0:23:47.24,0:23:49.45,Default,,0,0,0,,No, it goes on.
+Dialogue: 10,0:23:49.45,0:23:51.66,Default,,0,0,0,,Then sing! Sing it to the end!
+Dialogue: 10,0:23:53.74,0:24:01.24,Default,,0,0,0,,If I'm heading toward the place of my death
+Dialogue: 10,0:24:01.99,0:24:10.49,Default,,0,0,0,,Unable to hope for my future with you
+Dialogue: 10,0:24:11.24,0:24:19.08,Default,,0,0,0,,Bury me with deep longing
+Dialogue: 10,0:24:19.95,0:24:27.95,Default,,0,0,0,,For the sake of you, who can't sing
+Dialogue: 10,0:24:31.41,0:24:36.95,Default,,0,0,0,,"Bury me with deep longing,\N for the sake of you, who can't sing," huh?
+Dialogue: 10,0:24:38.20,0:24:41.58,Default,,0,0,0,,{\i1}The style of that song is old,\N and the sentiment is overly cheap.
+Dialogue: 10,0:24:42.25,0:24:47.41,Default,,0,0,0,,{\i1}And yet, despite that, why does it strangely resonate with peoples' hearts?
+Dialogue: 10,0:24:51.76,0:24:55.10,Default,,0,0,0,,I guess I'm just a cheap man myself, huh?
+Dialogue: 10,0:24:56.18,0:24:59.02,Default,,0,0,0,,{\i1}The Imperial forces were brimming with the feeling of victory.
+Dialogue: 10,0:24:59.02,0:25:04.90,Default,,0,0,0,,{\i1}But the leading actor known as Reinhard could not simply feel glad about this.
+Dialogue: 10,0:25:04.90,0:25:08.70,Default,,0,0,0,,Did we not just rely on the massive hardware known as Thor's Hammer?
+Dialogue: 10,0:25:08.70,0:25:11.36,Default,,0,0,0,,What's there to be happy about from such a cheap victory?
+Dialogue: 10,0:25:11.36,0:25:15.24,Default,,0,0,0,,{\i1}Were I the commander-in-chief,\N we could have beaten that rebel army
+Dialogue: 10,0:25:15.24,0:25:19.33,Default,,0,0,0,,{\i1}calling themselves the Alliance forces without needing to rely on something like Thor's Hammer.
+Dialogue: 10,0:25:19.91,0:25:22.88,Default,,0,0,0,,Kircheis, you've been looking at my face for a while.
+Dialogue: 10,0:25:22.88,0:25:24.79,Default,,0,0,0,,Is there something you wish to say?
+Dialogue: 10,0:25:24.79,0:25:26.76,Default,,0,0,0,,You seem to be dissatisfied.
+Dialogue: 10,0:25:26.76,0:25:28.76,Default,,0,0,0,,Why do you think so?
+Dialogue: 10,0:25:28.76,0:25:32.59,Default,,0,0,0,,I garnered achievements, and my promotion\N to vice admiral is a certainty.
+Dialogue: 10,0:25:32.59,0:25:34.85,Default,,0,0,0,,My elder sister will be happy as well, right?
+Dialogue: 10,0:25:34.85,0:25:37.72,Default,,0,0,0,,So, why should I look dissatisfied?
+Dialogue: 10,0:25:38.48,0:25:39.87,Default,,0,0,0,,Did you know?
+Dialogue: 10,0:25:39.87,0:25:44.44,Default,,0,0,0,,It seems that, early next year,\N we'll be moving on the rebel forces again.
+Dialogue: 10,0:25:44.44,0:25:46.78,Default,,0,0,0,,They say we can't forgive their invasion of the corridor,
+Dialogue: 10,0:25:46.78,0:25:49.44,Default,,0,0,0,,and so we'll be launching\N a preemptive strike.
+Dialogue: 10,0:25:50.61,0:25:53.62,Default,,0,0,0,,Fleet Admiral Mückenberger certainly is self-assured.
+Dialogue: 10,0:25:53.62,0:25:55.41,Default,,0,0,0,,Is there a reason of some sort?
+Dialogue: 10,0:25:55.41,0:25:59.37,Default,,0,0,0,,It seems he said it was because there were too few deaths this time.
+Dialogue: 10,0:25:59.37,0:26:01.25,Default,,0,0,0,,"Too few"?!
+Dialogue: 10,0:26:01.25,0:26:03.33,Default,,0,0,0,,It didn't even amount\N to 400,000 dead, after all.
+Dialogue: 10,0:26:03.79,0:26:08.05,Default,,0,0,0,,30,000 or so lives,\N and the same number of families.
+Dialogue: 10,0:26:08.05,0:26:11.29,Default,,0,0,0,,That much is trivial to the high nobles.
+Dialogue: 10,0:26:13.26,0:26:17.04,Default,,0,0,0,,Kircheis, I won't fight such foolish battles!
+Dialogue: 10,0:26:17.04,0:26:20.31,Default,,0,0,0,,I won't kill soldiers in vain!
+Dialogue: 10,0:26:20.31,0:26:25.44,Default,,0,0,0,,To achieve our goal, we will of course\N need to shed some blood,
+Dialogue: 10,0:26:25.44,0:26:28.23,Default,,0,0,0,,but I promise you that\N it will never be in vain!
+Dialogue: 10,0:26:28.73,0:26:30.79,Default,,0,0,0,,I understand, Lord Reinhard.
+Dialogue: 10,0:26:31.40,0:26:34.78,Default,,0,0,0,,If you achieve your righteous goal,
+Dialogue: 10,0:26:34.78,0:26:39.45,Default,,0,0,0,,the high nobles will no longer toy with the lives of commoners, after all.
+Dialogue: 10,0:26:39.45,0:26:40.74,Default,,0,0,0,,That's right.
+Dialogue: 10,0:26:40.74,0:26:42.37,Default,,0,0,0,,No, we'll make it so!
+Dialogue: 10,0:26:42.37,0:26:46.41,Default,,0,0,0,,If you lend me your help, then it will surely not be so far off.
+Dialogue: 10,0:26:53.05,0:26:56.80,Default,,0,0,0,,{\i1}In this galaxy, there are\N a hundred billion stars,
+Dialogue: 10,0:26:56.80,0:26:59.51,Default,,0,0,0,,{\i1}and they emit a hundred billion lights.
+Dialogue: 10,0:26:59.51,0:27:04.53,Default,,0,0,0,,{\i1}And a single ambition gives off a single light.
+Dialogue: 10,0:29:00.58,0:29:02.91,Default,,0,0,0,,Reich Calendar 486:
+Dialogue: 10,0:29:02.91,0:29:05.73,Default,,0,0,0,,Having become a vice admiral\N at the age of nineteen,
+Dialogue: 10,0:29:05.73,0:29:09.57,Default,,0,0,0,,Reinhard participates in an Imperial invasion of Alliance space.
+Dialogue: 10,0:29:10.07,0:29:13.98,Default,,0,0,0,,However, the eyes surrounding this overly young fleet commander regard him coldly,
+Dialogue: 10,0:29:13.98,0:29:17.82,Default,,0,0,0,,and it seems that he will not be allowed to play an active role.
+Dialogue: 10,0:29:17.82,0:29:20.36,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes Gaiden:
+Dialogue: 10,0:29:20.36,0:29:23.41,Default,,0,0,0,,The Third Battle of Tiamat, Part One.
+Dialogue: 10,0:29:23.41,0:29:27.24,Default,,0,0,0,,And thus the curtain rises on a grand epic.
+Dialogue: 0,0:00:13.79,0:00:20.17,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\blur0.5\fs36\c&H000000&\1a&HFF&\t(1455,1500,\1a&H00&)\t(5240,5285,\1a&HFF&)}Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:00:13.79,0:00:20.17,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\bord0\blur0.5\fs36\shad0.1\4a&HFF&}Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:01:39.83,0:01:44.76,Signs,,0,0,0,,{\pos(490,455)\fad(1000,940)\blur0.5\c&H000000&\1a&HFF&\t(955,1000,\1a&H00&)\t(4000,4045,\1a&HFF&)}A Hundred Billion Stars, A Hundred Billion Lights
+Dialogue: 1,0:01:39.83,0:01:44.76,Signs,,0,0,0,,{\pos(490,455)\fad(1000,940)\bord0\blur0.5\c&HCCCCCC&\shad0.1\4a&HFF&}A Hundred Billion Stars, A Hundred Billion Lights
+Dialogue: 0,0:27:00.68,0:27:06.69,Signs,,0,0,0,,{\pos(430,200)\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(5510,5555,\1a&HFF&)}A Hundred Billion Stars, a Single Ambition
+Dialogue: 1,0:27:00.68,0:27:06.69,Signs,,0,0,0,,{\pos(430,200)\fad(500,500)\bord0\blur0.5\shad0.1\4a&HFF&}A Hundred Billion Stars, a Single Ambition
+Dialogue: 0,0:28:58.34,0:29:03.35,Signs,,0,0,0,,{\pos(483,320)\bord4\blur0.6\fnAlexandria\fs76\b1\c&H000000&}NEXT EPISODE
+Dialogue: 1,0:28:58.34,0:29:03.35,Signs,,0,0,0,,{\pos(483,320)\bord0\c&HEFEFF0&\blur0.6\fnAlexandria\fs76\b1\shad0.1\4a&HFF&}NEXT EPISODE
+Dialogue: 0,0:29:18.36,0:29:28.37,Signs,,0,0,0,,{\pos(491,240)\blur0.7\bord3\c&H000000&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:29:18.36,0:29:28.37,Signs,,0,0,0,,{\pos(491,240)\blur0.7\bord0\shad0.1\4a&HFF&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:29:18.36,0:29:28.37,Signs,,0,0,0,,{\pos(485,532)\blur0.7\bord3\c&H000000&}The Third Battle of Tiamat, Part One
+Dialogue: 1,0:29:18.36,0:29:28.37,Signs,,0,0,0,,{\pos(485,532)\blur0.7\bord0\shad0.1\4a&HFF&}The Third Battle of Tiamat, Part One
+Dialogue: 0,0:27:08.40,0:27:13.32,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4500,4545,\1a&HFF&)}No matter how you try to say it's beautiful
+Dialogue: 1,0:27:08.40,0:27:13.32,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}No matter how you try to say it's beautiful
+Dialogue: 0,0:27:13.32,0:27:17.91,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4110,4155,\1a&HFF&)}No matter how you try to say it's magnificent
+Dialogue: 1,0:27:13.32,0:27:17.91,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}No matter how you try to say it's magnificent
+Dialogue: 0,0:27:18.74,0:27:23.25,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4070,4115,\1a&HFF&)}There are times when words lack the power
+Dialogue: 1,0:27:18.74,0:27:23.25,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}There are times when words lack the power
+Dialogue: 0,0:27:23.25,0:27:28.58,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4880,4925,\1a&HFF&)}And all you can do is just feel
+Dialogue: 1,0:27:23.25,0:27:28.58,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}And all you can do is just feel
+Dialogue: 0,0:27:29.21,0:27:34.80,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(5150,5195,\1a&HFF&)}Darkness is a dance ever fleeing
+Dialogue: 1,0:27:29.21,0:27:34.80,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Darkness is a dance ever fleeing
+Dialogue: 0,0:27:34.80,0:27:38.93,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(3670,3715,\1a&HFF&)}Time is a drama ever continuing
+Dialogue: 1,0:27:34.80,0:27:38.93,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Time is a drama ever continuing
+Dialogue: 0,0:27:39.55,0:27:42.14,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(2130,2175,\1a&HFF&)}It's all a mystery
+Dialogue: 1,0:27:39.55,0:27:42.14,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}It's all a mystery
+Dialogue: 0,0:27:42.14,0:27:49.36,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6780,6825,\1a&HFF&)}The miracle of the shining aurora
+Dialogue: 1,0:27:42.14,0:27:49.36,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}The miracle of the shining aurora
+Dialogue: 0,0:27:50.06,0:27:59.41,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8890,8935,\1a&HFF&)}And every person is building a stage
+Dialogue: 1,0:27:50.06,0:27:59.41,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}And every person is building a stage
+Dialogue: 0,0:28:00.62,0:28:09.92,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8870,8915,\1a&HFF&)}As bright as the aurora, without end
+Dialogue: 1,0:28:00.62,0:28:09.92,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}As bright as the aurora, without end
+Dialogue: 0,0:28:11.38,0:28:20.72,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8900,8945,\1a&HFF&)}If you pile up every dream
+Dialogue: 1,0:28:11.38,0:28:20.72,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}If you pile up every dream
+Dialogue: 0,0:28:21.93,0:28:31.27,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8870,8915,\1a&HFF&)}If you stack every love atop each other
+Dialogue: 1,0:28:21.93,0:28:31.27,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}If you stack every love atop each other
+Dialogue: 0,0:28:32.48,0:28:42.95,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(10050,10095,\1a&HFF&)}It will shine just as brightly
+Dialogue: 1,0:28:32.48,0:28:42.95,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}It will shine just as brightly
+Dialogue: 0,0:27:08.40,0:27:13.32,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4500,4545,\1a&HFF&)}Utsukushii to ittemitemo
+Dialogue: 1,0:27:08.40,0:27:13.32,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Utsukushii to ittemitemo
+Dialogue: 0,0:27:13.32,0:27:17.91,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4110,4155,\1a&HFF&)}Subarashii to ittemitemo
+Dialogue: 1,0:27:13.32,0:27:17.91,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Subarashii to ittemitemo
+Dialogue: 0,0:27:18.74,0:27:23.25,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4070,4115,\1a&HFF&)}Kotoba wa chikara tarazu
+Dialogue: 1,0:27:18.74,0:27:23.25,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Kotoba wa chikara tarazu
+Dialogue: 0,0:27:23.25,0:27:28.58,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4880,4925,\1a&HFF&)}Tada kandou no toki
+Dialogue: 1,0:27:23.25,0:27:28.58,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Tada kandou no toki
+Dialogue: 0,0:27:29.21,0:27:34.80,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(5150,5195,\1a&HFF&)}Yami wa nigete tsuzuku dansu
+Dialogue: 1,0:27:29.21,0:27:34.80,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Yami wa nigete tsuzuku dansu
+Dialogue: 0,0:27:34.80,0:27:38.93,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(3670,3715,\1a&HFF&)}Toki wa kiete tsuzuru dorama
+Dialogue: 1,0:27:34.80,0:27:38.93,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Toki wa kiete tsuzuru dorama
+Dialogue: 0,0:27:39.55,0:27:42.14,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(2130,2175,\1a&HFF&)}Dore mo shinpi
+Dialogue: 1,0:27:39.55,0:27:42.14,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Dore mo shinpi
+Dialogue: 0,0:27:42.14,0:27:49.36,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6780,6825,\1a&HFF&)}Oorora no kiseki ga kirameku yo
+Dialogue: 1,0:27:42.14,0:27:49.36,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Oorora no kiseki ga kirameku yo
+Dialogue: 0,0:27:50.06,0:27:59.41,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8890,8935,\1a&HFF&)}Donna hito mo oorora hodo no
+Dialogue: 1,0:27:50.06,0:27:59.41,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Donna hito mo oorora hodo no
+Dialogue: 0,0:28:00.62,0:28:09.92,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8870,8915,\1a&HFF&)}Butai tsukuri mada hatasenai
+Dialogue: 1,0:28:00.62,0:28:09.92,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Butai tsukuri mada hatasenai
+Dialogue: 0,0:28:11.38,0:28:20.72,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8900,8945,\1a&HFF&)}Donna yume wo tsumiageta nara
+Dialogue: 1,0:28:11.38,0:28:20.72,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Donna yume wo tsumiageta nara
+Dialogue: 0,0:28:21.93,0:28:31.27,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8870,8915,\1a&HFF&)}Donna ai wo kasaneaetara
+Dialogue: 1,0:28:21.93,0:28:31.27,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Donna ai wo kasaneaetara
+Dialogue: 0,0:28:32.48,0:28:42.95,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(10050,10095,\1a&HFF&)}Ano kagayaki ni todoku no darou
+Dialogue: 1,0:28:32.48,0:28:42.95,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Ano kagayaki ni todoku no darou

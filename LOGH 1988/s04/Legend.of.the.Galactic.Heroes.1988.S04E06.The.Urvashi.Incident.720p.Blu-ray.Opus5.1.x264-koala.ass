@@ -1,0 +1,855 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 3
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,47,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.7,1.12,2,65,65,40,0
+Style: Signs,Quadraat-Bold,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+Style: Ending,Crap-AOSL,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 10,0:01:36.08,0:01:39.50,Default,,0,0,0,,And so, young people,
+Dialogue: 10,0:01:39.50,0:01:44.08,Default,,0,0,0,,from now on you should call me Poplin, \Nthe Prudent and Respectable.
+Dialogue: 10,0:01:45.00,0:01:47.67,Default,,0,0,0,,Wasn't it Lady Killer Poplin?
+Dialogue: 10,0:01:49.46,0:01:51.47,Default,,0,0,0,,You know more than you should.
+Dialogue: 10,0:01:51.47,0:01:53.68,Default,,0,0,0,,Did you hear that from Vice Admiral Attenborough?
+Dialogue: 10,0:01:54.05,0:01:56.47,Default,,0,0,0,,No, from Vice Admiral Caselnes.
+Dialogue: 10,0:01:58.93,0:02:03.19,Default,,0,0,0,,It is the fate of young reformers to be burdened by unsympathetic elders.
+Dialogue: 10,0:02:03.64,0:02:08.57,Default,,0,0,0,,Stand with me, men, and we'll force them out of their reverie of the past!
+Dialogue: 10,0:02:10.78,0:02:11.82,Default,,0,0,0,,Jeez…
+Dialogue: 10,0:02:11.82,0:02:13.40,Default,,0,0,0,,If he had been born in a peaceful era,
+Dialogue: 10,0:02:13.40,0:02:16.24,Default,,0,0,0,,he might have ended up as a kindergarten teacher or something, don't you think?
+Dialogue: 10,0:02:16.78,0:02:19.33,Default,,0,0,0,,He's strangely good with kids.
+Dialogue: 10,0:02:19.33,0:02:24.50,Default,,0,0,0,,If Commander Poplin is switching from being a lady killer to a kindergarten teacher,
+Dialogue: 10,0:02:25.38,0:02:30.00,Default,,0,0,0,,then how about giving up your bachelorhood, \NVice Admiral Attenborough?
+Dialogue: 10,0:02:30.51,0:02:33.93,Default,,0,0,0,,It's bachelorhood that doesn't seem to want to give me up.
+Dialogue: 10,0:02:33.93,0:02:38.51,Default,,0,0,0,,We've kept each other company for years, so I can't bring myself to just throw it away.
+Dialogue: 10,0:02:40.39,0:02:41.47,Default,,0,0,0,,See you around!
+Dialogue: 10,0:02:44.02,0:02:48.11,Default,,0,0,0,,{\i1}While Yang was still alive, \NJulian seemed to be the type of genius
+Dialogue: 10,0:02:48.11,0:02:52.40,Default,,0,0,0,,{\i1}who was far more abundant in military sense than even the black-haired magician.
+Dialogue: 10,0:02:52.40,0:02:54.99,Default,,0,0,0,,{\i1}But after Yang's death, that impression changed.
+Dialogue: 10,0:02:54.99,0:02:59.12,Default,,0,0,0,,{\i1}It was more the sense of the people looking than he himself that changed,
+Dialogue: 10,0:02:59.12,0:02:59.16,Default,,0,0,0,,{\i1\clip(m 716.64 682.28 l 715.43 643.96 713.07 624.84 711.45 600.22 711.05 547.97 97.89 472.11 45.79 685.26)}It was more the sense of the people looking than he himself that changed,
+Dialogue: 10,0:02:59.16,0:02:59.20,Default,,0,0,0,,{\i1\clip(m 589.19 689.69 l 588.37 644.35 586.01 618.99 587.11 589.3 584.38 566.29 97.89 472.11 45.79 685.26)}It was more the sense of the people looking than he himself that changed,
+Dialogue: 10,0:02:59.20,0:02:59.24,Default,,0,0,0,,{\i1\clip(m 460.93 690.68 l 461.09 643.86 458.73 618.99 458.35 579.44 464.01 547.06 97.89 472.11 45.79 685.26)}It was more the sense of the people looking than he himself that changed,
+Dialogue: 10,0:02:59.24,0:02:59.28,Default,,0,0,0,,{\i1\clip(m 335.63 691.17 l 333.81 645.34 332.44 602.72 335.02 566.62 464.01 547.06 97.89 472.11 45.79 685.26)}It was more the sense of the people looking than he himself that changed,
+Dialogue: 10,0:02:59.28,0:02:59.33,Default,,0,0,0,,{\i1\clip(m 209.33 687.66 l 207.51 640.52 209.21 593.95 335.02 566.62 464.01 547.06 97.89 472.11 45.79 685.26)}It was more the sense of the people looking than he himself that changed,
+Dialogue: 10,0:02:59.70,0:03:02.50,Default,,0,0,0,,{\i1}with some now seeing him as an activist
+Dialogue: 10,0:03:02.50,0:03:07.04,Default,,0,0,0,,{\i1}spending great effort proselytizing the "scriptures" of Yang Wen-li's sayings.
+Dialogue: 10,0:03:07.04,0:03:10.80,Default,,0,0,0,,{\i1}However, Julian was neither gloomy nor overbearing.
+Dialogue: 10,0:03:10.80,0:03:15.30,Default,,0,0,0,,{\i1}He was not like Kaiser Reinhard, \Nwith his splendor and enthusiastic confidence,
+Dialogue: 10,0:03:15.30,0:03:20.30,Default,,0,0,0,,{\i1}and instead went with the flow and took his place as Yang's successor.
+Dialogue: 10,0:03:20.97,0:03:22.14,Default,,0,0,0,,{\i1}For example,
+Dialogue: 10,0:03:22.14,0:03:27.29,Default,,0,0,0,,{\i1\q2}Julian adopted the measure of using letters to \Nlet others express their complaints and opinions.
+Dialogue: 10,0:03:27.29,0:03:30.40,Default,,0,0,0,,{\i1}Some of them were constructive,
+Dialogue: 10,0:03:30.40,0:03:33.99,Default,,0,0,0,,{\i1}but there were piles of abuse aimed directly at Julian himself.
+Dialogue: 10,0:03:33.99,0:03:36.20,Default,,0,0,0,,{\i1}However, following Yang's teachings
+Dialogue: 10,0:03:36.20,0:03:41.45,Default,,0,0,0,,{\i1\q2}that a society in which complaints about the leader \Ncan't be expressed frankly can't be called open,
+Dialogue: 10,0:03:41.45,0:03:45.79,Default,,0,0,0,,{\i1}Julian did not seal away any criticism or attacks on himself.
+Dialogue: 10,0:03:45.79,0:03:49.08,Default,,0,0,0,,{\i1}It was said by many from the same period, starting with Katerose von Kreutzer,
+Dialogue: 10,0:03:49.08,0:03:54.84,Default,,0,0,0,,{\i1}that he only lost his temper when people spoke ill of Yang.
+Dialogue: 10,0:03:57.26,0:04:00.43,Default,,0,0,0,,{\i1}"Mr. Julian Mintz has never said anything in his own words.
+Dialogue: 10,0:04:00.89,0:04:04.89,Default,,0,0,0,,{\i1}The source of his speech and knowledge is everything that was said by Yang Wen-li.
+Dialogue: 10,0:04:05.77,0:04:08.52,Default,,0,0,0,,{\i1}He copies all, but he doesn't want to create anything.
+Dialogue: 10,0:04:09.15,0:04:11.52,Default,,0,0,0,,{\i1}He occupies all the glory unbeseemingly,
+Dialogue: 10,0:04:11.52,0:04:14.03,Default,,0,0,0,,{\i1}and the only difference between them is that he has survived longer than Yang."
+Dialogue: 10,0:04:14.03,0:04:19.20,Default,,0,0,0,,{\i1}In response to this cruel slander, \NJulian himself didn't have anything to say,
+Dialogue: 10,0:04:19.20,0:04:21.95,Default,,0,0,0,,{\i1}but Dusty Attenborough raised an objection.
+Dialogue: 10,0:04:21.95,0:04:25.24,Default,,0,0,0,,{\i1}"Julian Mintz was not a composer, but a performing musician.
+Dialogue: 10,0:04:25.24,0:04:27.54,Default,,0,0,0,,{\i1}Not an author, but a translator.
+Dialogue: 10,0:04:27.54,0:04:31.08,Default,,0,0,0,,{\i1}And if he had wanted to, he could have become a better performing artist,
+Dialogue: 10,0:04:31.08,0:04:33.04,Default,,0,0,0,,{\i1}and an even more excellent translator.
+Dialogue: 10,0:04:33.42,0:04:36.05,Default,,0,0,0,,{\i1}He never once hid his source.
+Dialogue: 10,0:04:36.05,0:04:38.93,Default,,0,0,0,,{\i1}There's no reason to call that plagiarism.
+Dialogue: 10,0:04:39.38,0:04:43.39,Default,,0,0,0,,{\i1\q2}There's no such thing as a piece of famous music \Nthat can move the people without a performance."
+Dialogue: 10,0:04:44.31,0:04:49.14,Default,,0,0,0,,{\i1\q2}But at this time, Julian had not yet been \Ngranted the chance to perform any famous music.
+Dialogue: 10,0:04:49.14,0:04:52.40,Default,,0,0,0,,{\i1}At that point, he was essentially waiting.
+Dialogue: 10,0:04:52.81,0:04:54.27,Default,,0,0,0,,{\i1}Over the course of nearly twenty eras of Imperial reign,
+Dialogue: 10,0:04:54.27,0:04:59.20,Default,,0,0,0,,{\i1}the people of the Empire grew accustomed to being ruled and controlled.
+Dialogue: 10,0:04:59.20,0:05:03.91,Default,,0,0,0,,{\i1}To them, government meant having something done to you, and being made to do something.
+Dialogue: 10,0:05:03.91,0:05:06.74,Default,,0,0,0,,{\i1}And so they obviously gave the Lohengramm regime their support,
+Dialogue: 10,0:05:06.74,0:05:09.87,Default,,0,0,0,,{\i1}as it was far better than what came before it.
+Dialogue: 10,0:05:09.87,0:05:13.79,Default,,0,0,0,,{\i1}Consequently, when the Lohengramm Dynasty begins to fade in time,
+Dialogue: 10,0:05:13.79,0:05:20.42,Default,,0,0,0,,{\i1}is that not when democratic republicanism will start to hold meaning?
+Dialogue: 10,0:05:20.74,0:05:25.76,Default,,0,0,0,,{\i1}And so Julian thought that, for now, what they needed to do was wait.
+Dialogue: 10,0:05:25.76,0:05:30.64,Default,,0,0,0,,{\i1}And yet, in reality, things started moving far more quickly than Julian predicted.
+Dialogue: 10,0:05:32.23,0:05:35.36,Default,,0,0,0,,{\i1}In the middle of October, Boris Konev's group,
+Dialogue: 10,0:05:35.36,0:05:37.94,Default,,0,0,0,,{\i1}who had charged themselves with running the Imperial blockade
+Dialogue: 10,0:05:37.94,0:05:40.61,Default,,0,0,0,,{\i1}to bring those in Iserlohn Fortress goods and information,
+Dialogue: 10,0:05:40.61,0:05:43.93,Default,,0,0,0,,{\i1}once more came bearing serious and astonishing news.
+Dialogue: 10,0:05:45.95,0:05:50.71,Default,,0,0,0,,{\i1}This was the most explosive and significant information
+Dialogue: 10,0:05:50.71,0:05:53.71,Default,,0,0,0,,{\i1}since the news of the plot to assassinate Yang Wen-li at the end of May.
+Dialogue: 10,0:05:57.88,0:06:02.17,Default,,0,0,0,,{\i1\q2}That is to say, the revolt of the Galactic Empire's \NNeue Land Governor Fleet Admiral Reuenthal
+Dialogue: 10,0:06:02.17,0:06:04.39,Default,,0,0,0,,{\i1}against Kaiser Reinhard.
+Dialogue: 10,0:06:07.97,0:06:12.39,Default,,0,0,0,,{\i1\q2}While on his way to Heinessen, Kaiser Reinhard \Nstopped on Urvashi in the Gandharva star system
+Dialogue: 10,0:06:12.73,0:06:15.77,Default,,0,0,0,,{\i1}in order to pay respects to those who fell in battle.
+Dialogue: 10,0:06:15.77,0:06:17.61,Default,,0,0,0,,{\i1}It was October 7th.
+Dialogue: 10,0:06:23.61,0:06:28.83,Default,,0,0,0,,{\i1}At this time, 50,000 troops in the Neue Land Security Forces were stationed here
+Dialogue: 10,0:06:28.83,0:06:32.87,Default,,0,0,0,,{\i1\q2}under the command of Reuenthal's subordinate, \NVice Admiral Alfred Alois Winckler.
+Dialogue: 10,0:06:35.88,0:06:40.55,Default,,0,0,0,,{\i1}Kaiser Reinhard finished paying his respects at the monument for the dead,
+Dialogue: 10,0:06:40.55,0:06:45.38,Default,,0,0,0,,{\i1}and then at 2110, moved to the reception hall adjacent to headquarters.
+Dialogue: 10,0:06:53.93,0:06:57.94,Default,,0,0,0,,{\i1}At 2240, Lutz and Müller excused themselves from his presence,
+Dialogue: 10,0:06:57.94,0:07:01.28,Default,,0,0,0,,{\i1}and Reinhard began reading, planning to do so until he grew tired.
+Dialogue: 10,0:07:21.88,0:07:24.05,Default,,0,0,0,,{\i1}2330…
+Dialogue: 10,0:07:30.30,0:07:31.85,Default,,0,0,0,,What is it, Emil?
+Dialogue: 10,0:07:32.18,0:07:36.35,Default,,0,0,0,,{\q2}Your Majesty, Admirals Lutz and Müller have \Nsomething they urgently need to discuss with you.
+Dialogue: 10,0:07:36.77,0:07:38.48,Default,,0,0,0,,Shall I let them in?
+Dialogue: 10,0:07:40.73,0:07:42.11,Default,,0,0,0,,My apologies, Your Majesty,
+Dialogue: 10,0:07:42.86,0:07:45.49,Default,,0,0,0,,but please make preparations to depart.
+Dialogue: 10,0:07:45.49,0:07:48.45,Default,,0,0,0,,There seems to be some unrest in the movements of the guards.
+Dialogue: 10,0:08:05.76,0:08:07.17,Default,,0,0,0,,Good work, Müller.
+Dialogue: 10,0:08:07.80,0:08:09.97,Default,,0,0,0,,But what in the world is happening?
+Dialogue: 10,0:08:10.34,0:08:12.72,Default,,0,0,0,,I don't know anything for certain, \Nbut for a while now,
+Dialogue: 10,0:08:12.72,0:08:16.98,Default,,0,0,0,,soldiers both inside and outside the base have been moving about hurriedly.
+Dialogue: 10,0:08:17.35,0:08:21.48,Default,,0,0,0,,{\q2}When I attempted to inquire about it, \Nnone of the phones would connect to the outside.
+Dialogue: 10,0:08:21.48,0:08:26.36,Default,,0,0,0,,I believe it would be best to err on the side of caution and head back to the Brünhild.
+Dialogue: 10,0:08:54.72,0:08:57.39,Default,,0,0,0,,Where are Streit and Rücke?
+Dialogue: 10,0:08:57.73,0:08:59.48,Default,,0,0,0,,I don't know, Your Majesty.
+Dialogue: 10,0:08:59.48,0:09:04.23,Default,,0,0,0,,In truth, we don't even know anything about our own situation.
+Dialogue: 10,0:09:05.19,0:09:08.74,Default,,0,0,0,,But we at least understand that there is a danger.
+Dialogue: 10,0:09:15.66,0:09:17.75,Default,,0,0,0,,There seems to be a single regiment.
+Dialogue: 10,0:09:17.75,0:09:21.08,Default,,0,0,0,,We have here two high admirals and the Kaiser of the Galactic Empire.
+Dialogue: 10,0:09:21.08,0:09:25.88,Default,,0,0,0,,Trying to stop us with just one regiment makes it seem as if they're taking us lightly.
+Dialogue: 10,0:09:44.86,0:09:45.73,Default,,0,0,0,,My apologies, Your Majesty!
+Dialogue: 10,0:10:03.58,0:10:04.79,Default,,0,0,0,,Müller, are you all right?!
+Dialogue: 10,0:10:07.84,0:10:09.46,Default,,0,0,0,,My thanks, Your Majesty.
+Dialogue: 10,0:10:09.46,0:10:14.26,Default,,0,0,0,,The skin on my back is somewhat thick, \Nso you needn't worry.
+Dialogue: 10,0:10:16.43,0:10:21.77,Default,,0,0,0,,Still, with this I can't help but think that the entire base is aiming for Your Majesty's life.
+Dialogue: 10,0:10:22.27,0:10:25.81,Default,,0,0,0,,So, you're saying that Reuenthal {\i1}has{\i0} betrayed Us?!
+Dialogue: 10,0:10:27.19,0:10:31.78,Default,,0,0,0,,I don't wish to indict a comrade.
+Dialogue: 10,0:10:31.78,0:10:35.45,Default,,0,0,0,,However, I have a duty to keep Your Majesty safe from danger.
+Dialogue: 10,0:10:35.78,0:10:39.79,Default,,0,0,0,,If we're guilty of slander, \Nthen we can make up for it later,
+Dialogue: 10,0:10:40.16,0:10:42.58,Default,,0,0,0,,but for now think only of your safety, please.
+Dialogue: 10,0:10:48.84,0:10:51.34,Default,,0,0,0,,You needn't worry, Emil.
+Dialogue: 10,0:10:52.21,0:10:55.89,Default,,0,0,0,,It's certain that We'll die in a place with some charm to it.
+Dialogue: 10,0:10:56.64,0:11:00.93,Default,,0,0,0,,Calling Urvashi the grave of the Kaiser just doesn't have the right ring to it.
+Dialogue: 10,0:11:09.69,0:11:14.28,Default,,0,0,0,,Supposing that Reuenthal had betrayed us, \Nthen his plan wouldn't leave us an inch,
+Dialogue: 10,0:11:14.28,0:11:16.74,Default,,0,0,0,,no, even a molecule of leeway.
+Dialogue: 10,0:11:17.41,0:11:20.53,Default,,0,0,0,,We certainly wouldn't still be free.
+Dialogue: 10,0:11:20.53,0:11:21.74,Default,,0,0,0,,Isn't that so?
+Dialogue: 10,0:11:25.41,0:11:27.75,Default,,0,0,0,,Your Majesty, it's the Brünhild.
+Dialogue: 10,0:11:29.00,0:11:31.46,Default,,0,0,0,,This is High Admiral Lutz.
+Dialogue: 10,0:11:31.46,0:11:32.96,Default,,0,0,0,,Is this Commodore Seidlitz?
+Dialogue: 10,0:11:35.17,0:11:37.89,Default,,0,0,0,,Yes, His Majesty is safe.
+Dialogue: 10,0:11:37.89,0:11:41.89,Default,,0,0,0,,They may be listening in, so I can't give you an exact situation report!
+Dialogue: 10,0:11:41.89,0:11:43.77,Default,,0,0,0,,Just give me the status on your end!
+Dialogue: 10,0:11:44.81,0:11:49.56,Default,,0,0,0,,{\q2}Your Majesty, the Brünhild is also under attack, \Nand is facing an assault from the surface!
+Dialogue: 10,0:11:51.27,0:11:55.57,Default,,0,0,0,,If the military space port has already fallen under the control of the rebel forces,
+Dialogue: 10,0:11:55.57,0:12:01.53,Default,,0,0,0,,{\q2}the Brünhild should withdraw from there and \Nland on the artificial lake to wait for His Majesty.
+Dialogue: 10,0:12:23.47,0:12:25.35,Default,,0,0,0,,We can't get any closer by car.
+Dialogue: 10,0:12:29.56,0:12:30.60,Default,,0,0,0,,This way, Your Majesty!
+Dialogue: 10,0:12:40.36,0:12:41.24,Default,,0,0,0,,Your Majesty!
+Dialogue: 10,0:12:41.24,0:12:43.66,Default,,0,0,0,,Your Majesty, you're safe!
+Dialogue: 10,0:12:44.20,0:12:45.66,Default,,0,0,0,,Is that you, Rücke?
+Dialogue: 10,0:12:46.37,0:12:47.66,Default,,0,0,0,,What are you doing here?
+Dialogue: 10,0:12:48.29,0:12:54.92,Default,,0,0,0,,{\q2}Streit and I were drawn away by false information \Nstating that you'd already escaped,
+Dialogue: 10,0:12:54.92,0:12:58.84,Default,,0,0,0,,and ever since we realized it was a lie, \Nwe've been searching for you.
+Dialogue: 10,0:12:59.30,0:13:02.18,Default,,0,0,0,,When we heard that the Brünhild was heading for the lake,
+Dialogue: 10,0:13:02.18,0:13:03.85,Default,,0,0,0,,we went on ahead to anticipate its arrival.
+Dialogue: 10,0:13:04.89,0:13:08.18,Default,,0,0,0,,Vice Admiral Streit and the others are waiting up ahead.
+Dialogue: 10,0:13:09.14,0:13:12.65,Default,,0,0,0,,Well then, the Brünhild should take off as soon as possible.
+Dialogue: 10,0:13:12.65,0:13:14.23,Default,,0,0,0,,No, please wait!
+Dialogue: 10,0:13:14.69,0:13:18.24,Default,,0,0,0,,If this wasn't a spontaneous insurrection,
+Dialogue: 10,0:13:18.24,0:13:21.99,Default,,0,0,0,,the enemy may already be lying in wait in orbit.
+Dialogue: 10,0:13:25.49,0:13:28.70,Default,,0,0,0,,Lutz, who is this enemy that you're speaking of?
+Dialogue: 10,0:13:32.21,0:13:34.75,Default,,0,0,0,,It's Reuenthal, isn't it?
+Dialogue: 10,0:13:34.75,0:13:38.46,Default,,0,0,0,,But without definite proof, you can't offer his name.
+Dialogue: 10,0:13:38.92,0:13:42.13,Default,,0,0,0,,Following on from what Admiral Müller stated before,
+Dialogue: 10,0:13:42.13,0:13:43.51,Default,,0,0,0,,while you are in Neue Land,
+Dialogue: 10,0:13:43.51,0:13:48.22,Default,,0,0,0,,Governor Fleet Admiral Reuenthal has a duty to guarantee your safety, does he not?
+Dialogue: 10,0:13:48.22,0:13:50.31,Default,,0,0,0,,And yet, here we are.
+Dialogue: 10,0:13:50.31,0:13:53.23,Default,,0,0,0,,I hate to say it, but I can't help but criticize him.
+Dialogue: 10,0:13:59.82,0:14:02.40,Default,,0,0,0,,At any rate, let's return to the Brünhild.
+Dialogue: 10,0:14:02.40,0:14:06.24,Default,,0,0,0,,Even on the surface, we should be safe as long as we're inside that ship.
+Dialogue: 10,0:14:06.24,0:14:08.62,Default,,0,0,0,,We can leave the countermeasures for later.
+Dialogue: 10,0:14:17.75,0:14:19.51,Default,,0,0,0,,Who's there?! Halt!
+Dialogue: 10,0:14:26.85,0:14:28.47,Default,,0,0,0,,K-Kaiser…
+Dialogue: 10,0:14:31.93,0:14:35.06,Default,,0,0,0,,You seem to have at least a little sanity left.
+Dialogue: 10,0:14:35.48,0:14:37.98,Default,,0,0,0,,We are indeed your Kaiser.
+Dialogue: 10,0:14:43.20,0:14:44.49,Default,,0,0,0,,Go ahead and fire.
+Dialogue: 10,0:14:44.49,0:14:47.24,Default,,0,0,0,,There is only one Reinhard von Lohengramm,
+Dialogue: 10,0:14:47.24,0:14:51.04,Default,,0,0,0,,and thus We can only have one killer listed in the annals of history.
+Dialogue: 10,0:14:51.50,0:14:53.50,Default,,0,0,0,,Who shall it be?
+Dialogue: 10,0:14:56.33,0:14:57.50,Default,,0,0,0,,Your Majesty!
+Dialogue: 10,0:15:23.36,0:15:24.70,Default,,0,0,0,,What are you doing?!
+Dialogue: 10,0:15:25.32,0:15:29.83,Default,,0,0,0,,There's a reward of a billion reichsmarks on the Kaiser's head!
+Dialogue: 10,0:15:39.08,0:15:41.21,Default,,0,0,0,,Sieg Kaiser!
+Dialogue: 10,0:16:10.70,0:16:13.37,Default,,0,0,0,,M-My deepest apologies!
+Dialogue: 10,0:16:14.49,0:16:15.87,Default,,0,0,0,,What is your name?
+Dialogue: 10,0:16:15.87,0:16:20.21,Default,,0,0,0,,Yes, Your Majesty, \NI'm Private First Class Mainhof.
+Dialogue: 10,0:16:20.21,0:16:21.63,Default,,0,0,0,,Though I may have been incited,
+Dialogue: 10,0:16:21.63,0:16:24.38,Default,,0,0,0,,to have pointed a gun at Your Majesty is a crime that merits certain death.
+Dialogue: 10,0:16:24.71,0:16:26.22,Default,,0,0,0,,Please, forgive me!
+Dialogue: 10,0:16:26.22,0:16:29.38,Default,,0,0,0,,Very well, from now on you are a sergeant.
+Dialogue: 10,0:16:29.38,0:16:34.81,Default,,0,0,0,,Would you escort Us to the Brünhild, \NSergeant Mainhof?
+Dialogue: 10,0:16:34.81,0:16:37.39,Default,,0,0,0,,R-Right! Of course, Your Majesty!
+Dialogue: 10,0:16:37.39,0:16:39.02,Default,,0,0,0,,Then you may stand.
+Dialogue: 10,0:16:39.02,0:16:40.81,Default,,0,0,0,,Yes, right.
+Dialogue: 10,0:16:40.81,0:16:43.61,Default,,0,0,0,,From here, there's a shortcut that can only be taken on foot.
+Dialogue: 10,0:16:43.61,0:16:44.94,Default,,0,0,0,,I'll show you the way.
+Dialogue: 10,0:16:44.94,0:16:46.74,Default,,0,0,0,,Please, follow me!
+Dialogue: 10,0:17:11.93,0:17:13.14,Default,,0,0,0,,He died instantly.
+Dialogue: 10,0:17:13.14,0:17:16.93,Default,,0,0,0,,I was hoping to ask who was inciting this, but…
+Dialogue: 10,0:17:16.93,0:17:18.35,Default,,0,0,0,,I heard gunfire!
+Dialogue: 10,0:17:18.60,0:17:20.10,Default,,0,0,0,,This way!
+Dialogue: 10,0:17:22.35,0:17:24.44,Default,,0,0,0,,I'll stay behind and hold them off.
+Dialogue: 10,0:17:24.86,0:17:28.44,Default,,0,0,0,,Protect His Majesty and get him aboard the Brünhild.
+Dialogue: 10,0:17:29.24,0:17:31.70,Default,,0,0,0,,Don't be a fool, Admiral Lutz!
+Dialogue: 10,0:17:32.41,0:17:36.87,Default,,0,0,0,,Hey, I'm five years your senior,
+Dialogue: 10,0:17:36.87,0:17:38.54,Default,,0,0,0,,and I'm no fool.
+Dialogue: 10,0:17:38.54,0:17:41.21,Default,,0,0,0,,Let your elder carry out his duty.
+Dialogue: 10,0:17:41.83,0:17:43.38,Default,,0,0,0,,My apologies.
+Dialogue: 10,0:17:43.38,0:17:45.38,Default,,0,0,0,,However, I have the same responsibility as you,
+Dialogue: 10,0:17:45.38,0:17:47.55,Default,,0,0,0,,and you have a fiancée.
+Dialogue: 10,0:17:47.55,0:17:50.13,Default,,0,0,0,,I'm free of such bonds, \Nso I should be the one to stay.
+Dialogue: 10,0:17:50.13,0:17:53.76,Default,,0,0,0,,What good would you do to stay behind, with your right arm injured like that?
+Dialogue: 10,0:17:53.76,0:17:54.72,Default,,0,0,0,,But…
+Dialogue: 10,0:17:54.72,0:17:57.72,Default,,0,0,0,,Carry out the duty that you alone can handle.
+Dialogue: 10,0:17:57.72,0:18:00.43,Default,,0,0,0,,I won't hear any more objections from you.
+Dialogue: 10,0:18:00.43,0:18:04.81,Default,,0,0,0,,If I do, then I'll shoot your left arm, too.
+Dialogue: 10,0:18:14.61,0:18:16.74,Default,,0,0,0,,In that case, I'll remain behind as well.
+Dialogue: 10,0:18:17.12,0:18:22.00,Default,,0,0,0,,The head of the Imperial Guard needs to protect His Majesty until the end.
+Dialogue: 10,0:18:22.37,0:18:23.75,Default,,0,0,0,,I'll just accept your feelings.
+Dialogue: 10,0:18:23.75,0:18:26.79,Default,,0,0,0,,Actually, I'll take any spare energy packs you have, too.
+Dialogue: 10,0:18:41.52,0:18:42.48,Default,,0,0,0,,Lutz…
+Dialogue: 10,0:18:42.48,0:18:43.77,Default,,0,0,0,,Yes, Your Majesty.
+Dialogue: 10,0:18:43.77,0:18:44.90,Default,,0,0,0,,We…
+Dialogue: 10,0:18:44.90,0:18:49.07,Default,,0,0,0,,We do not wish to give you a special promotion to fleet admiral posthumously.
+Dialogue: 10,0:18:49.07,0:18:52.28,Default,,0,0,0,,We don't mind how late you may be, but do come back!
+Dialogue: 10,0:18:53.07,0:18:57.70,Default,,0,0,0,,I never intended to hold the position of fleet admiral while alive.
+Dialogue: 10,0:18:57.70,0:19:02.04,Default,,0,0,0,,With all due respect, I undertook the difficulty of founding a nation by your side.
+Dialogue: 10,0:19:02.04,0:19:06.54,Default,,0,0,0,,I'd certainly like to live on and experience the ease and glory that's to come as well.
+Dialogue: 10,0:19:15.34,0:19:17.14,Default,,0,0,0,,Let's go, Your Majesty.
+Dialogue: 10,0:19:20.72,0:19:24.06,Default,,0,0,0,,Lutz, if you can't fire your gun, then surrender.
+Dialogue: 10,0:19:24.06,0:19:27.60,Default,,0,0,0,,Reuenthal should know how to treat a hero.
+Dialogue: 10,0:19:54.05,0:19:55.17,Default,,0,0,0,,Spread out!
+Dialogue: 10,0:19:58.55,0:20:00.55,Default,,0,0,0,,Don't falter! He's only one man!
+Dialogue: 10,0:20:14.69,0:20:16.95,Default,,0,0,0,,You have no chance of winning!
+Dialogue: 10,0:20:16.95,0:20:19.32,Default,,0,0,0,,If you surrender, I'll guarantee your safety!
+Dialogue: 10,0:20:20.57,0:20:22.20,Default,,0,0,0,,This is a great opportunity.
+Dialogue: 10,0:20:22.20,0:20:24.79,Default,,0,0,0,,How about seeing
+Dialogue: 10,0:20:24.79,0:20:29.50,Default,,0,0,0,,how a high admiral of the Lohengramm Dynasty dies,
+Dialogue: 10,0:20:29.50,0:20:31.13,Default,,0,0,0,,whether or not it kills you?!
+Dialogue: 10,0:20:36.88,0:20:37.67,Default,,0,0,0,,{\i1}Not yet?
+Dialogue: 10,0:20:40.39,0:20:41.34,Default,,0,0,0,,{\i1}Not yet?!
+Dialogue: 10,0:20:44.18,0:20:46.89,Default,,0,0,0,,{\i1}Has the Brünhild not taken off yet?!
+Dialogue: 10,0:21:01.62,0:21:03.28,Default,,0,0,0,,You're safe, Your Majesty.
+Dialogue: 10,0:21:35.15,0:21:36.61,Default,,0,0,0,,{\i1}Mein Kaiser…
+Dialogue: 10,0:21:37.28,0:21:40.78,Default,,0,0,0,,{\i1}you promised to give me the rank of fleet admiral yourself,
+Dialogue: 10,0:21:40.78,0:21:43.03,Default,,0,0,0,,{\i1}but it seems that won't come true.
+Dialogue: 10,0:21:43.03,0:21:45.66,Default,,0,0,0,,{\i1}You'll have to scold me in Valhalla,
+Dialogue: 10,0:21:45.66,0:21:49.50,Default,,0,0,0,,{\i1}but please save that for some point in the far future.
+Dialogue: 10,0:22:20.40,0:22:23.74,Default,,0,0,0,,{\i1}Thus, Kaiser Reinhard escaped from the jaws of death.
+Dialogue: 10,0:22:23.74,0:22:26.74,Default,,0,0,0,,{\i1}However, it was completely unknown
+Dialogue: 10,0:22:26.74,0:22:31.00,Default,,0,0,0,,{\i1}as to where that single flagship, the Brünhild, \Nwent after escaping Urvashi.
+Dialogue: 10,0:22:31.00,0:22:34.42,Default,,0,0,0,,{\i1}These circumstances were relayed to the inhabitants of Iserlohn.
+Dialogue: 10,0:22:34.42,0:22:37.29,Default,,0,0,0,,{\i1}Is the whole of history accelerating?
+Dialogue: 10,0:22:37.29,0:22:40.13,Default,,0,0,0,,{\i1}Is everyone living recklessly and hurrying to their deaths?
+Dialogue: 10,0:22:40.42,0:22:41.92,Default,,0,0,0,,What should we do, Julian?
+Dialogue: 10,0:22:42.22,0:22:47.51,Default,,0,0,0,,Is this chaos a chance to better our circumstances?
+Dialogue: 10,0:22:47.51,0:22:49.43,Default,,0,0,0,,I'd like to hope so, but…
+Dialogue: 10,0:22:51.02,0:22:55.44,Default,,0,0,0,,{\i1}If I don't call this right, I may doom democratic republicanism itself.
+Dialogue: 10,0:22:56.19,0:23:00.15,Default,,0,0,0,,Admiral Merkatz, Fleet Admiral Reuenthal may be a great commander of the ages,
+Dialogue: 10,0:23:00.15,0:23:02.90,Default,,0,0,0,,but do you think he can win against Kaiser Reinhard?
+Dialogue: 10,0:23:03.99,0:23:06.70,Default,,0,0,0,,From what I remember, Reuenthal is the sort of man
+Dialogue: 10,0:23:06.70,0:23:10.91,Default,,0,0,0,,{\q2}whose ability only grows in response to arriving at \Na higher position and greater military strength.
+Dialogue: 10,0:23:10.91,0:23:13.08,Default,,0,0,0,,Before the Lippstadt War,
+Dialogue: 10,0:23:13.08,0:23:17.08,Default,,0,0,0,,I thought that I wouldn't lose to him, thanks to the difference in experience.
+Dialogue: 10,0:23:17.08,0:23:22.09,Default,,0,0,0,,And of course, I didn't think he would challenge Kaiser Reinhard.
+Dialogue: 10,0:23:22.09,0:23:23.21,Default,,0,0,0,,But now…
+Dialogue: 10,0:23:24.22,0:23:28.85,Default,,0,0,0,,If he were to avoid a face-to-face battle and drag the Kaiser into a war of attrition,
+Dialogue: 10,0:23:28.85,0:23:32.02,Default,,0,0,0,,then wait until the supplies of the Imperial forces hit their limit,
+Dialogue: 10,0:23:32.02,0:23:34.23,Default,,0,0,0,,he may be able to survive.
+Dialogue: 10,0:23:34.73,0:23:36.94,Default,,0,0,0,,Avoid a face-to-face battle?
+Dialogue: 10,0:23:38.98,0:23:42.23,Default,,0,0,0,,Putting aside Fleet Admiral Reuenthal's ability,
+Dialogue: 10,0:23:42.23,0:23:46.74,Default,,0,0,0,,would his subordinates willingly rise in revolt against Kaiser Reinhard?
+Dialogue: 10,0:23:53.45,0:23:55.71,Default,,0,0,0,,{\i1}If Admiral Yang were alive…
+Dialogue: 10,0:24:03.63,0:24:08.05,Default,,0,0,0,,{\i1}Figure it out myself, right, Admiral?
+Dialogue: 10,0:24:18.69,0:24:20.27,Default,,0,0,0,,{\i1}Universal Calendar 800,
+Dialogue: 10,0:24:20.27,0:24:22.48,Default,,0,0,0,,{\i1}Neue Reich Calendar 2, October:
+Dialogue: 10,0:24:22.48,0:24:24.91,Default,,0,0,0,,{\i1}The news of Fleet Admiral Reuenthal's rebellion
+Dialogue: 10,0:24:24.91,0:24:28.57,Default,,0,0,0,,{\i1}once more dragged the universe into an era of chaos.
+Dialogue: 10,0:26:07.71,0:26:12.84,Default,,0,0,0,,Reuenthal is cornered by the incident in which the Kaiser was attacked on Urvashi.
+Dialogue: 10,0:26:12.84,0:26:16.64,Default,,0,0,0,,Even if he was not a traitor before, \Nhe will now become one.
+Dialogue: 10,0:26:17.60,0:26:19.64,Default,,0,0,0,,Reuenthal finally rises.
+Dialogue: 10,0:26:20.14,0:26:22.23,Default,,0,0,0,,Meanwhile, Reinhard's heart wavers yet again
+Dialogue: 10,0:26:22.23,0:26:25.81,Default,,0,0,0,,over Lutz's life or death battle and the flight that followed.
+Dialogue: 10,0:26:26.98,0:26:30.36,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes, Episode 93:
+Dialogue: 10,0:26:30.36,0:26:32.15,Default,,0,0,0,,"In the Name of Pride"!
+Dialogue: 10,0:26:32.15,0:26:35.16,Default,,0,0,0,,Another page turns in the history of the galaxy.
+Dialogue: 2,0:00:07.15,0:00:07.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HF8&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.20,0:00:07.24,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HF1&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.24,0:00:07.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HEA&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.28,0:00:07.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HE3&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.32,0:00:07.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HDC&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.36,0:00:07.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HD5&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.40,0:00:07.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HCE&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.45,0:00:07.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HC7&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.49,0:00:07.52,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HC0&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.52,0:00:07.56,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HBB&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.56,0:00:07.59,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HB5&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.59,0:00:07.63,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HB0&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.63,0:00:07.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HAA&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.66,0:00:07.70,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HA5&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.70,0:00:07.74,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H9E&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.74,0:00:07.78,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H97&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.78,0:00:07.82,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H90&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.82,0:00:07.86,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H89&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.86,0:00:07.90,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H82&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.90,0:00:07.95,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H7B&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.95,0:00:07.99,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H74&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:07.99,0:00:08.03,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H6D&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.03,0:00:08.07,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H66&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.07,0:00:08.11,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H60&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.11,0:00:08.15,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H59&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.15,0:00:08.19,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H52&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.19,0:00:08.23,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H4C&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.23,0:00:08.26,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H47&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.26,0:00:08.29,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H41&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.29,0:00:08.33,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H3C&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.33,0:00:08.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H36&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.36,0:00:08.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H2F&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.40,0:00:08.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H28&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.45,0:00:08.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H21&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.49,0:00:08.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H1B&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.53,0:00:08.56,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H15&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.56,0:00:08.59,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H0F&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.59,0:00:08.63,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H0A&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.63,0:00:08.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H04&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:08.66,0:00:10.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.28,0:00:10.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H01&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.32,0:00:10.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H09&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.36,0:00:10.39,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H0F&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.39,0:00:10.43,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H15&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.43,0:00:10.46,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H1B&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.46,0:00:10.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H21&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.49,0:00:10.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H27&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.53,0:00:10.56,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H2E&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.56,0:00:10.59,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H34&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.59,0:00:10.63,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H3A&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.63,0:00:10.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H40&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.66,0:00:10.69,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H46&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.69,0:00:10.73,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H4C&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.73,0:00:10.76,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H52&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.76,0:00:10.79,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H59&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.79,0:00:10.83,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H5F&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.83,0:00:10.86,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H65&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.86,0:00:10.90,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H6B&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.90,0:00:10.93,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H71&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.93,0:00:10.96,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H77&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:10.96,0:00:11.00,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H7D&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.00,0:00:11.03,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H83&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.03,0:00:11.06,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H8A&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.06,0:00:11.10,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H90&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.10,0:00:11.13,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H96&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.13,0:00:11.16,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&H9C&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.16,0:00:11.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HA2&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.20,0:00:11.24,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HAA&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.24,0:00:11.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HB1&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.28,0:00:11.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HB9&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.32,0:00:11.37,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HC1&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.37,0:00:11.41,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HC8&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.41,0:00:11.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HD0&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.45,0:00:11.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HD8&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.49,0:00:11.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HDF&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.53,0:00:11.57,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HE7&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.57,0:00:11.62,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HEF&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 2,0:00:11.62,0:00:11.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\alpha&HF5&\4a&HFF&\blur0.4}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.15,0:00:07.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HF1&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.20,0:00:07.24,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HEA&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.24,0:00:07.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HE3&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.28,0:00:07.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HDD&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.32,0:00:07.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HD6&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.36,0:00:07.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HCF&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.40,0:00:07.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HC8&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.45,0:00:07.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HC2&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.49,0:00:07.52,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HBB&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.52,0:00:07.56,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HB6&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.56,0:00:07.59,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HB0&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.59,0:00:07.63,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HAB&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.63,0:00:07.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HA5&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.66,0:00:07.70,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HA0&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.70,0:00:07.74,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H99&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.74,0:00:07.78,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H93&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.78,0:00:07.82,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H8C&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.82,0:00:07.86,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H85&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.86,0:00:07.90,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H7E&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.90,0:00:07.95,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H78&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.95,0:00:07.99,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.08\c&H000000&\1a&HFF&\3a&H71&\blur0.98}Legend of the Galactic Heroes
+Dialogue: 1,0:00:07.99,0:00:08.03,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.55\c&H000000&\1a&HFF&\3a&H6A&\blur0.86}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.03,0:00:08.07,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.02\c&H000000&\1a&HFF&\3a&H64&\blur0.74}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.07,0:00:08.11,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.49\c&H000000&\1a&HFF&\3a&H5D&\blur0.63}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.11,0:00:08.15,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H56&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.15,0:00:08.19,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H4F&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.19,0:00:08.23,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H4A&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.23,0:00:08.26,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H45&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.26,0:00:08.29,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H3F&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.29,0:00:08.33,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H3A&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.33,0:00:08.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H35&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.36,0:00:08.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H2E&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.40,0:00:08.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H27&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.45,0:00:08.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H20&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.49,0:00:08.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H1A&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.53,0:00:08.56,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H14&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.56,0:00:08.59,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H0F&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.59,0:00:08.63,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H0A&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.63,0:00:08.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H04&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:08.66,0:00:10.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.28,0:00:10.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H01&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.32,0:00:10.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H09&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.36,0:00:10.39,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H0F&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.39,0:00:10.43,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H15&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.43,0:00:10.46,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H1B&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.46,0:00:10.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H21&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.49,0:00:10.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H27&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.53,0:00:10.56,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H2E&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.56,0:00:10.59,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H34&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.59,0:00:10.63,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H3A&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.63,0:00:10.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H40&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.66,0:00:10.69,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H46&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.69,0:00:10.73,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H4C&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.73,0:00:10.76,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H52&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.76,0:00:10.79,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H59&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.79,0:00:10.83,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.6\c&H000000&\1a&HFF&\3a&H5F&\blur0.6}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.83,0:00:10.86,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.53\c&H000000&\1a&HFF&\3a&H65&\blur0.62}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.86,0:00:10.90,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.21\c&H000000&\1a&HFF&\3a&H6B&\blur0.7}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.90,0:00:10.93,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.89\c&H000000&\1a&HFF&\3a&H71&\blur0.78}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.93,0:00:10.96,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.57\c&H000000&\1a&HFF&\3a&H77&\blur0.86}Legend of the Galactic Heroes
+Dialogue: 1,0:00:10.96,0:00:11.00,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1.25\c&H000000&\1a&HFF&\3a&H7D&\blur0.94}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.00,0:00:11.03,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H83&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.03,0:00:11.06,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H8A&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.06,0:00:11.10,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H90&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.10,0:00:11.13,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H96&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.13,0:00:11.16,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&H9C&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.16,0:00:11.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HA2&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.20,0:00:11.24,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HAA&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.24,0:00:11.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HB1&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.28,0:00:11.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HB9&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.32,0:00:11.37,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HC1&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.37,0:00:11.41,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HC8&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.41,0:00:11.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HD0&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.45,0:00:11.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HD8&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.49,0:00:11.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HDF&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.53,0:00:11.57,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HE7&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.57,0:00:11.62,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HEF&\blur1}Legend of the Galactic Heroes
+Dialogue: 1,0:00:11.62,0:00:11.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord1\c&H000000&\1a&HFF&\3a&HF5&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.15,0:00:07.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HF8&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.20,0:00:07.24,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HF1&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.24,0:00:07.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HEA&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.28,0:00:07.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HE3&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.32,0:00:07.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HDC&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.36,0:00:07.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HD5&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.40,0:00:07.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HCE&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.45,0:00:07.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HC7&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.49,0:00:07.52,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HC0&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.52,0:00:07.56,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HBB&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.56,0:00:07.59,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HB5&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.59,0:00:07.63,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HB0&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.63,0:00:07.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HAA&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.66,0:00:07.70,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&HA5&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.70,0:00:07.74,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&H9E&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.74,0:00:07.78,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&H97&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.78,0:00:07.82,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&H90&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.82,0:00:07.86,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&H89&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.86,0:00:07.90,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&H82&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.90,0:00:07.95,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.2\c&H000000&\1a&HFF&\3a&H7B&\blur1}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.95,0:00:07.99,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.24\c&H000000&\1a&HFF&\3a&H74&\blur1.2}Legend of the Galactic Heroes
+Dialogue: 0,0:00:07.99,0:00:08.03,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.48\c&H000000&\1a&HFF&\3a&H6D&\blur2.38}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.03,0:00:08.07,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.71\c&H000000&\1a&HFF&\3a&H66&\blur3.56}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.07,0:00:08.11,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord2.94\c&H000000&\1a&HFF&\3a&H60&\blur4.72}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.11,0:00:08.15,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H59&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.15,0:00:08.19,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H52&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.19,0:00:08.23,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H4C&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.23,0:00:08.26,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H47&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.26,0:00:08.29,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H41&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.29,0:00:08.33,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H3C&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.33,0:00:08.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H36&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.36,0:00:08.40,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H2F&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.40,0:00:08.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H28&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.45,0:00:08.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H21&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.49,0:00:08.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H1B&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.53,0:00:08.56,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H15&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.56,0:00:08.59,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H0F&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.59,0:00:08.63,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H0A&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.63,0:00:08.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H04&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:08.66,0:00:10.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.28,0:00:10.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H01&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.32,0:00:10.36,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H09&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.36,0:00:10.39,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H0F&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.39,0:00:10.43,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H15&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.43,0:00:10.46,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H1B&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.46,0:00:10.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H21&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.49,0:00:10.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H27&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.53,0:00:10.56,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H2E&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.56,0:00:10.59,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H34&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.59,0:00:10.63,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H3A&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.63,0:00:10.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H40&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.66,0:00:10.69,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H46&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.69,0:00:10.73,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H4C&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.73,0:00:10.76,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H52&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.76,0:00:10.79,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H59&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.79,0:00:10.83,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H5F&\blur5}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.83,0:00:10.86,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H65&\blur4.92}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.86,0:00:10.90,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H6B&\blur4.51}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.90,0:00:10.93,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H71&\blur4.11}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.93,0:00:10.96,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H77&\blur3.72}Legend of the Galactic Heroes
+Dialogue: 0,0:00:10.96,0:00:11.00,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H7D&\blur3.31}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.00,0:00:11.03,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H83&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.03,0:00:11.06,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H8A&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.06,0:00:11.10,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H90&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.10,0:00:11.13,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H96&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.13,0:00:11.16,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&H9C&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.16,0:00:11.20,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HA2&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.20,0:00:11.24,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HAA&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.24,0:00:11.28,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HB1&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.28,0:00:11.32,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HB9&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.32,0:00:11.37,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HC1&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.37,0:00:11.41,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HC8&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.41,0:00:11.45,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HD0&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.45,0:00:11.49,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HD8&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.49,0:00:11.53,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HDF&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.53,0:00:11.57,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HE7&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.57,0:00:11.62,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HEF&\blur3}Legend of the Galactic Heroes
+Dialogue: 0,0:00:11.62,0:00:11.66,Signs,,0,0,0,,{\an2\pos(701.23,670)\fs40\b1\bord3\c&H000000&\1a&HFF&\3a&HF5&\blur3}Legend of the Galactic Heroes
+Dialogue: 1,0:24:28.61,0:24:28.66,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HFA&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.66,0:24:28.70,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HF0&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.70,0:24:28.74,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HE5&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.74,0:24:28.78,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HDB&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.78,0:24:28.82,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HD0&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.82,0:24:28.85,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HC8&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.85,0:24:28.88,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HC0&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.88,0:24:28.92,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HB7&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.92,0:24:28.95,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HAF&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.95,0:24:28.98,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HA7&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:28.98,0:24:29.02,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H9E&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.02,0:24:29.05,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H96&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.05,0:24:29.09,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H8E&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.09,0:24:29.12,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H85&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.12,0:24:29.15,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H7D&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.15,0:24:29.19,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H75&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.19,0:24:29.22,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H6C&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.22,0:24:29.25,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H64&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.25,0:24:29.29,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H5C&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.29,0:24:29.32,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H53&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.32,0:24:29.35,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H4B&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.35,0:24:29.39,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H43&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.39,0:24:29.42,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H3A&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.42,0:24:29.45,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H32&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.45,0:24:29.49,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H2A&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.49,0:24:29.52,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H21&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.52,0:24:29.55,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H19&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.55,0:24:29.59,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H11&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.59,0:24:29.62,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H08&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:29.62,0:24:32.78,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:32.78,0:24:32.82,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H14&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:32.82,0:24:32.86,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H24&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:32.86,0:24:32.89,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H34&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:32.89,0:24:32.92,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H45&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:32.92,0:24:32.96,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H55&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:32.96,0:24:32.99,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H65&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:32.99,0:24:33.02,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H75&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:33.02,0:24:33.06,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H85&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:33.06,0:24:33.09,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&H96&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:33.09,0:24:33.12,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HA6&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:33.12,0:24:33.16,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HB6&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:33.16,0:24:33.19,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HC6&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:33.19,0:24:33.22,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HD6&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:33.22,0:24:33.26,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HE7&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:33.26,0:24:33.29,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\alpha&HF7&\4a&HFF&\blur0.3}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.61,0:24:28.66,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3\c&H000000&\1a&HFF&\3a&HF9&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.66,0:24:28.70,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.01\c&H000000&\1a&HFF&\3a&HEF&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.70,0:24:28.74,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.02\c&H000000&\1a&HFF&\3a&HE4&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.74,0:24:28.78,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.03\c&H000000&\1a&HFF&\3a&HDA&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.78,0:24:28.82,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.03\c&H000000&\1a&HFF&\3a&HCF&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.82,0:24:28.85,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.04\c&H000000&\1a&HFF&\3a&HC7&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.85,0:24:28.88,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.05\c&H000000&\1a&HFF&\3a&HBF&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.88,0:24:28.92,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.05\c&H000000&\1a&HFF&\3a&HB7&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.92,0:24:28.95,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.06\c&H000000&\1a&HFF&\3a&HAE&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.95,0:24:28.98,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.07\c&H000000&\1a&HFF&\3a&HA6&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:28.98,0:24:29.02,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.07\c&H000000&\1a&HFF&\3a&H9E&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.02,0:24:29.05,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.08\c&H000000&\1a&HFF&\3a&H96&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.05,0:24:29.09,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.09\c&H000000&\1a&HFF&\3a&H8D&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.09,0:24:29.12,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.09\c&H000000&\1a&HFF&\3a&H85&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.12,0:24:29.15,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.1\c&H000000&\1a&HFF&\3a&H7D&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.15,0:24:29.19,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.11\c&H000000&\1a&HFF&\3a&H74&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.19,0:24:29.22,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.11\c&H000000&\1a&HFF&\3a&H6C&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.22,0:24:29.25,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.12\c&H000000&\1a&HFF&\3a&H64&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.25,0:24:29.29,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.13\c&H000000&\1a&HFF&\3a&H5B&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.29,0:24:29.32,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.13\c&H000000&\1a&HFF&\3a&H53&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.32,0:24:29.35,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.14\c&H000000&\1a&HFF&\3a&H4B&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.35,0:24:29.39,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.15\c&H000000&\1a&HFF&\3a&H42&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.39,0:24:29.42,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.15\c&H000000&\1a&HFF&\3a&H3A&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.42,0:24:29.45,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.16\c&H000000&\1a&HFF&\3a&H32&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.45,0:24:29.49,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.17\c&H000000&\1a&HFF&\3a&H2A&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.49,0:24:29.52,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.17\c&H000000&\1a&HFF&\3a&H21&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.52,0:24:29.55,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.18\c&H000000&\1a&HFF&\3a&H19&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.55,0:24:29.59,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.19\c&H000000&\1a&HFF&\3a&H11&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.59,0:24:29.62,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.19\c&H000000&\1a&HFF&\3a&H08&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:29.62,0:24:32.78,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.2\c&H000000&\1a&HFF&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:32.78,0:24:32.82,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.12\c&H000000&\1a&HFF&\3a&H14&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:32.82,0:24:32.86,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord3.05\c&H000000&\1a&HFF&\3a&H24&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:32.86,0:24:32.89,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.99\c&H000000&\1a&HFF&\3a&H34&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:32.89,0:24:32.92,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.92\c&H000000&\1a&HFF&\3a&H45&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:32.92,0:24:32.96,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.86\c&H000000&\1a&HFF&\3a&H55&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:32.96,0:24:32.99,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.79\c&H000000&\1a&HFF&\3a&H65&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:32.99,0:24:33.02,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.73\c&H000000&\1a&HFF&\3a&H75&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:33.02,0:24:33.06,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.66\c&H000000&\1a&HFF&\3a&H85&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:33.06,0:24:33.09,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.59\c&H000000&\1a&HFF&\3a&H96&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:33.09,0:24:33.12,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.53\c&H000000&\1a&HFF&\3a&HA6&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:33.12,0:24:33.16,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.46\c&H000000&\1a&HFF&\3a&HB6&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:33.16,0:24:33.19,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.4\c&H000000&\1a&HFF&\3a&HC6&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:33.19,0:24:33.22,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.33\c&H000000&\1a&HFF&\3a&HD6&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:33.22,0:24:33.26,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.27\c&H000000&\1a&HFF&\3a&HE7&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 0,0:24:33.26,0:24:33.29,Signs,,0,0,0,,{\an7\pos(97.5,150)\fs48\fsp0.2\bord2.2\c&H000000&\1a&HFF&\3a&HF7&\4a&HFF&\blur0.6}The U{\fsp2}r{\fsp}vashi Incident
+Dialogue: 1,0:24:48.00,0:24:48.04,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HD9&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:48.04,0:24:48.07,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HA2&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:48.07,0:24:48.10,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H69&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:48.10,0:24:48.14,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H32&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:48.14,0:24:53.30,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H00&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:53.30,0:24:53.34,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H10&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:53.34,0:24:53.38,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H40&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:53.38,0:24:53.41,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H6F&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:53.41,0:24:53.44,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H9E&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:53.44,0:24:53.48,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HCE&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:53.48,0:24:53.51,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HF9&\4a&HFF&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:48.00,0:24:48.04,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF1&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:48.04,0:24:48.07,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H070707&\1a&HFF&\3a&HB4&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:48.07,0:24:48.10,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H050505&\1a&HFF&\3a&H75&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:48.10,0:24:48.14,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H38&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:48.14,0:24:53.30,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H00&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:53.30,0:24:53.34,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H010101&\1a&HFF&\3a&H10&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:53.34,0:24:53.38,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H030303&\1a&HFF&\3a&H40&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:53.38,0:24:53.41,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H6E&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:53.41,0:24:53.44,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H9D&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:53.44,0:24:53.48,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HCD&\blur0.5}Is your sadness yours alone?
+Dialogue: 0,0:24:53.48,0:24:53.51,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF7&\blur0.5}Is your sadness yours alone?
+Dialogue: 1,0:24:53.51,0:24:53.54,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HDA&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:53.54,0:24:53.58,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HAD&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:53.58,0:24:53.61,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H81&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:53.61,0:24:53.64,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H55&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:53.64,0:24:53.68,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H28&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:53.68,0:24:58.89,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H00&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:58.89,0:24:58.94,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H0E&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:58.94,0:24:58.98,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H45&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:58.98,0:24:59.01,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H7A&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:59.01,0:24:59.05,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HA6&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:59.05,0:24:59.08,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HD1&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:59.08,0:24:59.12,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HF9&\4a&HFF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:53.51,0:24:53.54,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF3&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:53.54,0:24:53.58,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HC0&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:53.58,0:24:53.61,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H8F&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:53.61,0:24:53.64,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H5F&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:53.64,0:24:53.68,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H2C&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:53.68,0:24:58.89,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H00&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:58.89,0:24:58.94,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H010101&\1a&HFF&\3a&H0E&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:58.94,0:24:58.98,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H030303&\1a&HFF&\3a&H44&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:58.98,0:24:59.01,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H050505&\1a&HFF&\3a&H79&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:59.01,0:24:59.05,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H070707&\1a&HFF&\3a&HA5&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:59.05,0:24:59.08,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HCF&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 0,0:24:59.08,0:24:59.12,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF7&\blur0.5}Is the solitude you shoulder all there is to your life?
+Dialogue: 1,0:24:59.12,0:24:59.15,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HDE&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:24:59.15,0:24:59.18,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HBB&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:24:59.18,0:24:59.22,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H8E&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:24:59.22,0:24:59.25,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H62&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:24:59.25,0:24:59.28,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H37&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:24:59.28,0:24:59.32,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H09&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:24:59.32,0:25:04.82,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H00&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:25:04.82,0:25:04.85,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H03&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:25:04.85,0:25:04.89,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H34&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:25:04.89,0:25:04.92,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H65&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:25:04.92,0:25:04.95,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H97&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:25:04.95,0:25:04.99,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HC8&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:25:04.99,0:25:05.02,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HF9&\4a&HFF&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:24:59.12,0:24:59.15,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF7&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:24:59.15,0:24:59.18,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HD1&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:24:59.18,0:24:59.22,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H9E&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:24:59.22,0:24:59.25,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H6D&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:24:59.25,0:24:59.28,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H3D&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:24:59.28,0:24:59.32,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H0A&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:24:59.32,0:25:04.82,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H00&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:25:04.82,0:25:04.85,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H03&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:25:04.85,0:25:04.89,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H33&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:25:04.89,0:25:04.92,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H64&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:25:04.92,0:25:04.95,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H96&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:25:04.95,0:25:04.99,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HC6&\blur0.5}It’s true that life is born without permission,
+Dialogue: 0,0:25:04.99,0:25:05.02,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF7&\blur0.5}It’s true that life is born without permission,
+Dialogue: 1,0:25:05.02,0:25:05.05,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HDA&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:05.05,0:25:05.09,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HAE&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:05.09,0:25:05.12,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H81&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:05.12,0:25:05.15,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H55&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:05.15,0:25:05.19,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H29&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:05.19,0:25:15.79,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H00&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:15.79,0:25:15.83,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H0F&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:15.83,0:25:15.87,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H48&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:15.87,0:25:15.90,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H75&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:15.90,0:25:15.93,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HA2&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:15.93,0:25:15.97,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HD0&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:15.97,0:25:16.00,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HF9&\4a&HFF&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:05.02,0:25:05.05,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF3&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:05.05,0:25:05.09,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HC2&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:05.09,0:25:05.12,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H8F&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:05.12,0:25:05.15,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H5F&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:05.15,0:25:05.19,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H2E&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:05.19,0:25:15.79,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H00&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:15.79,0:25:15.83,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H010101&\1a&HFF&\3a&H0F&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:15.83,0:25:15.87,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H030303&\1a&HFF&\3a&H48&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:15.87,0:25:15.90,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H050505&\1a&HFF&\3a&H74&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:15.90,0:25:15.93,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H070707&\1a&HFF&\3a&HA1&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:15.93,0:25:15.97,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HCF&\blur0.5}without meaning or worth attached
+Dialogue: 0,0:25:15.97,0:25:16.00,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF7&\blur0.5}without meaning or worth attached
+Dialogue: 1,0:25:17.16,0:25:17.20,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HDC&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:17.20,0:25:17.23,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HA7&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:17.23,0:25:17.27,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H74&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:17.27,0:25:17.30,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H40&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:17.30,0:25:17.33,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H0B&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:17.33,0:25:22.51,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H00&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:22.51,0:25:22.54,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H27&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:22.54,0:25:22.57,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H58&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:22.57,0:25:22.61,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H8B&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:22.61,0:25:22.64,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HBC&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:22.64,0:25:22.67,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HED&\4a&HFF&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:17.16,0:25:17.20,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF5&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:17.20,0:25:17.23,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HBA&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:17.23,0:25:17.27,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H050505&\1a&HFF&\3a&H81&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:17.27,0:25:17.30,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H030303&\1a&HFF&\3a&H47&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:17.30,0:25:17.33,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H0C&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:17.33,0:25:22.51,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H00&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:22.51,0:25:22.54,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H26&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:22.54,0:25:22.57,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H57&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:22.57,0:25:22.61,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H8A&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:22.61,0:25:22.64,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HBA&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 0,0:25:22.64,0:25:22.67,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HEB&\blur0.5}Your whole life is just a minute grain in the universe,
+Dialogue: 1,0:25:23.00,0:25:23.04,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HD8&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:23.04,0:25:23.07,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HA4&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:23.07,0:25:23.11,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H72&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:23.11,0:25:23.14,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H3D&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:23.14,0:25:23.17,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H0B&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:23.17,0:25:30.34,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H00&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:30.34,0:25:30.38,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H01&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:30.38,0:25:30.41,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H32&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:30.41,0:25:30.45,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H61&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:30.45,0:25:30.48,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H90&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:30.48,0:25:30.51,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HC0&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:30.51,0:25:30.55,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HEF&\4a&HFF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:23.00,0:25:23.04,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF5&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:23.04,0:25:23.07,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HBA&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:23.07,0:25:23.11,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H050505&\1a&HFF&\3a&H81&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:23.11,0:25:23.14,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H030303&\1a&HFF&\3a&H46&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:23.14,0:25:23.17,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H0C&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:23.17,0:25:30.34,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H00&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:30.34,0:25:30.38,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H01&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:30.38,0:25:30.41,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H31&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:30.41,0:25:30.45,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H60&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:30.45,0:25:30.48,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H8F&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:30.48,0:25:30.51,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HBF&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 0,0:25:30.51,0:25:30.55,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HED&\blur0.5}but that brilliance reaches all the stars
+Dialogue: 1,0:25:30.55,0:25:30.58,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HDA&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:30.58,0:25:30.61,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HB7&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:30.61,0:25:30.65,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H8C&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:30.65,0:25:30.68,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H61&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:30.68,0:25:30.72,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H34&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:30.72,0:25:33.64,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H00&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:33.64,0:25:33.68,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H02&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:33.68,0:25:33.72,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H56&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:33.72,0:25:33.76,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HA9&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:33.76,0:25:33.80,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HF9&\4a&HFF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:30.55,0:25:30.58,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF7&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:30.58,0:25:30.61,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HCF&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:30.61,0:25:30.65,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H9E&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:30.65,0:25:30.68,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H6D&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:30.68,0:25:30.72,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H3B&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:30.72,0:25:33.64,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H00&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:33.64,0:25:33.68,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H02&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:33.68,0:25:33.72,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H030303&\1a&HFF&\3a&H55&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:33.72,0:25:33.76,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H070707&\1a&HFF&\3a&HA8&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 0,0:25:33.76,0:25:33.80,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF7&\blur0.5}So, let’s take these lives led in full,
+Dialogue: 1,0:25:33.80,0:25:33.85,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HD3&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:33.85,0:25:33.89,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H9D&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:33.89,0:25:33.93,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H67&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:33.93,0:25:33.97,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H30&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:33.97,0:25:36.93,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H00&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:36.93,0:25:36.97,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H01&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:36.97,0:25:37.02,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H3A&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:37.02,0:25:37.05,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H71&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:37.05,0:25:37.09,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H9F&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:37.09,0:25:37.12,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HCB&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:37.12,0:25:37.15,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HF9&\4a&HFF&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:33.80,0:25:33.85,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF0&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:33.85,0:25:33.89,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H070707&\1a&HFF&\3a&HB1&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:33.89,0:25:33.93,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H050505&\1a&HFF&\3a&H75&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:33.93,0:25:33.97,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H37&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:33.97,0:25:36.93,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H00&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:36.93,0:25:36.97,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H01&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:36.97,0:25:37.02,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H39&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:37.02,0:25:37.05,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H70&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:37.05,0:25:37.09,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H9E&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:37.09,0:25:37.12,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HCA&\blur0.5}the suspension bridge of the age,
+Dialogue: 0,0:25:37.12,0:25:37.15,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF7&\blur0.5}the suspension bridge of the age,
+Dialogue: 1,0:25:37.15,0:25:37.19,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HD5&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:37.19,0:25:37.22,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H9F&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:37.22,0:25:37.25,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H68&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:37.25,0:25:37.29,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H32&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:37.29,0:25:48.10,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H00&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.10,0:25:48.13,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H01&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.13,0:25:48.16,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H0C&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.16,0:25:48.20,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H18&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.20,0:25:48.23,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H23&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.23,0:25:48.26,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H2E&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.26,0:25:48.30,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H39&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.30,0:25:48.33,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H44&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.33,0:25:48.36,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H50&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.36,0:25:48.40,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H5B&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.40,0:25:48.44,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H69&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.44,0:25:48.49,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H77&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.49,0:25:48.53,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H85&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.53,0:25:48.57,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&H93&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.57,0:25:48.61,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HA1&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.61,0:25:48.65,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HAF&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.65,0:25:48.69,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HBD&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.69,0:25:48.74,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HCC&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.74,0:25:48.78,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HDA&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.78,0:25:48.82,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HE8&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:25:48.82,0:25:48.86,Ending,,0,0,0,,{\pos(480,702)\bord0\1a&HF2&\4a&HFF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:37.15,0:25:37.19,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF1&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:37.19,0:25:37.22,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H070707&\1a&HFF&\3a&HB5&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:37.22,0:25:37.25,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H050505&\1a&HFF&\3a&H76&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:37.25,0:25:37.29,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H39&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:37.29,0:25:48.10,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H00&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.10,0:25:48.13,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H000000&\1a&HFF&\3a&H01&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.13,0:25:48.16,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H010101&\1a&HFF&\3a&H0C&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.16,0:25:48.20,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H010101&\1a&HFF&\3a&H18&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.20,0:25:48.23,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H010101&\1a&HFF&\3a&H23&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.23,0:25:48.26,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H2E&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.26,0:25:48.30,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H020202&\1a&HFF&\3a&H39&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.30,0:25:48.33,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H030303&\1a&HFF&\3a&H44&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.33,0:25:48.36,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H030303&\1a&HFF&\3a&H50&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.36,0:25:48.40,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H5B&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.40,0:25:48.44,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H040404&\1a&HFF&\3a&H69&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.44,0:25:48.49,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H050505&\1a&HFF&\3a&H77&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.49,0:25:48.53,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H85&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.53,0:25:48.57,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H060606&\1a&HFF&\3a&H93&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.57,0:25:48.61,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H070707&\1a&HFF&\3a&HA1&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.61,0:25:48.65,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H070707&\1a&HFF&\3a&HAF&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.65,0:25:48.69,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HBD&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.69,0:25:48.74,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H080808&\1a&HFF&\3a&HCC&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.74,0:25:48.78,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H090909&\1a&HFF&\3a&HDA&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.78,0:25:48.82,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HE8&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 0,0:25:48.82,0:25:48.86,Ending,,0,0,0,,{\pos(480,702)\bord3.4\3c&H0A0A0A&\1a&HFF&\3a&HF2&\blur0.5}and cast these lights in colors beyond the rainbow
+Dialogue: 1,0:26:05.13,0:26:10.13,Signs,,0,0,0,,{\pos(480,280)\fnAlexandria\fs110\b1\4a&HFF&\blur0.5}NEXT EPISODE
+Dialogue: 0,0:26:05.13,0:26:10.13,Signs,,0,0,0,,{\pos(480,280)\fnAlexandria\fs110\b1\bord3\c&H000000&\blur0.5}NEXT EPISODE
+Dialogue: 1,0:26:25.15,0:26:25.69,Signs,,0,0,0,,{\pos(480,275)\fs34\b1\1c&HF3F4E3&\blur0.5}Next Legend of the Galactic Heroes
+Dialogue: 1,0:26:25.69,0:26:35.16,Signs,,0,0,0,,{\pos(480,275)\fs34\b1\blur0.5}Next Legend of the Galactic Heroes
+Dialogue: 0,0:26:25.15,0:26:25.69,Signs,,0,0,0,,{\pos(480,275)\fs34\b1\bord2.8\1c&H000000&\3c&H020100&\blur1}Next Legend of the Galactic Heroes
+Dialogue: 0,0:26:25.69,0:26:35.16,Signs,,0,0,0,,{\pos(480,275)\fs34\b1\bord3\1c&H000000&\blur0.5}Next Legend of the Galactic Heroes
+Dialogue: 1,0:26:25.15,0:26:25.69,Signs,,0,0,0,,{\pos(480,470)\fs60\b1\1c&HF3F4E3&\blur0.5}In the Name of Pride
+Dialogue: 1,0:26:25.69,0:26:35.16,Signs,,0,0,0,,{\pos(480,470)\fs60\b1\blur0.5}In the Name of Pride
+Dialogue: 0,0:26:25.15,0:26:25.69,Signs,,0,0,0,,{\pos(480,470)\fs60\b1\bord2.8\1c&H000000&\3c&H020100&\blur1}In the Name of Pride
+Dialogue: 0,0:26:25.69,0:26:35.16,Signs,,0,0,0,,{\pos(480,470)\fs60\b1\bord3\1c&H000000&\blur0.5}In the Name of Pride

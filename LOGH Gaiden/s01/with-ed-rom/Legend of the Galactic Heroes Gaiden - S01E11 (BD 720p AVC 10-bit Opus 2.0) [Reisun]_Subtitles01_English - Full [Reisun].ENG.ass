@@ -1,0 +1,335 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Default-Alt,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H0062291F,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Signs,Quadraat-Bold,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0.1,2,10,10,10,1
+Style: Ending-Lyrics,Crap-AOSL,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,17,1
+Style: Ending-Romaji,Crap-AOSL,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 10,0:02:02.10,0:02:04.89,Default,,0,0,0,,So, you're Siegfried Kircheis?
+Dialogue: 10,0:02:04.89,0:02:06.02,Default,,0,0,0,,Captain, is it?
+Dialogue: 10,0:02:06.02,0:02:07.69,Default,,0,0,0,,Oh, that's right, it's commander.
+Dialogue: 10,0:02:08.18,0:02:13.11,Default,,0,0,0,,I heard that you're the confidant of Admiral Reinhard von Müsel.
+Dialogue: 10,0:02:13.60,0:02:17.93,Default,,0,0,0,,Commander, this is retired\N Vice Admiral Christoph von Basel,
+Dialogue: 10,0:02:17.93,0:02:20.13,Default,,0,0,0,,my old friend.
+Dialogue: 10,0:02:20.13,0:02:21.29,Default,,0,0,0,,Where's Johanna?
+Dialogue: 10,0:02:22.43,0:02:24.60,Default,,0,0,0,,She's suffering from\N a bad case of space sickness,
+Dialogue: 10,0:02:24.60,0:02:27.25,Default,,0,0,0,,so she excused herself\N to go rest in the room.
+Dialogue: 10,0:02:27.25,0:02:29.21,Default,,0,0,0,,You'll be able to see her at dinner.
+Dialogue: 10,0:02:29.75,0:02:30.85,Default,,0,0,0,,I see...
+Dialogue: 10,0:02:31.27,0:02:33.13,Default,,0,0,0,,Ah, please pay it no mind.
+Dialogue: 10,0:02:39.60,0:02:42.93,Default,,0,0,0,,It seems you saved my old friend\N from danger yesterday,
+Dialogue: 10,0:02:43.52,0:02:46.85,Default,,0,0,0,,and if I may be so bold,\N I'd like to thank you as well.
+Dialogue: 10,0:02:48.68,0:02:51.73,Default,,0,0,0,,Someone tried to kill me this morning as well.
+Dialogue: 10,0:02:52.08,0:02:53.28,Default,,0,0,0,,Oh?
+Dialogue: 10,0:02:53.95,0:02:57.62,Default,,0,0,0,,So, yesterday's incident wasn't isolated,
+Dialogue: 10,0:02:57.62,0:03:01.54,Default,,0,0,0,,but part of a chain,\N is what you're saying, is it?
+Dialogue: 10,0:03:01.95,0:03:04.89,Default,,0,0,0,,Isn't it natural to assume so?
+Dialogue: 10,0:03:05.56,0:03:07.77,Default,,0,0,0,,That's quite an interesting story.
+Dialogue: 10,0:03:08.22,0:03:13.01,Default,,0,0,0,,If my old friend has been dragged into some sort of illegal plot, I refuse to stand by silently.
+Dialogue: 10,0:03:13.01,0:03:14.47,Default,,0,0,0,,I'd like to know about it in detail.
+Dialogue: 10,0:03:14.47,0:03:18.85,Default,,0,0,0,,I'm hesitant to say anything further.
+Dialogue: 10,0:03:18.85,0:03:22.60,Default,,0,0,0,,I was forbidden to discuss the matter by the man in charge of keeping public order,
+Dialogue: 10,0:03:22.60,0:03:24.89,Default,,0,0,0,,and I mustn't make thoughtless deductions.
+Dialogue: 10,0:03:24.89,0:03:28.83,Default,,0,0,0,,So, you can only talk about a bit of it?
+Dialogue: 10,0:03:28.83,0:03:32.73,Default,,0,0,0,,Yes, honestly, just a bit.
+Dialogue: 10,0:03:41.03,0:03:45.06,Default,,0,0,0,,By the way, when did your ship arrive today, Your Excellency?
+Dialogue: 10,0:03:46.27,0:03:50.50,Default,,0,0,0,,I think it was 1030, but what about it?
+Dialogue: 10,0:03:51.02,0:03:53.92,Default,,0,0,0,,No, it's nothing.
+Dialogue: 10,0:04:20.89,0:04:23.06,Default,,0,0,0,,{\i1}It really is strange.
+Dialogue: 10,0:04:23.06,0:04:27.81,Default,,0,0,0,,{\i1}It seems that Herr Basel absolutely wants it to be thought that he arrived here today.
+Dialogue: 10,0:04:27.81,0:04:32.59,Default,,0,0,0,,{\i1}But he must have realized that I'm harboring doubts about that.
+Dialogue: 10,0:04:33.02,0:04:34.85,Default,,0,0,0,,Look, Mama!
+Dialogue: 10,0:04:36.97,0:04:41.51,Default,,0,0,0,,{\i1}All that's left is to see\N what form his reaction will take.
+Dialogue: 10,0:04:41.51,0:04:42.72,Default,,0,0,0,,{\i1}However...
+Dialogue: 10,0:04:54.93,0:04:58.12,Default,,0,0,0,,{\i1}It seems like people just keep getting worse and worse.
+Dialogue: 10,0:05:34.81,0:05:35.97,Default,,0,0,0,,Do you see that?
+Dialogue: 10,0:05:35.97,0:05:37.31,Default,,0,0,0,,What's with him?
+Dialogue: 10,0:06:06.12,0:06:07.39,Default,,0,0,0,,Come on!
+Dialogue: 10,0:07:22.02,0:07:24.22,Default,,0,0,0,,{\i1}So it was a trap.
+Dialogue: 10,0:07:24.22,0:07:26.64,Default,,0,0,0,,{\i1}Five people is a bit more\N than I expected, though.
+Dialogue: 10,0:08:13.47,0:08:16.56,Default,,0,0,0,,All right, I bet 500 marks on the redhead!
+Dialogue: 10,0:08:16.56,0:08:18.22,Default,,0,0,0,,Hey, are you sure?
+Dialogue: 10,0:08:18.22,0:08:20.06,Default,,0,0,0,,He's all alone.
+Dialogue: 10,0:08:20.06,0:08:21.56,Default,,0,0,0,,That's what I'm saying!
+Dialogue: 10,0:08:21.56,0:08:23.22,Default,,0,0,0,,He must be strong, right?
+Dialogue: 10,0:08:23.22,0:08:26.15,Default,,0,0,0,,Enough to take a handicap of five-to-one.
+Dialogue: 10,0:08:26.15,0:08:27.90,Default,,0,0,0,,I'm betting on him!
+Dialogue: 10,0:08:27.90,0:08:30.82,Default,,0,0,0,,You're betting 500 on the other five guys!
+Dialogue: 10,0:08:30.82,0:08:32.72,Default,,0,0,0,,Don't go making bets for me!
+Dialogue: 10,0:08:45.35,0:08:46.42,Default,,0,0,0,,It's real!
+Dialogue: 10,0:08:48.14,0:08:49.47,Default,,0,0,0,,Call the police!
+Dialogue: 10,0:08:50.56,0:08:52.89,Default,,0,0,0,,I see, so it really {\i1}is{\i0} real!
+Dialogue: 10,0:08:52.89,0:08:55.72,Default,,0,0,0,,All right, I'm raising my bet to a thousand!
+Dialogue: 10,0:08:55.72,0:08:57.48,Default,,0,0,0,,That's how much you're worth!
+Dialogue: 10,0:08:57.48,0:08:59.73,Default,,0,0,0,,Give it your all, Ginger!
+Dialogue: 10,0:08:59.73,0:09:02.65,Default,,0,0,0,,I'm entrusting you with my life!
+Dialogue: 10,0:09:10.15,0:09:11.27,Default,,0,0,0,,{\i1}That's two!
+Dialogue: 10,0:09:11.27,0:09:12.77,Default,,0,0,0,,Screw you!
+Dialogue: 10,0:09:40.43,0:09:41.44,Default,,0,0,0,,Shit!
+Dialogue: 10,0:09:44.31,0:09:45.39,Default,,0,0,0,,Oh no!
+Dialogue: 10,0:09:45.39,0:09:46.22,Default,,0,0,0,,Damn it!
+Dialogue: 10,0:09:46.22,0:09:48.73,Default,,0,0,0,,Below! Head to the lowest floor!
+Dialogue: 10,0:09:48.73,0:09:49.56,Default,,0,0,0,,Sir!
+Dialogue: 10,0:09:51.97,0:09:53.64,Default,,0,0,0,,Are you injured, Commander?
+Dialogue: 10,0:09:53.64,0:09:54.66,Default,,0,0,0,,No, I'm okay.
+Dialogue: 10,0:09:55.32,0:09:56.99,Default,,0,0,0,,You really saved me.
+Dialogue: 10,0:09:56.99,0:09:59.33,Default,,0,0,0,,I'm grateful that you took\N appropriate measures.
+Dialogue: 10,0:10:00.87,0:10:04.04,Default,,0,0,0,,We were contacted by the security center.
+Dialogue: 10,0:10:04.04,0:10:07.80,Default,,0,0,0,,They said that the monitors for\N the flying ball court weren't working.
+Dialogue: 10,0:10:07.80,0:10:12.51,Default,,0,0,0,,No matter how thickheaded I may be,\N I of course had a bad premonition.
+Dialogue: 10,0:10:13.15,0:10:14.47,Default,,0,0,0,,Still, that was great work,
+Dialogue: 10,0:10:14.47,0:10:18.89,Default,,0,0,0,,to fight your way through a situation where it was five-to-one, Commander.
+Dialogue: 10,0:10:18.89,0:10:21.10,Default,,0,0,0,,If you had come three minutes later,
+Dialogue: 10,0:10:21.10,0:10:23.73,Default,,0,0,0,,I wouldn't have been able to hear your compliments.
+Dialogue: 10,0:10:23.73,0:10:26.94,Default,,0,0,0,,Well, the timing for flipping\N the switch was tricky.
+Dialogue: 10,0:10:26.94,0:10:28.93,Default,,0,0,0,,It was superb.
+Dialogue: 10,0:10:30.94,0:10:33.36,Default,,0,0,0,,We found the man who fled\N on the lower floors,
+Dialogue: 10,0:10:33.36,0:10:35.87,Default,,0,0,0,,and cornered him on the terrace under the waterfall, but...
+Dialogue: 10,0:10:35.87,0:10:36.53,Default,,0,0,0,,What is it?
+Dialogue: 10,0:10:36.95,0:10:38.95,Default,,0,0,0,,He's taken a hostage.
+Dialogue: 10,0:10:39.29,0:10:40.35,Default,,0,0,0,,What?!
+Dialogue: 10,0:10:41.22,0:10:42.56,Default,,0,0,0,,Let's go!
+Dialogue: 10,0:10:55.89,0:10:56.84,Default,,0,0,0,,Over there!
+Dialogue: 10,0:10:59.76,0:11:01.68,Default,,0,0,0,,Can't you see this knife?!
+Dialogue: 10,0:11:01.68,0:11:02.60,Default,,0,0,0,,Stop!
+Dialogue: 10,0:11:03.31,0:11:04.52,Default,,0,0,0,,Let her go!
+Dialogue: 10,0:11:04.52,0:11:05.97,Default,,0,0,0,,Don't come any closer!
+Dialogue: 10,0:11:05.97,0:11:06.94,Default,,0,0,0,,If you do...
+Dialogue: 10,0:11:10.72,0:11:12.06,Default,,0,0,0,,This is bad.
+Dialogue: 10,0:11:19.62,0:11:22.33,Default,,0,0,0,,Superintendent, can I borrow your gun?
+Dialogue: 10,0:11:25.29,0:11:27.43,Default,,0,0,0,,You couldn't possibly hit him at this range.
+Dialogue: 10,0:11:27.43,0:11:29.00,Default,,0,0,0,,I'll give it a try.
+Dialogue: 10,0:11:29.00,0:11:29.71,Default,,0,0,0,,But...
+Dialogue: 10,0:11:30.06,0:11:30.92,Default,,0,0,0,,Hurry!
+Dialogue: 10,0:11:50.19,0:11:51.81,Default,,0,0,0,,A spaceship!
+Dialogue: 10,0:11:51.81,0:11:53.73,Default,,0,0,0,,Prepare a spaceship for me!
+Dialogue: 10,0:11:53.73,0:11:54.65,Default,,0,0,0,,And also...
+Dialogue: 10,0:12:01.58,0:12:03.91,Default,,0,0,0,,Now! Grab him!
+Dialogue: 10,0:12:07.02,0:12:09.29,Default,,0,0,0,,Superintendent, we've secured the suspect.
+Dialogue: 10,0:12:09.29,0:12:10.67,Default,,0,0,0,,The hostage is safe, as well!
+Dialogue: 10,0:12:10.67,0:12:11.79,Default,,0,0,0,,I see...
+Dialogue: 10,0:12:11.79,0:12:14.17,Default,,0,0,0,,My, that's quite some skill!
+Dialogue: 10,0:12:14.17,0:12:16.85,Default,,0,0,0,,To aim for the knife rather than to kill!
+Dialogue: 10,0:12:16.85,0:12:17.76,Default,,0,0,0,,Thanks.
+Dialogue: 10,0:12:18.77,0:12:21.18,Default,,0,0,0,,I'll let you hold on to that.
+Dialogue: 10,0:12:30.56,0:12:33.32,Default,,0,0,0,,{\i1}So shooting a gun can be useful every once in a while too, huh?
+Dialogue: 10,0:12:33.32,0:12:35.36,Default,,0,0,0,,The other four may have died,
+Dialogue: 10,0:12:35.77,0:12:38.27,Default,,0,0,0,,but it's a big thing, having captured one of them alive.
+Dialogue: 10,0:12:38.27,0:12:40.41,Default,,0,0,0,,We'll be able to get something out of him, don't you think?
+Dialogue: 10,0:12:40.41,0:12:42.62,Default,,0,0,0,,They may have just been hired.
+Dialogue: 10,0:12:42.62,0:12:44.77,Default,,0,0,0,,By retired Vice Admiral Basel?
+Dialogue: 10,0:12:47.02,0:12:48.46,Default,,0,0,0,,Was that it?
+Dialogue: 10,0:12:53.35,0:12:56.52,Default,,0,0,0,,I was curious about what you said,
+Dialogue: 10,0:12:56.52,0:12:58.80,Default,,0,0,0,,so I did a little checking into things.
+Dialogue: 10,0:12:58.80,0:13:02.14,Default,,0,0,0,,And I discovered one or two items of interest.
+Dialogue: 10,0:13:02.14,0:13:03.76,Default,,0,0,0,,And those are?
+Dialogue: 10,0:13:03.76,0:13:06.43,Default,,0,0,0,,You're aware of the first matter.
+Dialogue: 10,0:13:06.43,0:13:11.10,Default,,0,0,0,,The Basels arrived on Kreuznach III\N earlier than scheduled,
+Dialogue: 10,0:13:11.10,0:13:12.98,Default,,0,0,0,,and have been lodging in a hotel.
+Dialogue: 10,0:13:12.98,0:13:15.94,Default,,0,0,0,,I figured that out quickly,
+Dialogue: 10,0:13:15.94,0:13:20.40,Default,,0,0,0,,though it would have\N been nice had you told me.
+Dialogue: 10,0:13:20.40,0:13:23.41,Default,,0,0,0,,But there's something\N that concerns me more,
+Dialogue: 10,0:13:23.41,0:13:26.93,Default,,0,0,0,,and I'll of course tell you.
+Dialogue: 10,0:13:29.68,0:13:31.71,Default,,0,0,0,,Just as I told you,
+Dialogue: 10,0:13:31.71,0:13:36.61,Default,,0,0,0,,the spaceman in question was stationed with the Keyserling Fleet three years ago.
+Dialogue: 10,0:13:36.61,0:13:38.84,Default,,0,0,0,,But when I looked into it further,
+Dialogue: 10,0:13:38.84,0:13:43.18,Default,,0,0,0,,he was assigned to the supply unit\N within the fleet.
+Dialogue: 10,0:13:43.18,0:13:44.34,Default,,0,0,0,,The supply unit?
+Dialogue: 10,0:13:44.34,0:13:48.39,Default,,0,0,0,,Right, he was apparently\N aboard a transport ship.
+Dialogue: 10,0:13:48.39,0:13:52.90,Default,,0,0,0,,And the one in charge of supplies in the Keyserling Fleet at the time
+Dialogue: 10,0:13:52.90,0:13:57.78,Default,,0,0,0,,was the senior rear staff officer,\N Rear Admiral Basel.
+Dialogue: 10,0:13:58.69,0:14:02.85,Default,,0,0,0,,What's even more important is the fact that,\N just before the Battle of Arlesheim,
+Dialogue: 10,0:14:02.85,0:14:07.35,Default,,0,0,0,,Rear Admiral Basel was under investigation by the military police
+Dialogue: 10,0:14:07.35,0:14:10.62,Default,,0,0,0,,for suspected illegal possession of the drug thyoxine.
+Dialogue: 10,0:14:15.02,0:14:16.46,Default,,0,0,0,,Although he was acquitted,
+Dialogue: 10,0:14:17.18,0:14:23.80,Default,,0,0,0,,the deciding factor was the testimony\N of his superior at the time,
+Dialogue: 10,0:14:24.13,0:14:27.35,Default,,0,0,0,,Vice Admiral Keyserling.
+Dialogue: 10,0:14:32.02,0:14:34.81,Default,,0,0,0,,The way I figure it,
+Dialogue: 10,0:14:34.81,0:14:39.90,Default,,0,0,0,,the whole of the former Keyserling Fleet\N was contaminated by these drugs.
+Dialogue: 10,0:14:39.90,0:14:43.68,Default,,0,0,0,,And the ones in control were Commander Keyserling
+Dialogue: 10,0:14:43.68,0:14:46.82,Default,,0,0,0,,and Senior Rear Staff Officer Basel.
+Dialogue: 10,0:14:46.82,0:14:48.27,Default,,0,0,0,,After the two retired,
+Dialogue: 10,0:14:48.27,0:14:54.46,Default,,0,0,0,,they continued to use the organization they left behind to keep smuggling drugs,
+Dialogue: 10,0:14:54.46,0:14:59.97,Default,,0,0,0,,but some sort of internal strife occurred, leading to this string of incidents.
+Dialogue: 10,0:14:59.97,0:15:01.74,Default,,0,0,0,,What do you think?
+Dialogue: 10,0:15:01.74,0:15:02.76,Default,,0,0,0,,Do you have any evidence?
+Dialogue: 10,0:15:02.76,0:15:05.14,Default,,0,0,0,,None, for now.
+Dialogue: 10,0:15:05.76,0:15:10.18,Default,,0,0,0,,I think we may get some\N if the man we arrested testifies,
+Dialogue: 10,0:15:10.18,0:15:14.81,Default,,0,0,0,,but like you said,\N he may have just been hired.
+Dialogue: 10,0:15:14.81,0:15:17.68,Default,,0,0,0,,So it's a faint hope, right?
+Dialogue: 10,0:15:19.22,0:15:22.89,Default,,0,0,0,,Could I have a little time?
+Dialogue: 10,0:15:29.35,0:15:30.85,Default,,0,0,0,,Commander?
+Dialogue: 10,0:15:33.70,0:15:36.08,Default,,0,0,0,,Ah, thank you for visiting.
+Dialogue: 10,0:15:36.58,0:15:37.97,Default,,0,0,0,,Please, come in.
+Dialogue: 10,0:15:37.97,0:15:39.31,Default,,0,0,0,,Pardon me.
+Dialogue: 10,0:15:45.22,0:15:46.97,Default,,0,0,0,,Would you like some coffee or something?
+Dialogue: 10,0:15:46.97,0:15:48.56,Default,,0,0,0,,No, I'm fine.
+Dialogue: 10,0:15:58.81,0:16:01.47,Default,,0,0,0,,During the time\N of the Battle of Arlesheim,
+Dialogue: 10,0:16:01.47,0:16:05.82,Default,,0,0,0,,you were a fleet commander, and Vice Admiral Basel—
+Dialogue: 10,0:16:05.82,0:16:08.24,Default,,0,0,0,,no, he was a rear admiral at the time,
+Dialogue: 10,0:16:08.24,0:16:12.06,Default,,0,0,0,,was the senior rear staff officer and was in charge of the supply division.
+Dialogue: 10,0:16:12.47,0:16:13.62,Default,,0,0,0,,That's correct, isn't it?
+Dialogue: 10,0:16:16.54,0:16:21.92,Default,,0,0,0,,At the time, Rear Admiral Basel was suspected of possessing the drug thyoxine,
+Dialogue: 10,0:16:21.92,0:16:26.06,Default,,0,0,0,,and was being investigated\N by the military police.
+Dialogue: 10,0:16:27.26,0:16:33.06,Default,,0,0,0,,Furthermore, it was your testimony that dispelled that suspicion
+Dialogue: 10,0:16:33.06,0:16:34.60,Default,,0,0,0,,and earned him an acquittal.
+Dialogue: 10,0:16:35.10,0:16:39.31,Default,,0,0,0,,And it was roughly a month later\N that the Imperial forces
+Dialogue: 10,0:16:39.31,0:16:41.36,Default,,0,0,0,,faced a crushing defeat at Arlesheim.
+Dialogue: 10,0:16:41.86,0:16:44.19,Default,,0,0,0,,What are you getting at?
+Dialogue: 10,0:16:44.78,0:16:47.11,Default,,0,0,0,,Was it not the spread of vaporized thyoxine,
+Dialogue: 10,0:16:48.78,0:16:52.99,Default,,0,0,0,,and the fact that the officers and men had fallen into acute drug addiction
+Dialogue: 10,0:16:52.99,0:16:56.56,Default,,0,0,0,,that caused the Imperial forces to fall apart?
+Dialogue: 10,0:17:01.50,0:17:05.51,Default,,0,0,0,,You didn't make that assertion during the military tribunal.
+Dialogue: 10,0:17:05.51,0:17:09.97,Default,,0,0,0,,If you had, then it would have been\N Rear Admiral Basel's crime that was questioned.
+Dialogue: 10,0:17:12.55,0:17:16.89,Default,,0,0,0,,Through your silence, you protected\N the man who was once your rival in love.
+Dialogue: 10,0:17:17.72,0:17:18.81,Default,,0,0,0,,Didn't you?
+Dialogue: 10,0:17:21.85,0:17:23.19,Default,,0,0,0,,Why?
+Dialogue: 10,0:17:23.19,0:17:27.39,Default,,0,0,0,,Why did you need to go so far to cover for Rear Admiral Basel?
+Dialogue: 10,0:17:29.56,0:17:32.32,Default,,0,0,0,,{\i1}Isn't that too one-sided of a sacrifice?!
+Dialogue: 10,0:17:32.32,0:17:36.37,Default,,0,0,0,,{\i1}Because of that, he was demoted and forced out of the military,
+Dialogue: 10,0:17:36.37,0:17:41.78,Default,,0,0,0,,{\i1}while Basel was promoted to vice admiral,\N reversing their positions.
+Dialogue: 10,0:17:51.93,0:17:54.77,Default,,0,0,0,,It's not such a difficult question.
+Dialogue: 10,0:17:56.10,0:17:57.77,Default,,0,0,0,,The man that she—
+Dialogue: 10,0:17:57.77,0:18:03.15,Default,,0,0,0,,that Johanna chose mustn't be a criminal.
+Dialogue: 10,0:18:05.02,0:18:11.02,Default,,0,0,0,,Johanna chose a man who suited her:
+Dialogue: 10,0:18:12.11,0:18:14.91,Default,,0,0,0,,a suitable, pure man.
+Dialogue: 10,0:18:15.43,0:18:16.77,Default,,0,0,0,,There's no way!
+Dialogue: 10,0:18:31.43,0:18:33.60,Default,,0,0,0,,{\i1}Should this be called faith?
+Dialogue: 10,0:18:33.60,0:18:35.60,Default,,0,0,0,,{\i1}Or perhaps a delusion?
+Dialogue: 10,0:18:36.14,0:18:40.56,Default,,0,0,0,,{\i1\t(3061,4396,\c&H080606&\3c&H080606&\4c&H080606&)}Is it something that I can criticize with rationality and theories?
+Dialogue: 10,0:18:53.35,0:18:56.66,Default,,0,0,0,,But what of your honor, Your Excellency?
+Dialogue: 10,0:18:56.66,0:18:59.98,Default,,0,0,0,,My honor is of little importance.
+Dialogue: 10,0:18:59.98,0:19:06.17,Default,,0,0,0,,In the first place, it's a fact that I was unable to hold back the chaotic stampede of my fleet.
+Dialogue: 10,0:19:06.17,0:19:09.34,Default,,0,0,0,,The military tribunal did not cause me to fall unfairly.
+Dialogue: 10,0:19:09.75,0:19:11.67,Default,,0,0,0,,Then let me rephrase it.
+Dialogue: 10,0:19:11.67,0:19:14.97,Default,,0,0,0,,What's unfair isn't that you were judged for a crime,
+Dialogue: 10,0:19:14.97,0:19:18.30,Default,,0,0,0,,but that Vice Admiral Basel\N escaped from his!
+Dialogue: 10,0:19:18.30,0:19:22.68,Default,,0,0,0,,Do you not have any intention of offering testimony in order to right that wrong?
+Dialogue: 10,0:19:22.68,0:19:25.94,Default,,0,0,0,,No, I can't do that, Commander.
+Dialogue: 10,0:19:25.94,0:19:29.56,Default,,0,0,0,,If I were to assist in unmasking him,
+Dialogue: 10,0:19:29.56,0:19:35.20,Default,,0,0,0,,it could be said that I forgot forty years for the sake of unsightly jealousy.
+Dialogue: 10,0:19:36.03,0:19:37.68,Default,,0,0,0,,Pardon my words, Your Excellency.
+Dialogue: 10,0:19:37.68,0:19:39.03,Default,,0,0,0,,Have you not put up with...
+Dialogue: 10,0:19:39.83,0:19:45.35,Default,,0,0,0,,the disgrace of being called an incompetent coward?
+Dialogue: 10,0:19:46.54,0:19:49.96,Default,,0,0,0,,You may be able to put up with that dishonor\N for the sake of the one you love,
+Dialogue: 10,0:19:49.96,0:19:53.38,Default,,0,0,0,,but you can't do anything for the sake of those who were violated by the drugs?!
+Dialogue: 10,0:19:53.84,0:19:55.26,Default,,0,0,0,,Is that what you're saying?
+Dialogue: 10,0:20:14.93,0:20:16.27,Default,,0,0,0,,It seems...
+Dialogue: 10,0:20:16.99,0:20:19.85,Default,,0,0,0,,I forgot to say this before.
+Dialogue: 10,0:20:20.97,0:20:23.03,Default,,0,0,0,,To be young...
+Dialogue: 10,0:20:23.03,0:20:28.77,Default,,0,0,0,,is to seek social justice without hesitation.
+Dialogue: 10,0:20:29.54,0:20:34.10,Default,,0,0,0,,Three years ago, I had already lost that youth.
+Dialogue: 10,0:20:34.89,0:20:38.22,Default,,0,0,0,,I didn't want her to be unhappy.
+Dialogue: 10,0:20:38.22,0:20:40.68,Default,,0,0,0,,That was all that was in my heart.
+Dialogue: 10,0:20:41.31,0:20:44.64,Default,,0,0,0,,But sometimes sincerity and affection
+Dialogue: 10,0:20:44.64,0:20:49.60,Default,,0,0,0,,can become nothing but a burden for those who have exhausted them.
+Dialogue: 10,0:20:50.52,0:20:53.57,Default,,0,0,0,,Life isn't elementary level mathematics.
+Dialogue: 10,0:20:53.57,0:20:56.94,Default,,0,0,0,,You can't solve everything with an equation.
+Dialogue: 10,0:20:57.53,0:21:02.07,Default,,0,0,0,,If I knew how great a result I'd get back
+Dialogue: 10,0:21:02.07,0:21:04.28,Default,,0,0,0,,for how much love I poured in,
+Dialogue: 10,0:21:04.28,0:21:07.85,Default,,0,0,0,,life would be so simple and clear!
+Dialogue: 10,0:21:11.46,0:21:15.25,Default,,0,0,0,,You're right, Commander.
+Dialogue: 10,0:21:15.25,0:21:16.80,Default,,0,0,0,,More so than I am.
+Dialogue: 10,0:21:17.30,0:21:21.30,Default,,0,0,0,,If I had spoken the truth three years ago,
+Dialogue: 10,0:21:21.30,0:21:27.77,Default,,0,0,0,,I could have at least stopped further outbreaks of thyoxine addiction!
+Dialogue: 10,0:21:28.60,0:21:34.81,Default,,0,0,0,,For the sake of my sentimentality,\N I sacrificed a great number of soldiers.
+Dialogue: 10,0:21:34.81,0:21:40.47,Default,,0,0,0,,They had people they loved, and things they wanted to gain and protect...
+Dialogue: 10,0:21:41.02,0:21:42.35,Default,,0,0,0,,I'm...
+Dialogue: 10,0:21:42.35,0:21:44.49,Default,,0,0,0,,I'm an incorrigible narcissist.
+Dialogue: 10,0:21:44.49,0:21:48.69,Default,,0,0,0,,I wasn't able to bring anyone joy.
+Dialogue: 10,0:21:50.60,0:21:54.60,Default,,0,0,0,,{\i1}This man's love for Frau Basel requires no compensation.
+Dialogue: 10,0:21:55.18,0:21:58.68,Default,,0,0,0,,{\i1}Should such a thing be exalted?
+Dialogue: 10,0:21:59.34,0:22:03.81,Default,,0,0,0,,{\i1}Or is it just egotism?
+Dialogue: 10,0:22:08.27,0:22:12.69,Default,,0,0,0,,{\i1}While watching Keyserling tormented by regrets and self-condemnation,
+Dialogue: 10,0:22:12.69,0:22:15.97,Default,,0,0,0,,{\i1}Kircheis saw himself again and again.
+Dialogue: 10,0:22:16.86,0:22:22.68,Default,,0,0,0,,{\i1}The differences and similarities between Keyserling's circle of three and that of his own,
+Dialogue: 10,0:22:22.68,0:22:25.85,Default,,0,0,0,,{\i1}and what his own future would be like.
+Dialogue: 10,0:22:26.56,0:22:31.25,Default,,0,0,0,,{\i1}However, he couldn't allow himself to be immersed in these strong emotions forever.
+Dialogue: 10,0:22:31.25,0:22:35.90,Default,,0,0,0,,{\i1}For the conclusion to this incident was right before his eyes, after all.
+Dialogue: 10,0:24:47.06,0:24:49.88,Default,,0,0,0,,Kircheis is finally closing in on the truth behind the incident.
+Dialogue: 10,0:24:50.30,0:24:55.60,Default,,0,0,0,,But to make Basel's crimes clear\N and wipe away Keyserling's disgrace,
+Dialogue: 10,0:24:55.60,0:24:58.81,Default,,0,0,0,,the cooperation of Basel's wife\N Johanna is essential.
+Dialogue: 10,0:24:59.39,0:25:04.39,Default,,0,0,0,,Before he can gain that, an extremely harsh obstacle stands in Kircheis' path.
+Dialogue: 10,0:25:05.18,0:25:07.69,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes Gaiden:
+Dialogue: 10,0:25:07.69,0:25:10.28,Default,,0,0,0,,Disgrace, Kapitel IV.
+Dialogue: 10,0:25:10.28,0:25:13.92,Default,,0,0,0,,Imbue the time that was lost\N with your longing.
+Dialogue: 0,0:00:13.79,0:00:20.12,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\blur0.5\fs36\c&H000000&\1a&HFF&\t(1455,1500,\1a&H00&)\t(5240,5285,\1a&HFF&)}Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:00:13.79,0:00:20.12,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\bord0\blur0.5\fs36\shad0.1\4a&HFF&}Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:04:03.35,0:04:09.77,Signs,,0,0,0,,{\pos(230,207)\fad(970,970)\blur0.4\c&H000000&\1a&HFF&\t(925,970,\1a&H00&)\t(5450,5495,\1a&HFF&)}Disgrace
+Dialogue: 1,0:04:03.35,0:04:09.77,Signs,,0,0,0,,{\pos(230,207)\fad(970,970)\bord0\blur0.4\c&HBDBDBD&\shad0.1\4a&HFF&}Disgrace
+Dialogue: 0,0:04:03.35,0:04:09.77,Signs,,0,0,0,,{\pos(770,577)\fad(970,970)\blur0.4\c&H000000&\1a&HFF&\t(925,970,\1a&H00&)\t(5450,5495,\1a&HFF&)}Kapitel III
+Dialogue: 1,0:04:03.35,0:04:09.77,Signs,,0,0,0,,{\pos(770,577)\fad(970,970)\bord0\blur0.4\c&HCCCCCC&\shad0.1\4a&HFF&}Kapitel III
+Dialogue: 0,0:22:36.08,0:22:42.09,Signs,,0,0,0,,{\pos(544,586)\fad(1000,510)\blur0.6\fnArial\fscy170\bord2.5\c&H000000&\1a&HFF&\t(955,1000,\1a&H00&)\t(5500,5545,\1a&HFF&)}To be continued next time.
+Dialogue: 1,0:22:36.08,0:22:42.09,Signs,,0,0,0,,{\pos(544,586)\fad(1000,510)\blur0.6\fnArial\fscy170\bord0\shad0.1\4a&HFF&}To be continued next time.
+Dialogue: 0,0:24:44.88,0:24:49.88,Signs,,0,0,0,,{\pos(483,320)\blur0.5\fnAlexandria\b1\bord3\fs80\c&H000000&}NEXT EPISODE
+Dialogue: 1,0:24:44.88,0:24:49.88,Signs,,0,0,0,,{\pos(483,320)\blur0.5\fnAlexandria\b1\bord0\fs80\shad0.1\4a&HFF&}NEXT EPISODE
+Dialogue: 0,0:25:04.90,0:25:14.91,Signs,,0,0,0,,{\pos(491,240)\blur0.5\c&H000000&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:25:04.90,0:25:14.91,Signs,,0,0,0,,{\pos(491,240)\bord0\blur0.5\shad0.1\4a&HFF&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:25:04.90,0:25:14.91,Signs,,0,0,0,,{\pos(480,535)\blur0.5\c&H000000&}Disgrace, Kapitel IV
+Dialogue: 1,0:25:04.90,0:25:14.91,Signs,,0,0,0,,{\pos(480,535)\bord0\blur0.5\shad0.1\4a&HFF&}Disgrace, Kapitel IV
+Dialogue: 0,0:22:51.10,0:23:00.11,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8560,8605,\1a&HFF&)}When I feel empty and want to throw my life away
+Dialogue: 1,0:22:51.10,0:23:00.11,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}When I feel empty and want to throw my life away
+Dialogue: 0,0:23:00.11,0:23:07.74,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(7210,7255,\1a&HFF&)}And when I even want to die
+Dialogue: 1,0:23:00.11,0:23:07.74,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}And when I even want to die
+Dialogue: 0,0:23:08.41,0:23:17.25,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8380,8425,\1a&HFF&)}Or even when it's barely scratched
+Dialogue: 1,0:23:08.41,0:23:17.25,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Or even when it's barely scratched
+Dialogue: 0,0:23:17.25,0:23:27.05,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(9360,9405,\1a&HFF&)}My body heals in almost no time
+Dialogue: 1,0:23:17.25,0:23:27.05,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}My body heals in almost no time
+Dialogue: 0,0:23:28.30,0:23:36.90,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8160,8205,\1a&HFF&)}When I feel I can't find meaning in my life
+Dialogue: 1,0:23:28.30,0:23:36.90,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}When I feel I can't find meaning in my life
+Dialogue: 0,0:23:36.90,0:23:44.61,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(7290,7335,\1a&HFF&)}And assume it has value
+Dialogue: 1,0:23:36.90,0:23:44.61,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}And assume it has value
+Dialogue: 0,0:23:45.32,0:23:52.58,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6810,6855,\1a&HFF&)}This body chooses to go on living
+Dialogue: 1,0:23:45.32,0:23:52.58,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}This body chooses to go on living
+Dialogue: 0,0:23:52.91,0:24:01.92,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8600,8645,\1a&HFF&)}It's the mystery of life
+Dialogue: 1,0:23:52.91,0:24:01.92,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}It's the mystery of life
+Dialogue: 0,0:24:05.34,0:24:12.18,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6410,6455,\1a&HFF&)}When I die, I'm sure
+Dialogue: 1,0:24:05.34,0:24:12.18,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}When I die, I'm sure
+Dialogue: 0,0:24:12.18,0:24:16.02,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(3400,3445,\1a&HFF&)}I won't think about
+Dialogue: 1,0:24:12.18,0:24:16.02,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}I won't think about
+Dialogue: 0,0:24:16.02,0:24:21.15,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4690,4735,\1a&HFF&)}The things that I accomplished
+Dialogue: 1,0:24:16.02,0:24:21.15,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}The things that I accomplished
+Dialogue: 0,0:24:22.23,0:24:28.70,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6020,6065,\1a&HFF&)}When I die, all I want is to go quietly
+Dialogue: 1,0:24:22.23,0:24:28.70,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}When I die, all I want is to go quietly
+Dialogue: 0,0:24:28.70,0:24:40.71,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(11580,11625,\1a&HFF&)}With a smile upon my face
+Dialogue: 1,0:24:28.70,0:24:40.71,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}With a smile upon my face
+Dialogue: 0,0:22:51.10,0:23:00.11,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8560,8605,\1a&HFF&)}Munashisa ni inochi sutesaritai to
+Dialogue: 1,0:22:51.10,0:23:00.11,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Munashisa ni inochi sutesaritai to
+Dialogue: 0,0:23:00.11,0:23:07.74,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(7210,7255,\1a&HFF&)}Shinitai to omou toki sae
+Dialogue: 1,0:23:00.11,0:23:07.74,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Shinitai to omou toki sae
+Dialogue: 0,0:23:08.41,0:23:17.25,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8380,8425,\1a&HFF&)}Kono karada wa kasurikizu sae
+Dialogue: 1,0:23:08.41,0:23:17.25,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Kono karada wa kasurikizu sae
+Dialogue: 0,0:23:17.25,0:23:27.05,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(9360,9405,\1a&HFF&)}Toki wo okazu iyasou to shiteru
+Dialogue: 1,0:23:17.25,0:23:27.05,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Toki wo okazu iyasou to shiteru
+Dialogue: 0,0:23:28.30,0:23:36.90,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8160,8205,\1a&HFF&)}Jinsei ni imi ga mitsukaranai to
+Dialogue: 1,0:23:28.30,0:23:36.90,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Jinsei ni imi ga mitsukaranai to
+Dialogue: 0,0:23:36.90,0:23:44.61,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(7290,7335,\1a&HFF&)}Kai nai to kimekondemo
+Dialogue: 1,0:23:36.90,0:23:44.61,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Kai nai to kimekondemo
+Dialogue: 0,0:23:45.32,0:23:52.58,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6810,6855,\1a&HFF&)}Kono karada wa ikiru koto wo
+Dialogue: 1,0:23:45.32,0:23:52.58,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Kono karada wa ikiru koto wo
+Dialogue: 0,0:23:52.91,0:24:01.92,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8600,8645,\1a&HFF&)}Erabi totteiru inochi no fushigi
+Dialogue: 1,0:23:52.91,0:24:01.92,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Erabi totteiru inochi no fushigi
+Dialogue: 0,0:24:05.34,0:24:12.18,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6410,6455,\1a&HFF&)}Watashi ga yuku toki ni wa kitto
+Dialogue: 1,0:24:05.34,0:24:12.18,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Watashi ga yuku toki ni wa kitto
+Dialogue: 0,0:24:12.18,0:24:16.02,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(3400,3445,\1a&HFF&)}Yaritogeta koto
+Dialogue: 1,0:24:12.18,0:24:16.02,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Yaritogeta koto
+Dialogue: 0,0:24:16.02,0:24:21.15,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4690,4735,\1a&HFF&)}Omoi ukabe wa shinai
+Dialogue: 1,0:24:16.02,0:24:21.15,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Omoi ukabe wa shinai
+Dialogue: 0,0:24:22.23,0:24:28.70,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6020,6065,\1a&HFF&)}Watashi ga yuku toki ni wa sotto
+Dialogue: 1,0:24:22.23,0:24:28.70,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Watashi ga yuku toki ni wa sotto
+Dialogue: 0,0:24:28.70,0:24:40.71,Ending-Romaji,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(11580,11625,\1a&HFF&)}Sono omokage hohoemu dake de ii
+Dialogue: 1,0:24:28.70,0:24:40.71,Ending-Romaji,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Sono omokage hohoemu dake de ii
