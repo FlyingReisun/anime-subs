@@ -2,8 +2,10 @@
 
 My modified version of HIDIVE subs.
 
-Translation: HIDIVE/Sentai (Neil Nadelman, Sawa Savage, Matthew Warner) 
+Translation: HIDIVE/Sentai (Neil Nadelman, Sawa Savage, Matthew Warner)
+
 Typesetting: Reisun (with styling borrowed from koala)
+
 Editing, timing, QC: Reisun
 
 Synced to Yurasyk's encode for E01-E02 & E05-24, and Central Anime's encode for E03-04.
