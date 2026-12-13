@@ -1,0 +1,324 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Signs,Quadraat-Bold,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0.1,2,10,10,10,1
+Style: Ending-Lyrics,Crap-AOSL,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,17,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 10,0:02:18.95,0:02:20.04,Default,,0,0,0,,Kircheis.
+Dialogue: 10,0:02:20.66,0:02:22.54,Default,,0,0,0,,Where are you, Kircheis?
+Dialogue: 10,0:02:59.75,0:03:01.08,Default,,0,0,0,,Kircheis!
+Dialogue: 10,0:03:07.16,0:03:10.04,Default,,0,0,0,,State your full name and rank.
+Dialogue: 10,0:03:12.92,0:03:15.59,Default,,0,0,0,,State your full name and rank!
+Dialogue: 10,0:03:24.46,0:03:30.27,Default,,0,0,0,,Sinclair Cerebrese, Vice Admiral,\N Free Planets Alliance.
+Dialogue: 10,0:03:30.82,0:03:35.33,Default,,0,0,0,,I would like to ask for treatment befitting my rank from you.
+Dialogue: 10,0:03:37.83,0:03:40.04,Default,,0,0,0,,Very well, Vice Admiral Cerebrese.
+Dialogue: 10,0:03:41.08,0:03:43.30,Default,,0,0,0,,You are our prisoner.
+Dialogue: 10,0:03:43.30,0:03:47.92,Default,,0,0,0,,If you pledge to not put up any futile resistance, we will return the favor by treating you well.
+Dialogue: 10,0:03:49.75,0:03:52.41,Default,,0,0,0,,I understand. I give you my word.
+Dialogue: 10,0:03:52.41,0:03:54.12,Default,,0,0,0,,I surrender myself to you.
+Dialogue: 10,0:03:55.04,0:03:56.63,Default,,0,0,0,,What is your name?
+Dialogue: 10,0:03:57.29,0:04:00.14,Default,,0,0,0,,Reinhard von Müsel,
+Dialogue: 10,0:04:00.14,0:04:01.96,Default,,0,0,0,,Commodore, Imperial Military.
+Dialogue: 10,0:04:02.54,0:04:03.75,Default,,0,0,0,,{\i1}Commodore{\i0}?
+Dialogue: 10,0:04:06.46,0:04:07.79,Default,,0,0,0,,I see.
+Dialogue: 10,0:04:15.12,0:04:17.46,Default,,0,0,0,,Reporting to Fleet Headquarters:
+Dialogue: 10,0:04:17.46,0:04:19.61,Default,,0,0,0,,Commodore Reinhard von Müsel
+Dialogue: 10,0:04:19.61,0:04:24.29,Default,,0,0,0,,has taken the rebel forces commandant, Sinclair Cerebrese, prisoner.
+Dialogue: 10,0:04:24.91,0:04:29.75,Default,,0,0,0,,This man holds a rank of vice admiral\N in the rebel army,
+Dialogue: 10,0:04:29.75,0:04:33.33,Default,,0,0,0,,and he has pledged to surrender himself to Commodore Müsel.
+Dialogue: 10,0:04:35.59,0:04:36.87,Default,,0,0,0,,I repeat:
+Dialogue: 10,0:04:36.87,0:04:40.04,Default,,0,0,0,,The commandant of the rebel forces,\N Vice Admiral Cerebrese,
+Dialogue: 10,0:04:40.04,0:04:43.21,Default,,0,0,0,,has been taken prisoner by Commodore Reinhard von Müsel.
+Dialogue: 10,0:04:46.43,0:04:51.44,Default,,0,0,0,,{\i1}At this time, the order to retreat was transmitted from Fleet Headquarters to the Imperial forces,
+Dialogue: 10,0:04:51.44,0:04:54.07,Default,,0,0,0,,{\i1}and they were hurriedly\N preparing to withdraw.
+Dialogue: 10,0:05:02.16,0:05:04.83,Default,,0,0,0,,Well, that's quite an achievement.
+Dialogue: 10,0:05:04.83,0:05:08.04,Default,,0,0,0,,Allow me to report that to Fleet Headquarters.
+Dialogue: 10,0:05:08.70,0:05:11.37,Default,,0,0,0,,We've already reported it.
+Dialogue: 10,0:05:11.37,0:05:17.83,Default,,0,0,0,,His Excellency Grimmelshausen is already aware of Commodore Müsel's glorious achievement.
+Dialogue: 10,0:05:20.22,0:05:24.43,Default,,0,0,0,,Lieutenant Kircheis, you're quite...
+Dialogue: 10,0:05:24.83,0:05:29.83,Default,,0,0,0,,No, the loyalty you've shown to your superior is quite admirable.
+Dialogue: 10,0:05:31.94,0:05:35.02,Default,,0,0,0,,However, there are such things as limits.
+Dialogue: 10,0:05:35.02,0:05:38.48,Default,,0,0,0,,I'd like you to confirm again
+Dialogue: 10,0:05:39.12,0:05:42.78,Default,,0,0,0,,that you are an honorable soldier\N of the Galactic Empire,
+Dialogue: 10,0:05:42.78,0:05:45.45,Default,,0,0,0,,and not Commodore Müsel's personal vassal.
+Dialogue: 10,0:05:45.87,0:05:48.33,Default,,0,0,0,,For your sake as well.
+Dialogue: 10,0:05:53.75,0:05:55.41,Default,,0,0,0,,Hey, Kircheis...
+Dialogue: 10,0:05:55.41,0:05:57.21,Default,,0,0,0,,Yes, Lord Reinhard?
+Dialogue: 10,0:05:57.98,0:06:01.30,Default,,0,0,0,,I don't want to cause you any sort of trouble.
+Dialogue: 10,0:06:01.30,0:06:04.25,Default,,0,0,0,,I don't wish to be a burden on you,
+Dialogue: 10,0:06:04.25,0:06:06.18,Default,,0,0,0,,and I'd like to share this accomplishment.
+Dialogue: 10,0:06:06.60,0:06:09.28,Default,,0,0,0,,Those words are more than enough.
+Dialogue: 10,0:06:09.28,0:06:15.66,Default,,0,0,0,,In the first place, we can't cut\N Vice Admiral Cerebrese's body in two.
+Dialogue: 10,0:06:16.29,0:06:20.57,Default,,0,0,0,,It's undoubtedly true that he's your prisoner, Lord Reinhard.
+Dialogue: 10,0:06:21.24,0:06:23.43,Default,,0,0,0,,The achievement is yours.
+Dialogue: 10,0:06:23.43,0:06:26.16,Default,,0,0,0,,You needn't worry about what others may say.
+Dialogue: 10,0:06:34.04,0:06:38.21,Default,,0,0,0,,{\i1}So, the golden-haired brat alone earned the achievement then?
+Dialogue: 10,0:06:39.75,0:06:42.75,Default,,0,0,0,,{\i1}That redhead looks like a simple aide,
+Dialogue: 10,0:06:42.75,0:06:46.22,Default,,0,0,0,,{\i1}but that's not the whole of the matter.
+Dialogue: 10,0:06:46.22,0:06:48.93,Default,,0,0,0,,{\i1}He's been dazzled by the splendid genius\N of the golden-haired brat,
+Dialogue: 10,0:06:48.93,0:06:51.52,Default,,0,0,0,,{\i1}and nobody seems to have realized that.
+Dialogue: 10,0:06:52.08,0:06:56.58,Default,,0,0,0,,{\i1}Still, what about\N the golden-haired brat himself?
+Dialogue: 10,0:06:59.08,0:07:04.11,Default,,0,0,0,,{\i1}If he himself doesn't realize that, then his abilities aren't so great.
+Dialogue: 10,0:07:04.11,0:07:07.75,Default,,0,0,0,,{\i1}He'd just be a peacock:\N all show, and unable to even fly.
+Dialogue: 10,0:07:09.53,0:07:12.58,Default,,0,0,0,,{\i1}And I suppose I'm not\N so worthy of praise myself,
+Dialogue: 10,0:07:12.58,0:07:15.74,Default,,0,0,0,,{\i1}having had that peacock steal away my achievements.
+Dialogue: 10,0:07:15.74,0:07:16.76,Default,,0,0,0,,{\i1}Well, whatever.
+Dialogue: 10,0:07:16.76,0:07:20.46,Default,,0,0,0,,{\i1}I destroyed the base,\N carrying out my initial objective,
+Dialogue: 10,0:07:20.46,0:07:24.67,Default,,0,0,0,,{\i1}and the order to retreat has been given,\N so I should just pull out.
+Dialogue: 10,0:07:25.09,0:07:29.16,Default,,0,0,0,,{\i1}Even when leaving,\N this barren moon looks terrible.
+Dialogue: 10,0:07:29.66,0:07:32.10,Default,,0,0,0,,Once you've finished preparations,\N we're pulling out!
+Dialogue: 10,0:07:44.75,0:07:46.75,Default,,0,0,0,,The Imperial forces are retreating!
+Dialogue: 10,0:07:57.04,0:08:00.21,Default,,0,0,0,,Looks like the both of us made it\N through this, somehow.
+Dialogue: 10,0:08:00.21,0:08:05.63,Default,,0,0,0,,Yeah, looks like the Grim Reaper's carriage\N was so full of bodies,
+Dialogue: 10,0:08:05.63,0:08:08.21,Default,,0,0,0,,he had no room when he came for us.
+Dialogue: 10,0:08:14.96,0:08:16.96,Default,,0,0,0,,They sure hit us hard.
+Dialogue: 10,0:08:20.65,0:08:22.69,Default,,0,0,0,,Linz, I'll leave things here to you.
+Dialogue: 10,0:08:22.69,0:08:24.79,Default,,0,0,0,,I'm going to go check\N on things at headquarters.
+Dialogue: 10,0:08:24.79,0:08:26.69,Default,,0,0,0,,Come with me, Blumhardt.
+Dialogue: 10,0:08:46.04,0:08:49.05,Default,,0,0,0,,Looks like they let them\N penetrate this far in, huh?
+Dialogue: 10,0:08:59.58,0:09:00.27,Default,,0,0,0,,Hey!
+Dialogue: 10,0:09:00.27,0:09:02.31,Default,,0,0,0,,Yes? What is it?
+Dialogue: 10,0:09:02.69,0:09:04.75,Default,,0,0,0,,Who's the KIA?
+Dialogue: 10,0:09:06.29,0:09:11.24,Default,,0,0,0,,Sublieutenant Valery Lynn Fitzsimmons.
+Dialogue: 10,0:09:11.99,0:09:14.79,Default,,0,0,0,,She died in battle from enemy fire.
+Dialogue: 10,0:09:17.91,0:09:21.17,Default,,0,0,0,,Do you wish to see her face, Commander?
+Dialogue: 10,0:09:28.08,0:09:29.58,Default,,0,0,0,,No, I'm fine.
+Dialogue: 10,0:09:31.96,0:09:34.43,Default,,0,0,0,,Ah, and this may be obvious,
+Dialogue: 10,0:09:34.43,0:09:39.52,Default,,0,0,0,,but Sublieutenant Fitzsimmons received a special two-rank promotion to lieutenant commander.
+Dialogue: 10,0:09:39.52,0:09:42.44,Default,,0,0,0,,It's truly unfortunate that\N it came after her death,
+Dialogue: 10,0:09:42.44,0:09:45.58,Default,,0,0,0,,but it should at least offer\N some comfort to her bereaved family.
+Dialogue: 10,0:09:46.33,0:09:48.11,Default,,0,0,0,,What part of that offers comfort?!
+Dialogue: 10,0:09:54.62,0:09:57.33,Default,,0,0,0,,The thing about me\N ever marrying, Blumhardt,
+Dialogue: 10,0:09:57.96,0:10:00.46,Default,,0,0,0,,is that there are too many women
+Dialogue: 10,0:10:01.29,0:10:03.29,Default,,0,0,0,,who are just too good for me.
+Dialogue: 10,0:10:04.79,0:10:12.79,Default,,0,0,0,,But when it becomes spring
+Dialogue: 10,0:10:14.00,0:10:20.04,Default,,0,0,0,,The birds will return
+Dialogue: 10,0:10:21.62,0:10:29.96,Default,,0,0,0,,But when it becomes spring
+Dialogue: 10,0:10:31.08,0:10:38.12,Default,,0,0,0,,The birds will return
+Dialogue: 10,0:10:40.29,0:10:41.29,Default,,0,0,0,,What's that song?
+Dialogue: 10,0:10:49.83,0:10:55.47,Default,,0,0,0,,Someone I used to date sang it often,\N and I ended up memorizing it.
+Dialogue: 10,0:10:57.12,0:11:01.93,Default,,0,0,0,,How strange though, that I don't remember anything else.
+Dialogue: 10,0:11:07.75,0:11:11.36,Default,,0,0,0,,Still, it's a given that you'll become the next regimental commander, right, Commander?
+Dialogue: 10,0:11:12.37,0:11:15.71,Default,,0,0,0,,The thirteenth regimental commander of the Knights of the Rose, huh?
+Dialogue: 10,0:11:16.62,0:11:19.33,Default,,0,0,0,,That's not such a bad position.
+Dialogue: 10,0:11:28.12,0:11:31.71,Default,,0,0,0,,The number of dead in Sector 2\N doesn't match up.
+Dialogue: 10,0:11:32.30,0:11:35.33,Default,,0,0,0,,Don't worry about fractions like that, kid.
+Dialogue: 10,0:11:35.79,0:11:38.84,Default,,0,0,0,,At any rate, a helluva lot of people died.
+Dialogue: 10,0:11:38.84,0:11:41.72,Default,,0,0,0,,It's roughly a million dead.
+Dialogue: 10,0:11:42.18,0:11:47.62,Default,,0,0,0,,If it's precisely a million and one,\N what does that matter?
+Dialogue: 10,0:11:49.44,0:11:52.36,Default,,0,0,0,,Then are those who die in battle\N nothing but numbers?
+Dialogue: 10,0:11:52.36,0:11:56.59,Default,,0,0,0,,And numbers where it's not even worth worrying over the fractions at that?
+Dialogue: 10,0:11:56.59,0:11:58.78,Default,,0,0,0,,That's how the brass see them.
+Dialogue: 10,0:11:59.57,0:12:01.66,Default,,0,0,0,,What are you getting so heated about?
+Dialogue: 10,0:12:01.66,0:12:04.50,Default,,0,0,0,,The guys who died are just disposable tools,
+Dialogue: 10,0:12:04.50,0:12:07.50,Default,,0,0,0,,and that will someday be the same for us.
+Dialogue: 10,0:12:08.17,0:12:11.46,Default,,0,0,0,,Then {\i1}why{\i0} are we fighting?
+Dialogue: 10,0:12:11.87,0:12:16.71,Default,,0,0,0,,Aren't we battling to protect democracy from the aggression of the advocates of autocracy?!
+Dialogue: 10,0:12:18.72,0:12:21.12,Default,,0,0,0,,Right, of course that's why.
+Dialogue: 10,0:12:21.12,0:12:24.64,Default,,0,0,0,,We're knights of justice protecting the gods from the devils.
+Dialogue: 10,0:12:24.64,0:12:29.79,Default,,0,0,0,,But the soldiers in the Imperial forces are probably thinking something similar,
+Dialogue: 10,0:12:29.79,0:12:32.12,Default,,0,0,0,,and even if they're devils,
+Dialogue: 10,0:12:32.12,0:12:34.62,Default,,0,0,0,,they still have parents,\N and siblings, and lovers, right?
+Dialogue: 10,0:12:35.04,0:12:37.57,Default,,0,0,0,,We can't go thinking about all those details,
+Dialogue: 10,0:12:37.57,0:12:41.03,Default,,0,0,0,,so there's nothing to do\N but deal with it in terms of numbers.
+Dialogue: 10,0:12:43.62,0:12:46.46,Default,,0,0,0,,You should understand that, as well.
+Dialogue: 10,0:13:00.08,0:13:01.34,Default,,0,0,0,,Where's the commandant?
+Dialogue: 10,0:13:06.00,0:13:09.00,Default,,0,0,0,,He went missing during the battle.
+Dialogue: 10,0:13:09.81,0:13:12.98,Default,,0,0,0,,It seems that he was captured by the enemy.
+Dialogue: 10,0:13:20.75,0:13:22.58,Default,,0,0,0,,The base has been destroyed,
+Dialogue: 10,0:13:22.58,0:13:25.41,Default,,0,0,0,,and the commandant has fallen into the hands of the enemy.
+Dialogue: 10,0:13:25.96,0:13:28.12,Default,,0,0,0,,What a miserable conclusion.
+Dialogue: 10,0:13:28.62,0:13:31.46,Default,,0,0,0,,Looks like there are plenty of problems I'll need to deal with
+Dialogue: 10,0:13:31.46,0:13:34.79,Default,,0,0,0,,before officially becoming the regimental commander.
+Dialogue: 10,0:13:39.71,0:13:42.21,Default,,0,0,0,,{\i1}The Battle of the Van-Fleet Stellar Region
+Dialogue: 10,0:13:42.21,0:13:46.04,Default,,0,0,0,,{\i1}continued on sluggishly after the end of the ground battle,
+Dialogue: 10,0:13:46.04,0:13:51.54,Default,,0,0,0,,{\i1}but in the end, both sides withdrew their troops at the end of April.
+Dialogue: 10,0:14:00.66,0:14:07.16,Default,,0,0,0,,{\i1}Reinhard and Kircheis returned\N to Hauptplanet Odin on May 19th.
+Dialogue: 10,0:14:15.04,0:14:17.59,Default,,0,0,0,,{\i1}Reinhard was credited with capturing
+Dialogue: 10,0:14:17.59,0:14:23.08,Default,,0,0,0,,{\i1}the rebel army base commandant\N Vice Admiral Cerebrese during the ground battle,
+Dialogue: 10,0:14:23.08,0:14:26.41,Default,,0,0,0,,{\i1}but he did not have any role in\N the fleet battles that were his specialty,
+Dialogue: 10,0:14:26.41,0:14:30.11,Default,,0,0,0,,{\i1}so it was an unproductive battle that was both exhilarating and irrelevant.
+Dialogue: 10,0:14:31.85,0:14:35.35,Default,,0,0,0,,{\i1}But due to the stalemate in the fleet battle,
+Dialogue: 10,0:14:35.35,0:14:39.12,Default,,0,0,0,,{\i1}and the inability of either side to reap any significant gain,
+Dialogue: 10,0:14:39.12,0:14:44.96,Default,,0,0,0,,{\i1}the victory in the ground battle on Van-Fleet 4-2 was closely scrutinized.
+Dialogue: 10,0:14:45.87,0:14:49.03,Default,,0,0,0,,{\i1}As a result, in appreciation of Reinhard's accomplishments,
+Dialogue: 10,0:14:49.03,0:14:51.54,Default,,0,0,0,,{\i1}he was promoted to rear admiral.
+Dialogue: 10,0:14:52.25,0:14:55.04,Default,,0,0,0,,{\i1}By being promoted\N to rear admiral at the age of 18,
+Dialogue: 10,0:14:55.04,0:14:58.21,Default,,0,0,0,,{\i1}he set the record for the youngest\N in the history of the Imperial military.
+Dialogue: 10,0:15:15.79,0:15:19.15,Default,,0,0,0,,{\i1}Hermann von Lüneburg was also\N promoted to rear admiral.
+Dialogue: 10,0:15:19.94,0:15:24.15,Default,,0,0,0,,{\i1}He was credited with crushing the rebel base,
+Dialogue: 10,0:15:24.15,0:15:26.70,Default,,0,0,0,,{\i1}but the real reason was that it would be strange for him
+Dialogue: 10,0:15:26.70,0:15:32.70,Default,,0,0,0,,{\q2\i1}to not become a rear admiral, when Reinhard,\N his second-in-command, had been given that rank.
+Dialogue: 10,0:15:43.21,0:15:47.75,Default,,0,0,0,,{\i1}Their superior, Grimmelshausen, was promoted to admiral.
+Dialogue: 10,0:15:47.75,0:15:51.76,Default,,0,0,0,,{\i1}There were objections to this appointment from within the Ministry of Military Affairs,
+Dialogue: 10,0:15:51.76,0:15:55.66,Default,,0,0,0,,{\i1}but it was carried out under\N the recommendation of Kaiser Friedrich IV.
+Dialogue: 10,0:15:55.66,0:15:57.87,Default,,0,0,0,,{\i1}There were also some\N circumstances behind that.
+Dialogue: 10,0:15:59.10,0:16:03.08,Default,,0,0,0,,Make that old man an admiral.
+Dialogue: 10,0:16:05.90,0:16:08.99,Default,,0,0,0,,He doesn't have long left,
+Dialogue: 10,0:16:08.99,0:16:11.87,Default,,0,0,0,,so it will be fine to give him the rank.
+Dialogue: 10,0:16:13.95,0:16:18.46,Default,,0,0,0,,And he'll no longer be able to appear on the front line.
+Dialogue: 10,0:16:20.50,0:16:22.16,Default,,0,0,0,,{\i1}With that statement,
+Dialogue: 10,0:16:22.16,0:16:26.22,Default,,0,0,0,,{\i1}there was a compromise reached between the Kaiser and the military authorities.
+Dialogue: 10,0:16:26.79,0:16:31.18,Default,,0,0,0,,{\i1}In exchange for the promotion, he'd be removed from the front line and given a leisurely post,
+Dialogue: 10,0:16:31.18,0:16:33.31,Default,,0,0,0,,{\i1}which should be for the best.
+Dialogue: 10,0:16:33.31,0:16:36.96,Default,,0,0,0,,{\i1}All three chiefs of the Imperial forces\N assented to this.
+Dialogue: 10,0:16:42.25,0:16:47.61,Default,,0,0,0,,{\i1}Thus did the honors and personnel appointments for the high ranking officers reach an end point,
+Dialogue: 10,0:16:47.61,0:16:50.12,Default,,0,0,0,,{\i1}and something occurred\N that enraged Reinhard.
+Dialogue: 10,0:16:51.70,0:16:54.53,Default,,0,0,0,,{\i1}Kircheis was not granted a promotion.
+Dialogue: 10,0:16:54.91,0:16:57.50,Default,,0,0,0,,{\i1}Reinhard instantly lodged his complaint
+Dialogue: 10,0:16:57.50,0:17:00.61,Default,,0,0,0,,{\i1}with Vice Admiral Haupt,\N Director of the Bureau of Personnel Affairs.
+Dialogue: 10,0:17:03.50,0:17:05.30,Default,,0,0,0,,If you're willing to say that much,
+Dialogue: 10,0:17:05.30,0:17:08.83,Default,,0,0,0,,we can make Lieutenant Kircheis a lieutenant commander.
+Dialogue: 10,0:17:10.08,0:17:11.09,Default,,0,0,0,,But if that happens,
+Dialogue: 10,0:17:11.09,0:17:16.81,Default,,0,0,0,,Lt. Commander Kircheis will no longer\N be able to serve as your aide.
+Dialogue: 10,0:17:17.47,0:17:19.14,Default,,0,0,0,,There is no precedent of a field officer
+Dialogue: 10,0:17:19.14,0:17:23.23,Default,,0,0,0,,serving as the aide for a rear admiral in the history of the Imperial forces.
+Dialogue: 10,0:17:24.41,0:17:28.08,Default,,0,0,0,,{\i1}The bureau director stated this, and it was not a baseless claim.
+Dialogue: 10,0:17:28.65,0:17:31.75,Default,,0,0,0,,{\i1}However, no matter how superior Reinhard may have been,
+Dialogue: 10,0:17:31.75,0:17:33.41,Default,,0,0,0,,{\i1}it's not as though\N he would have memorized
+Dialogue: 10,0:17:33.41,0:17:36.91,Default,,0,0,0,,{\i1}five centuries worth of the personnel appointments of the Imperial forces.
+Dialogue: 10,0:17:36.91,0:17:42.37,Default,,0,0,0,,{\i1}Reinhard recognized the cunning logic that stole his chance for a rebuttal,
+Dialogue: 10,0:17:42.37,0:17:44.58,Default,,0,0,0,,{\i1}but the chief did have a point.
+Dialogue: 10,0:17:45.29,0:17:49.72,Default,,0,0,0,,In the first place, it should be called exceptional treatment
+Dialogue: 10,0:17:49.72,0:17:53.29,Default,,0,0,0,,that those who graduated from the Cadet Academy together
+Dialogue: 10,0:17:53.29,0:17:55.30,Default,,0,0,0,,have been able to serve at the same post.
+Dialogue: 10,0:17:56.14,0:17:59.66,Default,,0,0,0,,If you wish for Lieutenant Kircheis to be promoted at this time,
+Dialogue: 10,0:17:59.66,0:18:02.27,Default,,0,0,0,,he will need to have\N his assignment changed.
+Dialogue: 10,0:18:02.53,0:18:05.75,Default,,0,0,0,,I'll leave it to you to settle the matter\N according to your wishes.
+Dialogue: 10,0:18:06.33,0:18:12.53,Default,,0,0,0,,{\i1}Was he obstructing Kircheis' promotion for the sake of his own egotism?
+Dialogue: 10,0:18:12.53,0:18:16.24,Default,,0,0,0,,{\i1}It was quite bitter for Reinhard\N to recognize that.
+Dialogue: 10,0:18:20.79,0:18:22.12,Default,,0,0,0,,How was it?
+Dialogue: 10,0:18:30.25,0:18:34.58,Default,,0,0,0,,Please don't push yourself for my sake, Lord Reinhard.
+Dialogue: 10,0:18:34.58,0:18:36.71,Default,,0,0,0,,If the chief of the BPA keeps an eye on you,
+Dialogue: 10,0:18:36.71,0:18:38.22,Default,,0,0,0,,then your position will be...
+Dialogue: 10,0:18:39.08,0:18:44.75,Default,,0,0,0,,{\i1}Should Kircheis be released from his position beneath me for the sake of his promotion?
+Dialogue: 10,0:18:45.73,0:18:49.98,Default,,0,0,0,,{\i1}But if I lose Kircheis' council,
+Dialogue: 10,0:18:49.98,0:18:51.48,Default,,0,0,0,,{\i1}what will become of me?
+Dialogue: 10,0:19:33.86,0:19:35.95,Default,,0,0,0,,Welcome home.
+Dialogue: 10,0:19:35.95,0:19:39.29,Default,,0,0,0,,Congratulations on your safe return.
+Dialogue: 10,0:19:39.29,0:19:43.91,Default,,0,0,0,,You seem to be getting better at saying things that you don't believe.
+Dialogue: 10,0:19:46.87,0:19:48.33,Default,,0,0,0,,Get me some wine.
+Dialogue: 10,0:19:48.33,0:19:52.80,Default,,0,0,0,,We have a white Neue Hessen\N from 469, don't we?
+Dialogue: 10,0:19:53.50,0:19:55.33,Default,,0,0,0,,Please bring it.
+Dialogue: 10,0:19:58.97,0:20:01.30,Default,,0,0,0,,{\i1}You{\i0} go get it!
+Dialogue: 10,0:20:18.16,0:20:20.54,Default,,0,0,0,,I became a rear admiral this time.
+Dialogue: 10,0:20:22.75,0:20:24.66,Default,,0,0,0,,Congratulations.
+Dialogue: 10,0:20:25.37,0:20:28.08,Default,,0,0,0,,What's there to congratulate?
+Dialogue: 10,0:20:28.37,0:20:32.50,Default,,0,0,0,,That brat Müsel got the same rank\N at the age of eighteen.
+Dialogue: 10,0:20:33.17,0:20:36.30,Default,,0,0,0,,I'm already thirty-five.
+Dialogue: 10,0:20:36.30,0:20:41.62,Default,,0,0,0,,When he's thirty-five, he may have long since become a fleet admiral. {how about twenty}
+Dialogue: 10,0:20:44.89,0:20:49.64,Default,,0,0,0,,Your fiancé was a rear admiral in his mid-twenties, wasn't he?
+Dialogue: 10,0:20:49.64,0:20:52.21,Default,,0,0,0,,That was thanks to his death in battle.
+Dialogue: 10,0:20:52.21,0:20:55.65,Default,,0,0,0,,He should be grateful to the rebel forces.
+Dialogue: 10,0:20:55.65,0:20:59.95,Default,,0,0,0,,Please don't speak of that.
+Dialogue: 10,0:21:03.04,0:21:06.33,Default,,0,0,0,,You're a cold-hearted woman who won't open up to me.
+Dialogue: 10,0:21:07.16,0:21:10.33,Default,,0,0,0,,Do I seem that way to you?
+Dialogue: 10,0:21:10.33,0:21:13.04,Default,,0,0,0,,Then I shall strive to correct that.
+Dialogue: 10,0:21:13.75,0:21:16.16,Default,,0,0,0,,I shall work to make you think differently.
+Dialogue: 10,0:21:17.75,0:21:19.41,Default,,0,0,0,,I don't know.
+Dialogue: 10,0:21:19.41,0:21:23.85,Default,,0,0,0,,I don't think you'll ever open your heart to me.
+Dialogue: 10,0:21:23.85,0:21:29.35,Default,,0,0,0,,You'll just keep on thinking about your dead fiancé.
+Dialogue: 10,0:21:29.35,0:21:34.31,Default,,0,0,0,,It's fairly interesting for me as well, watching you believe that he's still alive,
+Dialogue: 10,0:21:34.31,0:21:38.03,Default,,0,0,0,,and will someday return.
+Dialogue: 10,0:21:52.16,0:21:55.83,Default,,0,0,0,,Tomorrow I'll be visiting the home\N of High Admiral Offressor.
+Dialogue: 10,0:21:56.17,0:22:00.21,Default,,0,0,0,,I can't fail to introduce myself now\N that I've been promoted to rear admiral.
+Dialogue: 10,0:22:00.77,0:22:04.12,Default,,0,0,0,,He's the one with the highest level of responsibility in the Empire
+Dialogue: 10,0:22:04.12,0:22:05.87,Default,,0,0,0,,with regards to land battles, after all. {bad timing}
+Dialogue: 10,0:22:06.54,0:22:08.39,Default,,0,0,0,,That's...
+Dialogue: 10,0:22:08.39,0:22:09.89,Default,,0,0,0,,I am glad to hear of your efforts.
+Dialogue: 10,0:22:10.58,0:22:13.25,Default,,0,0,0,,Don't speak of it as if it's somebody else's problem.
+Dialogue: 10,0:22:14.10,0:22:16.11,Default,,0,0,0,,You'll be joining me.
+Dialogue: 10,0:22:18.08,0:22:19.36,Default,,0,0,0,,What is it?
+Dialogue: 10,0:22:19.36,0:22:22.24,Default,,0,0,0,,No matter how ferocious Commissioner Offressor may be,
+Dialogue: 10,0:22:22.24,0:22:24.61,Default,,0,0,0,,it's not like he's going to eat you.
+Dialogue: 10,0:22:25.08,0:22:29.87,Default,,0,0,0,,That man apparently has no desire to devour meat
+Dialogue: 10,0:22:29.87,0:22:34.08,Default,,0,0,0,,that isn't tough and wrapped in armor.
+Dialogue: 10,0:22:39.41,0:22:43.48,Default,,0,0,0,,Well then, my lady, shall we not deepen our fellowship in a fitting manner,
+Dialogue: 10,0:22:43.48,0:22:46.91,Default,,0,0,0,,since we're husband and wife?
+Dialogue: 10,0:22:58.33,0:23:03.70,Default,,0,0,0,,Oh my, Blondie and Ginger, you've returned alive and well.
+Dialogue: 10,0:23:04.11,0:23:08.99,Default,,0,0,0,,I was worried about you being bullied by ill-tempered superiors.
+Dialogue: 10,0:23:11.37,0:23:19.42,Default,,0,0,0,,Smart, strong-willed, good looking children often get bullied in school, after all.
+Dialogue: 10,0:23:19.42,0:23:21.20,Default,,0,0,0,,No matter how I look at it, {it's you guys' fault i'm not a fleet admiral}
+Dialogue: 10,0:23:21.20,0:23:24.71,Default,,0,0,0,,you're the type to be hated by incompetent superiors, Blondie.
+Dialogue: 10,0:23:31.33,0:23:32.81,Default,,0,0,0,,What about dinner?
+Dialogue: 10,0:23:33.62,0:23:34.96,Default,,0,0,0,,Don't worry about it.
+Dialogue: 10,0:23:34.96,0:23:36.65,Default,,0,0,0,,We've already eaten.
+Dialogue: 10,0:23:36.65,0:23:39.81,Default,,0,0,0,,It's late already, so we're going to sleep right away.
+Dialogue: 10,0:23:39.81,0:23:43.78,Default,,0,0,0,,Tomorrow morning, I need to go to the Ministry of Military Affairs.
+Dialogue: 10,0:23:44.37,0:23:45.54,Default,,0,0,0,,Oh, my...
+Dialogue: 10,0:23:46.57,0:23:52.24,Default,,0,0,0,,Still, are soldiers always that busy?
+Dialogue: 10,0:23:52.83,0:23:58.71,Default,,0,0,0,,My late husband was always fishing\N when there wasn't a battle.
+Dialogue: 10,0:23:59.17,0:24:02.88,Default,,0,0,0,,Well, he only made it to lieutenant.
+Dialogue: 10,0:24:02.88,0:24:05.25,Default,,0,0,0,,My husband was the same.
+Dialogue: 10,0:24:06.84,0:24:08.64,Default,,0,0,0,,Well then, excuse us.
+Dialogue: 10,0:24:09.87,0:24:11.35,Default,,0,0,0,,Then...
+Dialogue: 10,0:24:11.35,0:24:16.04,Default,,0,0,0,,We'll bring you some wine or something later to celebrate your returning alive.
+Dialogue: 10,0:24:17.33,0:24:18.56,Default,,0,0,0,,Is that all right?
+Dialogue: 10,0:24:19.21,0:24:22.21,Default,,0,0,0,,You're both already\N full-fledged adults, after all.
+Dialogue: 10,0:24:27.30,0:24:29.24,Default,,0,0,0,,{\i1}That night, a message\N was delivered to Reinhard
+Dialogue: 10,0:24:29.24,0:24:34.16,Default,,0,0,0,,{\i1}stating that he was approved to have a meeting with Annerose.
+Dialogue: 10,0:24:35.91,0:24:37.71,Default,,0,0,0,,{\i1}That was most certainly a message
+Dialogue: 10,0:24:37.71,0:24:42.29,Default,,0,0,0,,{\i1}that made him happier than any achievement or promotion possibly could.
+Dialogue: 10,0:26:38.54,0:26:40.91,Default,,0,0,0,,Wishing for Kircheis to be promoted,
+Dialogue: 10,0:26:40.91,0:26:42.91,Default,,0,0,0,,Reinhard explains the situation to Annerose.
+Dialogue: 10,0:26:42.91,0:26:48.04,Default,,0,0,0,,But the issue of the promotion is decided without Annerose's intervention.
+Dialogue: 10,0:26:48.04,0:26:51.41,Default,,0,0,0,,Upon learning that this is due to Grimmelshausen's recommendation,
+Dialogue: 10,0:26:51.41,0:26:53.55,Default,,0,0,0,,the two are puzzled as to the old man's intentions.
+Dialogue: 10,0:26:53.55,0:26:57.93,Default,,0,0,0,,Meanwhile, Lüneburg's hostility toward Reinhard is only heightening.
+Dialogue: 10,0:26:57.93,0:27:00.21,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes Gaiden,
+Dialogue: 10,0:27:00.21,0:27:03.04,Default,,0,0,0,,A Hundred Billion Stars,\N A Hundred Billion Lights, Episode 7:
+Dialogue: 10,0:27:03.04,0:27:04.73,Default,,0,0,0,,"Early Summer, Strong Wind".
+Dialogue: 10,0:27:04.73,0:27:07.90,Default,,0,0,0,,The ambitions of men\N charge through the galaxy.
+Dialogue: 0,0:00:13.53,0:00:19.87,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\blur0.5\fs36\c&H000000&\1a&HFF&\t(1455,1500,\1a&H00&)\t(5240,5285,\1a&HFF&)}Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:00:13.53,0:00:19.87,Signs,,0,0,0,,{\pos(670,660)\fad(1500,1100)\bord0\blur0.5\fs36\shad0.1\4a&HFF&}Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:01:39.08,0:01:44.02,Signs,,0,0,0,,{\pos(490,455)\fad(1000,940)\blur0.5\c&H000000&\1a&HFF&\t(955,1000,\1a&H00&)\t(4000,4045,\1a&HFF&)}A Hundred Billion Stars, A Hundred Billion Lights
+Dialogue: 1,0:01:39.08,0:01:44.02,Signs,,0,0,0,,{\pos(490,455)\fad(1000,940)\bord0\blur0.5\c&HCCCCCC&\shad0.1\4a&HFF&}A Hundred Billion Stars, A Hundred Billion Lights
+Dialogue: 0,0:24:40.20,0:24:46.17,Signs,,0,0,0,,{\pos(420,200)\fad(500,500)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(5470,5515,\1a&HFF&)}Chronicle of the Aftermath of a Free-For-All
+Dialogue: 1,0:24:40.20,0:24:46.17,Signs,,0,0,0,,{\pos(420,200)\fad(500,500)\bord0\blur0.5\shad0.1\4a&HFF&}Chronicle of the Aftermath of a Free-For-All
+Dialogue: 0,0:26:37.87,0:26:42.91,Signs,,0,0,0,,{\pos(483,320)\blur0.5\fnAlexandria\b1\bord3\fs80\c&H000000&}NEXT EPISODE
+Dialogue: 1,0:26:37.87,0:26:42.91,Signs,,0,0,0,,{\pos(483,320)\blur0.5\fnAlexandria\b1\bord0\fs80\shad0.1\4a&HFF&}NEXT EPISODE
+Dialogue: 0,0:26:57.93,0:27:07.90,Signs,,0,0,0,,{\pos(491,243)\blur0.5\c&H000000&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:26:57.93,0:27:07.90,Signs,,0,0,0,,{\pos(491,243)\bord0\blur0.5\shad0.1\4a&HFF&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:26:57.93,0:27:07.90,Signs,,0,0,0,,{\pos(490,520)\blur0.5\fs34\c&H000000&}A Hundred Billion Stars, A Hundred Billion Lights
+Dialogue: 1,0:26:57.93,0:27:07.90,Signs,,0,0,0,,{\pos(490,520)\bord0\blur0.5\fs34\shad0.1\4a&HFF&}A Hundred Billion Stars, A Hundred Billion Lights
+Dialogue: 0,0:26:57.93,0:27:07.90,Signs,,0,0,0,,{\pos(490,560)\blur0.5\fs34\c&H000000&}Early Summer, Strong Wind
+Dialogue: 1,0:26:57.93,0:27:07.90,Signs,,0,0,0,,{\pos(490,560)\bord0\blur0.5\fs34\shad0.1\4a&HFF&}Early Summer, Strong Wind
+Dialogue: 0,0:24:47.92,0:24:52.85,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4500,4545,\1a&HFF&)}No matter how you try to say it's beautiful
+Dialogue: 1,0:24:47.92,0:24:52.85,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}No matter how you try to say it's beautiful
+Dialogue: 0,0:24:52.85,0:24:57.43,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4110,4155,\1a&HFF&)}No matter how you try to say it's magnificent
+Dialogue: 1,0:24:52.85,0:24:57.43,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}No matter how you try to say it's magnificent
+Dialogue: 0,0:24:58.27,0:25:02.77,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4070,4115,\1a&HFF&)}There are times when words lack the power
+Dialogue: 1,0:24:58.27,0:25:02.77,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}There are times when words lack the power
+Dialogue: 0,0:25:02.77,0:25:08.11,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4880,4925,\1a&HFF&)}And all you can do is just feel
+Dialogue: 1,0:25:02.77,0:25:08.11,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}And all you can do is just feel
+Dialogue: 0,0:25:08.74,0:25:14.33,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(5150,5195,\1a&HFF&)}Darkness is a dance ever fleeing
+Dialogue: 1,0:25:08.74,0:25:14.33,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Darkness is a dance ever fleeing
+Dialogue: 0,0:25:14.33,0:25:18.45,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(3670,3715,\1a&HFF&)}Time is a drama ever continuing
+Dialogue: 1,0:25:14.33,0:25:18.45,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}Time is a drama ever continuing
+Dialogue: 0,0:25:19.08,0:25:21.67,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(2130,2175,\1a&HFF&)}It's all a mystery
+Dialogue: 1,0:25:19.08,0:25:21.67,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}It's all a mystery
+Dialogue: 0,0:25:21.67,0:25:28.88,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(6780,6825,\1a&HFF&)}The miracle of the shining aurora
+Dialogue: 1,0:25:21.67,0:25:28.88,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}The miracle of the shining aurora
+Dialogue: 0,0:25:29.59,0:25:38.93,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8890,8935,\1a&HFF&)}And every person is building a stage
+Dialogue: 1,0:25:29.59,0:25:38.93,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}And every person is building a stage
+Dialogue: 0,0:25:40.14,0:25:49.44,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8870,8915,\1a&HFF&)}As bright as the aurora, without end
+Dialogue: 1,0:25:40.14,0:25:49.44,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}As bright as the aurora, without end
+Dialogue: 0,0:25:50.90,0:26:00.25,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8900,8945,\1a&HFF&)}If you pile up every dream
+Dialogue: 1,0:25:50.90,0:26:00.25,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}If you pile up every dream
+Dialogue: 0,0:26:01.46,0:26:10.80,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(8870,8915,\1a&HFF&)}If you stack every love atop each other
+Dialogue: 1,0:26:01.46,0:26:10.80,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}If you stack every love atop each other
+Dialogue: 0,0:26:12.01,0:26:22.48,Ending-Lyrics,,0,0,0,,{\fad(500,440)\blur0.5\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(10050,10095,\1a&HFF&)}It will shine just as brightly
+Dialogue: 1,0:26:12.01,0:26:22.48,Ending-Lyrics,,0,0,0,,{\fad(500,440)\bord0\blur0.5\4a&HFF&}It will shine just as brightly
