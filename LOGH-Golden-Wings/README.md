@@ -3,6 +3,7 @@
 My modified version of HIDIVE's subs.
 
 Translation: HIDIVE/Sentai (Neil Nadelman)
+
 Editing, timing, typesetting, QC: Reisun
 
 Changes:
