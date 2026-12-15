@@ -2,9 +2,9 @@
 
 My modified version of HIDIVE's subs.
 
-Translation: Neil Nadelman (HIDIVE/Sentai)
+**Translation**: Neil Nadelman (HIDIVE/Sentai)
 
-Editing, timing, typesetting, QC: Reisun
+**Editing, timing, typesetting, QC**: Reisun
 
 Changes:
 - capitalised stutters
