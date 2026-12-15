@@ -1,4 +1,4 @@
-# Legend of the Galactic Heroes Gaiden
+# Legend of the Galactic Heroes Gaiden (Season 1)
 
 My modified version of HIDIVE's subs.
 
