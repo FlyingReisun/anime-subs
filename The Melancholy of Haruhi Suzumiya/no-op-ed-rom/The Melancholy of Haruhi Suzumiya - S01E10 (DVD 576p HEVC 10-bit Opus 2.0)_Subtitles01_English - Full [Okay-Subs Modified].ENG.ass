@@ -1,0 +1,552 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1024
+PlayResY: 576
+LayoutResX: 1024
+LayoutResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,35,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.82,0.8,2,150,150,32,1
+Style: HaruhiNote,Marker SD,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,92.0455,118,0,0,1,0.12,0,2,15,15,12,0
+Style: HaruhiTitleOverlay,Myriad Pro,58,&H00FFFFFF,&H0000FFFF,&H5A3522F4,&H64000000,-1,0,0,0,102.273,118,0,0,1,0,2.4,1,15,15,12,0
+Style: HaruhiCaption,Verdana,23,&H00FFFFFF,&H004080FF,&H64000000,&H32000000,0,0,0,0,102.273,135,0,0,1,1.2,1.8,8,15,15,9,0
+Style: HaruhiEDRo,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.1591,118,0.743802,0,1,2.4,0,7,15,15,9,1
+Style: HaruhiNoteMikuru,Angelina,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,102.273,118,0,0,1,0,0,2,15,15,12,0
+Style: HaruhiEDTL,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.1591,118,0.743802,0,1,2.4,0,3,15,15,9,1
+Style: HaruhiOPTL,Century Schoolbook,38,&H00FFFFFF,&H8C667C8B,&H00061830,&H96000000,0,0,0,0,97.1591,118,0.743802,0,1,1.6,0,2,15,15,9,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 10,0:00:01.45,0:00:03.88,Default,,0,0,0,,Why don't you tell me what you're plotting?
+Dialogue: 10,0:00:03.88,0:00:05.02,Default,,0,0,0,,Nothing at all.
+Dialogue: 10,0:00:05.02,0:00:06.31,Default,,0,0,0,,Honestly.
+Dialogue: 10,0:00:06.31,0:00:09.71,Default,,0,0,0,,Just so you know, the Agency has nothing to do with this affair.
+Dialogue: 10,0:00:09.71,0:00:11.57,Default,,0,0,0,,Though I filed a report to be safe.
+Dialogue: 10,0:00:11.57,0:00:13.62,Default,,0,0,0,,What's so bad about an overnight trip?
+Dialogue: 10,0:00:13.62,0:00:17.67,Default,,0,0,0,,What's bothering me is that {\i1}you're{\i0} the one who set it up.
+Dialogue: 10,0:00:17.67,0:00:22.65,Default,,0,0,0,,I believe that Suzumiya-san was interested in the fact that it's a privately owned deserted island.
+Dialogue: 10,0:00:22.65,0:00:24.86,Default,,0,0,0,,She said something about a closed circle.
+Dialogue: 10,0:00:24.86,0:00:26.56,Default,,0,0,0,,What's a closed circle?
+Dialogue: 10,0:00:26.56,0:00:28.02,Default,,0,0,0,,A mystery term.
+Dialogue: 10,0:00:28.02,0:00:31.41,Default,,0,0,0,,It refers to a situation where contact with the outside world has been severed.
+Dialogue: 10,0:00:31.41,0:00:37.02,Default,,1,1,0,,So... Like being stuck in a mountain villa during a blizzard or \Nfinding ourselves in an isolated hostel right when a typhoon drops?
+Dialogue: 10,0:00:37.52,0:00:41.42,Default,,0,0,0,,The concerned parties find themselves trapped by surrounding circumstances.
+Dialogue: 10,0:00:41.42,0:00:43.63,Default,,0,0,0,,In other words, closed in.
+Dialogue: 10,0:00:43.63,0:00:46.29,Default,,0,0,0,,What does that have to do with this trip?
+Dialogue: 10,0:00:46.29,0:00:48.58,Default,,0,0,0,,It's a deserted island remote from civilization.
+Dialogue: 10,0:00:48.58,0:00:50.41,Default,,0,0,0,,If a storm were to come,
+Dialogue: 10,0:00:50.41,0:00:55.53,Default,,0,0,0,,it would be a closed circle setting on par with being trapped in a mountain villa during a blizzard.
+Dialogue: 10,0:00:56.21,0:01:00.49,Default,,0,0,0,,{\i1}If you're wondering why I'm talking with Koizumi in the middle of the ocean,
+Dialogue: 10,0:01:01.10,0:01:06.18,Default,,0,0,0,,{\i1}it would be because on the day I had finally recovered from the Black Monday we got our term exams back,
+Dialogue: 10,0:01:06.18,0:01:08.97,Default,,0,0,0,,{\i1}we had a meeting \Nwith consequences I could not undo.
+Dialogue: 10,0:02:39.50,0:02:41.39,Default,,0,0,0,,Everyone's here, right?
+Dialogue: 10,0:02:41.39,0:02:43.81,Default,,0,0,0,,We have an important meeting today!
+Dialogue: 10,0:02:43.81,0:02:45.66,Default,,0,0,0,,If someone had showed up after I did,
+Dialogue: 10,0:02:45.66,0:02:49.19,Default,,0,0,0,,I was planning on the punishment of eternally being It in a game of kick the can.
+Dialogue: 10,0:02:49.19,0:02:53.34,Default,,0,0,0,,{\i1}I'm sure I don't need to tell you that I hadn't heard a thing about a meeting today.
+Dialogue: 10,0:02:53.88,0:02:58.10,Default,,0,0,0,,The first SOS Brigade overnight trip of summer vacation has been decided!
+Dialogue: 10,0:02:58.52,0:02:59.50,Default,,0,0,0,,Overnight trip?
+Dialogue: 10,0:02:59.50,0:03:00.82,Default,,0,0,0,,Yep. Overnight trip.
+Dialogue: 10,0:03:00.82,0:03:03.03,Default,,0,0,0,,{\i1}Why are we doing this again?
+Dialogue: 10,0:03:03.03,0:03:05.42,Default,,0,0,0,,The location has already been decided, right, Koizumi-kun?
+Dialogue: 10,0:03:05.73,0:03:09.87,Default,,0,0,0,,One of my distant relatives happens to be quite wealthy.
+Dialogue: 10,0:03:09.87,0:03:14.83,Default,,0,0,0,,He has enough money to buy a deserted island and build a villa there.
+Dialogue: 10,0:03:14.83,0:03:18.37,Default,,0,0,0,,That manor was completed just a few days ago.
+Dialogue: 10,0:03:23.56,0:03:25.64,Default,,0,0,0,,Be glad, Koizumi-kun!
+Dialogue: 10,0:03:25.64,0:03:29.02,Default,,0,0,0,,For your achievements, I'm specially promoting you two ranks
+Dialogue: 10,0:03:29.02,0:03:32.11,Default,,0,0,0,,and naming you the SOS Brigade Deputy Chief!
+Dialogue: 10,0:03:32.11,0:03:33.64,Default,,0,0,0,,It is an honor.
+Dialogue: 10,0:03:36.53,0:03:38.44,Default,,0,0,0,,{\i1}Nobody's jealous of you!
+Dialogue: 10,0:03:38.44,0:03:41.15,Default,,0,0,0,,There you have it! A four-day, three-night extravagant tour!
+Dialogue: 10,0:03:41.15,0:03:42.98,Default,,0,0,0,,Here we come, remote island!
+Dialogue: 10,0:03:42.98,0:03:46.11,Default,,0,0,0,,Something fun has to be awaiting us there!
+Dialogue: 10,0:03:46.49,0:03:49.78,Default,,0,0,0,,My role has already been decided, okay?
+Dialogue: 10,0:03:52.20,0:03:54.79,Default,,0,0,0,,Then let us consider detectives.
+Dialogue: 10,0:03:55.62,0:04:01.71,Default,,0,0,0,,The detectives found in literary work find themselves involved in baffling cases one after the other.
+Dialogue: 10,0:03:58.83,0:04:00.08,Default,,0,0,0,,{\an8\3c&H000000&}Wait up!
+Dialogue: 10,0:04:02.38,0:04:03.84,Default,,0,0,0,,Why do you think that is?
+Dialogue: 10,0:04:03.84,0:04:06.05,Default,,0,0,0,,There wouldn't be a story otherwise.
+Dialogue: 10,0:04:06.05,0:04:07.76,Default,,0,0,0,,Absolutely correct.
+Dialogue: 10,0:04:07.76,0:04:09.43,Default,,0,0,0,,Such incidents are fiction.
+Dialogue: 10,0:04:09.72,0:04:12.55,Default,,0,0,0,,They only exist in the unrealistic world of storytelling.
+Dialogue: 10,0:04:12.55,0:04:13.43,Default,,0,0,0,,However,
+Dialogue: 10,0:04:13.43,0:04:17.52,Default,,0,0,0,,saying such metafictional things would be a bit too strong.
+Dialogue: 10,0:04:17.85,0:04:22.10,Default,,0,0,0,,After all, Suzumiya-san actually intends to cast herself into such a world.
+Dialogue: 10,0:04:22.56,0:04:26.18,Default,,0,0,0,,Come to think of it, she made the SOS Brigade for that purpose, didn't she.
+Dialogue: 10,0:04:26.57,0:04:30.70,Default,,0,0,0,,In order to encounter such unrealistic and mysterious incidents,
+Dialogue: 10,0:04:30.70,0:04:32.91,Default,,0,0,0,,one must head to appropriate locations.
+Dialogue: 10,0:04:33.62,0:04:36.33,Default,,0,0,0,,After all, the detectives of literature
+Dialogue: 10,0:04:36.33,0:04:38.37,Default,,0,0,0,,get involved in cases in such a fashion.
+Dialogue: 10,0:04:38.66,0:04:41.83,Default,,0,0,0,,There's no way something is just going to happen so conveniently.
+Dialogue: 10,0:04:41.83,0:04:42.83,Default,,0,0,0,,Indeed.
+Dialogue: 10,0:04:42.83,0:04:45.17,Default,,0,0,0,,Reality is unlike the world of fiction.
+Dialogue: 10,0:04:45.17,0:04:48.09,Default,,0,0,0,,However, the remote island we are headed towards now
+Dialogue: 10,0:04:48.09,0:04:52.09,Default,,0,0,0,,is most suitable as a location for a murder in the view of the world.
+Dialogue: 10,0:04:52.68,0:04:54.43,Default,,0,0,0,,{\i1}What world do you live in?
+Dialogue: 10,0:04:54.43,0:04:56.47,Default,,0,0,0,,{\i1}That's gotta be one small world.
+Dialogue: 10,0:04:56.47,0:04:57.68,Default,,0,0,0,,Putting it another way...
+Dialogue: 10,0:04:57.68,0:05:02.07,Default,,0,0,0,,Strange happenings occur wherever a detective goes.
+Dialogue: 10,0:05:02.44,0:05:04.48,Default,,0,0,0,,Humans labeled as great detectives
+Dialogue: 10,0:05:04.48,0:05:07.57,Default,,0,0,0,,possess the supernatural ability to attract trouble.
+Dialogue: 10,0:05:07.90,0:05:08.94,Default,,0,0,0,,Are you sane?
+Dialogue: 10,0:05:08.94,0:05:11.57,Default,,0,0,0,,I believe myself to be always acting within reasonable boundaries of sanity.
+Dialogue: 10,0:05:12.07,0:05:14.41,Default,,0,0,0,,Detectives and closed circles and such matters
+Dialogue: 10,0:05:14.41,0:05:16.70,Default,,0,0,0,,are not a result of my own deliberation.
+Dialogue: 10,0:05:16.70,0:05:19.63,Default,,0,0,0,,I was merely tracing Suzumiya-san's thought pattern.
+Dialogue: 10,0:05:20.45,0:05:21.96,Default,,0,0,0,,In other words,
+Dialogue: 10,0:05:21.96,0:05:25.46,Default,,0,0,0,,she wants to become an ultra detective.
+Dialogue: 10,0:05:28.09,0:05:28.96,Default,,0,0,0,,This one!
+Dialogue: 10,0:05:30.13,0:05:31.01,Default,,0,0,0,,So close...
+Dialogue: 10,0:05:31.01,0:05:32.59,Default,,0,0,0,,{\i1}How can you be close in Old Maid?
+Dialogue: 10,0:05:32.59,0:05:34.14,Default,,0,0,0,,Okay! Next person!
+Dialogue: 10,0:05:35.68,0:05:36.89,Default,,0,0,0,,A pity.
+Dialogue: 10,0:05:36.89,0:05:38.44,Default,,0,0,0,,Hey, guess what.
+Dialogue: 10,0:05:38.44,0:05:40.64,Default,,0,0,0,,Kyon-kun tried to leave me behind.
+Dialogue: 10,0:05:41.27,0:05:43.81,Default,,0,0,0,,{\i1}Because I wasn't planning on bringing you along.
+Dialogue: 10,0:06:03.21,0:06:03.96,Default,,0,0,0,,No!
+Dialogue: 10,0:06:04.33,0:06:06.13,Default,,0,0,0,,But everyone was happy to have you along, right?
+Dialogue: 10,0:06:06.13,0:06:07.33,Default,,0,0,0,,Right?
+Dialogue: 10,0:06:07.33,0:06:08.54,Default,,0,0,0,,Sorry for the trouble.
+Dialogue: 10,0:06:09.92,0:06:12.67,Default,,0,0,0,,{\i1}I suppose that for Asahina's smile, I can let this slide.
+Dialogue: 10,0:06:13.13,0:06:14.97,Default,,0,0,0,,How much longer till we're there?
+Dialogue: 10,0:06:14.97,0:06:17.93,Default,,0,0,0,,The trip by ferry takes approximately six hours.
+Dialogue: 10,0:06:18.26,0:06:22.10,Default,,0,0,0,,I have arranged for an acquaintance to be waiting at the port.
+Dialogue: 10,0:06:22.10,0:06:26.23,Default,,0,0,0,,From there, it will be an hour long voyage by private cruiser.
+Dialogue: 10,0:06:26.23,0:06:29.98,Default,,0,0,0,,The remote island and the manor atop it await us at the voyage's end.
+Dialogue: 10,0:06:30.57,0:06:34.82,Default,,0,0,0,,I've never been there before, so I don't really know what the building looks like.
+Dialogue: 10,0:06:34.82,0:06:37.56,Default,,0,0,0,,It's probably a strange-looking building.
+Dialogue: 10,0:06:37.56,0:06:39.84,Default,,0,0,0,,Say. Do you know the name of the person who designed it?
+Dialogue: 10,0:06:39.84,0:06:40.87,Default,,0,0,0,,{\i1}Why do you want to know that?
+Dialogue: 10,0:06:40.87,0:06:42.20,Default,,0,0,0,,I didn't inquire about that.
+Dialogue: 10,0:06:42.20,0:06:42.95,Default,,0,0,0,,Yay!
+Dialogue: 10,0:06:42.95,0:06:44.04,Default,,0,0,0,,First out!
+Dialogue: 10,0:06:44.04,0:06:45.21,Default,,0,0,0,,Amazing!
+Dialogue: 10,0:06:45.21,0:06:47.71,Default,,0,0,0,,I believe he commissioned a somewhat famous architect for the job.
+Dialogue: 10,0:06:47.71,0:06:49.49,Default,,0,0,0,,At least I remember hearing something along those lines.
+Dialogue: 10,0:06:50.09,0:06:51.88,Default,,0,0,0,,{\i1}Somewhat is more than enough.
+Dialogue: 10,0:06:51.88,0:06:54.59,Default,,0,0,0,,{\i1}Besides, a manor that would satisfy Haruhi's expectations
+Dialogue: 10,0:06:53.80,0:06:54.97,Default,,0,0,0,,{\an8}I did it!
+Dialogue: 10,0:06:54.59,0:06:59.43,Default,,0,0,0,,{\i1}would probably look like some gaudy building designed after three straight all-nighters
+Dialogue: 10,0:06:54.97,0:06:55.84,Default,,0,0,0,,{\an8}Second out!
+Dialogue: 10,0:06:55.84,0:06:56.34,Default,,0,0,0,,{\an8}Yay!
+Dialogue: 10,0:06:59.43,0:07:02.60,Default,,0,0,0,,{\i1}and during an alcohol-induced stupor while periodically dozing off.
+Dialogue: 10,0:07:03.31,0:07:04.77,Default,,0,0,0,,Island! Manor!
+Dialogue: 10,0:07:04.77,0:07:08.40,Default,,0,0,0,,There isn't anything more fitting for the SOS Brigade's summer trip!
+Dialogue: 10,0:07:09.40,0:07:11.57,Default,,0,0,0,,Done! Third out!
+Dialogue: 10,0:07:11.57,0:07:12.44,Default,,0,0,0,,Just so you know.
+Dialogue: 10,0:07:12.44,0:07:14.57,Default,,0,0,0,,The loser has to buy everyone drinks.
+Dialogue: 10,0:07:14.57,0:07:16.86,Default,,0,0,0,,I want 100% fruit juice.
+Dialogue: 10,0:07:16.86,0:07:18.20,Default,,0,0,0,,I want cola!
+Dialogue: 10,0:07:18.20,0:07:20.20,Default,,0,0,0,,Then I'll have royal milk tea.
+Dialogue: 10,0:07:20.20,0:07:21.87,Default,,0,0,0,,You don't get to order until you're out.
+Dialogue: 10,0:07:21.87,0:07:24.54,Default,,0,0,0,,Remote islands are all about strange incidents, right?
+Dialogue: 10,0:07:24.54,0:07:26.71,Default,,0,0,0,,{\i1}Please don't let anything happen. Please don't let anything happen.
+Dialogue: 10,0:07:27.37,0:07:30.97,Default,,0,0,0,,The exact characteristics which constitute an incident remain undefined,
+Dialogue: 10,0:07:32.55,0:07:35.71,Default,,0,0,0,,but I hope that this journey is a pleasant one.
+Dialogue: 10,0:07:43.81,0:07:45.35,Default,,0,0,0,,Little Sis! Mikuru-chan!
+Dialogue: 10,0:07:45.35,0:07:46.56,Default,,0,0,0,,Let's head up to the deck.
+Dialogue: 10,0:07:46.56,0:07:49.14,Default,,0,0,0,,Maybe a monster squid will show up!
+Dialogue: 10,0:07:50.06,0:07:51.06,Default,,0,0,0,,Let's go!
+Dialogue: 10,0:07:51.28,0:07:52.40,Default,,0,0,0,,{\i1}Squid?
+Dialogue: 10,0:07:52.40,0:07:54.65,Default,,0,0,0,,{\i1}If one shows up, Nagato will have to act.
+Dialogue: 10,0:07:57.40,0:07:58.07,Default,,0,0,0,,{\i1}Oh, boy...
+Dialogue: 10,0:08:01.91,0:08:03.99,Default,,0,0,0,,What are you sleeping for, stupid?
+Dialogue: 10,0:08:03.99,0:08:05.37,Default,,0,0,0,,Get up already!
+Dialogue: 10,0:08:05.37,0:08:07.84,Default,,0,0,0,,Do you even intend to be serious about this trip?
+Dialogue: 10,0:08:12.54,0:08:14.52,Default,,0,0,0,,I took a picture of you waking up.
+Dialogue: 10,0:08:15.09,0:08:17.17,Default,,0,0,0,,And I took a picture of your sleeping face.
+Dialogue: 10,0:08:17.17,0:08:18.23,Default,,0,0,0,,You were sound asleep.
+Dialogue: 10,0:08:19.09,0:08:20.18,Default,,0,0,0,,{\i1}My sleeping face?
+Dialogue: 10,0:08:20.18,0:08:23.22,Default,,0,0,0,,{\i1}Why would Asahina-san secretly take pictures of me?
+Dialogue: 10,0:08:23.22,0:08:27.02,Default,,0,0,0,,{\i1}Maybe she's going to put my picture in a cute-looking frame and place it by her bed.
+Dialogue: 10,0:08:27.02,0:08:28.68,Default,,0,0,0,,{\i1}I must be really deep in dreamland.
+Dialogue: 10,0:08:27.73,0:08:28.99,Default,,0,0,0,,{\an8}What are you grinning about?
+Dialogue: 10,0:08:29.35,0:08:31.65,Default,,0,0,0,,It makes you look like an idiot so you'd best stop.
+Dialogue: 10,0:08:31.94,0:08:36.61,Default,,0,0,0,,I made Mikuru-chan the temporary SOS Brigade photographer for this trip.
+Dialogue: 10,0:08:36.61,0:08:41.41,Default,,0,0,0,,These are important materials needed to leave a record of our club activities for posterity.
+Dialogue: 10,0:08:41.41,0:08:43.74,Default,,0,0,0,,But I'm the one who decides what to take a picture of.
+Dialogue: 10,0:08:43.74,0:08:44.70,Default,,0,0,0,,So...
+Dialogue: 10,0:08:44.70,0:08:47.95,Default,,0,0,0,,How are pictures of me sleeping and waking up worthwhile material?
+Dialogue: 10,0:08:47.95,0:08:52.71,Default,,0,0,0,,A picture of you sleeping with a stupid look on your face totally oblivious to the dangers of this trip
+Dialogue: 10,0:08:52.71,0:08:55.00,Default,,0,0,0,,serves as a warning to future generations!
+Dialogue: 10,0:08:55.00,0:08:56.00,Default,,0,0,0,,Understood?
+Dialogue: 10,0:08:56.00,0:08:58.80,Default,,0,0,0,,An underling snoring away when the chief is awake
+Dialogue: 10,0:08:58.80,0:09:01.68,Default,,0,0,0,,goes against morals and natural order and brigade code!
+Dialogue: 10,0:09:03.26,0:09:04.61,Default,,0,0,0,,Come on! Let's go!
+Dialogue: 10,0:09:04.61,0:09:06.73,Default,,0,0,0,,A mysterious island awaits us!
+Dialogue: 10,0:09:06.73,0:09:08.36,Default,,0,0,0,,Mysterious island, huh...
+Dialogue: 10,0:09:09.43,0:09:12.44,Default,,0,0,0,,{\i1}Not like Panorama Island or Infant Island, right?
+Dialogue: 10,0:09:12.44,0:09:16.33,Default,,0,0,0,,{\i1}It'll be fine as long as it doesn't suddenly rise out of the water or start moving.
+Dialogue: 10,0:09:16.61,0:09:18.36,Default,,0,0,0,,Do not worry.
+Dialogue: 10,0:09:16.65,0:09:17.90,Default,,0,0,0,,{\an8\3c&H000000&}Guess what.
+Dialogue: 10,0:09:17.90,0:09:20.69,Default,,0,0,0,,{\an8\3c&H000000&}This is my first time to a mysterious island!
+Dialogue: 10,0:09:18.36,0:09:21.49,Default,,0,0,0,,There is nothing unusual \Nabout it. Just a small, lone island.
+Dialogue: 10,0:09:20.69,0:09:22.11,Default,,0,0,0,,{\an8\3c&H000000&}Really?
+Dialogue: 10,0:09:21.49,0:09:24.66,Default,,0,0,0,,You won't find any monsters or crazy scientists there.
+Dialogue: 10,0:09:22.11,0:09:23.20,Default,,0,0,0,,{\an8\3c&H000000&}What about you?
+Dialogue: 10,0:09:23.20,0:09:24.66,Default,,0,0,0,,{\an8\3c&H000000&}Have you ever been to one?
+Dialogue: 10,0:09:25.16,0:09:26.74,Default,,0,0,0,,You have my word.
+Dialogue: 10,0:09:25.24,0:09:27.53,Default,,0,0,0,,{\an8\3c&H000000&}I haven't either.
+Dialogue: 10,0:09:26.74,0:09:29.54,Default,,0,0,0,,{\i1}Your word is the one I trust the least.
+Dialogue: 10,0:09:28.66,0:09:29.54,Default,,0,0,0,,{\an8\3c&H000000&}Really...
+Dialogue: 10,0:09:32.67,0:09:33.71,Default,,0,0,0,,Hey, Arakawa-san.
+Dialogue: 10,0:09:34.29,0:09:35.67,Default,,0,0,0,,It's been quite some time.
+Dialogue: 10,0:09:37.04,0:09:37.96,Default,,0,0,0,,And you, Mori-san.
+Dialogue: 10,0:09:37.96,0:09:39.64,Default,,0,0,0,,Thank you for coming to meet us.
+Dialogue: 10,0:09:39.96,0:09:41.55,Default,,0,0,0,,Sorry to trouble you.
+Dialogue: 10,0:09:42.22,0:09:45.82,Default,,0,0,0,,These are my irreplaceable friends.
+Dialogue: 10,0:09:46.85,0:09:49.43,Default,,0,0,0,,I have prepared a boat over there.
+Dialogue: 10,0:09:49.43,0:09:53.56,Default,,0,0,0,,It will be a half hour voyage by boat to reach my master's island.
+Dialogue: 10,0:09:53.56,0:09:56.11,Default,,0,0,0,,I must apologize for the inconvenience.
+Dialogue: 10,0:09:56.12,0:09:58.00,Default,,0,0,0,,It's totally not a problem!
+Dialogue: 10,0:09:58.00,0:09:59.58,Default,,0,0,0,,That's what makes it a remote island!
+Dialogue: 10,0:10:00.03,0:10:01.15,Default,,0,0,0,,Forget half an hour...
+Dialogue: 10,0:10:01.15,0:10:02.65,Default,,0,0,0,,Take as many hours as you want!
+Dialogue: 10,0:10:02.65,0:10:05.86,Default,,0,0,0,,I want a remote island out in the deep seas!
+Dialogue: 10,0:10:05.86,0:10:07.45,Default,,0,0,0,,Kyon. Mikuru-chan.
+Dialogue: 10,0:10:07.45,0:10:09.49,Default,,0,0,0,,You should look happier about this!
+Dialogue: 10,0:10:09.49,0:10:10.91,Default,,0,0,0,,A manor on a remote island...
+Dialogue: 10,0:10:10.91,0:10:13.04,Default,,0,0,0,,And even a suspicious-looking butler and maid!
+Dialogue: 10,0:10:13.33,0:10:16.21,Default,,0,0,0,,You could search all of Japan and only find two other islands like this!
+Dialogue: 10,0:10:16.21,0:10:17.38,Default,,0,0,0,,{\i1}You couldn't even find two!
+Dialogue: 10,0:10:17.92,0:10:19.35,Default,,0,0,0,,That's amazing!
+Dialogue: 10,0:10:19.67,0:10:21.51,Default,,0,0,0,,I'm looking forward to this!
+Dialogue: 10,0:10:28.80,0:10:32.64,Default,,0,0,0,,{\i1}Is she trying to pick up on maid mannerisms from Mori-san?
+Dialogue: 10,0:10:32.64,0:10:34.69,Default,,0,0,0,,{\i1}She sure gets serious about weird things.
+Dialogue: 10,0:10:35.36,0:10:36.15,Default,,0,0,0,,So?
+Dialogue: 10,0:10:36.15,0:10:38.23,Default,,0,0,0,,What do you call that building?
+Dialogue: 10,0:10:38.23,0:10:39.36,Default,,0,0,0,,What do you mean?
+Dialogue: 10,0:10:39.36,0:10:42.23,Default,,0,0,0,,Like the House of Black Death or Lilas Manor or Koketsu Castle!
+Dialogue: 10,0:10:42.23,0:10:43.96,Default,,0,0,0,,It has a name along those lines, doesn't it?
+Dialogue: 10,0:10:43.96,0:10:45.07,Default,,0,0,0,,No. Not particularly.
+Dialogue: 10,0:10:45.08,0:10:47.77,Default,,0,0,0,,It has a bunch of hidden mechanisms!
+Dialogue: 10,0:10:47.77,0:10:50.08,Default,,0,0,0,,Or the architect died of unnatural causes!
+Dialogue: 10,0:10:50.08,0:10:52.08,Default,,0,0,0,,Or there's a room where any occupant ends up dying!
+Dialogue: 10,0:10:52.45,0:10:53.05,Default,,0,0,0,,There are none.
+Dialogue: 10,0:10:53.50,0:10:54.75,Default,,0,0,0,,{\i1}You could hear a pin drop.
+Dialogue: 10,0:10:55.12,0:10:56.12,Default,,0,0,0,,Say!
+Dialogue: 10,0:10:56.12,0:10:58.46,Default,,0,0,0,,Does the master of the manor wear a mask?
+Dialogue: 10,0:10:58.46,0:11:03.21,Default,,0,0,0,,Or maybe three gentle sisters exist inside his head and then everyone disappears...
+Dialogue: 10,0:11:03.21,0:11:05.97,Default,,0,0,0,,There has been nothing as of this point.
+Dialogue: 10,0:11:05.97,0:11:09.22,Default,,0,0,0,,Then there's a pretty high chance something will happen in the future, right?
+Dialogue: 10,0:11:09.22,0:11:10.89,Default,,0,0,0,,That may be the case.
+Dialogue: 10,0:11:14.31,0:11:15.31,Default,,0,0,0,,I can see it!
+Dialogue: 10,0:11:15.31,0:11:16.60,Default,,0,0,0,,Is that the manor?
+Dialogue: 10,0:11:16.60,0:11:18.24,Default,,0,0,0,,That would be the villa.
+Dialogue: 10,0:11:19.69,0:11:21.27,Default,,0,0,0,,Looks kind of normal.
+Dialogue: 10,0:11:23.98,0:11:25.65,Default,,0,0,0,,Who's that person?
+Dialogue: 10,0:11:25.65,0:11:27.28,Default,,0,0,0,,Is he the master of the manor?
+Dialogue: 10,0:11:27.28,0:11:28.82,Default,,0,0,0,,He looks rather young.
+Dialogue: 10,0:11:28.82,0:11:30.45,Default,,0,0,0,,He's also an invited guest.
+Dialogue: 10,0:11:31.03,0:11:32.87,Default,,0,0,0,,The master's younger brother.
+Dialogue: 10,0:11:32.87,0:11:34.24,Default,,0,0,0,,Tamaru Yutaka-san.
+Dialogue: 10,0:11:34.24,0:11:35.93,Default,,0,0,0,,I've met him once before.
+Dialogue: 10,0:11:36.41,0:11:38.67,Default,,0,0,0,,Tell us these things earlier.
+Dialogue: 10,0:11:38.67,0:11:41.42,Default,,0,0,0,,This is the first I've heard about any other guests.
+Dialogue: 10,0:11:44.38,0:11:45.38,Default,,0,0,0,,Welcome!
+Dialogue: 10,0:12:08.86,0:12:09.49,Default,,0,0,0,,Hey.
+Dialogue: 10,0:12:09.49,0:12:10.41,Default,,0,0,0,,Welcome.
+Dialogue: 10,0:12:12.45,0:12:16.33,Default,,0,0,0,,I would like to express my sincere gratitude for your invitation.
+Dialogue: 10,0:12:16.33,0:12:20.46,Default,,0,0,0,,I truly appreciate the opportunity to stay in such a wonderful manor.
+Dialogue: 10,0:12:20.46,0:12:22.84,Default,,0,0,0,,On behalf of everyone here, I offer our thanks.
+Dialogue: 10,0:12:23.38,0:12:24.63,Default,,0,0,0,,Oh, my.
+Dialogue: 10,0:12:24.63,0:12:28.05,Default,,0,0,0,,You sure are different from what I heard from Itsuki-kun.
+Dialogue: 10,0:12:28.05,0:12:31.30,Default,,0,0,0,,I got the impression you were more of a frank girl.
+Dialogue: 10,0:12:31.97,0:12:32.61,Default,,0,0,0,,Really?
+Dialogue: 10,0:12:32.61,0:12:34.51,Default,,0,0,0,,Nice to meet you, big guy!
+Dialogue: 10,0:12:35.18,0:12:38.27,Default,,0,0,0,,Moving right along, have any strange incidents happened in this manor?
+Dialogue: 10,0:12:38.27,0:12:43.02,Default,,0,0,0,,And does this island have any ominous nicknames or terrifying legends?
+Dialogue: 10,0:12:43.02,0:12:44.94,Default,,0,0,0,,I'm interested in that kind of stuff!
+Dialogue: 10,0:12:48.78,0:12:51.41,Default,,0,0,0,,While unfortunate for your interests,
+Dialogue: 10,0:12:51.41,0:12:53.66,Default,,0,0,0,,no incidents have occurred here.
+Dialogue: 10,0:12:53.66,0:12:56.74,Default,,0,0,0,,The building was only completed a few days ago.
+Dialogue: 10,0:12:57.29,0:13:01.08,Default,,0,0,0,,And I haven't heard anything particularly sinister about this island's history.
+Dialogue: 10,0:13:01.08,0:13:02.34,Default,,0,0,0,,It was a deserted island, after all.
+Dialogue: 10,0:13:02.83,0:13:03.50,Default,,0,0,0,,Now.
+Dialogue: 10,0:13:03.50,0:13:05.34,Default,,0,0,0,,Let's not stand here and talk. Please come inside.
+Dialogue: 10,0:13:05.88,0:13:08.84,Default,,0,0,0,,It's a Western-style house,\N so feel free to leave your shoes on.
+Dialogue: 10,0:13:09.76,0:13:11.10,Default,,0,0,0,,What a beautiful room!
+Dialogue: 10,0:13:11.10,0:13:12.26,Default,,0,0,0,,It's more ordinary than I expected.
+Dialogue: 10,0:13:12.59,0:13:13.26,Default,,0,0,0,,Well.
+Dialogue: 10,0:13:13.26,0:13:15.80,Default,,0,0,0,,Why don't we go with one person per room?
+Dialogue: 10,0:13:16.22,0:13:18.14,Default,,0,0,0,,Incidentally, the doors can be locked, correct?
+Dialogue: 10,0:13:18.14,0:13:19.18,Default,,0,0,0,,Of course.
+Dialogue: 10,0:13:19.18,0:13:21.52,Default,,0,0,0,,It isn't automatic, so you can't lock yourself out,
+Dialogue: 10,0:13:21.52,0:13:24.06,Default,,0,0,0,,but I'd appreciate it if you didn't lose the key.
+Dialogue: 10,0:13:24.90,0:13:26.77,Default,,0,0,0,,Little Sister can stay with me.
+Dialogue: 10,0:13:27.15,0:13:28.86,Default,,0,0,0,,Behave yourself.
+Dialogue: 10,0:13:28.86,0:13:30.19,Default,,0,0,0,,Okay!
+Dialogue: 10,0:13:32.70,0:13:35.20,Default,,0,0,0,,The absence of anything suspicious is what makes this suspicious!
+Dialogue: 10,0:13:35.62,0:13:37.91,Default,,0,0,0,,Then what if there was something that looked suspicious?
+Dialogue: 10,0:13:37.91,0:13:38.79,Default,,0,0,0,,Then there you go.
+Dialogue: 10,0:13:38.79,0:13:40.58,Default,,0,0,0,,It'd be suspicious!
+Dialogue: 10,0:13:40.58,0:13:42.46,Default,,0,0,0,,{\i1}In other words, as far as she's concerned,
+Dialogue: 10,0:13:42.46,0:13:45.13,Default,,0,0,0,,{\i1}nothing can be considered free from suspicion.
+Dialogue: 10,0:13:46.96,0:13:47.71,Default,,0,0,0,,I've figured it out!
+Dialogue: 10,0:13:47.71,0:13:48.38,Default,,0,0,0,,Figured out what?
+Dialogue: 10,0:13:48.38,0:13:48.80,Default,,0,0,0,,The culprit!
+Dialogue: 10,0:13:48.80,0:13:50.26,Default,,0,0,0,,What culprit?
+Dialogue: 10,0:13:50.26,0:13:52.13,Default,,0,0,0,,Nothing's happened yet!
+Dialogue: 10,0:13:52.13,0:13:53.27,Default,,0,0,0,,We just got here!
+Dialogue: 10,0:13:53.27,0:13:56.22,Default,,0,0,0,,My gut tells me that the culprit is the master of the manor, Keiichi-san!
+Dialogue: 10,0:13:56.22,0:13:58.29,Default,,0,0,0,,His first victim will be Mikuru-chan!
+Dialogue: 10,0:13:59.47,0:14:02.39,Default,,0,0,0,,We're guests here. Stop thinking about that dangerous stuff!
+Dialogue: 10,0:14:02.39,0:14:04.14,Default,,0,0,0,,Act more like a high schooler, yeah?
+Dialogue: 10,0:14:08.48,0:14:09.65,Default,,0,0,0,,Oh, I know.
+Dialogue: 10,0:14:09.65,0:14:11.03,Default,,0,0,0,,We should have a swim first.
+Dialogue: 10,0:14:11.03,0:14:15.11,Default,,0,0,0,,Saying that people go to the beach for the sole purpose of swimming is no exaggeration.
+Dialogue: 10,0:14:15.61,0:14:16.95,Default,,0,0,0,,{\i1}Oh, boy...
+Dialogue: 10,0:14:16.95,0:14:21.95,Default,,0,0,0,,{\i1}Well, even Haruhi can't be truly wishing for someone to die.
+Dialogue: 10,0:14:28.04,0:14:31.00,Default,,0,0,0,,{\i1}This moment would be the highlight of this trip.
+Dialogue: 10,0:14:31.55,0:14:34.38,Default,,0,0,0,,Now this is what you call a trip to the ocean.
+Dialogue: 10,0:14:37.30,0:14:40.10,Default,,0,0,0,,Each person has his or her own way of having fun.
+Dialogue: 10,0:14:41.56,0:14:44.85,Default,,0,0,0,,People should spend their leisure time doing activities they enjoy.
+Dialogue: 10,0:14:45.69,0:14:49.65,Default,,0,0,0,,We must be sure to provide Suzumiya-san adequate entertainment
+Dialogue: 10,0:14:49.65,0:14:52.15,Default,,0,0,0,,to prevent her from being bored.
+Dialogue: 10,0:14:52.40,0:14:53.11,Default,,0,0,0,,Come on!
+Dialogue: 10,0:14:53.11,0:14:54.28,Default,,0,0,0,,Kyon! Koizumi-kun!
+Dialogue: 10,0:14:54.28,0:14:55.70,Default,,0,0,0,,You guys get over here!
+Dialogue: 10,0:14:57.28,0:14:58.70,Default,,0,0,0,,Me too!
+Dialogue: 10,0:14:59.57,0:15:00.53,Default,,0,0,0,,Here!
+Dialogue: 10,0:15:04.29,0:15:05.46,Default,,0,0,0,,{\i1}Which one's the beach ball?!
+Dialogue: 10,0:15:23.52,0:15:26.27,Default,,0,0,0,,{\an8\3c&H000000&}This stuff's yummy, Mikuru-chan!
+Dialogue: 10,0:15:25.02,0:15:26.69,Default,,0,0,0,,This is really good!
+Dialogue: 10,0:15:26.69,0:15:27.61,Default,,0,0,0,,Who made it?
+Dialogue: 10,0:15:28.06,0:15:30.86,Default,,0,0,0,,The butler, Arakawa, also serves as chef.
+Dialogue: 10,0:15:30.86,0:15:32.12,Default,,0,0,0,,It's quite impressive, isn't it?
+Dialogue: 10,0:15:32.44,0:15:34.23,Default,,0,0,0,,I'd love to offer my appreciation.
+Dialogue: 10,0:15:34.23,0:15:35.36,Default,,0,0,0,,Call him over later.
+Dialogue: 10,0:15:37.53,0:15:39.16,Default,,0,0,0,,{\an8\3c&H000000&}Here. This one's good, too.
+Dialogue: 10,0:15:38.03,0:15:39.91,Default,,0,0,0,,She sure can eat.
+Dialogue: 10,0:15:40.32,0:15:42.24,Default,,0,0,0,,Would you like a refill?
+Dialogue: 10,0:15:43.45,0:15:44.20,Default,,0,0,0,,What's wrong?
+Dialogue: 10,0:15:44.58,0:15:45.87,Default,,0,0,0,,I don't like green peppers.
+Dialogue: 10,0:15:46.29,0:15:49.37,Default,,0,0,0,,If you don't eat properly, you can't\N grow up to be like Asahina-san.
+Dialogue: 10,0:15:49.37,0:15:51.39,Default,,0,0,0,,We don't get a chance to enjoy such a feast very often.
+Dialogue: 10,0:15:57.59,0:15:59.68,Default,,0,0,0,,Is this really all free?
+Dialogue: 10,0:15:59.68,0:16:02.62,Default,,0,0,0,,If only the school cafeteria was this generous!
+Dialogue: 10,0:16:14.94,0:16:16.12,Default,,0,0,0,,You're so stupid!
+Dialogue: 10,0:16:17.36,0:16:21.45,Default,,0,0,0,,{\i1}And so we, taking full advantage of Mr. Tamaru's hospitality,
+Dialogue: 10,0:16:21.45,0:16:24.83,Default,,0,0,0,,{\i1}made it through the day without anything unusual happening.
+Dialogue: 10,0:16:24.83,0:16:25.83,Default,,0,0,0,,{\i1}Well...
+Dialogue: 10,0:16:25.83,0:16:29.41,Default,,0,0,0,,{\i1}It would have been helpful if things had ended here.
+Dialogue: 10,0:16:26.91,0:16:29.46,Default,,0,0,0,,{\an8}Snake! Snaaake!
+Dialogue: 10,0:16:30.87,0:16:32.25,Default,,0,0,0,,{\i1}The morning of the second day.
+Dialogue: 10,0:16:32.25,0:16:34.21,Default,,0,0,0,,{\i1}It was suddenly storming outside.
+Dialogue: 10,0:16:39.22,0:16:42.55,Default,,0,0,0,,My master is not a morning person.
+Dialogue: 10,0:16:42.55,0:16:44.76,Default,,0,0,0,,He has a hard time waking up.
+Dialogue: 10,0:16:45.31,0:16:50.69,Default,,0,0,0,,His absence in the morning is discourteous,\N but I hope you can understand.
+Dialogue: 10,0:16:51.19,0:16:52.81,Default,,0,0,0,,Rotten luck.
+Dialogue: 10,0:16:52.81,0:16:54.60,Default,,0,0,0,,A typhoon just had to show up now.
+Dialogue: 10,0:16:54.98,0:16:57.03,Default,,0,0,0,,It appears to be a fast-moving one.
+Dialogue: 10,0:16:57.03,0:16:58.99,Default,,0,0,0,,I'm sure it'll pass in a couple of days.
+Dialogue: 10,0:16:58.99,0:17:02.36,Default,,0,0,0,,Storms both come and go without warning.
+Dialogue: 10,0:17:02.36,0:17:06.59,Default,,0,0,0,,But there wasn't anything about a typhoon in the forecast yesterday.
+Dialogue: 10,0:17:06.91,0:17:10.12,Default,,0,0,0,,{\i1}Just whose head did this storm pop out of?
+Dialogue: 10,0:17:10.12,0:17:11.29,Default,,0,0,0,,But you know.
+Dialogue: 10,0:17:11.29,0:17:13.75,Default,,0,0,0,,Now we're really stranded on a remote island in the middle of a storm.
+Dialogue: 10,0:17:13.75,0:17:15.84,Default,,0,0,0,,This is a once-in-a-lifetime situation!
+Dialogue: 10,0:17:15.84,0:17:19.46,Default,,0,0,0,,A strange incident just may happen.
+Dialogue: 10,0:17:20.67,0:17:25.39,Default,,0,0,0,,{\i1}The waves appear to be far stronger than acceptable conditions for taking the boat out.
+Dialogue: 10,0:17:25.39,0:17:31.43,Default,,0,0,0,,{\i1}Through Haruhi's will, we have unwillingly found ourselves trapped on this island.
+Dialogue: 10,0:17:31.98,0:17:33.77,Default,,0,0,0,,{\i1}A closed circle.
+Dialogue: 10,0:17:34.15,0:17:34.94,Default,,0,0,0,,{\i1}It couldn't be...
+Dialogue: 10,0:17:37.40,0:17:39.40,Default,,0,0,0,,{\i1}Being unable to go outside,
+Dialogue: 10,0:17:39.40,0:17:41.95,Default,,0,0,0,,{\i1}we spent the day in the game room in the basement.
+Dialogue: 10,0:17:41.95,0:17:43.16,Default,,0,0,0,,Take this!
+Dialogue: 10,0:17:43.16,0:17:45.28,Default,,0,0,0,,Super Ultra Miracle Excellent Trick Serve!
+Dialogue: 10,0:17:54.42,0:17:55.13,Default,,0,0,0,,Hey, hey.
+Dialogue: 10,0:17:55.13,0:17:56.67,Default,,0,0,0,,Is that fun?
+Dialogue: 10,0:18:03.18,0:18:04.09,Default,,0,0,0,,Okay.
+Dialogue: 10,0:18:04.09,0:18:04.59,Default,,0,0,0,,One left!
+Dialogue: 10,0:18:04.97,0:18:05.80,Default,,0,0,0,,That's what I needed.
+Dialogue: 10,0:18:05.80,0:18:07.64,Default,,0,0,0,,Probably worth ten thousand points.
+Dialogue: 10,0:18:07.64,0:18:08.64,Default,,0,0,0,,Suzumiya-san.
+Dialogue: 10,0:18:08.64,0:18:09.94,Default,,0,0,0,,That's thirty-two thousand points.
+Dialogue: 10,0:18:09.94,0:18:11.39,Default,,0,0,0,,{\i1}It's a good thing we aren't playing for money.
+Dialogue: 10,0:18:11.68,0:18:12.68,Default,,0,0,0,,Well, well.
+Dialogue: 10,0:18:12.68,0:18:14.35,Default,,0,0,0,,You seem to be having fun.
+Dialogue: 10,0:18:14.35,0:18:16.15,Default,,0,0,0,,Perhaps I can join in?
+Dialogue: 10,0:18:18.11,0:18:18.55,Default,,0,0,0,,Go ahead.
+Dialogue: 10,0:18:18.55,0:18:20.57,Default,,0,0,0,,Is transferring money between banks fraud?
+Dialogue: 10,0:18:29.58,0:18:32.50,Default,,0,0,0,,I have some work to finish up,
+Dialogue: 10,0:18:32.50,0:18:34.33,Default,,0,0,0,,so I'll excuse myself now.
+Dialogue: 10,0:18:39.09,0:18:41.50,Default,,0,0,0,,{\i1}Messrs. Tamaru Keiichi and Yutaka-san...
+Dialogue: 10,0:18:41.50,0:18:43.51,Default,,0,0,0,,{\i1}And the Arakawa-san-Mori-san combo...
+Dialogue: 10,0:18:43.51,0:18:46.26,Default,,0,0,0,,{\i1}They seem pretty normal for acquaintances of Koizumi.
+Dialogue: 10,0:18:46.26,0:18:49.85,Default,,0,0,0,,{\i1}We seem to need a few more characters before a strange incident can occur.
+Dialogue: 10,0:18:49.85,0:18:51.06,Default,,0,0,0,,One left!
+Dialogue: 10,0:18:53.89,0:18:55.73,Default,,0,0,0,,Who's the king?
+Dialogue: 10,0:18:56.06,0:18:57.10,Default,,0,0,0,,It's me!
+Dialogue: 10,0:18:57.48,0:18:58.98,Default,,0,0,0,,Then number two!
+Dialogue: 10,0:18:58.98,0:19:01.72,Default,,0,0,0,,Turn around then say "I love you" while looking backwards!
+Dialogue: 10,0:19:02.61,0:19:04.32,Default,,0,0,0,,Who's number two?
+Dialogue: 10,0:19:10.95,0:19:11.70,Default,,0,0,0,,I love you.
+Dialogue: 10,0:19:12.54,0:19:14.37,Default,,0,0,0,,Not like that, Yuki!
+Dialogue: 10,0:19:14.37,0:19:16.41,Default,,0,0,0,,Put more feeling into it!
+Dialogue: 10,0:19:20.21,0:19:20.97,Default,,0,0,0,,I love you.
+Dialogue: 10,0:19:21.38,0:19:22.09,Default,,0,0,0,,Hey, Kyon.
+Dialogue: 10,0:19:22.09,0:19:22.92,Default,,0,0,0,,You try it.
+Dialogue: 10,0:19:22.92,0:19:23.61,Default,,0,0,0,,Why me?
+Dialogue: 10,0:19:23.96,0:19:26.26,Default,,0,0,0,,Because! The king is ordering you to do it!
+Dialogue: 10,0:19:27.47,0:19:27.84,Default,,0,0,0,,I—
+Dialogue: 10,0:19:27.84,0:19:28.26,Default,,0,0,0,,Forget it.
+Dialogue: 10,0:19:29.34,0:19:31.35,Default,,0,0,0,,{\i1}What a capricious king.
+Dialogue: 10,0:19:31.35,0:19:33.09,Default,,0,0,0,,{\i1}Or wait, isn't Haruhi always like this?!
+Dialogue: 10,0:19:34.85,0:19:39.98,Default,,0,0,0,,{\i1}I was expecting to be able to just blissfully breeze through the remainder of this chapter of adolescence,
+Dialogue: 10,0:19:37.44,0:19:38.44,Default,,0,0,0,,{\an8}I love you.
+Dialogue: 10,0:19:39.44,0:19:40.15,Default,,0,0,0,,{\an8}I love you.
+Dialogue: 10,0:19:39.98,0:19:42.11,Default,,0,0,0,,{\i1}but as they say, it ain't over till the fat lady sings.
+Dialogue: 10,0:19:42.11,0:19:44.36,Default,,0,0,0,,{\i1}I don't know exactly which fat lady is doing the singing,
+Dialogue: 10,0:19:44.36,0:19:46.49,Default,,0,0,0,,{\i1}or where she's planning on doing her singing.
+Dialogue: 10,0:19:46.49,0:19:48.14,Default,,0,0,0,,{\i1}But if I find out where she is,
+Dialogue: 10,0:19:48.14,0:19:51.07,Default,,0,0,0,,{\i1}I'd like to put her out of commission for a year!
+Dialogue: 10,0:19:54.58,0:19:55.38,Default,,0,0,0,,Hey, Haruhi.
+Dialogue: 10,0:19:56.88,0:19:58.29,Default,,0,0,0,,Too weak.
+Dialogue: 10,0:19:58.29,0:20:00.17,Default,,0,0,0,,Overnight trips are all about pillow fights!
+Dialogue: 10,0:20:01.17,0:20:04.21,Default,,0,0,0,,{\i1}How can you possibly have so much energy after staying up most of the night?
+Dialogue: 10,0:20:04.21,0:20:05.67,Default,,0,0,0,,A pillow fight, is it?
+Dialogue: 10,0:20:06.13,0:20:08.54,Default,,0,0,0,,That would explain why after breakfast,
+Dialogue: 10,0:20:08.54,0:20:11.93,Default,,0,0,0,,Suzumiya-san went around all the rooms on the second floor and gathered up the pillows.
+Dialogue: 10,0:20:12.26,0:20:13.90,Default,,0,0,0,,{\an8}All you can throw!
+Dialogue: 10,0:20:12.35,0:20:15.19,Default,,0,0,0,,{\i1}So she confiscates our weapons before it even starts.
+Dialogue: 10,0:20:19.56,0:20:20.60,Default,,0,0,0,,Arakawa-san.
+Dialogue: 10,0:20:20.60,0:20:21.77,Default,,0,0,0,,Is there something wrong?
+Dialogue: 10,0:20:21.77,0:20:22.52,Default,,0,0,0,,Yes.
+Dialogue: 10,0:20:22.52,0:20:27.57,Default,,0,0,0,,Actually, Mori went to Yutaka-sama's room just now, but he wasn't there.
+Dialogue: 10,0:20:27.57,0:20:28.68,Default,,0,0,0,,Yutaka-san wasn't there?
+Dialogue: 10,0:20:29.49,0:20:31.66,Default,,0,0,0,,There were no signs that the bed had been slept in.
+Dialogue: 10,0:20:31.66,0:20:34.66,Default,,0,0,0,,Searching his usual spots yielded nothing.
+Dialogue: 10,0:20:35.12,0:20:37.70,Default,,0,0,0,,How about asking Keiichi-san?
+Dialogue: 10,0:20:37.70,0:20:38.16,Default,,0,0,0,,In fact...
+Dialogue: 10,0:20:38.71,0:20:41.67,Default,,0,0,0,,We tried contacting the master's room through the intercom,
+Dialogue: 10,0:20:41.67,0:20:42.92,Default,,0,0,0,,but there was no reply.
+Dialogue: 10,0:20:43.21,0:20:44.42,Default,,0,0,0,,What's that?
+Dialogue: 10,0:20:44.42,0:20:46.17,Default,,0,0,0,,Yutaka-san is missing,
+Dialogue: 10,0:20:46.17,0:20:48.51,Default,,0,0,0,,and Keiichi-san isn't responding?
+Dialogue: 10,0:20:48.51,0:20:51.15,Default,,0,0,0,,To put it directly, that would be the case.
+Dialogue: 10,0:20:51.89,0:20:54.30,Default,,0,0,0,,How about checking inside Keiichi-san's room?
+Dialogue: 10,0:20:54.30,0:20:55.51,Default,,0,0,0,,Don't you have an extra key?
+Dialogue: 10,0:20:55.93,0:20:58.64,Default,,0,0,0,,The master's room is an exception.
+Dialogue: 10,0:20:58.64,0:21:01.48,Default,,0,0,0,,The master holds the only spare key.
+Dialogue: 10,0:21:01.48,0:21:05.40,Default,,0,0,0,,There are documents concerning his work inside so it's a precaution.
+Dialogue: 10,0:21:05.69,0:21:07.65,Default,,0,0,0,,We should go take a look.
+Dialogue: 10,0:21:07.65,0:21:08.49,Default,,0,0,0,,Kyon.
+Dialogue: 10,0:21:08.49,0:21:09.36,Default,,0,0,0,,Let's go!
+Dialogue: 10,0:21:09.36,0:21:10.78,Default,,0,0,0,,I've got a bad feeling about this.
+Dialogue: 10,0:21:10.78,0:21:12.86,Default,,0,0,0,,Come on! Yuki and Mikuru-chan, too!
+Dialogue: 10,0:21:12.86,0:21:14.62,Default,,0,0,0,,Little Sis stays here.
+Dialogue: 10,0:21:24.67,0:21:26.46,Default,,0,0,0,,Keiichi-san? Keiichi-san?
+Dialogue: 10,0:21:26.46,0:21:27.75,Default,,0,0,0,,Respond if you're there!
+Dialogue: 10,0:21:31.22,0:21:32.18,Default,,0,0,0,,It's no good.
+Dialogue: 10,0:21:34.72,0:21:36.18,Default,,0,0,0,,Our last option.
+Dialogue: 10,0:21:36.51,0:21:38.89,Default,,0,0,0,,We must break the door down.
+Dialogue: 10,0:21:39.18,0:21:41.52,Default,,0,0,0,,We cannot afford to lose any time.
+Dialogue: 10,0:21:41.77,0:21:42.64,Default,,0,0,0,,Okay.
+Dialogue: 10,0:21:42.64,0:21:43.40,Default,,0,0,0,,Let us proceed.
+Dialogue: 10,0:21:49.28,0:21:51.90,Default,,0,0,0,,{\i1}Is it only possible to break down doors in TV shows?
+Dialogue: 10,0:22:16.93,0:22:17.76,Default,,0,0,0,,{\i1}It can't be...
+Dialogue: 10,0:22:18.35,0:22:19.99,Default,,0,0,0,,{\i1}You've gotta be kidding...
+Dialogue: 0,0:09:29.54,0:09:31.27,HaruhiCaption,,0,0,0,,{\fs21.6\frx9\fry-15\be1\fax-0.1\bord0\shad0.6\4a&H66&\1c&HDBB884&\pos(176,150)\frz11.23}Ferry
+Dialogue: 0,0:09:29.54,0:09:31.27,HaruhiCaption,,0,0,0,,{\fs24\frx9\fry-15\fax-0.2\be1\bord0\shad0.6\4a&H66&\1c&HDBB884&\pos(656,45.6)\frz10.83}Terminal
+Dialogue: 0,0:09:35.67,0:09:37.60,HaruhiCaption,,0,0,0,,{\3a&H33&\bord2.4\shad0\fad(0,315)\fs25.2\be1\pos(512,411.6)}Mr. Arakawa / Butler
+Dialogue: 0,0:09:37.72,0:09:39.64,HaruhiCaption,,0,0,0,,{\3a&H33&\bord2.4\shad0\fad(316,0)\fs25.2\be1\pos(512,410.4)}Mori Sonou / Maid
+Dialogue: 0,0:11:30.45,0:11:35.26,HaruhiCaption,,0,0,0,,{\3a&H33&\bord2.4\shad0\fad(0,320)\fs25.2\be1\pos(512,410.4)}Tamaru Yutaka / Master's Younger Brother
+Dialogue: 0,0:12:08.28,0:12:11.21,HaruhiCaption,,0,0,0,,{\3a&H33&\bord2.4\shad0\fs25.2\be1\pos(512,410.4)}Tamaru Keiichi / Master of Manor
+Dialogue: 0,0:16:06.89,0:16:11.44,HaruhiEDRo,,0,0,0,,{\fsp0\fscx100\fscy135\bord1.44\1c&H282F44&\3c&H686B61&\an8\fry15\be1\fs72\frz-90\pos(932.364,186)}50 Shots
+Dialogue: 0,0:03:30.27,0:03:30.36,HaruhiNote,,0,0,0,,{\fs36\bord0.24\fax-0.5\be1\shad0\1c&H000073&\b1\frz15\3c&H000073&\pos(414.55,346.4)}DEPUTY CHIEF
+Dialogue: 0,0:03:30.36,0:03:30.44,HaruhiNote,,0,0,0,,{\fs36\bord0.24\fax-0.5\be1\shad0\1c&H000073&\b1\frz17\3c&H000073&\pos(420.36,375.2)}DEPUTY CHIEF
+Dialogue: 0,0:03:30.44,0:03:30.57,HaruhiNote,,0,0,0,,{\fs36\bord0.24\be1\fax-0.5\shad0\1c&H000073&\b1\frz17\3c&H000073&\pos(427.64,405.2)}DEPUTY CHIEF
+Dialogue: 0,0:03:30.57,0:03:31.11,HaruhiNote,,0,0,0,,{\fs36\bord0.24\be1\fax-0.5\shad0\1c&H000073&\b1\frz17\3c&H000073&\pos(429.09,436.4)}DEPUTY CHIEF
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx0\fry-25\frz39\3c&H000053&\pos(337.455,273.6)}U
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx2\fry-20\frz38\3c&H000053&\pos(356.364,255.6)}L
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx4\fry-15\frz37\3c&H000053&\pos(366.545,244.8)}T
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx6\fry-15\frz33\3c&H000053&\pos(385.455,226.8)}R
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx8\fry-10\frz30\3c&H000053&\pos(413.091,210)}A
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fscx80\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx20\fry-5\frz17\3c&H000053&\pos(459.636,189.6)}D
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fscx80\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx24\fry0\frz8\3c&H000053&\pos(484.364,181.2)}E
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fscx80\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx26\fry4\frz3\3c&H000053&\pos(501.818,176.4)}T
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fscx80\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx28\fry9\frz-2\3c&H000053&\pos(523.636,172.8)}E
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fscx80\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx30\fry14\frz-5\3c&H000053&\pos(546.909,171.6)}C
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fscx80\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx29\fry14\frz-8\3c&H000053&\pos(565.818,171.6)}T
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fscx80\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx30\fry14\frz-10\3c&H000053&\pos(584.727,171.6)}I
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fscx80\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx32\fry14\frz-10\3c&H000053&\pos(608,172.8)}V
+Dialogue: 0,0:03:50.03,0:03:53.28,HaruhiNote,,0,0,0,,{\fscx80\fs52.8\bord0.24\be1\shad0\1c&H000053&\b1\frx34\fry14\frz-10\3c&H000053&\pos(634.182,172.8)}E
+Dialogue: 0,0:17:46.07,0:17:46.75,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs67.2\frz-90\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(864,363.6)}Kyon
+Dialogue: 0,0:17:46.07,0:17:46.75,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs60\frz-90\1c&H3D6587&\3c&H2D5577&\3a&H44&\pos(698.182,421.2)}Koizumi-kun
+Dialogue: 0,0:17:46.07,0:17:46.75,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs60\frz-90\1c&H3D6587&\3c&H2D5577&\3a&H44&\pos(509.091,358.8)}Yuki
+Dialogue: 0,0:17:46.07,0:17:46.75,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(379.636,384)}Little Sis
+Dialogue: 0,0:17:46.07,0:17:46.75,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(253.091,404.4)}Mikuru-chan
+Dialogue: 0,0:17:46.07,0:17:46.75,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs52.8\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(136.727,357.6)}Me
+Dialogue: 0,0:17:46.75,0:17:46.80,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs67.2\frz-90\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(864,411.6)}Kyon
+Dialogue: 0,0:17:46.75,0:17:46.80,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs60\frz-90\1c&H3D6587&\3c&H2D5577&\3a&H44&\pos(698.182,469.2)}Koizumi-kun
+Dialogue: 0,0:17:46.75,0:17:46.80,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs60\frz-90\1c&H3D6587&\3c&H2D5577&\3a&H44&\pos(509.091,406.8)}Yuki
+Dialogue: 0,0:17:46.75,0:17:46.80,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(379.636,432)}Little Sis
+Dialogue: 0,0:17:46.75,0:17:46.80,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(253.091,452.4)}Mikuru-chan
+Dialogue: 0,0:17:46.75,0:17:46.80,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs52.8\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(136.727,405.6)}Me
+Dialogue: 0,0:17:46.80,0:17:46.84,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs67.2\frz-90\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(864,493.2)}Kyon
+Dialogue: 0,0:17:46.80,0:17:46.84,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs60\frz-90\1c&H3D6587&\3c&H2D5577&\3a&H44&\pos(698.182,550.8)}Koizumi-kun
+Dialogue: 0,0:17:46.80,0:17:46.84,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs60\frz-90\1c&H3D6587&\3c&H2D5577&\3a&H44&\pos(509.091,488.4)}Yuki
+Dialogue: 0,0:17:46.80,0:17:46.84,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(379.636,513.6)}Little Sis
+Dialogue: 0,0:17:46.80,0:17:46.84,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(253.091,534)}Mikuru-chan
+Dialogue: 0,0:17:46.80,0:17:46.84,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs52.8\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(136.727,487.2)}Me
+Dialogue: 0,0:17:46.84,0:17:46.88,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs67.2\frz-90\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(864,585.6)}Kyon
+Dialogue: 0,0:17:46.84,0:17:46.88,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs60\frz-90\1c&H3D6587&\3c&H2D5577&\3a&H44&\pos(698.182,643.2)}Koizumi-kun
+Dialogue: 0,0:17:46.84,0:17:46.88,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs60\frz-90\1c&H3D6587&\3c&H2D5577&\3a&H44&\pos(509.091,580.8)}Yuki
+Dialogue: 0,0:17:46.84,0:17:46.88,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(379.636,606)}Little Sis
+Dialogue: 0,0:17:46.84,0:17:46.88,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(253.091,626.4)}Mikuru-chan
+Dialogue: 0,0:17:46.84,0:17:46.88,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs52.8\frz-90\1c&H366082&\3c&H2D5577&\3a&H44&\pos(136.727,579.6)}Me
+Dialogue: 0,0:17:46.84,0:17:46.88,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(302.545,20.4)}Champion
+Dialogue: 0,0:17:46.88,0:17:46.92,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(302.545,115.2)}Champion
+Dialogue: 0,0:17:46.92,0:17:46.96,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(302.545,206.4)}Champion
+Dialogue: 0,0:17:46.92,0:17:46.96,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs84\frz-5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(580.364,93.6)}ME!
+Dialogue: 0,0:17:46.96,0:17:47.00,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(302.545,289.2)}Champion
+Dialogue: 0,0:17:46.96,0:17:47.00,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs84\frz-5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(580.364,176.4)}ME!
+Dialogue: 0,0:17:47.00,0:17:47.05,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(302.545,355.2)}Champion
+Dialogue: 0,0:17:47.00,0:17:47.05,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs84\frz-5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(580.364,242.4)}ME!
+Dialogue: 0,0:17:47.00,0:17:47.05,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-2\1c&H30547A&\3c&H2D5577&\3a&H44&\pos(701.091,31.2)}Ping-pong Tournament!!
+Dialogue: 0,0:17:47.00,0:17:47.05,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs33.6\frz7\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(308.364,40.8)}Passion!!
+Dialogue: 0,0:17:47.05,0:17:47.87,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(302.545,387.6)}Champion
+Dialogue: 0,0:17:47.05,0:17:47.87,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs84\frz-5\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(580.364,274.8)}ME!
+Dialogue: 0,0:17:47.05,0:17:47.87,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs48\frz-2\1c&H30547A&\3c&H2D5577&\3a&H44&\pos(701.091,63.6)}Ping-pong Tournament!!
+Dialogue: 0,0:17:47.05,0:17:47.87,HaruhiNoteMikuru,,0,0,0,,{\bord0.12\be1\b0\fs33.6\frz7\1c&H375D82&\3c&H2D5577&\3a&H44&\pos(308.364,73.2)}Passion!!
+Dialogue: 0,0:02:41.52,0:02:46.52,HaruhiTitleOverlay,,0,0,0,,{\fad(460,520)\fs28.8\pos(494.545,476.4)}Remote Island Syndrome (Part One)
+Dialogue: 0,0:01:08.97,0:01:09.01,HaruhiOPTL,chptr,0,0,0,,{OP}
+Dialogue: 0,0:01:13.08,0:01:17.94,HaruhiOPTL,,0,0,0,,{\fad(300,900)\be1}The answer is always in my heart
+Dialogue: 0,0:01:28.20,0:01:34.24,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}I wonder why... I'm the one who chose you
+Dialogue: 0,0:01:34.57,0:01:40.61,HaruhiOPTL,,0,0,0,,{\fad(100,100)\be1}It can no longer be stopped. Destiny was determined long ago
+Dialogue: 0,0:01:40.61,0:01:42.71,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe!
+Dialogue: 0,0:01:43.48,0:01:46.95,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Doing what everyone else does is no fun
+Dialogue: 0,0:01:46.95,0:01:48.88,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}You'll be right!
+Dialogue: 0,0:01:49.55,0:01:56.09,HaruhiOPTL,,0,0,0,,{\fad(200,1200)\be1}Only do the things you can truly experience
+Dialogue: 1,0:01:55.49,0:01:58.09,HaruhiOPTL,,0,0,0,,{\fad(720,0)\be1}It's an adventure, right? Right?
+Dialogue: 0,0:01:58.09,0:02:02.38,HaruhiOPTL,,0,0,0,,{\be1}We live in a world where truth becomes fiction
+Dialogue: 0,0:02:02.38,0:02:06.47,HaruhiOPTL,,0,0,0,,{\be1}Dreams are what make you strong
+Dialogue: 0,0:02:06.47,0:02:09.43,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}They aren't for anyone else
+Dialogue: 0,0:02:09.77,0:02:12.78,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Please come with me
+Dialogue: 0,0:02:12.98,0:02:18.41,HaruhiOPTL,,0,0,0,,{\fad(200,0)\be1}Watch me be free as a bird
+Dialogue: 0,0:02:18.41,0:02:24.09,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}The moment tomorrow when today turns from present to past is a miracle
+Dialogue: 0,0:02:24.10,0:02:30.18,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}Let's take hold of our future
+Dialogue: 0,0:02:30.54,0:02:35.43,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe you
+Dialogue: 0,0:02:39.02,0:02:39.06,HaruhiOPTL,chptr,0,0,0,,{Episode}
+Dialogue: 0,0:22:19.99,0:22:20.03,HaruhiEDTL,chptr,0,0,0,,{ED}
+Dialogue: 0,0:22:22.49,0:22:22.54,HaruhiEDTL,,0,0,0,,{haruhi red ghost}
+Dialogue: 0,0:22:27.76,0:22:33.29,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}If we can solve all the mysteries on this planet...
+Dialogue: 0,0:22:33.38,0:22:36.83,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...we can all go anywhere we want!
+Dialogue: 0,0:22:37.04,0:22:38.51,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}Even to the end of time!
+Dialogue: 0,0:22:39.50,0:22:43.88,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}These looping feelings...
+Dialogue: 0,0:22:43.88,0:22:49.67,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}...warp everyone in to play with imagination!
+Dialogue: 0,0:22:49.75,0:22:52.42,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}One clear, sunshiny day...
+Dialogue: 0,0:22:52.52,0:22:55.00,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...happiness greater than magic...
+Dialogue: 0,0:22:55.00,0:22:59.93,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...will pour down with no end in sight. It could happen!
+Dialogue: 0,0:23:00.93,0:23:06.18,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}When we meet again tomorrow we'll be smiling and humming!
+Dialogue: 0,0:23:06.18,0:23:09.28,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Let's bring together happiness!
+Dialogue: 0,0:23:09.30,0:23:11.69,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}It's an easy thing to do!
+Dialogue: 0,0:23:11.73,0:23:16.47,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Keep on chasing! Try to catch it!
+Dialogue: 0,0:23:16.61,0:23:20.32,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}We love big dreams, right?
+Dialogue: 0,0:02:46.52,0:02:48.52,HaruhiTitleOverlay,,0,0,0,,

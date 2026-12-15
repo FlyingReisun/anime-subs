@@ -1,0 +1,681 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1024
+PlayResY: 576
+LayoutResX: 1024
+LayoutResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,35,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.82,0.8,2,150,150,32,1
+Style: HaruhiNote,Marker SD,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,92.0455,118,0,0,1,0.12,0,2,15,15,12,0
+Style: HaruhiTitleOverlay,Myriad Pro,58,&H00FFFFFF,&H0000FFFF,&H5A3522F4,&H64000000,-1,0,0,0,102.273,118,0,0,1,0,2.4,1,15,15,12,0
+Style: HaruhiSignSerif,Warnock Pro Light Display,24,&H00262626,&H0000FFFF,&H32000000,&H00000000,-1,0,0,0,102.273,118,0,0,1,0.12,0,2,15,15,12,0
+Style: HaruhiComputer,pix PixelFJVerdana12pt,50,&H00262626,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,102.273,118,0,0,1,0,0,1,15,15,12,0
+Style: HaruhiNoteMikuru,Angelina,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,102.273,118,0,0,1,0,0,2,15,15,12,0
+Style: HaruhiMarkerNote,Edo,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,92.0455,118,0,0,1,0.12,0,2,15,15,12,0
+Style: HaruhiEDTL,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.1591,118,0.743802,0,1,2.4,0,3,15,15,9,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs15.6\1c&HFFFFFF&\pos(212.364,579.6)}Recycle Bin
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs28.8\bord0.24\1c&HFFFFFF&\3c&HFFFFFF&\pos(465.455,172.8)}Open
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs28.8\pos(567.273,217.2)}Explore
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs15.6\fscx90\pos(609.455,261.6)}Empty\NRecycle Bin
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs15.6\fscx90\pos(632.727,331.2)}Create\NShortcut
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs28.8\pos(520.727,397.2)}Properties
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs14.4\1c&HFFFFFF&\pos(186.182,588)}Recycle Bin
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs12\bord0.24\1c&HFFFFFF&\3c&HFFFFFF&\pos(334.545,334.8)}Open
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs12\pos(378.182,355.2)}Explore
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs7.2\fscx90\pos(395.636,375.6)}Empty\NRecycle Bin
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs6\fscx90\pos(407.273,404.4)}Create\NShortcut
+Comment: 0,0:05:04.20,0:05:04.20,HaruhiComputer,,0,0,0,,{\fs12\pos(357.818,433.2)}Properties
+
+Dialogue: 0,0:00:07.11,0:00:09.49,Default,,0,0,0,,Are you all right? Do you want to go to the nurse's office?
+Dialogue: 0,0:00:15.08,0:00:16.22,Default,,0,0,0,,Good morning.
+Dialogue: 0,0:00:16.22,0:00:18.08,Default,,0,0,0,,She seems to be feeling unwell.
+Dialogue: 0,0:00:19.07,0:00:20.04,Default,,0,0,0,,Take care of her.
+Dialogue: 0,0:00:25.19,0:00:27.28,Default,,0,0,0,,Why didn't you show up yesterday?
+Dialogue: 0,0:00:28.16,0:00:30.42,Default,,0,0,0,,Weren't we going to review our behavior on Saturday?
+Dialogue: 0,0:00:30.42,0:00:31.84,Default,,0,0,0,,You sure are annoying.
+Dialogue: 0,0:00:31.84,0:00:34.26,Default,,0,0,0,,I did the reviewing by myself.
+Dialogue: 0,0:00:34.68,0:00:36.16,Default,,0,0,0,,{\i1}Upon asking,
+Dialogue: 0,0:00:36.16,0:00:38.25,Default,,0,0,0,,{\i1}I learned that after school yesterday,
+Dialogue: 0,0:00:38.25,0:00:41.44,Default,,0,0,0,,{\i1}Haruhi had gone back over the course her team had taken.
+Dialogue: 0,0:00:41.44,0:00:43.19,Default,,0,0,0,,It's hot. I'm exhausted.
+Dialogue: 0,0:00:43.19,0:00:45.37,Default,,0,0,0,,When do we change uniforms?
+Dialogue: 0,0:00:45.37,0:00:47.46,Default,,0,0,0,,I want to change into the summer uniform as soon as possible.
+Dialogue: 0,0:00:47.46,0:00:48.69,Default,,0,0,0,,Suzumiya.
+Dialogue: 0,0:00:48.69,0:00:50.85,Default,,0,0,0,,I've probably said this already,
+Dialogue: 0,0:00:50.85,0:00:54.00,Default,,0,0,0,,but how about you give up on looking for mysterious things you're not going to find
+Dialogue: 0,0:00:54.00,0:00:57.08,Default,,0,0,0,,and try having fun the way a normal high schooler does?
+Dialogue: 0,0:00:57.47,0:00:59.71,Default,,0,0,0,,How does a normal high schooler have fun?
+Dialogue: 0,0:00:59.71,0:01:04.01,Default,,0,0,0,,Find some nice guy and do your city searching with him.
+Dialogue: 0,0:01:04.01,0:01:06.30,Default,,0,0,0,,You could even call it a date.\N Kill two birds with one stone.
+Dialogue: 0,0:01:06.73,0:01:09.26,Default,,0,0,0,,Pssh. Men are worthless.
+Dialogue: 0,0:01:09.55,0:01:12.97,Default,,0,0,0,,Feelings of love are just a temporary lapse in judgment.
+Dialogue: 0,0:01:12.97,0:01:14.97,Default,,0,0,0,,Like a kind of mental illness.
+Dialogue: 0,0:01:15.40,0:01:19.80,Default,,0,0,0,,Even I get in the mood for that stuff every now and then.
+Dialogue: 0,0:01:19.80,0:01:21.95,Default,,0,0,0,,I {\i1}am{\i0} a healthy young girl, after all.
+Dialogue: 0,0:01:21.95,0:01:24.15,Default,,0,0,0,,My body has its urges.
+Dialogue: 0,0:01:24.15,0:01:25.11,Default,,0,0,0,,But you know...
+Dialogue: 0,0:01:25.11,0:01:29.95,Default,,0,0,0,,I'm not stupid enough to let a moment's slip-up leave me saddled with a huge burden.
+Dialogue: 0,0:01:30.74,0:01:33.74,Default,,0,0,0,,Besides, if I start shopping around for guys,
+Dialogue: 0,0:01:33.74,0:01:35.64,Default,,0,0,0,,what will happen to the SOS Brigade?
+Dialogue: 0,0:01:35.64,0:01:37.91,Default,,0,0,0,,I've only just made it.
+Dialogue: 0,0:01:37.91,0:01:41.01,Default,,0,0,0,,You could turn it into some random club that just has fun.
+Dialogue: 0,0:01:41.01,0:01:42.54,Default,,0,0,0,,You'll get people to join that way.
+Dialogue: 0,0:01:42.83,0:01:43.76,Default,,0,0,0,,No way!
+Dialogue: 0,0:01:43.76,0:01:47.05,Default,,0,0,0,,I made the SOS Brigade because that kind of club is no fun!
+Dialogue: 0,0:01:47.05,0:01:50.31,Default,,0,0,0,,I even recruited an alluring mascot and a mysterious transfer student.
+Dialogue: 0,0:01:50.31,0:01:52.63,Default,,0,0,0,,Why doesn't anything happen?!
+Dialogue: 0,0:01:53.74,0:01:56.93,Default,,0,0,0,,I wonder if some kind of full-blown trouble will happen.
+Dialogue: 0,0:01:57.68,0:01:59.68,Default,,0,0,0,,Don't say such dangerous things!
+Dialogue: 0,0:02:00.54,0:02:01.89,Default,,0,0,0,,But that's true.
+Dialogue: 0,0:02:02.58,0:02:06.65,Default,,0,0,0,,If something happened to make everyday life more interesting,
+Dialogue: 0,0:02:06.65,0:02:07.94,Default,,0,0,0,,that could be quite wonderful.
+Dialogue: 0,0:02:11.26,0:02:14.14,Default,,0,0,0,,{\i1}It's the first time I've seen Haruhi look so defeated,
+Dialogue: 0,0:02:14.14,0:02:16.57,Default,,0,0,0,,{\i1}but her crestfallen face was surprisingly cute.
+Dialogue: 0,0:02:16.89,0:02:19.90,Default,,0,0,0,,Perhaps Suzumiya-san is feeling lovesick?
+Dialogue: 0,0:02:19.90,0:02:20.66,Default,,0,0,0,,Definitely not.
+Dialogue: 0,0:02:21.42,0:02:23.63,Default,,0,0,0,,{\i1}Suzumiya isn't going to suddenly fall in love,
+Dialogue: 0,0:02:23.63,0:02:26.93,Default,,0,0,0,,{\i1}and her full-blown trouble isn't going to happen.
+Dialogue: 0,0:02:26.93,0:02:29.37,Default,,0,0,0,,{\i1}At least not any time soon, in this world.
+Dialogue: 0,0:02:29.89,0:02:32.45,Default,,0,0,0,,{\i1}But the full-blown trouble part
+Dialogue: 0,0:02:32.45,0:02:34.63,Default,,0,0,0,,{\i1}had already begun brewing in the shadows.
+Dialogue: 0,0:02:45.85,0:02:48.83,Default,,0,0,0,,{\i1}As I talked to Haruhi that morning,
+Dialogue: 0,0:02:48.83,0:02:51.08,Default,,0,0,0,,{\i1}I had another issue on my mind.
+Dialogue: 0,0:03:02.04,0:03:04.29,Default,,0,0,0,,{\i1}Something like this has happened before.
+Dialogue: 0,0:03:08.81,0:03:09.57,Default,,0,0,0,,Yo.
+Dialogue: 0,0:03:16.68,0:03:17.88,Default,,0,0,0,,{\i1}But...
+Dialogue: 0,0:03:17.88,0:03:20.32,Default,,0,0,0,,{\i1}The handwriting obviously isn't Nagato's.
+Dialogue: 0,0:03:20.32,0:03:24.39,Default,,0,0,0,,{\i1}And she probably wouldn't use a method as direct as placing a message in my shoe locker.
+Dialogue: 0,0:03:24.86,0:03:26.52,Default,,0,0,0,,{\i1}Could it be Asahina-san?
+Dialogue: 0,0:03:27.35,0:03:29.02,Default,,0,0,0,,{\i1}I doubt that.
+Dialogue: 0,0:03:29.02,0:03:33.88,Default,,0,0,0,,{\i1}I can't see her using some ripped out scrap of paper to call me out without setting a specific time.
+Dialogue: 0,0:03:35.28,0:03:36.53,Default,,0,0,0,,{\an8}It's so hot!
+Dialogue: 0,0:03:35.72,0:03:36.53,Default,,0,0,0,,{\i1}Haruhi?
+Dialogue: 0,0:03:36.96,0:03:38.20,Default,,0,0,0,,{\i1}Even less likely.
+Dialogue: 0,0:03:38.20,0:03:42.90,Default,,0,0,0,,{\i1}She'd just drag me up the stairs to talk again like that other time.
+Dialogue: 0,0:03:42.90,0:03:45.50,Default,,0,0,0,,{\i1}Koizumi's out for similar reasons.
+Dialogue: 0,0:03:45.50,0:03:47.85,Default,,0,0,0,,I'd like an air conditioner in this room!
+Dialogue: 0,0:03:47.85,0:03:53.21,Default,,0,0,0,,{\i1}I really doubt that this is a love letter, but it's certain that this document is requesting my presence.
+Dialogue: 0,0:03:53.44,0:03:54.42,Default,,0,0,0,,{\i1}Or no.
+Dialogue: 0,0:03:54.42,0:03:57.09,Default,,0,0,0,,{\i1}It could just be Taniguchi or Kunikida pulling a prank on me.
+Dialogue: 0,0:03:57.48,0:03:58.36,Default,,0,0,0,,{\i1}Indeed.
+Dialogue: 0,0:03:58.36,0:04:00.07,Default,,0,0,0,,{\i1}That's the most feasible possiblity.
+Dialogue: 0,0:04:00.07,0:04:04.47,Default,,0,0,0,,{\i1}But if that was the case, I would expect something more elaborate.
+Dialogue: 0,0:04:04.74,0:04:06.10,Default,,0,0,0,,Wait! What is that?!
+Dialogue: 0,0:04:06.10,0:04:07.69,Default,,0,0,0,,What? They're pictures.
+Dialogue: 0,0:04:07.69,0:04:09.79,Default,,0,0,0,,Knockout pictures of Mikuru-chan.
+Dialogue: 0,0:04:09.79,0:04:11.26,Default,,0,0,0,,I can see that!
+Dialogue: 0,0:04:11.26,0:04:12.37,Default,,0,0,0,,What are you doing with those?!
+Dialogue: 0,0:04:12.37,0:04:15.12,Default,,0,0,0,,I'm putting them on the homepage of our site!
+Dialogue: 0,0:04:15.12,0:04:18.51,Default,,0,0,0,,This will bring in lots of emails about strange happenings.
+Dialogue: 0,0:04:18.51,0:04:22.88,Default,,0,0,0,,And our access counter will jump up to five digits in a flash!
+Dialogue: 0,0:04:23.68,0:04:25.91,Default,,0,0,0,,I wonder if the counter can support that many digits.
+Dialogue: 0,0:04:25.91,0:04:27.21,Default,,0,0,0,,Hey. Wait!
+Dialogue: 0,0:04:27.99,0:04:29.85,Default,,0,0,0,,What are you doing, stupid Kyon?!
+Dialogue: 0,0:04:29.85,0:04:30.88,Default,,0,0,0,,Stop acting like an idiot.
+Dialogue: 0,0:04:31.44,0:04:37.84,Default,,1,1,0,,{\i1}If Asahina-san found out that unbecoming pictures of her maid \Ncostume in knockout poses have been spread around the world,
+Dialogue: 0,0:04:37.84,0:04:40.51,Default,,0,0,0,,{\i1}she'd definitely faint on the spot.
+Dialogue: 0,0:04:40.51,0:04:44.89,Default,,0,0,0,,{\i1}Oddly enough, Haruhi quietly stared at me as I fervently lectured her,
+Dialogue: 0,0:04:45.49,0:04:49.54,Default,,0,0,0,,{\i1}but it's unknown if she understood what I meant by the dangers of putting personal information
+Dialogue: 0,0:04:49.54,0:04:52.06,Default,,0,0,0,,{\i1}that may reveal your identity on the internet.
+Dialogue: 0,0:04:52.42,0:04:53.44,Default,,0,0,0,,I got it.
+Dialogue: 0,0:04:54.03,0:04:55.95,Default,,0,0,0,,{\i1}She sullenly consented to delete them.
+Dialogue: 0,0:04:56.46,0:05:00.73,Default,,0,0,0,,{\i1}In this case, I probably should have deleted all the pictures,
+Dialogue: 0,0:05:00.73,0:05:02.70,Default,,0,0,0,,{\i1}but that would be a bit of a waste.
+Dialogue: 0,0:05:05.87,0:05:06.83,Default,,0,0,0,,{\i1}Now!
+Dialogue: 0,0:05:09.01,0:05:10.67,Default,,0,0,0,,I'm going home for today.
+Dialogue: 0,0:05:17.51,0:05:18.72,Default,,0,0,0,,Sorry!
+Dialogue: 0,0:05:22.85,0:05:23.97,Default,,0,0,0,,What happened?
+Dialogue: 0,0:05:24.32,0:05:26.06,Default,,0,0,0,,Nothing at all.
+Dialogue: 0,0:05:26.06,0:05:28.35,Default,,0,0,0,,An evil plot was thwarted.
+Dialogue: 0,0:05:29.86,0:05:31.35,Default,,0,0,0,,{\i1}Having nothing to do,
+Dialogue: 0,0:05:31.35,0:05:34.40,Default,,0,0,0,,{\i1}I was playing Othello with Asahina-san when Koizumi showed up.
+Dialogue: 0,0:05:34.40,0:05:35.82,Default,,0,0,0,,{\i1}With his usual smile.
+Dialogue: 0,0:05:35.82,0:05:37.15,Default,,0,0,0,,I have to go to work.
+Dialogue: 0,0:05:37.15,0:05:38.45,Default,,0,0,0,,I'll be excusing myself now.
+Dialogue: 0,0:05:39.73,0:05:41.95,Default,,0,0,0,,{\i1}And what kind of work would that be?
+Dialogue: 0,0:05:45.65,0:05:47.58,Default,,0,0,0,,I'm going to change, so you can go home first.
+Dialogue: 0,0:05:48.07,0:05:50.50,Default,,0,0,0,,{\i1}And so I took Asahina-san up on her offer
+Dialogue: 0,0:05:50.50,0:05:52.16,Default,,0,0,0,,{\i1}and hightailed it out of the clubroom.
+Dialogue: 0,0:05:57.73,0:05:59.81,Default,,0,0,0,,{\i1}When I saw the person standing there,
+Dialogue: 0,0:05:59.81,0:06:01.66,Default,,0,0,0,,{\i1}I was considerably surprised.
+Dialogue: 0,0:06:05.92,0:06:06.97,Default,,0,0,0,,Why don't you come in?
+Dialogue: 0,0:06:08.01,0:06:09.08,Default,,0,0,0,,It's you, huh?
+Dialogue: 0,0:06:10.53,0:06:11.26,Default,,0,0,0,,Yes.
+Dialogue: 0,0:06:11.26,0:06:12.23,Default,,0,0,0,,Didn't expect me, did you?
+Dialogue: 0,0:06:13.21,0:06:14.45,Default,,0,0,0,,What do you want with me?
+Dialogue: 0,0:06:14.83,0:06:17.19,Default,,0,0,0,,There is something I need you for.
+Dialogue: 0,0:06:17.75,0:06:19.86,Default,,0,0,0,,But I want to ask you something.
+Dialogue: 0,0:06:20.93,0:06:22.86,Default,,0,0,0,,It's about Suzumiya-san.
+Dialogue: 0,0:06:23.48,0:06:24.66,Default,,0,0,0,,What do you think about her?
+Dialogue: 0,0:06:24.66,0:06:25.64,Default,,0,0,0,,{\i1}Oh, boy.
+Dialogue: 0,0:06:25.64,0:06:27.03,Default,,0,0,0,,{\i1}Another Suzumiya fan, huh?
+Dialogue: 0,0:06:27.54,0:06:28.78,Default,,0,0,0,,You know...
+Dialogue: 0,0:06:28.78,0:06:33.13,Default,,0,0,0,,Humans always say, "It's better to regret something you did than to regret something you didn't do."
+Dialogue: 0,0:06:33.53,0:06:35.08,Default,,0,0,0,,What's your opinion on that?
+Dialogue: 0,0:06:36.30,0:06:38.34,Default,,0,0,0,,I don't know about it being a common saying,
+Dialogue: 0,0:06:38.34,0:06:39.96,Default,,0,0,0,,but it probably means what it says.
+Dialogue: 0,0:06:40.28,0:06:41.30,Default,,0,0,0,,Then...
+Dialogue: 0,0:06:41.30,0:06:42.88,Default,,0,0,0,,Speaking theoretically...
+Dialogue: 0,0:06:42.88,0:06:46.80,Default,,0,0,0,,If there were a situation where maintaining the status quo would only make things worse,
+Dialogue: 0,0:06:46.80,0:06:51.01,Default,,0,0,0,,but nobody knew what course of action would improve circumstances,
+Dialogue: 0,0:06:51.01,0:06:52.48,Default,,0,0,0,,what would you do?
+Dialogue: 0,0:06:52.82,0:06:54.19,Default,,0,0,0,,What's that?
+Dialogue: 0,0:06:54.19,0:06:55.85,Default,,0,0,0,,Are you talking about the Japanese economy?
+Dialogue: 0,0:06:56.35,0:06:59.92,Default,,0,0,0,,Wouldn't you think that change, any change at all, would be best for now?
+Dialogue: 0,0:06:59.92,0:07:02.61,Default,,0,0,0,,Nothing will improve the way things currently are.
+Dialogue: 0,0:07:02.61,0:07:05.08,Default,,0,0,0,,Well, I guess that's one way to look at it.
+Dialogue: 0,0:07:05.08,0:07:06.20,Default,,0,0,0,,Right?
+Dialogue: 0,0:07:07.53,0:07:08.61,Default,,0,0,0,,But you know,
+Dialogue: 0,0:07:08.61,0:07:11.79,Default,,0,0,0,,the higher-ups are all stick-in-the-muds who can't keep up with change.
+Dialogue: 0,0:07:12.04,0:07:14.08,Default,,0,0,0,,But I can't afford such complacency out in the field.
+Dialogue: 0,0:07:14.08,0:07:17.29,Default,,0,0,0,,A lack of action would only allow the situation to grow worse.
+Dialogue: 0,0:07:17.78,0:07:22.51,Default,,0,0,0,,In that case, it should be okay for me to use my own judgment to assert changes, right?
+Dialogue: 0,0:07:22.51,0:07:24.32,Default,,0,0,0,,{\i1}What is she trying to say?
+Dialogue: 0,0:07:24.32,0:07:25.32,Default,,0,0,0,,{\i1}Is this a prank?
+Dialogue: 0,0:07:25.32,0:07:28.09,Default,,0,0,0,,{\i1}Is Taniguchi hiding in the broom closet or something?
+Dialogue: 0,0:07:28.53,0:07:30.85,Default,,0,0,0,,I've grown quite tired
+Dialogue: 0,0:07:30.85,0:07:32.81,Default,,0,0,0,,of observing a static subject.
+Dialogue: 0,0:07:32.81,0:07:36.64,Default,,0,0,0,,That's why I'll kill you and see how Suzumiya Haruhi responds.
+Dialogue: 0,0:07:42.18,0:07:43.57,Default,,0,0,0,,{\i1}Wait, wait, what?
+Dialogue: 0,0:07:43.57,0:07:44.69,Default,,0,0,0,,{\i1}What is this?
+Dialogue: 0,0:07:44.69,0:07:46.67,Default,,0,0,0,,{\i1}No, wait. What's going on here?
+Dialogue: 0,0:07:46.67,0:07:49.64,Default,,0,0,0,,{\i1}Why is Asakura trying to stab me with a knife?
+Dialogue: 0,0:07:49.64,0:07:50.37,Default,,0,0,0,,{\i1}Hold on a sec.
+Dialogue: 0,0:07:50.37,0:07:51.70,Default,,0,0,0,,{\i1}What did Asakura say?
+Dialogue: 0,0:07:51.70,0:07:53.02,Default,,0,0,0,,{\i1}Kill me?
+Dialogue: 0,0:07:53.02,0:07:54.04,Default,,0,0,0,,{\i1}Why? Por qué?
+Dialogue: 0,0:07:54.04,0:07:55.31,Default,,0,0,0,,Stop joking around!
+Dialogue: 0,0:07:55.31,0:07:56.49,Default,,0,0,0,,That's really dangerous!
+Dialogue: 0,0:07:56.49,0:07:58.96,Default,,0,0,0,,A fake would be enough to scare anyone!
+Dialogue: 0,0:07:58.96,0:08:00.75,Default,,0,0,0,,You think that this is a joke?
+Dialogue: 0,0:08:02.76,0:08:04.23,Default,,0,0,0,,You don't want to die?
+Dialogue: 0,0:08:04.23,0:08:05.64,Default,,0,0,0,,You don't want to be killed?
+Dialogue: 0,0:08:05.64,0:08:10.32,Default,,0,0,0,,I don't really understand the concept of death for organic life forms.
+Dialogue: 0,0:08:10.32,0:08:12.17,Default,,0,0,0,,I don't get it! It's not funny!
+Dialogue: 0,0:08:12.17,0:08:14.47,Default,,0,0,0,,Just put that dangerous thing down!
+Dialogue: 0,0:08:15.79,0:08:16.68,Default,,0,0,0,,That's impossible.
+Dialogue: 0,0:08:17.20,0:08:20.19,Default,,0,0,0,,Because I truly want you to die.
+Dialogue: 0,0:08:25.88,0:08:27.32,Default,,0,0,0,,It's no use.
+Dialogue: 0,0:08:27.32,0:08:30.61,Default,,0,0,0,,This space is now under my data jurisdiction.
+Dialogue: 0,0:08:30.99,0:08:33.12,Default,,0,0,0,,No one can leave or enter.
+Dialogue: 0,0:08:33.41,0:08:35.39,Default,,0,0,0,,{\i1}I have no idea what's going on anymore.
+Dialogue: 0,0:08:35.39,0:08:36.99,Default,,0,0,0,,{\i1}If somebody does, come here!
+Dialogue: 0,0:08:36.99,0:08:38.37,Default,,0,0,0,,{\i1}And explain this to me!
+Dialogue: 0,0:08:38.70,0:08:40.41,Default,,0,0,0,,Say, just give up.
+Dialogue: 0,0:08:40.41,0:08:42.63,Default,,0,0,0,,The result will be the same in the end.
+Dialogue: 0,0:08:43.38,0:08:45.13,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:08:54.25,0:08:55.35,Default,,0,0,0,,It's no use.
+Dialogue: 0,0:08:55.35,0:08:56.53,Default,,0,0,0,,Didn't I tell you?
+Dialogue: 0,0:08:56.53,0:09:00.15,Default,,0,0,0,,Right now everything in this classroom moves according to my will.
+Dialogue: 0,0:09:00.69,0:09:01.99,Default,,0,0,0,,{\i1}Wait! Wait! Wait!
+Dialogue: 0,0:09:01.99,0:09:03.18,Default,,0,0,0,,{\i1}What is this?
+Dialogue: 0,0:09:03.18,0:09:05.44,Default,,0,0,0,,{\i1}Kill me and see how Suzumiya Haruhi responds?
+Dialogue: 0,0:09:05.44,0:09:07.94,Default,,0,0,0,,{\i1}Haruhi again? You sure are popular, Haruhi!
+Dialogue: 0,0:09:08.29,0:09:10.92,Default,,0,0,0,,{\i1}And wait. Why does that mean I have to die?
+Dialogue: 0,0:09:10.92,0:09:13.12,Default,,0,0,0,,I should have done this to start with.
+Dialogue: 0,0:09:15.15,0:09:16.34,Default,,0,0,0,,{\i1}My body won't move.
+Dialogue: 0,0:09:16.34,0:09:16.88,Default,,0,0,0,,{\i1}You can do that?
+Dialogue: 0,0:09:16.88,0:09:17.88,Default,,0,0,0,,{\i1}I cry foul play!
+Dialogue: 0,0:09:17.88,0:09:22.37,Default,,0,0,0,,If you die, Suzumiya-san is certain to take some sort of action.
+Dialogue: 0,0:09:22.72,0:09:26.09,Default,,0,0,0,,I'll probably be able to observe a considerable explosion of data.
+Dialogue: 0,0:09:26.09,0:09:27.71,Default,,0,0,0,,A golden opportunity.
+Dialogue: 0,0:09:27.71,0:09:29.20,Default,,0,0,0,,{\i1}I don't care.
+Dialogue: 0,0:09:30.59,0:09:31.55,Default,,0,0,0,,Now die.
+Dialogue: 0,0:09:36.35,0:09:38.47,Default,,0,0,0,,That hurt, damn it!
+Dialogue: 0,0:09:38.47,0:09:39.29,Default,,0,0,0,,Wait.
+Dialogue: 0,0:09:39.29,0:09:40.00,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:40.00,0:09:41.32,Default,,0,0,0,,{\i1}I can move now.
+Dialogue: 0,0:09:44.06,0:09:44.86,Default,,0,0,0,,Nagato?
+Dialogue: 0,0:09:49.75,0:09:52.20,Default,,0,0,0,,Your individual programs were too weak.
+Dialogue: 0,0:09:52.20,0:09:55.65,Default,,0,0,0,,The spatial lockdown and data blockade in lateral sectors were too weak.
+Dialogue: 0,0:09:55.65,0:09:57.61,Default,,0,0,0,,That is why I could detect you.
+Dialogue: 0,0:09:57.61,0:09:58.79,Default,,0,0,0,,Why intrusion was granted.
+Dialogue: 0,0:09:58.79,0:10:00.60,Default,,0,0,0,,You're going to get in my way?
+Dialogue: 0,0:10:00.60,0:10:02.38,Default,,0,0,0,,If this human is killed,
+Dialogue: 0,0:10:02.38,0:10:04.80,Default,,0,0,0,,Suzumiya Haruhi is certain to act.
+Dialogue: 0,0:10:04.80,0:10:07.67,Default,,0,0,0,,That's the only way to obtain more data.
+Dialogue: 0,0:10:07.67,0:10:10.28,Default,,0,0,0,,You are supposed to be my backup.
+Dialogue: 0,0:10:10.28,0:10:12.65,Default,,0,0,0,,Independent action has not been authorized.
+Dialogue: 0,0:10:12.65,0:10:14.49,Default,,0,0,0,,You are supposed to obey me.
+Dialogue: 0,0:10:14.49,0:10:16.02,Default,,0,0,0,,And if I don't want to?
+Dialogue: 0,0:10:16.02,0:10:17.89,Default,,0,0,0,,I will nullify your data link.
+Dialogue: 0,0:10:17.89,0:10:19.17,Default,,0,0,0,,Go ahead and try.
+Dialogue: 0,0:10:19.17,0:10:21.36,Default,,0,0,0,,I have the advantage in this place.
+Dialogue: 0,0:10:21.36,0:10:24.27,Default,,0,0,0,,This classroom is now within space under my data jurisdiction.
+Dialogue: 0,0:10:24.27,0:10:26.95,Default,,0,0,0,,I am requisitioning the nullification of your data link.
+Dialogue: 0,0:10:33.49,0:10:38.78,Default,,0,0,0,,{\i1}That was when I thought, \N"Oh, they really aren't human."
+Dialogue: 0,0:10:46.00,0:10:47.08,Default,,0,0,0,,Stay close.
+Dialogue: 0,0:10:51.88,0:10:54.47,Default,,0,0,0,,You can't defeat me while we're in this space.
+Dialogue: 0,0:10:55.66,0:10:58.47,Default,,0,0,0,,Personal name: Asakura Ryoko. Judged to be hostile.
+Dialogue: 0,0:10:58.91,0:11:01.72,Default,,0,0,0,,Nullifying concerned target's connection to organic life form.
+Dialogue: 0,0:11:02.27,0:11:04.85,Default,,0,0,0,,You'll cease functioning before that happens.
+Dialogue: 0,0:11:06.15,0:11:06.85,Default,,0,0,0,,What are you—
+Dialogue: 0,0:11:08.94,0:11:11.86,Default,,0,0,0,,I wonder how long you can last while protecting that thing.
+Dialogue: 0,0:11:27.66,0:11:28.68,Default,,0,0,0,,Nagato!
+Dialogue: 0,0:11:29.66,0:11:31.30,Default,,0,0,0,,There is no need for you to move.
+Dialogue: 0,0:11:31.54,0:11:32.71,Default,,0,0,0,,I am fine.
+Dialogue: 0,0:11:33.46,0:11:34.30,Default,,0,0,0,,{\i1}No...
+Dialogue: 0,0:11:34.30,0:11:35.84,Default,,0,0,0,,{\i1}You don't look fine at all!
+Dialogue: 0,0:11:41.77,0:11:43.75,Default,,0,0,0,,Now that you've suffered so much damage,
+Dialogue: 0,0:11:43.75,0:11:46.50,Default,,0,0,0,,you won't be able to interfere with other data.
+Dialogue: 0,0:11:46.88,0:11:48.15,Default,,0,0,0,,Then I'll end this.
+Dialogue: 0,0:11:49.25,0:11:50.44,Default,,0,0,0,,Die, if you don't mind.
+Dialogue: 0,0:11:57.49,0:11:58.43,Default,,0,0,0,,Finished.
+Dialogue: 0,0:11:59.05,0:12:00.30,Default,,0,0,0,,What is?
+Dialogue: 0,0:12:00.30,0:12:02.58,Default,,0,0,0,,The three years of your brief life?
+Dialogue: 0,0:12:02.93,0:12:04.05,Default,,0,0,0,,No.
+Dialogue: 0,0:12:04.05,0:12:06.12,Default,,0,0,0,,Commence nullification of data link.
+Dialogue: 0,0:12:12.39,0:12:13.42,Default,,0,0,0,,Impossible...
+Dialogue: 0,0:12:14.18,0:12:15.96,Default,,0,0,0,,You are exceptionally skilled.
+Dialogue: 0,0:12:15.96,0:12:19.39,Default,,0,0,0,,That is why it took so long to force a program into this space.
+Dialogue: 0,0:12:20.56,0:12:21.89,Default,,0,0,0,,But it is finished now.
+Dialogue: 0,0:12:22.62,0:12:26.39,Default,,0,0,0,,You prepared dissolution factors before you infiltrated this space.
+Dialogue: 0,0:12:26.76,0:12:29.48,Default,,0,0,0,,That would explain why you seemed too weak.
+Dialogue: 0,0:12:29.48,0:12:32.90,Default,,0,0,0,,You had already expended your offensive data before we began.
+Dialogue: 0,0:12:33.88,0:12:34.93,Default,,0,0,0,,What a pity.
+Dialogue: 0,0:12:34.93,0:12:37.40,Default,,0,0,0,,I suppose I was only ever backup.
+Dialogue: 0,0:12:38.13,0:12:42.12,Default,,0,0,0,,I thought it would be a good chance to end this stasis.
+Dialogue: 0,0:12:43.62,0:12:44.85,Default,,0,0,0,,I've lost.
+Dialogue: 0,0:12:44.85,0:12:45.78,Default,,0,0,0,,Lucky you.
+Dialogue: 0,0:12:45.78,0:12:47.06,Default,,0,0,0,,You get to live a while longer.
+Dialogue: 0,0:12:47.06,0:12:48.71,Default,,0,0,0,,But you'd best be careful.
+Dialogue: 0,0:12:48.71,0:12:50.05,Default,,0,0,0,,As you can see,
+Dialogue: 0,0:12:50.05,0:12:52.98,Default,,0,0,0,,the Integration Thought Entity has its dissenting voices.
+Dialogue: 0,0:12:53.70,0:12:57.44,Default,,0,0,0,,Another agent from the radical faction may come one day.
+Dialogue: 0,0:12:57.44,0:13:01.22,Default,,0,0,0,,Or, Nagato-san's master may switch views.
+Dialogue: 0,0:13:02.07,0:13:04.43,Default,,0,0,0,,Enjoy your time with Suzumiya-san until then.
+Dialogue: 0,0:13:04.76,0:13:05.68,Default,,0,0,0,,Bye.
+Dialogue: 0,0:13:09.15,0:13:10.13,Default,,0,0,0,,Hey, Nagato!
+Dialogue: 0,0:13:10.59,0:13:12.63,Default,,0,0,0,,Hang in there! I'll call an ambulance!
+Dialogue: 0,0:13:12.63,0:13:13.40,Default,,0,0,0,,No need.
+Dialogue: 0,0:13:13.40,0:13:15.96,Default,,0,0,0,,My body did not suffer significant injury.
+Dialogue: 0,0:13:15.96,0:13:19.37,Default,,0,0,0,,This space is what must be normalized first.
+Dialogue: 0,0:13:19.37,0:13:22.49,Default,,0,0,0,,I will remove foreign substances and reconstruct the classroom.
+Dialogue: 0,0:13:31.70,0:13:33.42,Default,,0,0,0,,Are you really okay?
+Dialogue: 0,0:13:33.78,0:13:37.40,Default,,0,0,0,,Processing power was redirected to data manipulation and transformation.
+Dialogue: 0,0:13:37.40,0:13:40.23,Default,,0,0,0,,The regeneration of this interface was placed in queue.
+Dialogue: 0,0:13:41.59,0:13:43.03,Default,,0,0,0,,It's running now.
+Dialogue: 0,0:13:43.85,0:13:44.60,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:13:47.30,0:13:49.60,Default,,0,0,0,,I forgot to reconstruct glasses.
+Dialogue: 0,0:13:50.14,0:13:52.54,Default,,0,0,0,,I'd say you look cuter without them.
+Dialogue: 0,0:13:52.54,0:13:54.59,Default,,0,0,0,,And I'm not really a glasses man.
+Dialogue: 0,0:13:54.59,0:13:56.27,Default,,0,0,0,,What is a glasses man?
+Dialogue: 0,0:13:57.12,0:13:58.14,Default,,0,0,0,,Nothing!
+Dialogue: 0,0:13:58.14,0:13:59.11,Default,,0,0,0,,I'm just babbling.
+Dialogue: 0,0:14:00.74,0:14:01.82,Default,,0,0,0,,I see.
+Dialogue: 0,0:14:01.82,0:14:03.44,Default,,0,0,0,,'Sup.
+Dialogue: 0,0:14:03.44,0:14:05.83,Default,,0,0,0,,For-For-For-Forgot my...
+Dialogue: 0,0:14:07.52,0:14:08.37,Default,,0,0,0,,{\i1}Father.
+Dialogue: 0,0:14:08.37,0:14:09.64,Default,,0,0,0,,{\i1}If you look at this still-frame,
+Dialogue: 0,0:14:09.64,0:14:13.00,Default,,0,0,0,,{\i1}my position would suggest that I'm actually trying to push her down.
+Dialogue: 0,0:14:13.49,0:14:14.32,Default,,0,0,0,,My bad.
+Dialogue: 0,0:14:15.13,0:14:16.21,Default,,0,0,0,,Enjoy yourselves!
+Dialogue: 0,0:14:17.08,0:14:18.34,Default,,0,0,0,,An interesting person.
+Dialogue: 0,0:14:20.10,0:14:21.75,Default,,0,0,0,,What do we do?
+Dialogue: 0,0:14:21.75,0:14:22.94,Default,,0,0,0,,Leave it to me.
+Dialogue: 0,0:14:22.94,0:14:24.64,Default,,0,0,0,,I specialize in data manipulation.
+Dialogue: 0,0:14:25.00,0:14:27.64,Default,,0,0,0,,I have made it so Asakura Ryoko has transferred out of this school.
+Dialogue: 0,0:14:27.64,0:14:28.64,Default,,0,0,0,,That's your concern?
+Dialogue: 0,0:14:28.91,0:14:30.83,Default,,0,0,0,,{\i1}Or this isn't the time for that.
+Dialogue: 0,0:14:30.83,0:14:32.31,Default,,0,0,0,,{\i1}Now that I stop and think about it,
+Dialogue: 0,0:14:32.31,0:14:34.85,Default,,0,0,0,,{\i1}I just went through an incredible experience, didn't I?
+Dialogue: 0,0:14:34.85,0:14:37.96,Default,,0,0,0,,{\i1}That freaky winding talk of Nagato's the other day...
+Dialogue: 0,0:14:37.96,0:14:41.67,Default,,0,0,0,,{\i1}This is no longer about whether or not I believe that delusional story.
+Dialogue: 0,0:14:41.67,0:14:46.03,Default,,0,0,0,,{\i1}I was about ready to piss my pants during the incident just now.
+Dialogue: 0,0:14:46.03,0:14:47.60,Default,,0,0,0,,{\i1}I was seriously about to die.
+Dialogue: 0,0:14:47.60,0:14:53.09,Default,,0,0,0,,{\i1}Doesn't this mean that I have no choice but to accept that Nagato is genuinely related to aliens or whatever?
+Dialogue: 0,0:14:55.77,0:14:59.37,Default,,0,0,0,,{\i1\an8}Asakura Ryoko didn't show up for class the next day.
+Dialogue: 0,0:14:56.13,0:14:58.04,Default,,0,0,0,,This concerns Asakura-kun.
+Dialogue: 0,0:14:58.04,0:15:02.97,Default,,0,0,0,,Due to her father's work... \Nand I also find this rather sudden...
+Dialogue: 0,0:15:02.97,0:15:04.54,Default,,0,0,0,,she has transferred to another school.
+Dialogue: 0,0:15:04.54,0:15:05.43,Default,,0,0,0,,What?!
+Dialogue: 0,0:15:07.73,0:15:08.55,Default,,0,0,0,,Kyon!
+Dialogue: 0,0:15:08.55,0:15:09.72,Default,,0,0,0,,Something's up here!
+Dialogue: 0,0:15:09.97,0:15:12.38,Default,,0,0,0,,{\i1}Suzumiya Haruhi, who had completely bounced back,
+Dialogue: 0,0:15:12.38,0:15:14.00,Default,,0,0,0,,{\i1}looked at me with shining eyes.
+Dialogue: 0,0:15:14.00,0:15:14.83,Default,,0,0,0,,{\i1}What do I do?
+Dialogue: 0,0:15:14.83,0:15:15.94,Default,,0,0,0,,{\i1}Tell her the truth?
+Dialogue: 0,0:15:17.66,0:15:19.03,Default,,0,0,0,,{\i1}Like hell I can.
+Dialogue: 0,0:15:19.03,0:15:20.57,Default,,0,0,0,,{\i1}Not like I even want to.
+Dialogue: 0,0:15:20.57,0:15:23.63,Default,,0,0,0,,{\i1}I would prefer to think that it was all a hallucination.
+Dialogue: 0,0:15:24.30,0:15:26.58,Default,,0,0,0,,First a mysterious transfer student came.
+Dialogue: 0,0:15:26.58,0:15:30.02,Default,,0,0,0,,Now we have a girl transferring out for no explicable reason.
+Dialogue: 0,0:15:30.02,0:15:32.14,Default,,0,0,0,,This matter needs some investigation.
+Dialogue: 0,0:15:32.14,0:15:34.41,Default,,0,0,0,,{\i1}I'd like it if you didn't give me more work to do.
+Dialogue: 0,0:15:34.41,0:15:38.55,Default,,0,0,0,,{\i1}I've already got enough problems without you adding on to them.
+Dialogue: 0,0:15:39.17,0:15:40.31,Default,,0,0,0,,What's that?
+Dialogue: 0,0:15:40.31,0:15:41.25,Default,,0,0,0,,Nothing.
+Dialogue: 0,0:15:41.55,0:15:47.79,Default,,0,0,0,,{\i1}The other matter on my mind was another envelope just like yesterday in my shoe locker.
+Dialogue: 0,0:15:47.79,0:15:48.82,Default,,0,0,0,,{\i1}What's up with that?
+Dialogue: 0,0:15:48.82,0:15:51.96,Default,,0,0,0,,{\i1}Is putting letters in shoe lockers the current fad?
+Dialogue: 0,0:15:51.96,0:15:55.06,Default,,0,0,0,,{\i1}But today's is considerably different.
+Dialogue: 0,0:15:57.25,0:15:59.02,Default,,0,0,0,,{\i1}I briskly went on my way,
+Dialogue: 0,0:15:59.02,0:16:02.77,Default,,0,0,0,,{\i1}hoping to be spared another life-threatening experience.
+Dialogue: 0,0:16:02.98,0:16:05.75,Default,,0,0,0,,{\i1}However, I have no choice but to go.
+Dialogue: 0,0:16:05.75,0:16:07.99,Default,,0,0,0,,{\i1}The person who sent this is none other than Asahina-san.
+Dialogue: 0,0:16:08.69,0:16:12.33,Default,,0,0,0,,{\i1}While I had no evidence to prove that this letter was actually from Asahina-san,
+Dialogue: 0,0:16:12.33,0:16:13.99,Default,,0,0,0,,{\i1}I didn't doubt its origins for a second.
+Dialogue: 0,0:16:14.53,0:16:17.44,Default,,0,0,0,,{\i1}She seems just like the kind of person to use such a roundabout method,
+Dialogue: 0,0:16:17.44,0:16:22.79,Default,,0,0,0,,{\i1}and the image of her cheerfully writing on a sheet of cute stationery fits her perfectly, right?
+Dialogue: 0,0:16:23.30,0:16:25.80,Default,,0,0,0,,{\i1}And Nagato's also in the clubroom during lunch.
+Dialogue: 0,0:16:26.23,0:16:27.85,Default,,0,0,0,,{\i1}Well, it'll work out.
+Dialogue: 0,0:16:29.98,0:16:31.00,Default,,0,0,0,,Come in!
+Dialogue: 0,0:16:33.00,0:16:34.43,Default,,0,0,0,,Kyon-kun!
+Dialogue: 0,0:16:35.53,0:16:36.58,Default,,0,0,0,,It's been so long.
+Dialogue: 0,0:16:37.85,0:16:40.31,Default,,0,0,0,,{\i1}She looked just like Asahina-san.
+Dialogue: 0,0:16:40.31,0:16:42.98,Default,,0,0,0,,{\i1}But it wasn't Asahina-san.
+Dialogue: 0,0:16:43.32,0:16:44.28,Default,,0,0,0,,Uh...
+Dialogue: 0,0:16:44.28,0:16:46.24,Default,,0,0,0,,Are you Asahina-san's sister?
+Dialogue: 0,0:16:48.47,0:16:49.91,Default,,0,0,0,,It's me.
+Dialogue: 0,0:16:49.91,0:16:51.49,Default,,0,0,0,,The real Asahina Mikuru.
+Dialogue: 0,0:16:51.92,0:16:55.96,Default,,0,0,0,,But I'm from a later future than the me you're familiar with.
+Dialogue: 0,0:16:56.48,0:16:57.50,Default,,0,0,0,,I've missed you.
+Dialogue: 0,0:16:59.65,0:17:01.66,Default,,0,0,0,,You don't believe me, do you?
+Dialogue: 0,0:17:01.66,0:17:03.00,Default,,0,0,0,,I'll prove it to you.
+Dialogue: 0,0:17:03.32,0:17:04.18,Default,,0,0,0,,Look.
+Dialogue: 0,0:17:04.18,0:17:06.61,Default,,0,0,0,,I have a star-shaped mole here.
+Dialogue: 0,0:17:06.61,0:17:08.06,Default,,0,0,0,,It isn't fake.
+Dialogue: 0,0:17:08.06,0:17:09.05,Default,,0,0,0,,Want to touch it to make sure?
+Dialogue: 0,0:17:09.05,0:17:09.59,Default,,0,0,0,,{\i1}Super size me!
+Dialogue: 0,0:17:10.07,0:17:11.56,Default,,0,0,0,,Do you believe me now?
+Dialogue: 0,0:17:11.56,0:17:13.33,Default,,0,0,0,,{\i1}That's not the issue here.
+Dialogue: 0,0:17:13.33,0:17:16.08,Default,,0,0,0,,{\i1}I don't know where Asahina-san has moles on her body.
+Dialogue: 0,0:17:16.08,0:17:18.35,Default,,0,0,0,,{\i1}The only times I've seen that much of her skin
+Dialogue: 0,0:17:18.35,0:17:23.87,Default,,0,0,0,,{\i1}would be when she was dressed up as a bunny girl and when I accidentally walked in on her changing.
+Dialogue: 0,0:17:23.87,0:17:27.11,Default,,0,0,0,,{\i1}In either case, I didn't have enough time to make any detailed observations.
+Dialogue: 0,0:17:27.71,0:17:28.69,Default,,0,0,0,,Huh?
+Dialogue: 0,0:17:28.69,0:17:32.14,Default,,0,0,0,,But weren't you the one who told me I had a mole here, Kyon-kun?
+Dialogue: 0,0:17:32.14,0:17:34.37,Default,,0,0,0,,I didn't even notice it myself.
+Dialogue: 0,0:17:35.79,0:17:36.68,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:17:36.68,0:17:37.72,Default,,0,0,0,,It's still...
+Dialogue: 0,0:17:37.72,0:17:38.99,Default,,0,0,0,,Oh, I see.
+Dialogue: 0,0:17:38.99,0:17:40.43,Default,,0,0,0,,It hasn't happened yet...
+Dialogue: 0,0:17:41.05,0:17:42.57,Default,,0,0,0,,What do I do?!
+Dialogue: 0,0:17:42.57,0:17:44.80,Default,,0,0,0,,I've made a huge mistake!
+Dialogue: 0,0:17:44.80,0:17:45.69,Default,,0,0,0,,I'm so sorry!
+Dialogue: 0,0:17:45.69,0:17:47.18,Default,,0,0,0,,Please forget what I just said!
+Dialogue: 0,0:17:47.18,0:17:48.63,Default,,0,0,0,,{\i1}Easier said than done.
+Dialogue: 0,0:17:48.63,0:17:50.19,Default,,0,0,0,,I understand.
+Dialogue: 0,0:17:50.19,0:17:51.87,Default,,0,0,0,,I'll believe you for now.
+Dialogue: 0,0:17:51.87,0:17:56.61,Default,,0,0,0,,I've become a person who's ready to believe anything at this point.
+Dialogue: 0,0:17:56.61,0:17:57.39,Default,,0,0,0,,Huh?
+Dialogue: 0,0:17:57.39,0:18:00.85,Default,,0,0,0,,Does that mean there are two Asahina-sans in this period right now?
+Dialogue: 0,0:18:02.81,0:18:03.75,Default,,0,0,0,,Yes.
+Dialogue: 0,0:18:03.75,0:18:07.57,Default,,0,0,0,,The past me—past from my point of view—
+Dialogue: 0,0:18:07.57,0:18:10.89,Default,,0,0,0,,is currently having lunch with classmates in the classroom.
+Dialogue: 0,0:18:11.25,0:18:14.08,Default,,0,0,0,,I needed to tell you something,
+Dialogue: 0,0:18:14.08,0:18:17.04,Default,,0,0,0,,so I made some unreasonable requests in order to return to this time.
+Dialogue: 0,0:18:18.17,0:18:20.65,Default,,0,0,0,,I asked Nagato-san to leave us alone.
+Dialogue: 0,0:18:20.65,0:18:23.50,Default,,0,0,0,,Do you know about Nagato?
+Dialogue: 0,0:18:23.50,0:18:24.48,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:18:24.48,0:18:25.75,Default,,0,0,0,,That's classified information.
+Dialogue: 0,0:18:27.11,0:18:29.21,Default,,0,0,0,,I haven't gotten to say that in a long time.
+Dialogue: 0,0:18:29.21,0:18:31.58,Default,,0,0,0,,I just heard it a few days ago.
+Dialogue: 0,0:18:35.35,0:18:37.93,Default,,0,0,0,,I can't stay in this time very long.
+Dialogue: 0,0:18:37.93,0:18:39.39,Default,,0,0,0,,So I'll be brief.
+Dialogue: 0,0:18:40.35,0:18:42.10,Default,,0,0,0,,Do you know what Snow White is?
+Dialogue: 0,0:18:43.09,0:18:44.84,Default,,0,0,0,,Well, yeah...
+Dialogue: 0,0:18:44.84,0:18:48.58,Default,,0,0,0,,When you find yourself in a harrowing situation,
+Dialogue: 0,0:18:48.58,0:18:50.72,Default,,0,0,0,,please remember those words.
+Dialogue: 0,0:18:50.72,0:18:54.88,Default,,0,0,0,,You mean the story with seven dwarfs, a witch, and a poisoned apple?
+Dialogue: 0,0:18:54.88,0:18:55.91,Default,,0,0,0,,Yes.
+Dialogue: 0,0:18:55.91,0:18:57.79,Default,,0,0,0,,Remember the story of Snow White.
+Dialogue: 0,0:18:57.79,0:19:01.20,Default,,0,0,0,,I was just in a harrowing situation yesterday.
+Dialogue: 0,0:19:01.20,0:19:02.79,Default,,0,0,0,,That's not what I'm talking about.
+Dialogue: 0,0:19:02.79,0:19:03.85,Default,,0,0,0,,It'll happen...
+Dialogue: 0,0:19:03.85,0:19:05.16,Default,,0,0,0,,Let's see...
+Dialogue: 0,0:19:05.16,0:19:07.03,Default,,0,0,0,,I can't tell you any specifics,
+Dialogue: 0,0:19:07.03,0:19:10.50,Default,,0,0,0,,but Suzumiya-san should be with you when it happens.
+Dialogue: 0,0:19:11.06,0:19:12.32,Default,,0,0,0,,Haruhi and me?
+Dialogue: 0,0:19:12.32,0:19:13.30,Default,,0,0,0,,When? Where?!
+Dialogue: 0,0:19:13.93,0:19:19.61,Default,,0,0,0,,Suzumiya-san may not find anything wrong with the situation,
+Dialogue: 0,0:19:19.61,0:19:24.27,Default,,0,0,0,,but for you and for the rest of us,\N it will be a significant problem.
+Dialogue: 0,0:19:24.57,0:19:28.46,Default,,0,0,0,,I suppose that you can't give me any more details, can you?
+Dialogue: 0,0:19:28.83,0:19:30.19,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:19:30.19,0:19:32.34,Default,,0,0,0,,Still, just think of it as a hint.
+Dialogue: 0,0:19:32.79,0:19:34.70,Default,,0,0,0,,This is all I can do.
+Dialogue: 0,0:19:35.09,0:19:37.41,Default,,0,0,0,,And that would be Snow White?
+Dialogue: 0,0:19:37.82,0:19:38.49,Default,,0,0,0,,Yes.
+Dialogue: 0,0:19:39.25,0:19:40.70,Default,,0,0,0,,I'll remember that.
+Dialogue: 0,0:19:47.77,0:19:50.36,Default,,0,0,0,,I can't believe I was able to wear this.
+Dialogue: 0,0:19:50.36,0:19:52.00,Default,,0,0,0,,I wouldn't be able to do it now.
+Dialogue: 0,0:19:52.29,0:19:55.38,Default,,0,0,0,,What other costumes did Haruhi make you wear?
+Dialogue: 0,0:19:56.34,0:19:57.63,Default,,0,0,0,,Secret.
+Dialogue: 0,0:19:57.63,0:19:59.32,Default,,0,0,0,,It's embarrassing.
+Dialogue: 0,0:19:59.32,0:20:01.51,Default,,0,0,0,,Besides, you'll find out soon enough.
+Dialogue: 0,0:20:02.41,0:20:04.12,Default,,0,0,0,,I suppose I'll be going now.
+Dialogue: 0,0:20:08.98,0:20:10.76,Default,,0,0,0,,One last thing.
+Dialogue: 0,0:20:11.30,0:20:14.08,Default,,0,0,0,,Don't get too close to me.
+Dialogue: 0,0:20:14.90,0:20:16.70,Default,,0,0,0,,Please tell me one thing!
+Dialogue: 0,0:20:18.13,0:20:19.57,Default,,0,0,0,,Asahina-san.
+Dialogue: 0,0:20:19.90,0:20:21.50,Default,,0,0,0,,How old are you right now?
+Dialogue: 0,0:20:22.85,0:20:24.42,Default,,0,0,0,,Classified information.
+Dialogue: 0,0:20:25.04,0:20:29.73,Default,,0,0,0,,{\i1}Her smile was so brilliant that any person would fall in love.
+Dialogue: 0,0:20:32.95,0:20:33.88,Default,,0,0,0,,{\i1}It's been so long.
+Dialogue: 0,0:20:34.13,0:20:35.11,Default,,0,0,0,,{\i1}So basically,
+Dialogue: 0,0:20:35.11,0:20:41.55,Default,,0,0,0,,{\i1}the Asahina-san in high school right now will return to her own time before long.
+Dialogue: 0,0:20:41.55,0:20:45.69,Default,,0,0,0,,{\i1}I wonder how much time passed for her.
+Dialogue: 0,0:20:45.69,0:20:47.72,Default,,0,0,0,,{\i1}Based on her appearance, I'd say five years...
+Dialogue: 0,0:20:47.72,0:20:49.06,Default,,0,0,0,,{\i1}No, three years?
+Dialogue: 0,0:20:49.06,0:20:52.52,Default,,0,0,0,,{\i1}Girls go through some dramatic changes once they're out of high school.
+Dialogue: 0,0:20:52.76,0:20:53.88,Default,,0,0,0,,{\i1}I'm pretty hungry.
+Dialogue: 0,0:20:53.88,0:20:55.25,Default,,0,0,0,,{\i1}Guess I'll go back to the classroom.
+Dialogue: 0,0:20:55.25,0:20:56.35,Default,,0,0,0,,Oh, boy.
+Dialogue: 0,0:20:58.02,0:20:58.92,Default,,0,0,0,,Yo.
+Dialogue: 0,0:20:58.92,0:21:03.00,Default,,0,0,0,,Did you see someone that looked a lot like Asahina-san on your way here?
+Dialogue: 0,0:21:03.00,0:21:05.50,Default,,0,0,0,,Asahina Mikuru's time-divergent variant.
+Dialogue: 0,0:21:05.50,0:21:06.83,Default,,0,0,0,,I met her in the morning.
+Dialogue: 0,0:21:06.83,0:21:09.98,Default,,0,0,0,,Could it be that you can also travel through time?
+Dialogue: 0,0:21:09.98,0:21:11.46,Default,,0,0,0,,And that data whatever entity, too.
+Dialogue: 0,0:21:11.93,0:21:13.54,Default,,0,0,0,,I cannot.
+Dialogue: 0,0:21:13.54,0:21:16.88,Default,,0,0,0,,But time travel is not very difficult.
+Dialogue: 0,0:21:17.16,0:21:18.97,Default,,0,0,0,,Maybe you can tell me how it's done.
+Dialogue: 0,0:21:19.43,0:21:22.01,Default,,0,0,0,,Words would be insufficient for conveying the concept,
+Dialogue: 0,0:21:22.01,0:21:23.31,Default,,0,0,0,,and you would not understand.
+Dialogue: 0,0:21:23.31,0:21:24.57,Default,,0,0,0,,Oh, really.
+Dialogue: 0,0:21:24.57,0:21:25.45,Default,,0,0,0,,Yes.
+Dialogue: 0,0:21:25.45,0:21:27.52,Default,,0,0,0,,Guess that's settled.
+Dialogue: 0,0:21:27.52,0:21:28.10,Default,,0,0,0,,Settled.
+Dialogue: 0,0:21:29.04,0:21:30.16,Default,,0,0,0,,Nagato.
+Dialogue: 0,0:21:30.16,0:21:31.52,Default,,0,0,0,,Thanks for yesterday.
+Dialogue: 0,0:21:31.52,0:21:33.11,Default,,0,0,0,,There is no need to thank me.
+Dialogue: 0,0:21:33.11,0:21:36.27,Default,,0,0,0,,Asakura Ryoko's abnormal behavior was my responsibility.
+Dialogue: 0,0:21:36.27,0:21:36.94,Default,,0,0,0,,My incompetence.
+Dialogue: 0,0:21:38.30,0:21:40.45,Default,,0,0,0,,You really do look better without glasses.
+Dialogue: 0,0:21:46.12,0:21:47.62,Default,,0,0,0,,Where did you go?!
+Dialogue: 0,0:21:47.62,0:21:50.38,Default,,0,0,0,,I waited to eat since I thought you'd be back soon!
+Dialogue: 0,0:21:50.38,0:21:54.04,Default,,1,1,0,,Could you say that again, except like a childhood friend\N pretending to be angry to hide her embarrassment?
+Dialogue: 0,0:21:54.04,0:21:55.35,Default,,0,0,0,,Stop sounding like an idiot!
+Dialogue: 0,0:21:55.35,0:21:56.34,Default,,0,0,0,,Come with me!
+Dialogue: 0,0:21:56.34,0:21:58.87,Default,,0,0,0,,I asked Okabe in the faculty office just now.
+Dialogue: 0,0:21:58.87,0:22:02.47,Default,,0,0,0,,Nobody knew about Asakura transferring until this morning!
+Dialogue: 0,0:22:02.47,0:22:07.24,Default,,1,1,0,,First thing this morning, a person claiming to be Asakura's\N father called and said they had to move all of a sudden.
+Dialogue: 0,0:22:07.24,0:22:08.56,Default,,0,0,0,,And guess where to?
+Dialogue: 0,0:22:08.56,0:22:09.58,Default,,0,0,0,,Canada! Canada!
+Dialogue: 0,0:22:09.58,0:22:11.75,Default,,0,0,0,,Does that even make sense? It sounds so made-up!
+Dialogue: 0,0:22:11.75,0:22:12.39,Default,,0,0,0,,Really?
+Dialogue: 0,0:22:12.39,0:22:15.78,Default,,0,0,0,,Then I asked for her contact information in Canada.
+Dialogue: 0,0:22:15.78,0:22:17.01,Default,,0,0,0,,And guess what happened?
+Dialogue: 0,0:22:17.01,0:22:18.90,Default,,0,0,0,,They didn't even have that information!
+Dialogue: 0,0:22:18.90,0:22:21.12,Default,,0,0,0,,You would normally leave your new contact information, right?
+Dialogue: 0,0:22:21.12,0:22:22.99,Default,,0,0,0,,Something has to be up here!
+Dialogue: 0,0:22:22.99,0:22:23.61,Default,,0,0,0,,How about no!
+Dialogue: 0,0:22:24.00,0:22:27.09,Default,,0,0,0,,Since I was there, I asked for Asakura's old address.
+Dialogue: 0,0:22:27.09,0:22:29.37,Default,,0,0,0,,We'll go check it out after school.
+Dialogue: 0,0:22:29.37,0:22:31.12,Default,,0,0,0,,We might learn something!
+Dialogue: 0,0:22:32.78,0:22:35.43,Default,,0,0,0,,{\i1}As always, she doesn't listen to anyone else.
+Dialogue: 0,0:22:35.43,0:22:37.25,Default,,0,0,0,,{\i1}Well, I'm not going to bother stopping her.
+Dialogue: 0,0:22:37.25,0:22:39.94,Default,,0,0,0,,{\i1}She's the one wasting effort, not me.
+Dialogue: 0,0:22:39.94,0:22:41.36,Default,,0,0,0,,You're coming with me!
+Dialogue: 0,0:22:41.36,0:22:42.38,Default,,0,0,0,,Why?!
+Dialogue: 0,0:22:44.63,0:22:47.74,Default,,0,0,0,,And you call yourself a member of the SOS Brigade?!
+Dialogue: 0,0:02:46.48,0:02:51.45,HaruhiTitleOverlay,,0,0,0,,{\an3\fs31.2\fad(490,460)\pos(919.273,465.6)\fscx90}The Melancholy of Haruhi Suzumiya IV
+Dialogue: 0,0:02:55.49,0:02:57.03,HaruhiNote,,0,0,0,,{\bord0\1a&HAA&\fscx80\frz15\frx10\fs38.4\pos(282.182,278.4)}After school when everyone's gone
+Dialogue: 0,0:02:55.49,0:02:57.03,HaruhiNote,,0,0,0,,{\bord0\1a&HAA&\fscx80\frz13\frx10\fs38.4\pos(496,454.8)}Come to classroom 1-5
+Dialogue: 0,0:02:57.03,0:02:57.16,HaruhiNote,,0,0,0,,{\bord0\1a&HAA&\fscx80\frz15\frx10\fs38.4\pos(366.545,322.8)}After school when everyone's gone
+Dialogue: 0,0:02:57.03,0:02:57.16,HaruhiNote,,0,0,0,,{\bord0\1a&HAA&\fscx80\frz13\frx10\fs38.4\pos(578.909,505.2)}Come to classroom 1-5
+Dialogue: 0,0:02:57.16,0:02:57.28,HaruhiNote,,0,0,0,,{\bord0\1a&HAA&\fscx80\frz16\frx10\fs38.4\pos(464,373.2)}After school when everyone's gone
+Dialogue: 0,0:02:57.16,0:02:57.28,HaruhiNote,,0,0,0,,{\bord0\1a&HAA&\fscx80\frz13\frx10\fs38.4\pos(673.455,553.2)}Come to classroom 1-5
+Dialogue: 0,0:02:57.28,0:02:57.41,HaruhiNote,,0,0,0,,{\bord0\1a&HBB&\fscx80\frz15\frx10\fs38.4\pos(708.364,529.2)}After school when everyone's gone
+Dialogue: 0,0:03:14.55,0:03:15.17,HaruhiSignSerif,,0,0,0,,{\1a&H33&\3a&H33&\bord0.6\fscy105\frz8\fry-8\1c&H000000&\3c&H4D322B&\pos(594.909,511.2)}7 PM\N\N\N\N\NWaiting in\N\Nthe park\N\Nin front of\N\NKouyou\N\NStation
+Dialogue: 0,0:03:15.43,0:03:16.05,HaruhiSignSerif,,0,0,0,,{\fad(150,0)\1a&HAA&\3a&HAA&\bord0.6\fscy105\frz8\fry-8\1c&H000000&\3c&H4D322B&\pos(594.909,511.2)}7 PM\N\N\N\N\NWaiting in\N\Nthe park\N\Nin front of\N\NKouyou\N\NStation
+Dialogue: 0,0:03:15.33,0:03:16.05,HaruhiSignSerif,,0,0,0,,{\1a&H77&\3a&H77&\fad(150,0)\bord0.6\fscy105\frz11\fs84\1c&H3D322B&\3c&H4D322B&\pos(840.727,357.6)}the park\N\Nin front of\N\NKouyou\N\NStation
+Dialogue: 0,0:03:16.25,0:03:16.68,HaruhiSignSerif,,0,0,0,,{\fad(150,0)\1a&HDD&\3a&HDD&\bord0.6\fscy105\frz8\fry-8\1c&H000000&\3c&H4D322B&\pos(594.909,511.2)}7 PM\N\N\N\N\NWaiting in\N\Nthe park\N\Nin front of\N\NKouyou\N\NStation
+Dialogue: 0,0:03:16.25,0:03:16.68,HaruhiSignSerif,,0,0,0,,{\1a&HAA&\3a&HAA&\fad(150,0)\bord0.6\fscy105\frz11\fs84\1c&H3D322B&\3c&H4D322B&\pos(840.727,357.6)}the park\N\Nin front of\N\NKouyou\N\NStation
+Dialogue: 0,0:04:53.44,0:04:53.69,HaruhiComputer,,0,0,0,,{\fs31.2\1c&HFFFFFF&\pos(317.091,450)}Recycle Bin
+Dialogue: 0,0:04:53.69,0:04:55.48,HaruhiComputer,,0,0,0,,{\fs31.2\1c&HFFFFFF&\pos(317.091,450)}Recycl
+Dialogue: 0,0:04:53.69,0:04:54.02,HaruhiComputer,,0,0,0,,{\fs24\pos(570.182,242.4)\bord0.24}Open
+Dialogue: 0,0:04:53.69,0:04:54.32,HaruhiComputer,,0,0,0,,{\fs24\pos(664.727,282)}Explore
+Dialogue: 0,0:04:53.69,0:04:55.02,HaruhiComputer,,0,0,0,,{\fs13.2\fscx90\pos(698.182,324)}Empty\NRecycle Bin
+Dialogue: 0,0:04:53.69,0:04:55.48,HaruhiComputer,,0,0,0,,{\fs13.2\fscx90\pos(720,385.2)}Create\NShortcut
+Dialogue: 0,0:04:53.69,0:04:55.48,HaruhiComputer,,0,0,0,,{\fs24\pos(624,442.8)}Properties
+Dialogue: 0,0:04:54.02,0:04:54.32,HaruhiComputer,,0,0,0,,{\fs24\pos(570.182,242.4)\bord0.24\1c&HFFFFFF&\3c&HFFFFFF&}Open
+Dialogue: 0,0:04:54.32,0:04:55.48,HaruhiComputer,,0,0,0,,{\fs24\pos(570.182,242.4)\bord0.24}Open
+Dialogue: 0,0:04:54.32,0:04:55.02,HaruhiComputer,,0,0,0,,{\fs24\pos(664.727,282)\1c&HFFFFFF&\3c&HFFFFFF&}Explore
+Dialogue: 0,0:04:55.02,0:04:55.48,HaruhiComputer,,0,0,0,,{\fs24\pos(664.727,282)}Explore
+Dialogue: 0,0:04:55.02,0:04:55.48,HaruhiComputer,,0,0,0,,{\fs13.2\fscx90\pos(698.182,324)\1c&HFFFFFF&\3c&HFFFFFF&}Empty\NRecycle Bin
+Dialogue: 0,0:05:03.45,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs55.2\pos(952.727,285.6)}Properties
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs48\pos(909.091,9.6)}Explore
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs26.4\fscx90\pos(978.909,84)}Empty\NRecycle Bin
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs26.4\fscx90\pos(1021.091,202.8)}Create\NShortcut
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs50.4\pos(830.545,313.2)}Properties
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs22.8\1c&HFFFFFF&\pos(269.091,596.4)}Recycle Bin
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs40.8\bord0.24\pos(629.818,20.4)}Open
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs40.8\pos(773.818,85.2)}Explore
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs21.6\fscx90\pos(832,148.8)}Empty\NRecycle Bin
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs21.6\fscx90\pos(865.455,246)}Create\NShortcut
+Dialogue: 0,0:05:03.57,0:05:03.57,HaruhiComputer,,0,0,0,,{\fs40.8\pos(706.909,338.4)}Properties
+Dialogue: 0,0:05:03.57,0:05:03.78,HaruhiComputer,,0,0,0,,{\fs31.2\bord0.24\pos(520.727,111.6)}Open
+Dialogue: 0,0:05:03.57,0:05:04.16,HaruhiComputer,,0,0,0,,{\fs18\1c&HFFFFFF&\pos(235.636,571.2)}Recycle Bin
+Dialogue: 0,0:05:03.57,0:05:04.16,HaruhiComputer,,0,0,0,,{\fs31.2\pos(640,160.8)}Explore
+Dialogue: 0,0:05:03.57,0:05:04.16,HaruhiComputer,,0,0,0,,{\fs16.8\fscx90\pos(685.091,212.4)}Empty\NRecycle Bin
+Dialogue: 0,0:05:03.57,0:05:04.16,HaruhiComputer,,0,0,0,,{\fs16.8\fscx90\pos(712.727,290.4)}Create\NShortcut
+Dialogue: 0,0:05:03.57,0:05:04.16,HaruhiComputer,,0,0,0,,{\fs31.2\pos(586.182,364.8)}Properties
+Dialogue: 0,0:05:03.78,0:05:04.16,HaruhiComputer,,0,0,0,,{\fs31.2\bord0.24\pos(520.727,111.6)\1c&HFFFFFF&\3c&HFFFFFF&}Open
+Dialogue: 0,0:10:48.92,0:10:48.96,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(731.636,350.4)}Nagato
+Dialogue: 0,0:10:48.96,0:10:49.00,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(740.364,345.6)}Nagato
+Dialogue: 0,0:10:49.00,0:10:49.05,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(741.818,348)}Nagato
+Dialogue: 0,0:10:49.05,0:10:49.09,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(741.818,346.8)}Nagato
+Dialogue: 0,0:10:49.09,0:10:49.13,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(741.818,349.2)}Nagato
+Dialogue: 0,0:10:49.13,0:10:49.17,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(737.455,349.2)}Nagato
+Dialogue: 0,0:10:49.17,0:10:49.21,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(741.818,352.8)}Nagato
+Dialogue: 0,0:10:49.21,0:10:49.25,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(741.818,350.4)}Nagato
+Dialogue: 0,0:10:49.25,0:10:49.30,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(741.818,350.4)}Nagato
+Dialogue: 0,0:10:49.30,0:10:49.34,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(738.909,352.8)}Nagato
+Dialogue: 0,0:10:49.34,0:10:49.38,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(734.545,344.4)}Nagato
+Dialogue: 0,0:10:49.38,0:10:49.42,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(741.818,343.2)}Nagato
+Dialogue: 0,0:10:49.42,0:10:49.46,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(740.364,351.6)}Nagato
+Dialogue: 0,0:10:49.46,0:10:49.50,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(734.545,344.4)}Nagato
+Dialogue: 0,0:10:49.50,0:10:49.55,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(741.818,344.4)}Nagato
+Dialogue: 0,0:10:49.55,0:10:49.59,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(737.455,345.6)}Nagato
+Dialogue: 0,0:10:49.59,0:10:49.63,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H00&\bord0.012\1c&H888888&\pos(741.818,350.4)}Nagato
+Dialogue: 0,0:10:49.63,0:10:49.67,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H22&\bord0\pos(740.364,349.2)\c&H5F5F5F&}Nagato
+Dialogue: 0,0:10:49.67,0:10:49.71,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H44&\bord0\pos(734.545,350.4)\c&H666666&}Nagato
+Dialogue: 0,0:10:49.71,0:10:49.76,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H99&\bord0\pos(730.182,350.4)\c&H5D5D5D&}Nagato
+Dialogue: 0,0:10:49.71,0:10:49.76,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&H99&\bord0\pos(731.636,351.6)}Nagato
+Dialogue: 0,0:10:49.76,0:10:49.80,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HAA&\bord0\pos(734.545,351.6)}Nagato
+Dialogue: 0,0:10:49.76,0:10:49.80,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HAA&\bord0\pos(736,352.8)\c&H636363&}Nagato
+Dialogue: 0,0:10:49.80,0:10:49.84,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HBB&\bord0\pos(731.636,350.4)}Nagato
+Dialogue: 0,0:10:49.80,0:10:49.84,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HBB&\bord0\pos(733.091,351.6)}Nagato
+Dialogue: 0,0:10:49.80,0:10:49.84,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HBB&\bord0\pos(730.182,351.6)}Nagato
+Dialogue: 0,0:10:49.84,0:10:49.88,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(736,351.6)}Nagato
+Dialogue: 0,0:10:49.84,0:10:49.88,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(737.455,352.8)}Nagato
+Dialogue: 0,0:10:49.84,0:10:49.88,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(734.545,352.8)}Nagato
+Dialogue: 0,0:10:49.84,0:10:49.88,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(734.545,350.4)}Nagato
+Dialogue: 0,0:10:49.84,0:10:49.88,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(737.455,350.4)}Nagato
+Dialogue: 0,0:10:49.88,0:10:49.92,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(733.091,344.4)}Nagato
+Dialogue: 0,0:10:49.88,0:10:49.92,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(734.545,345.6)}Nagato
+Dialogue: 0,0:10:49.88,0:10:49.92,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(731.636,345.6)}Nagato
+Dialogue: 0,0:10:49.88,0:10:49.92,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(731.636,343.2)}Nagato
+Dialogue: 0,0:10:49.88,0:10:49.92,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HCC&\bord0\pos(734.545,343.2)}Nagato
+Dialogue: 0,0:10:49.92,0:10:49.96,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(740.364,346.8)}Nagato
+Dialogue: 0,0:10:49.92,0:10:49.96,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(741.818,349.2)}Nagato
+Dialogue: 0,0:10:49.92,0:10:49.96,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(738.909,349.2)}Nagato
+Dialogue: 0,0:10:49.92,0:10:49.96,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(738.909,346.8)}Nagato
+Dialogue: 0,0:10:49.92,0:10:49.96,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(741.818,346.8)}Nagato
+Dialogue: 0,0:10:49.96,0:10:50.01,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(741.818,349.2)}Nagato
+Dialogue: 0,0:10:49.96,0:10:50.01,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(743.273,350.4)}Nagato
+Dialogue: 0,0:10:49.96,0:10:50.01,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(740.364,350.4)}Nagato
+Dialogue: 0,0:10:49.96,0:10:50.01,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(740.364,348)}Nagato
+Dialogue: 0,0:10:49.96,0:10:50.01,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(743.273,348)}Nagato
+Dialogue: 0,0:10:50.01,0:10:50.05,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(740.364,348)}Nagato
+Dialogue: 0,0:10:50.01,0:10:50.05,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(741.818,349.2)}Nagato
+Dialogue: 0,0:10:50.01,0:10:50.05,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(738.909,349.2)}Nagato
+Dialogue: 0,0:10:50.01,0:10:50.05,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(738.909,346.8)}Nagato
+Dialogue: 0,0:10:50.01,0:10:50.05,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(741.818,346.8)}Nagato
+Dialogue: 0,0:10:50.05,0:10:50.09,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(736,349.2)}Nagato
+Dialogue: 0,0:10:50.05,0:10:50.09,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(737.455,350.4)}Nagato
+Dialogue: 0,0:10:50.05,0:10:50.09,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(734.545,350.4)}Nagato
+Dialogue: 0,0:10:50.05,0:10:50.09,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(734.545,348)}Nagato
+Dialogue: 0,0:10:50.05,0:10:50.09,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(737.455,348)}Nagato
+Dialogue: 0,0:10:50.09,0:10:50.13,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(734.545,349.2)}Nagato
+Dialogue: 0,0:10:50.09,0:10:50.13,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(736,350.4)}Nagato
+Dialogue: 0,0:10:50.09,0:10:50.13,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(733.091,350.4)}Nagato
+Dialogue: 0,0:10:50.09,0:10:50.13,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(733.091,348)}Nagato
+Dialogue: 0,0:10:50.09,0:10:50.13,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(736,348)}Nagato
+Dialogue: 0,0:10:50.13,0:10:50.17,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(731.636,348)}Nagato
+Dialogue: 0,0:10:50.13,0:10:50.17,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(733.091,349.2)}Nagato
+Dialogue: 0,0:10:50.13,0:10:50.17,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(730.182,349.2)}Nagato
+Dialogue: 0,0:10:50.13,0:10:50.17,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(730.182,346.8)}Nagato
+Dialogue: 0,0:10:50.13,0:10:50.17,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(733.091,346.8)}Nagato
+Dialogue: 0,0:10:50.17,0:10:50.21,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(740.364,346.8)}Nagato
+Dialogue: 0,0:10:50.17,0:10:50.21,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(741.818,348)}Nagato
+Dialogue: 0,0:10:50.17,0:10:50.21,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(738.909,348)}Nagato
+Dialogue: 0,0:10:50.17,0:10:50.21,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(738.909,345.6)}Nagato
+Dialogue: 0,0:10:50.17,0:10:50.21,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(741.818,345.6)}Nagato
+Dialogue: 0,0:10:50.21,0:10:50.26,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(736,349.2)}Nagato
+Dialogue: 0,0:10:50.21,0:10:50.26,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(737.455,350.4)}Nagato
+Dialogue: 0,0:10:50.21,0:10:50.26,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(734.545,350.4)}Nagato
+Dialogue: 0,0:10:50.21,0:10:50.26,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(734.545,348)}Nagato
+Dialogue: 0,0:10:50.21,0:10:50.26,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(737.455,348)}Nagato
+Dialogue: 0,0:10:50.26,0:10:50.30,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(736,346.8)}Nagato
+Dialogue: 0,0:10:50.26,0:10:50.30,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(737.455,348)}Nagato
+Dialogue: 0,0:10:50.26,0:10:50.30,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(734.545,348)}Nagato
+Dialogue: 0,0:10:50.26,0:10:50.30,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(734.545,345.6)}Nagato
+Dialogue: 0,0:10:50.26,0:10:50.30,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(737.455,345.6)}Nagato
+Dialogue: 0,0:10:50.30,0:10:50.34,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(733.091,345.6)}Nagato
+Dialogue: 0,0:10:50.30,0:10:50.34,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(734.545,346.8)}Nagato
+Dialogue: 0,0:10:50.30,0:10:50.34,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(731.636,346.8)}Nagato
+Dialogue: 0,0:10:50.30,0:10:50.34,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(731.636,344.4)}Nagato
+Dialogue: 0,0:10:50.30,0:10:50.34,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(734.545,344.4)}Nagato
+Dialogue: 0,0:10:50.34,0:10:50.38,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HEE&\bord0\pos(740.364,345.6)}Nagato
+Dialogue: 0,0:10:50.34,0:10:50.38,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(741.818,346.8)}Nagato
+Dialogue: 0,0:10:50.34,0:10:50.38,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(738.909,346.8)}Nagato
+Dialogue: 0,0:10:50.34,0:10:50.38,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(738.909,344.4)}Nagato
+Dialogue: 0,0:10:50.34,0:10:50.38,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(741.818,344.4)}Nagato
+Dialogue: 0,0:10:50.38,0:10:50.42,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(731.636,345.6)}Nagato
+Dialogue: 0,0:10:50.38,0:10:50.42,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(733.091,346.8)}Nagato
+Dialogue: 0,0:10:50.38,0:10:50.42,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(730.182,346.8)}Nagato
+Dialogue: 0,0:10:50.38,0:10:50.42,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(730.182,344.4)}Nagato
+Dialogue: 0,0:10:50.38,0:10:50.42,HaruhiSignSerif,,0,0,0,,{\fs19.2\frz-2\be1\1a&HDD&\bord0\pos(733.091,344.4)}Nagato
+Dialogue: 0,0:15:54.48,0:15:55.27,HaruhiNoteMikuru,,0,0,0,,{\be1\fs72\bord0.24\b0\c&H76826D&\3c&H76826D&\frz-26\pos(417.455,390)}Asahina Mikuru
+Dialogue: 0,0:15:57.02,0:15:59.02,HaruhiNoteMikuru,,0,0,0,,{\be1\fs48\bord0.24\b0\c&H76826D&\3c&H76826D&\frz-14.3\pos(756.364,206.4)}I'll be waiting in the clubroom
+Dialogue: 0,0:15:57.02,0:15:59.02,HaruhiNoteMikuru,,0,0,0,,{\be1\fs48\bord0.24\b0\c&H76826D&\3c&H76826D&\frz-14.3\pos(842.182,276)}during lunch.
+Dialogue: 0,0:15:57.02,0:15:59.02,HaruhiNoteMikuru,,0,0,0,,{\be1\fs55.2\bord0.24\b0\c&H76826D&\3c&H76826D&\frz-16\pos(469.818,501.6)}Mikuru
+Dialogue: 0,0:22:49.96,0:22:50.89,HaruhiMarkerNote,,0,0,0,,{\fad(200,0)\be1\bord0.012\fs52.8\frz22\pos(306.909,237.6)\1c&H2D2D2F&}SOS BRIGADE
+Dialogue: 0,0:22:49.96,0:22:50.89,HaruhiMarkerNote,,0,0,0,,{\fad(200,0)\be1\bord0.012\fs48\frz19\pos(533.818,411.6)\1c&H2D2D2F&}SELF-ACTIVITY DAY
+Dialogue: 0,0:22:49.96,0:22:50.89,HaruhiMarkerNote,,0,0,0,,{\fad(200,0)\be1\bord0.012\fs52.8\frz19\pos(769.455,543.6)\1c&H2D2D2F&}HARUHI
+Dialogue: 0,0:22:50.89,0:22:50.93,HaruhiEDTL,chptr,0,0,0,,{ED}
+Dialogue: 0,0:22:53.35,0:22:53.40,HaruhiEDTL,,0,0,0,,{haruhi red ghost}
+Dialogue: 0,0:22:58.62,0:23:04.15,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}If we can solve all the mysteries on this planet...
+Dialogue: 0,0:23:04.24,0:23:07.69,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...we can all go anywhere we want!
+Dialogue: 0,0:23:07.90,0:23:09.37,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}Even to the end of time!
+Dialogue: 0,0:23:10.36,0:23:14.74,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}These looping feelings...
+Dialogue: 0,0:23:14.74,0:23:20.53,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}...warp everyone in to play with imagination!
+Dialogue: 0,0:23:20.61,0:23:23.28,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}One clear, sunshiny day...
+Dialogue: 0,0:23:23.38,0:23:25.86,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...happiness greater than magic...
+Dialogue: 0,0:23:25.86,0:23:30.79,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...will pour down with no end in sight. It could happen!
+Dialogue: 0,0:23:31.79,0:23:37.04,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}When we meet again tomorrow we'll be smiling and humming!
+Dialogue: 0,0:23:37.04,0:23:40.14,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Let's bring together happiness!
+Dialogue: 0,0:23:40.16,0:23:42.55,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}It's an easy thing to do!
+Dialogue: 0,0:23:42.59,0:23:47.33,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Keep on chasing! Try to catch it!
+Dialogue: 0,0:23:47.47,0:23:51.18,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}We love big dreams, right?
+Dialogue: 0,0:22:50.89,0:22:52.89,HaruhiMarkerNote,,0,0,0,,

@@ -1,0 +1,629 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1024
+PlayResY: 576
+LayoutResX: 1024
+LayoutResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,35,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.82,0.8,2,150,150,32,1
+Style: HaruhiTitleOverlay,Myriad Pro,58,&H00FFFFFF,&H0000FFFF,&H5A3522F4,&H64000000,-1,0,0,0,102.273,118,0,0,1,0,2.4,1,15,15,12,0
+Style: HaruhiSignSerif,Warnock Pro Light Display,24,&H00262626,&H0000FFFF,&H32000000,&H00000000,-1,0,0,0,102.273,118,0,0,1,0.12,0,2,15,15,12,0
+Style: HaruhiEDTL,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.1591,118,0.743802,0,1,2.4,0,3,15,15,9,1
+Style: HaruhiOPTL,Century Schoolbook,38,&H00FFFFFF,&H8C667C8B,&H00061830,&H96000000,0,0,0,0,97.1591,118,0.743802,0,1,1.6,0,2,15,15,9,0
+Style: HaruhiOPRo,Century Schoolbook,36,&H00FFFFFF,&H8C667C8B,&H00441111,&H96000000,0,0,0,0,97.16,118,0.744,0,1,1.6,0,8,15,15,9,0
+Style: HaruhiEDRo,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.16,118,0.744,0,1,2.4,0,7,15,15,9,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:12:54.82,0:12:58.34,HaruhiEDTL,,0,0,0,,{\an1\fs21.6\c&HFFFFFF&\3c&HFFFFFF&\fnArialUnicodeMS-Str\4c&H000000&\4a&H55&\shad1.8\bord0\pos(663.273,421.2)}★
+Comment: 0,0:12:54.82,0:12:58.34,HaruhiEDTL,,0,0,0,,{\an1\fs21.6\c&HFFFFFF&\3c&HFFFFFF&\fnArialUnicodeMS-Str\4c&H000000&\4a&H55&\shad1.8\bord0\pos(795.636,420)}★
+
+Dialogue: 0,0:00:01.61,0:00:04.94,Default,,0,0,0,,Your Excellency, Suzumiya. We are receiving a transmission from the advance scouting units.
+Dialogue: 0,0:00:05.32,0:00:07.38,Default,,0,0,0,,Enemy fleet located.
+Dialogue: 0,0:00:07.38,0:00:08.50,Default,,0,0,0,,Enemy fleet.
+Dialogue: 0,0:00:08.50,0:00:10.19,Default,,0,0,0,,Altitude: 8 hours 20 minutes.
+Dialogue: 0,0:00:10.19,0:00:12.08,Default,,0,0,0,,Distance: 6.3 AU.
+Dialogue: 0,0:00:12.43,0:00:14.55,Default,,0,0,0,,Moving at approximately 60% velocity.
+Dialogue: 0,0:00:14.55,0:00:16.34,Default,,0,0,0,,Advancing towards our fleet.
+Dialogue: 0,0:00:16.34,0:00:18.85,Default,,0,0,0,,Numbering approximately 15,000 ships.
+Dialogue: 0,0:00:19.32,0:00:20.57,Default,,0,0,0,,They're here.
+Dialogue: 0,0:00:20.57,0:00:22.40,Default,,0,0,0,,We're going to wipe out the enemy!
+Dialogue: 0,0:00:22.40,0:00:24.16,Default,,0,0,0,,All ships to battle stations!
+Dialogue: 0,0:00:25.88,0:00:26.66,Default,,0,0,0,,Aye, aye, ma'am!
+Dialogue: 0,0:00:27.09,0:00:28.16,Default,,0,0,0,,All ships to battle stations.
+Dialogue: 0,0:00:28.53,0:00:29.32,Default,,0,0,0,,Controls responsive.
+Dialogue: 0,0:00:29.32,0:00:30.54,Default,,0,0,0,,Assuming combat positions.
+Dialogue: 0,0:00:30.54,0:00:31.75,Default,,0,0,0,,Thruster safety released.
+Dialogue: 0,0:00:31.75,0:00:32.96,Default,,0,0,0,,First stage velocity.
+Dialogue: 0,0:00:32.96,0:00:33.82,Default,,0,0,0,,Three.
+Dialogue: 0,0:00:33.82,0:00:34.57,Default,,0,0,0,,Two.
+Dialogue: 0,0:00:34.57,0:00:35.51,Default,,0,0,0,,One.
+Dialogue: 0,0:00:35.51,0:00:36.17,Default,,0,0,0,,Ignition.
+Dialogue: 0,0:00:36.86,0:00:41.56,Default,,0,0,0,,L-Load super graviton torpedoes into all launch tubes.
+Dialogue: 0,0:00:41.96,0:00:44.86,Default,,0,0,0,,And then all super p-proton cannons...
+Dialogue: 0,0:00:45.26,0:00:46.24,Default,,0,0,0,,um...
+Dialogue: 0,0:00:46.24,0:00:48.60,Default,,0,0,0,,o-on standby for discharge!
+Dialogue: 0,0:00:48.60,0:00:50.29,Default,,0,0,0,,Initializing electron ray.
+Dialogue: 0,0:00:50.29,0:00:51.97,Default,,0,0,0,,Electromagnetic booster at full.
+Dialogue: 0,0:00:51.97,0:00:54.39,Default,,0,0,0,,All ECM and ECCM activated.
+Dialogue: 0,0:00:54.89,0:00:55.73,Default,,0,0,0,,Okay!
+Dialogue: 0,0:00:55.73,0:00:58.00,Default,,0,0,0,,All ships, full speed ahead!
+Dialogue: 0,0:00:58.00,0:00:59.28,Default,,0,0,0,,Hey, Haruhi.
+Dialogue: 0,0:00:59.28,0:01:01.62,Default,,0,0,0,,Shouldn't you stay back a little more?
+Dialogue: 0,0:01:01.62,0:01:03.68,Default,,0,0,0,,Your fleet's a little too far up.
+Dialogue: 0,0:01:03.68,0:01:07.32,Default,,0,0,0,,I want to get in there and fire beams and missiles like crazy, too!
+Dialogue: 0,0:01:07.76,0:01:09.37,Default,,0,0,0,,When playing shogi or chess,
+Dialogue: 0,0:01:09.37,0:01:12.32,Default,,0,0,0,,you don't send your king rushing into the enemy, do you?
+Dialogue: 0,0:01:12.32,0:01:13.48,Default,,0,0,0,,That's...
+Dialogue: 0,0:01:14.18,0:01:15.88,Default,,0,0,0,,That may be true.
+Dialogue: 0,0:01:15.88,0:01:18.22,Default,,0,0,0,,Then you guys take care of it.
+Dialogue: 0,0:01:18.22,0:01:21.78,Default,,0,0,0,,Find the enemy boss and bombard away!
+Dialogue: 0,0:01:21.78,0:01:23.22,Default,,0,0,0,,We're absolutely going to win.
+Dialogue: 0,0:01:23.22,0:01:28.43,Default,,0,0,0,,Turn those impertinent Computer Society freaks into riddled, smoldering smithereens!
+Dialogue: 0,0:01:31.22,0:01:34.19,Default,,0,0,0,,Shouldn't we just raise the white flag already?
+Dialogue: 0,0:01:34.94,0:01:37.21,Default,,0,0,0,,Well, guess we can't really do that.
+Dialogue: 0,0:03:10.40,0:03:11.75,Default,,0,0,0,,{\i1}The season is autumn.
+Dialogue: 0,0:03:12.26,0:03:15.08,Default,,0,0,0,,{\i1}It was a few days after the cultural festival ended without incident.
+Dialogue: 0,0:03:15.08,0:03:17.46,Default,,0,0,0,,{\i1}Peace and quiet had returned to the school.
+Dialogue: 0,0:03:17.46,0:03:21.05,Default,,0,0,0,,{\i1}In other words, it was just another ordinary day,
+Dialogue: 0,0:03:21.05,0:03:23.46,Default,,0,0,0,,{\i1}but when sitting in the SOS Brigade's base after school,
+Dialogue: 0,0:03:23.46,0:03:27.07,Default,,0,0,0,,{\i1}I should probably hold off on calling it just another ordinary day.
+Dialogue: 0,0:03:27.07,0:03:31.89,Default,,0,0,0,,{\i1}I relax and kill time in the company of a time traveler, an alien, and an esper,
+Dialogue: 0,0:03:31.89,0:03:34.90,Default,,0,0,0,,{\i1}and yet I've managed to hold on to my sanity.
+Dialogue: 0,0:03:34.90,0:03:36.98,Default,,0,0,0,,{\i1}I must be someone special.
+Dialogue: 0,0:03:36.98,0:03:39.12,Default,,0,0,0,,{\i1}Maybe I'll be scouted for arhathood.
+Dialogue: 0,0:03:39.12,0:03:41.52,Default,,0,0,0,,You seem to be quite troubled.
+Dialogue: 0,0:03:41.52,0:03:42.50,Default,,0,0,0,,Not really.
+Dialogue: 0,0:03:45.59,0:03:50.39,Default,,0,0,0,,{\an8}I was just admiring how I've gotten used to this room of absurdities.
+Dialogue: 0,0:03:50.39,0:03:53.38,Default,,0,0,0,,{\an8}It's about time someone praised me.
+Dialogue: 0,0:03:53.38,0:03:57.22,Default,,0,0,0,,{\an8}Then shall I offer you words of admiration?
+Dialogue: 0,0:03:57.22,0:03:59.92,Default,,0,0,0,,{\an8}It wouldn't feel good coming from you.
+Dialogue: 0,0:03:59.92,0:04:03.27,Default,,0,0,0,,{\an8}I'll just end up worried if there's a catch somewhere.
+Dialogue: 0,0:04:03.78,0:04:05.39,Default,,0,0,0,,{\an8}You are quite correct.
+Dialogue: 0,0:04:05.39,0:04:07.33,Default,,0,0,0,,{\an8}Sorry for the wait.
+Dialogue: 0,0:04:07.77,0:04:10.60,Default,,0,0,0,,I bought this Karigane for the first time.
+Dialogue: 0,0:04:10.60,0:04:13.02,Default,,0,0,0,,I {\i1}think{\i0} I was able to brew it well...
+Dialogue: 0,0:04:13.32,0:04:14.28,Default,,0,0,0,,{\i1}Do not worry.
+Dialogue: 0,0:04:14.28,0:04:16.52,Default,,0,0,0,,{\i1}If it's been graced by Asahina-san's hands,
+Dialogue: 0,0:04:16.52,0:04:19.75,Default,,0,0,0,,{\i1}even tap water would taste better than thawing Alps snow!
+Dialogue: 0,0:04:21.18,0:04:22.81,Default,,0,0,0,,Drink it slowly.
+Dialogue: 0,0:04:24.15,0:04:26.19,Default,,0,0,0,,By the way, where is Suzumiya-san?
+Dialogue: 0,0:04:26.19,0:04:27.60,Default,,0,0,0,,She has cleaning duty.
+Dialogue: 0,0:04:28.08,0:04:29.38,Default,,0,0,0,,{\i1}When she isn't here,
+Dialogue: 0,0:04:29.38,0:04:30.90,Default,,0,0,0,,{\i1}it truly is peaceful.
+Dialogue: 0,0:04:34.78,0:04:36.30,Default,,0,0,0,,Coming right away!
+Dialogue: 0,0:04:39.96,0:04:42.13,Default,,0,0,0,,The Computer Society president...
+Dialogue: 0,0:04:43.02,0:04:44.93,Default,,0,0,0,,Is your chief absent?
+Dialogue: 0,0:04:46.04,0:04:47.27,Default,,0,0,0,,What do you need?
+Dialogue: 0,0:04:48.46,0:04:50.45,Default,,0,0,0,,First, I'd like you to take this.
+Dialogue: 0,0:04:52.66,0:04:55.11,Default,,0,0,0,,You'll find game software inside.
+Dialogue: 0,0:04:55.11,0:04:58.24,Default,,0,0,0,,It's an original we developed.
+Dialogue: 0,0:04:58.82,0:05:01.02,Default,,0,0,0,,We published it at the cultural festival a while back.
+Dialogue: 0,0:05:01.02,0:05:02.50,Default,,0,0,0,,Did you happen to see it?
+Dialogue: 0,0:05:02.50,0:05:03.96,Default,,0,0,0,,I don't remember.
+Dialogue: 0,0:05:03.96,0:05:06.48,Default,,0,0,0,,{\i1}The only memory I want to retain from the cultural festival
+Dialogue: 0,0:05:06.48,0:05:09.32,Default,,0,0,0,,{\i1}would be Asahina-san's fried soba cafe costume.
+Dialogue: 0,0:05:10.13,0:05:11.34,Default,,0,0,0,,I see...
+Dialogue: 0,0:05:11.34,0:05:13.50,Default,,0,0,0,,Maybe our display was in a bad spot.
+Dialogue: 0,0:05:13.50,0:05:15.35,Default,,0,0,0,,So what did you want?
+Dialogue: 0,0:05:15.35,0:05:16.72,Default,,0,0,0,,That's right.
+Dialogue: 0,0:05:16.72,0:05:19.34,Default,,0,0,0,,We challenge you to a contest at this game!
+Dialogue: 0,0:05:20.04,0:05:21.43,Default,,0,0,0,,A contest!
+Dialogue: 0,0:05:21.43,0:05:23.08,Default,,0,0,0,,A contest using this game!
+Dialogue: 0,0:05:23.08,0:05:24.69,Default,,0,0,0,,A serious contest!
+Dialogue: 0,0:05:24.69,0:05:26.67,Default,,0,0,0,,We want to have a contest with you!
+Dialogue: 0,0:05:25.71,0:05:26.67,Default,,0,0,0,,{\i1\an8}I'm begging you.
+Dialogue: 0,0:05:26.67,0:05:28.25,Default,,0,0,0,,Contest! Contest!
+Dialogue: 0,0:05:26.67,0:05:29.39,Default,,0,0,0,,{\i1\an8}Stop yelling contest over and over.
+Dialogue: 0,0:05:28.71,0:05:32.10,Default,,0,0,0,,We've been preparing long and hard to have this contest...
+Dialogue: 0,0:05:29.39,0:05:32.10,Default,,0,0,0,,{\i1\an8}If those words reach Haruhi's sharp ears...
+Dialogue: 0,0:05:33.27,0:05:34.25,Default,,0,0,0,,Prez!
+Dialogue: 0,0:05:34.73,0:05:36.36,Default,,0,0,0,,A contest, you say?
+Dialogue: 0,0:05:36.36,0:05:37.95,Default,,0,0,0,,Who are you people?
+Dialogue: 0,0:05:38.79,0:05:43.24,Default,,0,0,0,,You must be some secret organization or whatever who came to interfere with my SOS Brigade.
+Dialogue: 0,0:05:43.24,0:05:44.85,Default,,0,0,0,,I won't let you have your way.
+Dialogue: 0,0:05:44.85,0:05:47.80,Default,,0,0,0,,Shining light on darkness and vanquishing evil
+Dialogue: 0,0:05:47.80,0:05:50.02,Default,,0,0,0,,is the duty of warriors of justice!
+Dialogue: 0,0:05:50.02,0:05:51.25,Default,,0,0,0,,Hey, Haruhi.
+Dialogue: 0,0:05:51.25,0:05:53.22,Default,,0,0,0,,Why don't you listen to them before kicking them?
+Dialogue: 0,0:05:53.22,0:05:53.85,Default,,0,0,0,,Kyon.
+Dialogue: 0,0:05:53.85,0:05:57.65,Default,,0,0,0,,The contest begins the second someone challenges you.
+Dialogue: 0,0:05:57.65,0:06:00.63,Default,,0,0,0,,Anything the loser says otherwise is merely an excuse.
+Dialogue: 0,0:06:00.63,0:06:01.09,Default,,0,0,0,,Wait.
+Dialogue: 0,0:06:01.61,0:06:03.54,Default,,0,0,0,,Oh. It's just our neighbors.
+Dialogue: 0,0:06:03.54,0:06:05.93,Default,,0,0,0,,Why did these guys come here picking a fight?
+Dialogue: 0,0:06:06.28,0:06:07.01,Default,,0,0,0,,Like I said...
+Dialogue: 0,0:06:07.01,0:06:09.99,Default,,0,0,0,,They were just about to explain that.
+Dialogue: 0,0:06:10.37,0:06:11.53,Default,,0,0,0,,So that's what it was!
+Dialogue: 0,0:06:12.30,0:06:14.50,Default,,0,0,0,,Craven SOS Brigade...
+Dialogue: 0,0:06:15.14,0:06:16.10,Default,,0,0,0,,I-In any case,
+Dialogue: 0,0:06:16.10,0:06:19.80,Default,,0,0,0,,we, the Computer Society, are challenging the SOS Brigade to a contest!
+Dialogue: 0,0:06:19.80,0:06:20.77,Default,,0,0,0,,Contest's on, right?
+Dialogue: 0,0:06:21.96,0:06:23.40,Default,,0,0,0,,Prez!
+Dialogue: 0,0:06:23.40,0:06:24.05,Default,,0,0,0,,Hey.
+Dialogue: 0,0:06:24.05,0:06:26.28,Default,,0,0,0,,I'd like to move on already.
+Dialogue: 0,0:06:26.61,0:06:27.37,Default,,0,0,0,,So?
+Dialogue: 0,0:06:27.37,0:06:28.64,Default,,0,0,0,,What's this about?
+Dialogue: 0,0:06:28.64,0:06:30.68,Default,,0,0,0,,Let's have a battle using the game we made.
+Dialogue: 0,0:06:30.68,0:06:32.90,Default,,0,0,0,,If we win, we'd like it returned.
+Dialogue: 0,0:06:32.90,0:06:33.97,Default,,0,0,0,,Returned?
+Dialogue: 0,0:06:33.97,0:06:34.91,Default,,0,0,0,,Return what?
+Dialogue: 0,0:06:34.91,0:06:37.41,Default,,0,0,0,,If you're not using the computer, give it back!
+Dialogue: 0,0:06:37.94,0:06:39.93,Default,,0,0,0,,I'm using it!
+Dialogue: 0,0:06:39.93,0:06:42.57,Default,,0,0,0,,The editing for the movie was done on this.
+Dialogue: 0,0:06:42.57,0:06:43.97,Default,,0,0,0,,{\i1}Except I'm the one who did it.
+Dialogue: 0,0:06:43.97,0:06:45.52,Default,,0,0,0,,And the homepage was done on this, too!
+Dialogue: 0,0:06:45.52,0:06:46.89,Default,,0,0,0,,{\i1}Yeah, that was also me.
+Dialogue: 0,0:06:46.89,0:06:50.02,Default,,0,0,0,,That homepage has almost never been updated, right?!
+Dialogue: 0,0:06:50.02,0:06:53.51,Default,,0,0,0,,{\i1}So he was the bored person who racked up our access counter every day.
+Dialogue: 0,0:06:53.51,0:06:55.27,Default,,0,0,0,,{\i1}That explains the cave cricket incident.
+Dialogue: 0,0:06:55.27,0:06:57.73,Default,,0,0,0,,But when I told you to give me it,
+Dialogue: 0,0:06:57.73,0:07:00.05,Default,,0,0,0,,you agreed to give it to me, didn't you?
+Dialogue: 0,0:07:00.05,0:07:00.62,Default,,0,0,0,,Kyon.
+Dialogue: 0,0:07:00.62,0:07:02.28,Default,,0,0,0,,You remember, right?
+Dialogue: 0,0:07:02.28,0:07:03.13,Default,,0,0,0,,You sure?
+Dialogue: 0,0:07:03.13,0:07:04.95,Default,,0,0,0,,That stupid deal is invalid!
+Dialogue: 0,0:07:04.95,0:07:06.46,Default,,0,0,0,,I strongly object!
+Dialogue: 0,0:07:06.46,0:07:11.62,Default,,0,0,0,,In this case, I'm willing to forget the mental anguish I suffered during the computer extortion.
+Dialogue: 0,0:07:11.62,0:07:12.29,Default,,0,0,0,,No...
+Dialogue: 0,0:07:12.29,0:07:13.21,Default,,0,0,0,,I want to forget...
+Dialogue: 0,0:07:13.70,0:07:15.20,Default,,0,0,0,,Let's all forget it ever happened...
+Dialogue: 0,0:07:15.69,0:07:18.47,Default,,0,0,0,,Anyway, there you have it, so fight with us!
+Dialogue: 0,0:07:18.84,0:07:20.11,Default,,0,0,0,,Very well.
+Dialogue: 0,0:07:20.11,0:07:23.30,Default,,0,0,0,,If you want a contest so badly, I'll go along with it.
+Dialogue: 0,0:07:23.30,0:07:24.17,Default,,0,0,0,,So?
+Dialogue: 0,0:07:24.17,0:07:25.73,Default,,0,0,0,,What are you wagering on this contest?
+Dialogue: 0,0:07:26.16,0:07:27.55,Default,,0,0,0,,That's right.
+Dialogue: 0,0:07:28.20,0:07:30.54,Default,,0,0,0,,How about new computers for each member?
+Dialogue: 0,0:07:30.54,0:07:32.37,Default,,0,0,0,,I'll give you four of them.
+Dialogue: 0,0:07:33.07,0:07:33.74,Default,,0,0,0,,You will?
+Dialogue: 0,0:07:33.74,0:07:34.76,Default,,0,0,0,,Yes indeed.
+Dialogue: 0,0:07:34.76,0:07:35.95,Default,,0,0,0,,For real, right?
+Dialogue: 0,0:07:35.95,0:07:39.03,Default,,0,0,0,,I won't let you say "forget it" later.
+Dialogue: 0,0:07:39.03,0:07:40.02,Default,,0,0,0,,I won't.
+Dialogue: 0,0:07:40.02,0:07:41.06,Default,,0,0,0,,I promise.
+Dialogue: 0,0:07:41.06,0:07:42.88,Default,,0,0,0,,You're pretty confident, aren't you?
+Dialogue: 0,0:07:42.88,0:07:43.75,Default,,0,0,0,,Fine with me.
+Dialogue: 0,0:07:44.22,0:07:47.36,Default,,0,0,0,,That's right. You don't have any female members, do you?
+Dialogue: 0,0:07:47.36,0:07:51.45,Default,,0,0,0,,If you win, I'll give her to the Computer Society.
+Dialogue: 0,0:07:51.73,0:07:54.30,Default,,0,0,0,,She'll definitely be useful right away.
+Dialogue: 0,0:07:54.67,0:07:56.69,Default,,0,0,0,,Since you're betting four computers,
+Dialogue: 0,0:07:56.69,0:07:58.90,Default,,0,0,0,,it'd be unfair if we only bet one computer.
+Dialogue: 0,0:07:58.90,0:08:00.27,Default,,0,0,0,,{\an8}No! That's... Uh...
+Dialogue: 0,0:07:59.13,0:08:00.01,Default,,0,0,0,,{\i1}No.
+Dialogue: 0,0:08:00.01,0:08:03.50,Default,,0,0,0,,{\i1}There's a huge difference in specs between four computers and Nagato.
+Dialogue: 0,0:08:00.70,0:08:02.86,Default,,0,0,0,,{\an8}It should be her decision!
+Dialogue: 0,0:08:03.39,0:08:04.90,Default,,0,0,0,,{\an8}So we can't take her!
+Dialogue: 0,0:08:03.50,0:08:04.90,Default,,0,0,0,,{\i1}Not that you would know.
+Dialogue: 0,0:08:05.16,0:08:06.02,Default,,0,0,0,,What?
+Dialogue: 0,0:08:06.02,0:08:07.50,Default,,0,0,0,,You would rather have Mikuru-chan?
+Dialogue: 0,0:08:10.12,0:08:12.28,Default,,0,0,0,,You be the prize.
+Dialogue: 0,0:08:12.28,0:08:15.11,Default,,0,0,0,,If you're going to make a bet, \Nwhy don't you bet your own body?
+Dialogue: 0,0:08:15.11,0:08:16.71,Default,,0,0,0,,Don't just say what you want.
+Dialogue: 0,0:08:16.71,0:08:18.31,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,0:08:18.31,0:08:20.97,Default,,0,0,0,,The SOS Brigade chief
+Dialogue: 0,0:08:20.97,0:08:23.66,Default,,0,0,0,,is a holy and sacred symbol!
+Dialogue: 0,0:08:23.66,0:08:28.09,Default,,0,0,0,,I have no intention of yielding this position to anyone else.
+Dialogue: 0,0:08:28.09,0:08:30.59,Default,,0,0,0,,{\i1}You plan on loitering around here after you've graduated?
+Dialogue: 0,0:08:30.90,0:08:31.57,Default,,0,0,0,,So?
+Dialogue: 0,0:08:31.57,0:08:32.75,Default,,0,0,0,,Which one do you want?
+Dialogue: 0,0:08:32.75,0:08:34.43,Default,,0,0,0,,Uh. Well...
+Dialogue: 0,0:08:34.76,0:08:36.73,Default,,0,0,0,,If you insist...
+Dialogue: 0,0:08:36.73,0:08:38.80,Default,,0,0,0,,well, you can take me.
+Dialogue: 0,0:08:38.80,0:08:40.99,Default,,0,0,0,,No! I most definitely pass on that.
+Dialogue: 0,0:08:42.06,0:08:46.09,Default,,0,0,0,,This is a 5v5 online space battle simulation game.
+Dialogue: 0,0:08:46.72,0:08:49.60,Default,,0,0,0,,The battle will commence one week from now at 4 PM.
+Dialogue: 0,0:08:49.60,0:08:51.83,Default,,0,0,0,,Polish up your skills until then.
+Dialogue: 0,0:08:51.83,0:08:53.85,Default,,0,0,0,,It would be disappointing if you were too weak.
+Dialogue: 0,0:08:54.31,0:08:56.15,Default,,0,0,0,,{\i1}He already thinks he's won.
+Dialogue: 0,0:08:56.15,0:08:59.03,Default,,0,0,0,,You're quite generous to give us our prize before it's begun.
+Dialogue: 0,0:08:59.96,0:09:03.27,Default,,0,0,0,,It's all about having a computer per brigade member!
+Dialogue: 0,0:09:03.27,0:09:05.23,Default,,0,0,0,,{\i1}Same goes for her!
+Dialogue: 0,0:09:06.73,0:09:08.41,Default,,0,0,0,,About this contest.
+Dialogue: 0,0:09:08.41,0:09:10.73,Default,,0,0,0,,Let's avoid any cheating during this.
+Dialogue: 0,0:09:10.73,0:09:11.74,Default,,0,0,0,,Cheating?
+Dialogue: 0,0:09:11.74,0:09:18.43,Default,,0,0,0,,For once, all cosmic stuff, future stuff, or ESP is off-limits.
+Dialogue: 0,0:09:18.43,0:09:19.91,Default,,0,0,0,,Fight honestly,
+Dialogue: 0,0:09:19.91,0:09:21.74,Default,,0,0,0,,and accept the honest result.
+Dialogue: 0,0:09:21.74,0:09:22.85,Default,,0,0,0,,That's best.
+Dialogue: 0,0:09:22.85,0:09:25.40,Default,,0,0,0,,You're saying that it's okay for us to lose?
+Dialogue: 0,0:09:25.40,0:09:26.65,Default,,0,0,0,,That's right.
+Dialogue: 0,0:09:26.65,0:09:29.57,Default,,0,0,0,,The only thing we'll lose is the computer we bet.
+Dialogue: 0,0:09:29.57,0:09:31.51,Default,,0,0,0,,That won't hurt us.
+Dialogue: 0,0:09:31.51,0:09:36.44,Default,,0,0,0,,{\i1}Though I'll need to move the Asahina image collection somewhere first.
+Dialogue: 0,0:09:37.24,0:09:39.40,Default,,0,0,0,,I'm not concerned about the computer.
+Dialogue: 0,0:09:39.40,0:09:42.69,Default,,0,0,0,,Suzumiya-san does not like to lose at anything.
+Dialogue: 0,0:09:43.18,0:09:44.76,Default,,0,0,0,,{\an8\3c&H000000&}Understood, Mikuru-chan?
+Dialogue: 0,0:09:43.28,0:09:44.98,Default,,0,0,0,,If she feels that defeat is near,
+Dialogue: 0,0:09:44.76,0:09:47.34,Default,,0,0,0,,{\an8\3c&H000000&}Starting tomorrow, we're drilling hard at the game.
+Dialogue: 0,0:09:44.98,0:09:49.62,Default,,0,0,0,,she will produce closed space, and those hidden things will rampage again.
+Dialogue: 0,0:09:47.34,0:09:50.69,Default,,0,0,0,,{\an8\3c&H000000&}Learn the game while playing against AI.
+Dialogue: 0,0:09:49.62,0:09:50.69,Default,,0,0,0,,Are you okay with that?
+Dialogue: 0,0:09:51.07,0:09:52.73,Default,,0,0,0,,I don't care.
+Dialogue: 0,0:09:52.73,0:09:55.62,Default,,0,0,0,,She has to learn her lesson one of these days.
+Dialogue: 0,0:09:57.32,0:09:58.90,Default,,0,0,0,,What? You're creeping me out.
+Dialogue: 0,0:09:58.90,0:09:59.77,Default,,0,0,0,,No.
+Dialogue: 0,0:09:59.77,0:10:01.93,Default,,0,0,0,,I was just feeling envious.
+Dialogue: 0,0:10:01.93,0:10:04.22,Default,,0,0,0,,Of the invisible bond of trust
+Dialogue: 0,0:10:04.22,0:10:06.45,Default,,0,0,0,,between yourself and Suzumiya-san.
+Dialogue: 0,0:10:06.84,0:10:08.96,Default,,0,0,0,,I have no idea what you're talking about.
+Dialogue: 0,0:10:08.96,0:10:12.20,Default,,0,0,0,,Let's say that we lose the game next week.
+Dialogue: 0,0:10:12.77,0:10:19.07,Default,,0,0,0,,However, you believe that Suzumiya-san will not produce closed space as a result.
+Dialogue: 0,0:10:19.07,0:10:21.35,Default,,0,0,0,,That is because you trust her.
+Dialogue: 0,0:10:21.35,0:10:26.56,Default,,0,0,0,,And Suzumiya-san believes that you will lead us to victory.
+Dialogue: 0,0:10:26.56,0:10:27.66,Default,,0,0,0,,This is also trust.
+Dialogue: 0,0:10:28.38,0:10:31.29,Default,,0,0,0,,She was willing to bet brigade members
+Dialogue: 0,0:10:31.29,0:10:34.20,Default,,0,0,0,,because she's confident that we'll win.
+Dialogue: 0,0:10:34.20,0:10:36.70,Default,,0,0,0,,{\an8\3c&H000000&}I'll make Admiral Nelson pale in fear!
+Dialogue: 0,0:10:34.43,0:10:36.70,Default,,0,0,0,,You may never express it in words,
+Dialogue: 0,0:10:37.21,0:10:42.64,Default,,0,0,0,,but the two of you are connected by an almost ideal bond of trust.
+Dialogue: 0,0:10:48.13,0:10:50.97,Default,,0,0,0,,The Day of Sagittarius III, is it?
+Dialogue: 0,0:10:50.97,0:10:53.74,Default,,0,0,0,,The III would mean that there was also a I and a II.
+Dialogue: 0,0:10:53.74,0:10:58.24,Default,,0,0,0,,Feels like they were going for something cool but ended up with something that doesn't make sense.
+Dialogue: 0,0:10:58.76,0:11:01.69,Default,,0,0,0,,{\i1}If you put it that way, what about the name SOS Brigade?
+Dialogue: 0,0:11:02.27,0:11:04.31,Default,,0,0,0,,The game itself looks fairly simple.
+Dialogue: 0,0:11:05.22,0:11:09.23,Default,,0,0,0,,Each one of the five people is given fifteen thousand spaceships.
+Dialogue: 0,0:11:09.23,0:11:11.32,Default,,0,0,0,,You control those from your individual computer.
+Dialogue: 0,0:11:12.00,0:11:13.75,Default,,0,0,0,,Destroy all enemies
+Dialogue: 0,0:11:13.75,0:11:16.54,Default,,0,0,0,,or destroy the enemy boss to win.
+Dialogue: 0,0:11:17.44,0:11:18.91,Default,,0,0,0,,What's this bright spot?
+Dialogue: 0,0:11:19.41,0:11:21.40,Default,,0,0,0,,That would be your field of vision.
+Dialogue: 0,0:11:21.40,0:11:25.17,Default,,0,0,0,,You can only see enemies and objects within this field.
+Dialogue: 0,0:11:25.17,0:11:29.41,Default,,0,0,0,,You must send out scouting units and expand your field to be able to fire upon enemy ships.
+Dialogue: 0,0:11:30.17,0:11:35.54,Default,,0,0,0,,Determining enemy position and predicted course quickly will probably be crucial for victory.
+Dialogue: 0,0:11:35.54,0:11:36.42,Default,,0,0,0,,Um...
+Dialogue: 0,0:11:36.42,0:11:39.00,Default,,0,0,0,,So you can't see the enemy in the beginning?
+Dialogue: 0,0:11:39.74,0:11:40.77,Default,,0,0,0,,Kyon-kun.
+Dialogue: 0,0:11:40.77,0:11:41.85,Default,,0,0,0,,Um...
+Dialogue: 0,0:11:41.85,0:11:45.45,Default,,0,0,0,,I'm not too good with this kind of stuff so I don't really understand...
+Dialogue: 0,0:11:45.45,0:11:46.80,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:11:46.80,0:11:47.79,Default,,0,0,0,,It's just a game.
+Dialogue: 0,0:11:47.79,0:11:49.67,Default,,0,0,0,,Just have fun and play around.
+Dialogue: 0,0:11:49.67,0:11:51.59,Default,,0,0,0,,No playing around!
+Dialogue: 0,0:11:51.59,0:11:54.77,Default,,0,0,0,,We're going to beat up the Computer Society until they're completely wiped out!
+Dialogue: 0,0:11:54.77,0:11:56.59,Default,,0,0,0,,We'll be doing some hard training this week!
+Dialogue: 0,0:11:56.59,0:11:58.41,Default,,0,0,0,,The boss is obviously me!
+Dialogue: 0,0:11:58.41,0:12:00.64,Default,,0,0,0,,Now! All hands to battle stations!
+Dialogue: 0,0:12:01.31,0:12:03.73,Default,,0,0,0,,{\i1}At least we can count on Nagato...
+Dialogue: 0,0:12:04.10,0:12:05.61,Default,,0,0,0,,{\i1}I take that back.
+Dialogue: 0,0:12:05.61,0:12:06.54,Default,,0,0,0,,{\i1}This is hopeless.
+Dialogue: 0,0:12:06.78,0:12:08.29,Default,,0,0,0,,All ships, charge!
+Dialogue: 0,0:12:12.70,0:12:14.58,Default,,0,0,0,,All ships, charge!
+Dialogue: 0,0:12:17.93,0:12:19.72,Default,,0,0,0,,All ships, charge!
+Dialogue: 0,0:12:21.39,0:12:23.17,Default,,0,0,0,,All ships, charge!
+Dialogue: 0,0:12:25.18,0:12:26.16,Default,,0,0,0,,I got blown up again!
+Dialogue: 0,0:12:26.52,0:12:27.00,Default,,0,0,0,,Kyon.
+Dialogue: 0,0:12:27.00,0:12:29.29,Default,,0,0,0,,This game is starting to piss me off!
+Dialogue: 0,0:12:29.29,0:12:31.10,Default,,0,0,0,,Because you keep charging in!
+Dialogue: 0,0:12:31.10,0:12:33.04,Default,,0,0,0,,Your strategy is fundamentally flawed.
+Dialogue: 0,0:12:33.04,0:12:34.01,Default,,0,0,0,,Man...
+Dialogue: 0,0:12:34.01,0:12:35.61,Default,,0,0,0,,This is such a pain!
+Dialogue: 0,0:12:35.61,0:12:38.44,Default,,0,0,0,,I like things that are easier to understand!
+Dialogue: 0,0:12:41.35,0:12:43.45,Default,,0,0,0,,Might be my imagination,\N but you seem to be having fun.
+Dialogue: 0,0:12:44.45,0:12:46.26,Default,,0,0,0,,Just to make sure...
+Dialogue: 0,0:12:46.26,0:12:48.29,Default,,0,0,0,,No cheating this time, okay?
+Dialogue: 0,0:12:54.65,0:12:58.07,Default,,0,0,0,,Today is an ideal day of clear skies and high waves!
+Dialogue: 0,0:12:58.07,0:13:00.46,Default,,0,0,0,,The fate of the Empire rests on this battle!
+Dialogue: 0,0:13:00.46,0:13:03.11,Default,,0,0,0,,This conflict is only the beginning!
+Dialogue: 0,0:13:03.11,0:13:05.04,Default,,0,0,0,,We will eliminate all obstacles
+Dialogue: 0,0:13:05.04,0:13:08.81,Default,,0,0,0,,and the SOS Brigade will become known in the far reaches of the universe!
+Dialogue: 0,0:13:08.81,0:13:14.41,Default,,1,1,0,,Eventually, I'll negotiate with the Board of Education and create chapters of the SOS Brigade in all public high schools!
+Dialogue: 0,0:13:14.41,0:13:17.36,Default,,0,0,0,,Even if we've all but won already, nobody is allowed to hold back!
+Dialogue: 0,0:13:17.36,0:13:19.59,Default,,0,0,0,,We must soundly defeat them!
+Dialogue: 0,0:13:20.44,0:13:22.88,Default,,0,0,0,,{\i1}What is this confidence made from?
+Dialogue: 0,0:13:22.88,0:13:23.97,Default,,0,0,0,,{\i1}Two milligrams will do.
+Dialogue: 0,0:13:23.97,0:13:25.83,Default,,0,0,0,,{\i1}Just share some with me.
+Dialogue: 0,0:13:25.83,0:13:26.69,Default,,0,0,0,,Really?
+Dialogue: 0,0:13:26.69,0:13:28.36,Default,,0,0,0,,Want me to inject a bit into you?
+Dialogue: 0,0:13:32.58,0:13:33.36,Default,,0,0,0,,Well?
+Dialogue: 0,0:13:33.36,0:13:34.47,Default,,0,0,0,,That helped, right?
+Dialogue: 0,0:13:34.47,0:13:37.08,Default,,0,0,0,,What effect is staring at me supposed to have?
+Dialogue: 0,0:13:37.08,0:13:40.38,Default,,0,0,0,,I focused energy into my stare and sent it to you!
+Dialogue: 0,0:13:40.38,0:13:44.24,Default,,0,0,0,,Your body should be all warm or going through accelerated perspiration.
+Dialogue: 0,0:13:44.24,0:13:46.36,Default,,0,0,0,,You felt something like that, right?
+Dialogue: 0,0:13:46.36,0:13:48.56,Default,,0,0,0,,{\i1}No. My danger sense was tingling, though.
+Dialogue: 0,0:13:48.94,0:13:50.43,Default,,0,0,0,,It's going to start soon.
+Dialogue: 0,0:14:02.17,0:14:03.58,Default,,0,0,0,,All ships full ahead!
+Dialogue: 0,0:14:04.73,0:14:06.94,Default,,0,0,0,,{\i1}And so the game has begun,
+Dialogue: 0,0:14:06.94,0:14:10.62,Default,,0,0,0,,{\i1}and we just ran into an enemy fleet a moment ago,
+Dialogue: 0,0:14:10.62,0:14:14.62,Default,,0,0,0,,{\i1}but thanks to Nagato, we've been able to gauge some of the enemy movements.
+Dialogue: 0,0:14:14.62,0:14:16.80,Default,,0,0,0,,{\i1}Scouting while engaging in battle.
+Dialogue: 0,0:14:16.80,0:14:18.38,Default,,0,0,0,,{\i1}That's some furious work.
+Dialogue: 0,0:14:19.05,0:14:22.87,Default,,0,0,0,,{\i1}Game-illiterate Asahina-san and charge-crazy Haruhi are completely useless.
+Dialogue: 0,0:14:23.46,0:14:26.31,Default,,0,0,0,,{\i1}It's already 5v3. We're at a complete numerical disadvantage.
+Dialogue: 0,0:14:27.19,0:14:30.81,Default,,0,0,0,,The enemy appears to be using a vee formation in attempt to draw us out.
+Dialogue: 0,0:14:31.17,0:14:33.64,Default,,0,0,0,,I would suggest a defensive strategy here.
+Dialogue: 0,0:14:33.64,0:14:35.39,Default,,0,0,0,,I bet anyone would.
+Dialogue: 0,0:14:35.39,0:14:37.69,Default,,0,0,0,,I'm fine with it, but what will Haruhi say?
+Dialogue: 0,0:14:39.41,0:14:40.37,Default,,0,0,0,,What?
+Dialogue: 0,0:14:40.37,0:14:42.28,Default,,0,0,0,,We're being attacked by a different enemy.
+Dialogue: 0,0:14:42.28,0:14:44.17,Default,,0,0,0,,When did they get this close?
+Dialogue: 0,0:14:44.17,0:14:45.69,Default,,0,0,0,,Oh. I'm also under attack.
+Dialogue: 0,0:14:46.11,0:14:48.58,Default,,0,0,0,,It would appear that they have learned our position.
+Dialogue: 0,0:14:48.58,0:14:49.87,Default,,0,0,0,,What are you doing?!
+Dialogue: 0,0:14:49.87,0:14:51.14,Default,,0,0,0,,Hurry up and fire back!
+Dialogue: 0,0:14:51.68,0:14:53.04,Default,,0,0,0,,Don't need you to tell me that!
+Dialogue: 0,0:14:53.78,0:14:55.51,Default,,0,0,0,,Ninety degrees to starboard!
+Dialogue: 0,0:14:55.51,0:14:56.92,Default,,0,0,0,,All cannons on standby!
+Dialogue: 0,0:14:56.92,0:14:59.54,Default,,0,0,0,,You sound like you're getting into this.
+Dialogue: 0,0:14:59.54,0:15:00.87,Default,,0,0,0,,Target enemy fleet!
+Dialogue: 0,0:15:01.39,0:15:03.19,Default,,0,0,0,,Fire all beam cannons!
+Dialogue: 0,0:15:03.19,0:15:03.88,Default,,0,0,0,,Wait, what?!
+Dialogue: 0,0:15:04.88,0:15:06.66,Default,,0,0,0,,Damn. They got away.
+Dialogue: 0,0:15:06.66,0:15:07.96,Default,,0,0,0,,Same on my side.
+Dialogue: 0,0:15:07.96,0:15:10.46,Default,,0,0,0,,They fired upon us and before we could fire back, they disappeared.
+Dialogue: 0,0:15:11.13,0:15:12.99,Default,,0,0,0,,A hit-and-run strategy, huh?
+Dialogue: 0,0:15:12.99,0:15:13.63,Default,,0,0,0,,Oh.
+Dialogue: 0,0:15:13.63,0:15:14.61,Default,,0,0,0,,They're back.
+Dialogue: 0,0:15:14.61,0:15:15.33,Default,,0,0,0,,From the flank.
+Dialogue: 0,0:15:15.33,0:15:16.78,Default,,0,0,0,,Such a pain!
+Dialogue: 0,0:15:16.78,0:15:18.43,Default,,0,0,0,,What are you dawdling around for?!
+Dialogue: 0,0:15:18.43,0:15:19.73,Default,,0,0,0,,The enemy's getting away!
+Dialogue: 0,0:15:19.73,0:15:21.83,Default,,0,0,0,,I know, but I can't do anything about it!
+Dialogue: 0,0:15:21.83,0:15:24.15,Default,,0,0,0,,They're on the left one second, then on the right the next!
+Dialogue: 0,0:15:24.15,0:15:26.33,Default,,0,0,0,,Then send out the Gun***!
+Dialogue: 0,0:15:26.33,0:15:27.50,Default,,0,0,0,,I'm heading out! Yeah, right!
+Dialogue: 0,0:15:27.50,0:15:28.44,Default,,0,0,0,,Um.
+Dialogue: 0,0:15:28.90,0:15:30.11,Default,,0,0,0,,Um!
+Dialogue: 0,0:15:30.11,0:15:33.66,Default,,0,0,0,,Where am I right now?!
+Dialogue: 0,0:15:33.66,0:15:35.47,Default,,0,0,0,,I can't take this any longer!
+Dialogue: 0,0:15:35.47,0:15:37.22,Default,,0,0,0,,All ships full speed ahead!
+Dialogue: 0,0:15:37.22,0:15:40.59,Default,,0,0,0,,I'll find the enemy head and beat him to a pulp!
+Dialogue: 0,0:15:40.59,0:15:42.37,Default,,0,0,0,,I told you not to move up!
+Dialogue: 0,0:15:42.37,0:15:43.83,Default,,0,0,0,,Please leave this to us.
+Dialogue: 0,0:15:43.83,0:15:45.42,Default,,0,0,0,,Forget that. Get out of the way!
+Dialogue: 0,0:15:45.42,0:15:47.81,Default,,0,0,0,,I'll have a gunnery duel with the other big guy!
+Dialogue: 0,0:15:47.81,0:15:49.90,Default,,0,0,0,,We don't even know where the enemy is!
+Dialogue: 0,0:15:49.90,0:15:51.60,Default,,0,0,0,,I'll find him!
+Dialogue: 0,0:15:51.60,0:15:52.93,Default,,0,0,0,,Stupid! Stop it!
+Dialogue: 0,0:15:52.93,0:15:54.52,Default,,0,0,0,,Why don't we all calm down first.
+Dialogue: 0,0:15:54.52,0:15:55.66,Default,,0,0,0,,Also, the enemy is ambushing us.
+Dialogue: 0,0:15:55.66,0:15:58.01,Default,,0,0,0,,Where did everyone go?!
+Dialogue: 0,0:15:58.01,0:15:59.25,Default,,0,0,0,,Get out of my way!
+Dialogue: 0,0:15:59.25,0:16:00.52,Default,,0,0,0,,I couldn't even if I wanted to!
+Dialogue: 0,0:16:01.92,0:16:03.45,Default,,0,0,0,,We've lost.
+Dialogue: 0,0:16:03.45,0:16:03.86,Default,,0,0,0,,Er.
+Dialogue: 0,0:16:04.94,0:16:05.86,Default,,0,0,0,,What is this?!
+Dialogue: 0,0:16:06.17,0:16:07.13,Default,,0,0,0,,I see.
+Dialogue: 0,0:16:07.13,0:16:08.36,Default,,0,0,0,,Micromanagement.
+Dialogue: 0,0:16:08.36,0:16:09.33,Default,,0,0,0,,Micromanagement?
+Dialogue: 0,0:16:09.68,0:16:12.13,Default,,0,0,0,,It was written in the back of the instruction manual.
+Dialogue: 0,0:16:12.13,0:16:14.39,Default,,0,0,0,,You can divide your fleet into twenty groups
+Dialogue: 0,0:16:14.39,0:16:15.83,Default,,0,0,0,,and control them individually.
+Dialogue: 0,0:16:16.82,0:16:21.60,Default,,0,0,0,,However, controlling so many at one time is beyond human ability,
+Dialogue: 0,0:16:21.60,0:16:23.46,Default,,0,0,0,,so nobody was doing it.
+Dialogue: 0,0:16:23.46,0:16:25.39,Default,,0,0,0,,{\i1}Beyond human ability...
+Dialogue: 0,0:16:25.39,0:16:26.24,Default,,0,0,0,,{\i1}huh.
+Dialogue: 0,0:16:26.64,0:16:28.26,Default,,0,0,0,,U-Um...
+Dialogue: 0,0:16:28.57,0:16:31.51,Default,,0,0,0,,If you hit it so hard, it'll break.
+Dialogue: 0,0:16:31.51,0:16:34.27,Default,,0,0,0,,Advocates of defeat will be penalized with ten laps around the grounds!
+Dialogue: 0,0:16:34.27,0:16:35.62,Default,,0,0,0,,In the nude!
+Dialogue: 0,0:16:35.62,0:16:38.25,Default,,0,0,0,,Ten laps while screaming at the top of your lungs,
+Dialogue: 0,0:16:38.25,0:16:39.63,Default,,0,0,0,,{\an8\3c&H000000&}"Green Martians are chasing me!"
+Dialogue: 0,0:16:39.63,0:16:41.55,Default,,0,0,0,,{\an8\3c&H000000&}No complaining allowed!
+Dialogue: 0,0:16:40.68,0:16:42.28,Default,,0,0,0,,Let's see...
+Dialogue: 0,0:16:43.21,0:16:44.56,Default,,0,0,0,,{\i1}Uh, Nagato-san?
+Dialogue: 0,0:16:44.56,0:16:47.39,Default,,0,0,0,,{\i1}What exactly might you be doing?
+Dialogue: 0,0:16:48.65,0:16:49.74,Default,,0,0,0,,Hey, Nagato!
+Dialogue: 0,0:16:49.74,0:16:50.49,Default,,0,0,0,,What?
+Dialogue: 0,0:16:50.84,0:16:53.37,Default,,0,0,0,,I'm pretty sure I told you not to cheat.
+Dialogue: 0,0:16:53.37,0:16:54.46,Default,,0,0,0,,I'm not.
+Dialogue: 0,0:16:54.89,0:16:58.30,Default,,0,0,0,,No special data manipulation is occurring.
+Dialogue: 0,0:16:58.30,0:17:00.21,Default,,0,0,0,,I am abiding by the set rules.
+Dialogue: 0,0:17:00.51,0:17:02.04,Default,,0,0,0,,R-Really?
+Dialogue: 0,0:17:02.04,0:17:05.68,Default,,0,0,0,,The actions of the Computer Society are what could be considered cheating.
+Dialogue: 0,0:17:05.68,0:17:06.80,Default,,0,0,0,,They are?
+Dialogue: 0,0:17:06.80,0:17:07.99,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:17:08.59,0:17:11.01,Default,,0,0,0,,Their fog of war is off.
+Dialogue: 0,0:17:11.51,0:17:13.35,Default,,0,0,0,,The whole map, including our positions,
+Dialogue: 0,0:17:13.35,0:17:16.02,Default,,0,0,0,,was visible from the beginning.
+Dialogue: 0,0:17:16.02,0:17:18.50,Default,,0,0,0,,That was easy to understand for a Nagato explanation.
+Dialogue: 0,0:17:19.35,0:17:21.36,Default,,0,0,0,,We can't see the enemies,
+Dialogue: 0,0:17:21.36,0:17:23.53,Default,,0,0,0,,but they can see us?
+Dialogue: 0,0:17:23.53,0:17:25.02,Default,,0,0,0,,No wonder we can't win.
+Dialogue: 0,0:17:25.02,0:17:25.99,Default,,0,0,0,,Yes.
+Dialogue: 0,0:17:25.99,0:17:29.10,Default,,0,0,0,,Our only option was to lose.
+Dialogue: 0,0:17:29.10,0:17:30.67,Default,,0,0,0,,I wish to revise that.
+Dialogue: 0,0:17:32.38,0:17:34.53,Default,,0,0,0,,I understand that they pulled a fast one on us.
+Dialogue: 0,0:17:34.91,0:17:35.70,Default,,0,0,0,,But still...
+Dialogue: 0,0:17:35.70,0:17:40.01,Default,,0,0,0,,if we use that as a reason to use further bogus magic,
+Dialogue: 0,0:17:40.01,0:17:41.96,Default,,0,0,0,,that'll make us no better than them.
+Dialogue: 0,0:17:41.96,0:17:43.33,Default,,0,0,0,,No, we'd be below them.
+Dialogue: 0,0:17:43.33,0:17:45.88,Default,,0,0,0,,I am not disobeying your instructions.
+Dialogue: 0,0:17:45.88,0:17:51.22,Default,,0,0,0,,I only wish to apply alterations to the program while conforming to the current level of technology on Earth.
+Dialogue: 0,0:17:51.60,0:17:53.29,Default,,0,0,0,,I am simply leveling the playing field.
+Dialogue: 0,0:17:54.98,0:17:55.68,Default,,0,0,0,,Permission?
+Dialogue: 0,0:18:02.07,0:18:04.19,Default,,0,0,0,,Could it be that you want to win?
+Dialogue: 0,0:18:13.44,0:18:14.19,Default,,0,0,0,,Okay.
+Dialogue: 0,0:18:14.19,0:18:14.87,Default,,0,0,0,,Do it.
+Dialogue: 0,0:18:18.60,0:18:19.24,Default,,0,0,0,,I see.
+Dialogue: 0,0:18:20.04,0:18:21.75,Default,,0,0,0,,Good, good.
+Dialogue: 0,0:18:21.75,0:18:24.77,Default,,0,0,0,,I was a bit worried when they started using micromanagement for scouting,
+Dialogue: 0,0:18:24.77,0:18:26.00,Default,,0,0,0,,but we still hold the advantage.
+Dialogue: 0,0:18:26.39,0:18:28.67,Default,,0,0,0,,After all, the enemy is in plain sight.
+Dialogue: 0,0:18:29.07,0:18:30.92,Default,,0,0,0,,It's about time to finish this.
+Dialogue: 0,0:18:30.92,0:18:32.29,Default,,0,0,0,,Sink every ship!
+Dialogue: 0,0:18:32.29,0:18:34.18,Default,,0,0,0,,Obliterate the SOS Brigade!
+Dialogue: 0,0:18:37.33,0:18:39.61,Default,,0,0,0,,Fog of war has been turned on!
+Dialogue: 0,0:18:39.61,0:18:41.80,Default,,0,0,0,,Enemy fleet signal lost!
+Dialogue: 0,0:18:42.77,0:18:44.99,Default,,0,0,0,,Under attack from port!
+Dialogue: 0,0:18:45.45,0:18:47.54,Default,,0,0,0,,Unable to determine enemy movements!
+Dialogue: 0,0:18:47.54,0:18:48.89,Default,,0,0,0,,What are you doing?!
+Dialogue: 0,0:18:48.89,0:18:50.90,Default,,0,0,0,,Turn off fog of war at once!
+Dialogue: 0,0:18:50.90,0:18:51.93,Default,,0,0,0,,We can't!
+Dialogue: 0,0:18:51.93,0:18:53.44,Default,,0,0,0,,It's locked at the on setting!
+Dialogue: 0,0:18:53.44,0:18:54.99,Default,,0,0,0,,Access is denied!
+Dialogue: 0,0:18:54.99,0:18:56.71,Default,,0,0,0,,I-Impossible!
+Dialogue: 0,0:18:56.71,0:18:57.83,Default,,0,0,0,,Enemy found!
+Dialogue: 0,0:18:57.83,0:18:59.70,Default,,0,0,0,,Fire! Fire! Fire!
+Dialogue: 0,0:19:02.79,0:19:03.71,Default,,0,0,0,,Die, dragonflies!
+Dialogue: 0,0:19:04.05,0:19:04.93,Default,,0,0,0,,Hey, Kyon!
+Dialogue: 0,0:19:04.93,0:19:06.08,Default,,0,0,0,,Those are mine!
+Dialogue: 0,0:19:06.59,0:19:08.73,Default,,0,0,0,,Two enemy fleets destroyed.
+Dialogue: 0,0:19:09.08,0:19:10.73,Default,,0,0,0,,Remaining fleets are in chaos.
+Dialogue: 0,0:19:11.09,0:19:13.73,Default,,0,0,0,,Thanks to Nagato-san's micro scouting,
+Dialogue: 0,0:19:13.73,0:19:16.22,Default,,0,0,0,,the tide has quickly turned.
+Dialogue: 0,0:19:16.22,0:19:18.85,Default,,0,0,0,,But the boss is still there.
+Dialogue: 0,0:19:18.85,0:19:20.21,Default,,0,0,0,,How do we take it out?
+Dialogue: 0,0:19:20.21,0:19:21.42,Default,,0,0,0,,No problem.
+Dialogue: 0,0:19:21.42,0:19:22.56,Default,,0,0,0,,We will corner it.
+Dialogue: 0,0:19:24.54,0:19:25.77,Default,,0,0,0,,Damn!
+Dialogue: 0,0:19:26.70,0:19:28.15,Default,,0,0,0,,It's cornered real well.
+Dialogue: 0,0:19:28.52,0:19:29.86,Default,,0,0,0,,Like a mouse in a trap.
+Dialogue: 0,0:19:29.86,0:19:32.40,Default,,0,0,0,,Um. Are we supposed to shoot this?
+Dialogue: 0,0:19:32.40,0:19:35.36,Default,,0,0,0,,I don't really get it, but well done!
+Dialogue: 0,0:19:35.87,0:19:37.72,Default,,0,0,0,,All ships fire everything you have!
+Dialogue: 0,0:19:37.72,0:19:40.76,Default,,0,0,0,,Let the enemy commander taste hellfire!
+Dialogue: 0,0:19:48.37,0:19:49.42,Default,,0,0,0,,Don't let him get away!
+Dialogue: 0,0:20:02.14,0:20:05.84,Default,,0,0,0,,H-Honor to the Computer Society!
+Dialogue: 0,0:20:12.31,0:20:13.36,Default,,0,0,0,,We lost.
+Dialogue: 0,0:20:13.36,0:20:14.63,Default,,0,0,0,,We were completely beaten.
+Dialogue: 0,0:20:15.01,0:20:16.57,Default,,0,0,0,,I must accept it like a man.
+Dialogue: 0,0:20:16.57,0:20:17.56,Default,,0,0,0,,My apologies.
+Dialogue: 0,0:20:17.56,0:20:18.58,Default,,0,0,0,,I am sorry.
+Dialogue: 0,0:20:19.06,0:20:24.44,Default,,0,0,0,,But who'd have thought someone could rewrite the game code in the middle of a match?
+Dialogue: 0,0:20:25.00,0:20:26.49,Default,,0,0,0,,I can't believe it.
+Dialogue: 0,0:20:26.49,0:20:28.36,Default,,0,0,0,,What are you mumbling about?
+Dialogue: 0,0:20:28.36,0:20:29.06,Default,,0,0,0,,So?
+Dialogue: 0,0:20:29.06,0:20:30.96,Default,,0,0,0,,You remember your promise, right?
+Dialogue: 0,0:20:30.96,0:20:33.41,Default,,0,0,0,,All of these computers are now ours.
+Dialogue: 0,0:20:33.41,0:20:35.30,Default,,0,0,0,,I won't let you say that you forgot!
+Dialogue: 0,0:20:35.71,0:20:36.94,Default,,0,0,0,,Say, you.
+Dialogue: 0,0:20:37.82,0:20:40.12,Default,,0,0,0,,Who was the one who did that?
+Dialogue: 0,0:20:40.12,0:20:43.33,Default,,0,0,0,,The amazing superhacker who could probably crack anything in the world.
+Dialogue: 0,0:20:44.05,0:20:44.85,Default,,0,0,0,,Well, yeah.
+Dialogue: 0,0:20:44.85,0:20:46.35,Default,,0,0,0,,I can guess who it was.
+Dialogue: 0,0:20:50.30,0:20:51.57,Default,,0,0,0,,I have a proposition.
+Dialogue: 0,0:20:51.57,0:20:53.32,Default,,0,0,0,,Just whenever you have free time...
+Dialogue: 0,0:20:53.32,0:20:55.72,Default,,0,0,0,,Would you be willing to participate in Computer Society activities?
+Dialogue: 0,0:20:55.72,0:20:56.71,Default,,0,0,0,,Please!
+Dialogue: 0,0:20:56.71,0:20:58.48,Default,,0,0,0,,{\i1}And now the guy's trying to solicit her.
+Dialogue: 0,0:20:58.48,0:20:59.68,Default,,0,0,0,,Hey, hey!
+Dialogue: 0,0:20:59.68,0:21:01.89,Default,,0,0,0,,You can't rent Yuki without my permission!
+Dialogue: 0,0:21:01.89,0:21:02.62,Default,,0,0,0,,Understood?
+Dialogue: 0,0:21:02.62,0:21:05.45,Default,,0,0,0,,She's the SOS Brigade's indispensable silent character!
+Dialogue: 0,0:21:05.78,0:21:08.22,Default,,0,0,0,,I saw her first!
+Dialogue: 0,0:21:08.22,0:21:09.31,Default,,0,0,0,,Just hold on.
+Dialogue: 0,0:21:11.79,0:21:15.52,Default,,0,0,0,,{\i1}Even Nagato has to have a few things she's interested in.
+Dialogue: 0,0:21:15.52,0:21:18.08,Default,,0,0,0,,{\i1}For some reason, she looked like she was having fun
+Dialogue: 0,0:21:18.08,0:21:19.97,Default,,0,0,0,,{\i1}as she pounded away on the keyboard.
+Dialogue: 0,0:21:20.83,0:21:23.02,Default,,0,0,0,,{\i1}If she's stuck observing Haruhi all the time,
+Dialogue: 0,0:21:23.02,0:21:25.09,Default,,0,0,0,,{\i1}even Nagato would get tired.
+Dialogue: 0,0:21:25.87,0:21:29.31,Default,,0,0,0,,{\i1}Even an alien-made organic life contact-purpose humanoid interface
+Dialogue: 0,0:21:29.31,0:21:31.53,Default,,0,0,0,,{\i1}needs some recreation once in a while.
+Dialogue: 0,0:21:33.66,0:21:34.94,Default,,0,0,0,,Do what you want.
+Dialogue: 0,0:21:35.35,0:21:38.30,Default,,0,0,0,,Go next door when you feel like it
+Dialogue: 0,0:21:38.30,0:21:40.12,Default,,0,0,0,,and play around with computers.
+Dialogue: 0,0:21:44.76,0:21:45.29,Default,,0,0,0,,I see.
+Dialogue: 0,0:21:48.49,0:21:49.45,Default,,0,0,0,,Once in a while.
+Dialogue: 0,0:21:49.45,0:21:50.79,Default,,0,0,0,,Really?!
+Dialogue: 0,0:21:50.79,0:21:52.33,Default,,0,0,0,,Man, thanks so much!
+Dialogue: 0,0:21:52.33,0:21:53.41,Default,,0,0,0,,There you have it.
+Dialogue: 0,0:21:53.41,0:21:55.91,Default,,0,0,0,,Well, if Yuki's okay with it, then fine.
+Dialogue: 0,0:21:55.91,0:21:57.67,Default,,0,0,0,,Ah, one more thing!
+Dialogue: 0,0:21:57.67,0:21:59.79,Default,,0,0,0,,You people are the defeated remnants.
+Dialogue: 0,0:21:59.79,0:22:03.25,Default,,0,0,0,,You have to do whatever the victor tells you to do.
+Dialogue: 0,0:22:03.72,0:22:08.21,Default,,0,0,0,,All of you must pledge absolute fealty to me from now on!
+Dialogue: 0,0:22:08.64,0:22:10.58,Default,,0,0,0,,I won't treat you badly.
+Dialogue: 0,0:22:10.58,0:22:11.94,Default,,0,0,0,,Depending on your performance,
+Dialogue: 0,0:22:11.94,0:22:14.31,Default,,0,0,0,,I may even make you full brigade members!
+Dialogue: 0,0:22:14.31,0:22:15.15,Default,,0,0,0,,Koizumi-kun!
+Dialogue: 0,0:22:15.15,0:22:17.39,Default,,0,0,0,,Prepare the accords at once!
+Dialogue: 0,0:22:17.39,0:22:19.77,Default,,0,0,0,,At once, Your Excellency.
+Dialogue: 0,0:03:09.24,0:03:12.26,HaruhiSignSerif,,0,0,0,,{\fs60\fad(500,0)\1c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(512,85.2)}One Week Ago
+Dialogue: 0,0:12:06.54,0:12:08.29,HaruhiSignSerif,,0,0,0,,{\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(448,144)}Drill
+Dialogue: 0,0:12:06.54,0:12:08.29,HaruhiSignSerif,,0,0,0,,{\an1\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(528,510)}First Day
+Dialogue: 0,0:12:12.70,0:12:14.02,HaruhiSignSerif,,0,0,0,,{\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(448,144)}Drill
+Dialogue: 0,0:12:12.70,0:12:14.02,HaruhiSignSerif,,0,0,0,,{\an1\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(528,510)}Second Day
+Dialogue: 0,0:12:17.93,0:12:19.30,HaruhiSignSerif,,0,0,0,,{\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(448,144)}Drill
+Dialogue: 0,0:12:17.93,0:12:19.30,HaruhiSignSerif,,0,0,0,,{\an1\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(528,510)}Third Day
+Dialogue: 0,0:12:21.38,0:12:22.60,HaruhiSignSerif,,0,0,0,,{\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(448,144)}Drill
+Dialogue: 0,0:12:21.38,0:12:22.60,HaruhiSignSerif,,0,0,0,,{\an1\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(528,510)}Fourth Day
+Dialogue: 0,0:12:24.21,0:12:26.16,HaruhiSignSerif,,0,0,0,,{\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(448,144)}Drill
+Dialogue: 0,0:12:24.21,0:12:26.16,HaruhiSignSerif,,0,0,0,,{\an1\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(528,510)}Fifth Day
+Dialogue: 0,0:12:52.36,0:12:54.34,HaruhiSignSerif,,0,0,0,,{\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(770.909,331.2)}Day of Battle
+Dialogue: 0,0:12:54.82,0:12:58.34,HaruhiSignSerif,,0,0,0,,{\an1\fs31.2\c&HFFFFFF&\3c&HFFFFFF&\shad1.8\4a&H55&\bord0\pos(132.364,454.8)}SOS Brigade Space Force    Her Excellency Haruhi's Fleet
+Dialogue: 0,0:13:03.33,0:13:06.39,HaruhiSignSerif,,0,0,0,,{\an1\fs31.2\c&HFFFFFF&\3c&HFFFFFF&\shad1.8\4a&H55&\bord0\pos(315.636,454.8)}Same          Koizumi-kun Fleet
+Dialogue: 0,0:13:07.85,0:13:10.81,HaruhiSignSerif,,0,0,0,,{\an1\fs31.2\c&HFFFFFF&\3c&HFFFFFF&\shad1.8\4a&H55&\bord0\pos(270.545,454.8)}Same                Mikuru-chan Fleet
+Dialogue: 0,0:13:11.81,0:13:14.82,HaruhiSignSerif,,0,0,0,,{\an1\fs31.2\c&HFFFFFF&\3c&HFFFFFF&\shad1.8\4a&H55&\bord0\pos(362.182,454.8)}Same          Yuki Fleet
+Dialogue: 0,0:13:15.77,0:13:18.78,HaruhiSignSerif,,0,0,0,,{\an1\fs31.2\c&HFFFFFF&\3c&HFFFFFF&\shad1.8\4a&H55&\bord0\pos(338.909,454.8)}Same             Kyon Fleet
+Dialogue: 0,0:14:02.57,0:14:04.07,HaruhiSignSerif,,0,0,0,,{\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(804.364,192)}1600 Hours
+Dialogue: 0,0:14:02.57,0:14:04.07,HaruhiSignSerif,,0,0,0,,{\fs60\c&HFFFFFF&\3c&HFFFFFF&\shad0\bord0\pos(229.818,456)}Battle Start
+Dialogue: 0,0:03:20.63,0:03:25.63,HaruhiTitleOverlay,,0,0,0,,{\fs36\fad(520,480)\pos(625.455,134.4)}The Day of Sagittarius
+Dialogue: 0,0:18:50.90,0:18:50.94,HaruhiTitleOverlay,,0,0,0,,{\fscy40\be1\an2\fs43.2\shad0\bord0\1c&H001AFF&\1a&H90&\pos(344.727,78)}Access Denied
+Dialogue: 0,0:18:50.94,0:18:50.98,HaruhiTitleOverlay,,0,0,0,,{\fscy80\be1\an2\fs43.2\shad0\bord0\1c&H001AFF&\1a&H90&\pos(344.727,72)}Access Denied
+Dialogue: 0,0:18:50.98,0:18:54.99,HaruhiTitleOverlay,,0,0,0,,{\be1\an2\fs43.2\shad0\bord0\1c&H001AFF&\1a&H90&\pos(344.727,67.2)}Access Denied
+Dialogue: 0,0:18:50.98,0:18:51.03,HaruhiTitleOverlay,,0,0,0,,{\fscy40\be1\an2\fs25.2\shad0\bord0\1c&H001AFF&\1a&H90&\pos(773.818,171.6)}Completely Locked
+Dialogue: 0,0:18:51.03,0:18:51.07,HaruhiTitleOverlay,,0,0,0,,{\fscy80\be1\an2\fs25.2\shad0\bord0\1c&H001AFF&\1a&H90&\pos(773.818,151.2)}Completely Locked
+Dialogue: 0,0:18:51.07,0:18:54.99,HaruhiTitleOverlay,,0,0,0,,{\be1\an2\fs25.2\shad0\bord0\1c&H001AFF&\1a&H90&\pos(773.818,132)}Completely Locked
+Dialogue: 0,0:18:51.15,0:18:51.19,HaruhiTitleOverlay,,0,0,0,,{\fscy40\be1\an2\fs31.2\shad0\bord0\1c&H001AFF&\1a&H90&\pos(254.545,426)}Prohibited
+Dialogue: 0,0:18:51.19,0:18:51.23,HaruhiTitleOverlay,,0,0,0,,{\fscy80\be1\an2\fs31.2\shad0\bord0\1c&H001AFF&\1a&H90&\pos(254.545,405.6)}Prohibited
+Dialogue: 0,0:18:51.23,0:18:54.99,HaruhiTitleOverlay,,0,0,0,,{\be1\an2\fs31.2\shad0\bord0\1c&H001AFF&\1a&H90&\pos(254.545,384)}Prohibited
+Dialogue: 0,0:18:51.32,0:18:51.36,HaruhiTitleOverlay,,0,0,0,,{\fscy40\be1\an2\fs36\shad0\bord0\1c&H001AFF&\1a&H90&\pos(727.273,360)}No Changes Allowed
+Dialogue: 0,0:18:51.36,0:18:51.40,HaruhiTitleOverlay,,0,0,0,,{\fscy80\be1\an2\fs36\shad0\bord0\1c&H001AFF&\1a&H90&\pos(727.273,334.8)}No Changes Allowed
+Dialogue: 0,0:18:51.40,0:18:54.99,HaruhiTitleOverlay,,0,0,0,,{\be1\an2\fs36\shad0\bord0\1c&H001AFF&\1a&H90&\pos(727.273,307.2)}No Changes Allowed
+Dialogue: 0,0:01:39.04,0:01:39.08,HaruhiOPTL,chptr,0,0,0,,{OP}
+Dialogue: 0,0:01:43.15,0:01:48.01,HaruhiOPTL,,0,0,0,,{\fad(300,900)\be1}The answer is always in my heart
+Dialogue: 0,0:01:58.27,0:02:04.31,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}I wonder why... I'm the one who chose you
+Dialogue: 0,0:02:04.64,0:02:10.68,HaruhiOPTL,,0,0,0,,{\fad(100,100)\be1}It can no longer be stopped. Destiny was determined long ago
+Dialogue: 0,0:02:10.68,0:02:12.78,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe!
+Dialogue: 0,0:02:13.55,0:02:17.02,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Doing what everyone else does is no fun
+Dialogue: 0,0:02:17.02,0:02:18.95,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}You'll be right!
+Dialogue: 0,0:02:19.62,0:02:26.16,HaruhiOPTL,,0,0,0,,{\fad(200,1200)\be1}Only do the things you can truly experience
+Dialogue: 1,0:02:25.56,0:02:28.16,HaruhiOPTL,,0,0,0,,{\fad(720,0)\be1}It's an adventure, right? Right?
+Dialogue: 0,0:02:28.16,0:02:32.45,HaruhiOPTL,,0,0,0,,{\be1}We live in a world where truth becomes fiction
+Dialogue: 0,0:02:32.45,0:02:36.54,HaruhiOPTL,,0,0,0,,{\be1}Dreams are what make you strong
+Dialogue: 0,0:02:36.54,0:02:39.50,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}They aren't for anyone else
+Dialogue: 0,0:02:39.84,0:02:42.85,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Please come with me
+Dialogue: 0,0:02:43.05,0:02:48.48,HaruhiOPTL,,0,0,0,,{\fad(200,0)\be1}Watch me be free as a bird
+Dialogue: 0,0:02:48.48,0:02:54.16,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}The moment tomorrow when today turns from present to past is a miracle
+Dialogue: 0,0:02:54.17,0:03:00.25,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}Let's take hold of our future
+Dialogue: 0,0:03:00.61,0:03:05.50,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe you
+Dialogue: 0,0:03:09.00,0:03:09.04,HaruhiOPTL,chptr,0,0,0,,{Episode}
+Dialogue: 0,0:22:20.03,0:22:20.07,HaruhiEDTL,chptr,0,0,0,,{ED}
+Dialogue: 0,0:22:22.53,0:22:22.58,HaruhiEDTL,,0,0,0,,{haruhi red ghost}
+Dialogue: 0,0:22:27.80,0:22:33.33,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}If we can solve all the mysteries on this planet...
+Dialogue: 0,0:22:33.42,0:22:36.87,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...we can all go anywhere we want!
+Dialogue: 0,0:22:37.08,0:22:38.55,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}Even to the end of time!
+Dialogue: 0,0:22:39.54,0:22:43.92,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}These looping feelings...
+Dialogue: 0,0:22:43.92,0:22:49.71,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}...warp everyone in to play with imagination!
+Dialogue: 0,0:22:49.79,0:22:52.46,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}One clear, sunshiny day...
+Dialogue: 0,0:22:52.56,0:22:55.04,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...happiness greater than magic...
+Dialogue: 0,0:22:55.04,0:22:59.97,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...will pour down with no end in sight. It could happen!
+Dialogue: 0,0:23:00.97,0:23:06.22,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}When we meet again tomorrow we'll be smiling and humming!
+Dialogue: 0,0:23:06.22,0:23:09.32,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Let's bring together happiness!
+Dialogue: 0,0:23:09.34,0:23:11.73,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}It's an easy thing to do!
+Dialogue: 0,0:23:11.77,0:23:16.51,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Keep on chasing! Try to catch it!
+Dialogue: 0,0:23:16.65,0:23:20.36,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}We love big dreams, right?
+Dialogue: 0,0:18:54.99,0:18:54.99,HaruhiTitleOverlay,,0,0,0,,
+Dialogue: 0,0:01:43.17,0:01:48.05,HaruhiOPRo,,0,0,0,,{\fad(300,900)\be1}kotae wa itsumo watashi no mune ni
+Dialogue: 0,0:01:58.31,0:02:04.35,HaruhiOPRo,,0,0,0,,{\fad(0,200)\be1}nande daro anata wo eranda watashi desu
+Dialogue: 0,0:02:04.69,0:02:10.74,HaruhiOPRo,,0,0,0,,{\fad(100,100)\be1}mou tomaranai unmeisama kara kimerareta kedo
+Dialogue: 0,0:02:13.57,0:02:17.07,HaruhiOPRo,,0,0,0,,{\fad(200,200)\be1}mane dake ja tsumaranai no
+Dialogue: 0,0:02:19.66,0:02:26.21,HaruhiOPRo,,0,0,0,,{\fad(200,1200)\be1}kanjiru mama kanjiru koto dake wo suru yo
+Dialogue: 1,0:02:25.58,0:02:28.21,HaruhiOPRo,,0,0,0,,{\fad(720,0)\be1}bouken desho desho?
+Dialogue: 0,0:02:28.21,0:02:32.47,HaruhiOPRo,,0,0,0,,{\be1}honto ga uso ni kawaru sekai de
+Dialogue: 0,0:02:32.47,0:02:36.59,HaruhiOPRo,,0,0,0,,{\be1}yume ga aru kara tsuyoku naru no yo
+Dialogue: 0,0:02:36.59,0:02:39.56,HaruhiOPRo,,0,0,0,,{\fad(0,200)\be1}dare no tame ja nai
+Dialogue: 0,0:02:39.89,0:02:42.89,HaruhiOPRo,,0,0,0,,{\fad(200,200)\be1}issho ni kite kudasai
+Dialogue: 0,0:02:43.10,0:02:48.52,HaruhiOPRo,,0,0,0,,{\fad(200,0)\be1}doko made mo jiyuu na watashi wo mite yo ne
+Dialogue: 0,0:02:48.52,0:02:54.20,HaruhiOPRo,,0,0,0,,{\fad(0,400)\be1}ashita kako ni natta kyou no ima ga kiseki
+Dialogue: 0,0:02:54.20,0:03:00.28,HaruhiOPRo,,0,0,0,,{\fad(0,400)\be1}tsukamou mirai wo
+Dialogue: 0,0:22:27.78,0:22:33.33,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}nazo nazo mitai ni chikyuugi wo tokiakashitara
+Dialogue: 0,0:22:33.41,0:22:36.88,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}minna de dokomade mo ikeru ne
+Dialogue: 0,0:22:37.09,0:22:38.55,HaruhiEDRo,,0,0,0,,{\be1\fad(100,0)}jikan no hate made
+Dialogue: 0,0:22:39.55,0:22:43.93,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}wapu de rupu na kono omoi wa
+Dialogue: 0,0:22:43.93,0:22:49.72,HaruhiEDRo,,0,0,0,,{\be1\fad(100,0)}nani mo ka mo wo makikonda souzou de asobou
+Dialogue: 0,0:22:49.76,0:22:52.43,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}aru hareta hi no koto
+Dialogue: 0,0:22:52.56,0:22:55.02,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}mahou ijou no yukai ga
+Dialogue: 0,0:22:55.02,0:22:59.98,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}kagirinaku furisosogu fukanou ja nai wa
+Dialogue: 0,0:23:00.98,0:23:06.20,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}ashita mata au toki warai nagara hamingu
+Dialogue: 0,0:23:06.20,0:23:09.33,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}ureshisa wo atsume you
+Dialogue: 0,0:23:09.33,0:23:11.74,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}kantan nanda yo konnano
+Dialogue: 0,0:23:11.74,0:23:16.50,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}oikakete ne tsukamaetemite
+Dialogue: 0,0:23:16.62,0:23:20.34,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}ooki na yume yume suki deshou?

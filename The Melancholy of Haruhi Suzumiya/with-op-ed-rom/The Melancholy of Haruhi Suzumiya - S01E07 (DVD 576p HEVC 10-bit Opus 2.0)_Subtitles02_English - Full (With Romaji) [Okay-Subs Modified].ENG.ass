@@ -1,0 +1,647 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1024
+PlayResY: 576
+LayoutResX: 1024
+LayoutResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,35,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.82,0.8,2,150,150,32,1
+Style: Default-Alt,Gandhi Sans,35,&H00FFFFFF,&H000000FF,&H00031561,&HA0000000,-1,0,0,0,100,100,0,0,1,1.82,0.8,2,150,150,32,1
+Style: HaruhiNote,Marker SD,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,92.0455,118,0,0,1,0.12,0,2,15,15,12,0
+Style: Signs,Arial,80,&H00FFFFFF,&H00002EFF,&H00020915,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,20,20,23,1
+Style: HaruhiTitleOverlay,Myriad Pro,58,&H00FFFFFF,&H0000FFFF,&H5A3522F4,&H64000000,-1,0,0,0,102.273,118,0,0,1,0,2.4,1,15,15,12,0
+Style: HaruhiNoteMikuru,Angelina,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,102.273,118,0,0,1,0,0,2,15,15,12,0
+Style: HaruhiEDTL,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.1591,118,0.743802,0,1,2.4,0,3,15,15,9,1
+Style: HaruhiOPTL,Century Schoolbook,38,&H00FFFFFF,&H8C667C8B,&H00061830,&H96000000,0,0,0,0,97.1591,118,0.743802,0,1,1.6,0,2,15,15,9,0
+Style: HaruhiOPRo,Century Schoolbook,36,&H00FFFFFF,&H8C667C8B,&H00441111,&H96000000,0,0,0,0,97.16,118,0.744,0,1,1.6,0,8,15,15,9,0
+Style: HaruhiEDRo,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.16,118,0.744,0,1,2.4,0,7,15,15,9,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:01:03.25,0:01:05.75,HaruhiSignSerif,,0,0,0,,{\fs21.6\fscy100\frz90\be1\pos(59.636,296.4)\1c&H2D3236&\bord0}Thermodynamics
+Comment: 0,0:01:03.25,0:01:05.75,HaruhiSignSerif,,0,0,0,,{\fs21.6\fscy100\frz90\be1\1c&H2D3236&\bord0\pos(157.091,296.4)}Particle Theory
+Comment: 0,0:01:03.25,0:01:05.75,HaruhiSignSerif,,0,0,0,,{\fs21.6\fscy100\frz90\be1\1c&H2D3236&\bord0\pos(244.364,298.8)}Astrodynamics
+Comment: 0,0:22:07.81,0:22:08.58,HaruhiSignSerif,,0,0,0,,{\fs21.6\fscy100\frz90\be1\pos(59.636,296.4)\1c&H2D3236&\bord0}Thermodynamics
+Comment: 0,0:22:07.81,0:22:08.58,HaruhiSignSerif,,0,0,0,,{\fs21.6\fscy100\frz90\be1\1c&H2D3236&\bord0\pos(157.091,296.4)}Particle Theory
+Comment: 0,0:22:07.81,0:22:08.58,HaruhiSignSerif,,0,0,0,,{\fs21.6\fscy100\frz90\be1\1c&H2D3236&\bord0\pos(244.364,298.8)}Astrodynamics
+
+Dialogue: 10,0:00:18.62,0:00:20.06,Default,,0,0,0,,I brought tea.
+Dialogue: 10,0:00:20.06,0:00:21.01,Default,,0,0,0,,Here you go.
+Dialogue: 10,0:00:21.01,0:00:21.99,Default,,0,0,0,,Oh, thank you.
+Dialogue: 10,0:00:30.96,0:00:31.82,Default,,0,0,0,,It's delicious.
+Dialogue: 10,0:00:34.58,0:00:35.76,Default,,0,0,0,,Here you go.
+Dialogue: 10,0:00:35.76,0:00:38.14,Default,,0,0,0,,Thank you very much, Asahina-san.
+Dialogue: 10,0:00:39.53,0:00:43.80,Default,,0,0,0,,{\i1}Haruhi established the SOS Brigade back in May, \Nand we are already in the month of June.
+Dialogue: 10,0:00:44.74,0:00:46.54,Default,,0,0,0,,{\i1}Actually, during that period,
+Dialogue: 10,0:00:46.54,0:00:50.48,Default,,0,0,0,,{\i1}I happened to be involved in a world-cramping incident...
+Dialogue: 10,0:00:50.48,0:00:52.19,Default,,0,0,0,,{\i1}Well, let's just leave that aside.
+Dialogue: 10,0:00:52.19,0:00:54.23,Default,,0,0,0,,{\i1}Today's story goes like this.
+Dialogue: 10,0:00:54.23,0:00:55.38,Default,,0,0,0,,Everyone!
+Dialogue: 10,0:00:55.38,0:00:57.46,Default,,0,0,0,,We're entering the baseball tournament!
+Dialogue: 10,0:00:58.55,0:01:02.24,Default,,0,0,0,,{\i1}Since that day, nothing out of the ordinary happened even once,
+Dialogue: 10,0:01:02.66,0:01:06.39,Default,,0,0,0,,{\i1}and I was able to enjoy a brief period of peace and tranquil tedium,
+Dialogue: 10,0:01:06.39,0:01:08.96,Default,,0,0,0,,{\i1}but oh, was it brief.
+Dialogue: 10,0:01:08.96,0:01:09.86,Default,,0,0,0,,{\i1}Because...
+Dialogue: 10,0:01:10.74,0:01:13.42,Default,,0,0,0,,{\i1}Whenever her face lights up with that smile,
+Dialogue: 10,0:01:13.42,0:01:16.19,Default,,0,0,0,,{\i1}I end up being run ragged and exhausted.
+Dialogue: 10,0:02:53.52,0:02:55.20,Default,,0,0,0,,What did you say we're entering?
+Dialogue: 10,0:02:55.50,0:02:56.61,Default,,0,0,0,,This!
+Dialogue: 10,0:02:59.17,0:03:02.49,Default,,0,0,0,,The Ninth City Amateur Baseball Tournament.
+Dialogue: 10,0:03:03.00,0:03:06.42,Default,,0,0,0,,So. Who's entering this grass-lot baseball tournament, exactly?
+Dialogue: 10,0:03:06.42,0:03:08.88,Default,,0,0,0,,We are, obviously!
+Dialogue: 10,0:03:09.08,0:03:11.01,Default,,0,0,0,,When you say we,
+Dialogue: 10,0:03:11.01,0:03:12.44,Default,,0,0,0,,are you including the rest of us?
+Dialogue: 10,0:03:11.09,0:03:13.84,Default-Alt,,0,0,0,,We'll need to find four more people.
+Dialogue: 10,0:03:14.81,0:03:18.84,Default,,0,0,0,,{\i1}As usual, she only hears the things she wants to hear.
+Dialogue: 10,0:03:18.84,0:03:20.84,Default,,0,0,0,,Do you know the rules for baseball?
+Dialogue: 10,0:03:20.84,0:03:23.07,Default,,0,0,0,,Of course I know the rules.
+Dialogue: 10,0:03:23.07,0:03:25.23,Default,,0,0,0,,I joined the baseball team for a bit,
+Dialogue: 10,0:03:25.23,0:03:26.98,Default,,0,0,0,,so I know the basics.
+Dialogue: 10,0:03:26.98,0:03:29.72,Default,,0,0,0,,But it was dead boring so I left immediately.
+Dialogue: 10,0:03:29.72,0:03:33.99,Default,,0,0,0,,So why do we have to participate in a tournament playing that dead boring baseball?
+Dialogue: 10,0:03:33.99,0:03:37.61,Default,,0,0,0,,This is a chance to make our existence known around the world!
+Dialogue: 10,0:03:37.61,0:03:39.37,Default,,0,0,0,,If we win this tournament,
+Dialogue: 10,0:03:39.37,0:03:43.60,Default,,0,0,0,,it could be a chance to make the name SOS Brigade stand on its own!
+Dialogue: 10,0:03:43.60,0:03:44.60,Default,,0,0,0,,It's a great opportunity!
+Dialogue: 10,0:03:44.89,0:03:45.45,Default,,0,0,0,,Right?
+Dialogue: 10,0:03:45.45,0:03:47.12,Default,,0,0,0,,Isn't it a nice idea, Mikuru-chan?
+Dialogue: 10,0:03:48.04,0:03:48.72,Default,,0,0,0,,Um, but...
+Dialogue: 10,0:03:48.72,0:03:49.40,Default,,0,0,0,,Right?
+Dialogue: 10,0:03:49.40,0:03:51.10,Default,,0,0,0,,Baseball sounds good, yeah?
+Dialogue: 10,0:03:51.10,0:03:53.63,Default,,0,0,0,,Just so you know, we're aiming for the championship!
+Dialogue: 10,0:03:53.63,0:03:55.13,Default,,0,0,0,,Not a single loss will be tolerated!
+Dialogue: 10,0:03:55.13,0:03:57.49,Default,,0,0,0,,I really hate to lose!
+Dialogue: 10,0:04:00.24,0:04:01.14,Default,,0,0,0,,Okay?
+Dialogue: 10,0:04:01.60,0:04:02.98,Default,,0,0,0,,Why not?
+Dialogue: 10,0:04:02.98,0:04:05.16,Default,,0,0,0,,Don't give your consent so cheerfully.
+Dialogue: 10,0:04:05.16,0:04:08.11,Default,,0,0,0,,How about objecting every once in a while?
+Dialogue: 10,0:04:08.11,0:04:13.16,Default,,0,0,0,,It sounds much more productive than walking around in search of aliens or UMAs, in my opinion.
+Dialogue: 10,0:04:14.48,0:04:16.68,Default,,0,0,0,,So? When's the game?
+Dialogue: 10,0:04:16.68,0:04:17.83,Default,,0,0,0,,This Sunday.
+Dialogue: 10,0:04:17.83,0:04:18.85,Default,,0,0,0,,The day after tomorrow?!
+Dialogue: 10,0:04:18.85,0:04:20.59,Default,,0,0,0,,That's way too soon!
+Dialogue: 10,0:04:20.59,0:04:22.70,Default,,0,0,0,,But I already turned in the application.
+Dialogue: 10,0:04:22.70,0:04:24.17,Default,,0,0,0,,Oh, but don't worry.
+Dialogue: 10,0:04:24.17,0:04:27.11,Default,,0,0,0,,I named the team SOS Brigade!
+Dialogue: 10,0:04:27.11,0:04:28.99,Default,,0,0,0,,There won't be any mistakes in that department!
+Dialogue: 10,0:04:29.82,0:04:33.11,Default,,0,0,0,,Where are you planning on pulling together the other members from?
+Dialogue: 10,0:04:33.52,0:04:37.07,Default,,0,0,0,,Just grab any bored-looking people we see walking around.
+Dialogue: 10,0:04:37.07,0:04:39.38,Default,,0,0,0,,{\i1}She's serious about that.
+Dialogue: 10,0:04:39.38,0:04:40.42,Default,,0,0,0,,Got it.
+Dialogue: 10,0:04:40.42,0:04:41.94,Default,,0,0,0,,You just sit tight.
+Dialogue: 10,0:04:42.55,0:04:45.74,Default,,0,0,0,,First off, Taniguchi and Kunikida probably don't have anything to do.
+Dialogue: 10,0:04:45.74,0:04:46.91,Default,,0,0,0,,Those are fine!
+Dialogue: 10,0:04:46.91,0:04:49.95,Default,,0,0,0,,{\i1}Haruhi casually referred to classmates as objects.
+Dialogue: 10,0:04:49.95,0:04:51.16,Default,,0,0,0,,Let's see...
+Dialogue: 10,0:04:51.16,0:04:52.49,Default,,0,0,0,,Two more, huh?
+Dialogue: 10,0:04:52.92,0:04:53.96,Default,,0,0,0,,Um...
+Dialogue: 10,0:04:53.96,0:04:56.26,Default,,0,0,0,,If it's okay, my friend...
+Dialogue: 10,0:04:56.26,0:04:56.85,Default,,0,0,0,,Then we'll do that!
+Dialogue: 10,0:04:56.85,0:04:58.03,Default,,0,0,0,,{\i1}Anyone works, apparently.
+Dialogue: 10,0:04:58.56,0:04:59.36,Default,,0,0,0,,{\i1}Wait.
+Dialogue: 10,0:04:59.36,0:05:01.06,Default,,0,0,0,,{\i1}Asahina-san's friend?
+Dialogue: 10,0:05:01.06,0:05:02.47,Default,,0,0,0,,{\i1}That's making me a little worried.
+Dialogue: 10,0:05:02.47,0:05:04.12,Default,,0,0,0,,{\i1}Her friend from when and where?
+Dialogue: 10,0:05:04.75,0:05:05.92,Default,,0,0,0,,It's okay.
+Dialogue: 10,0:05:05.92,0:05:06.90,Default,,0,0,0,,She's from this time—
+Dialogue: 10,0:05:08.22,0:05:10.45,Default,,0,0,0,,someone I met from my class.
+Dialogue: 10,0:05:10.80,0:05:11.96,Default,,0,0,0,,Then, allow me to join in.
+Dialogue: 10,0:05:12.41,0:05:15.72,Default,,0,0,0,,I can think of an acquaintance who has expressed interest in our...
+Dialogue: 10,0:05:15.72,0:05:16.92,Default,,0,0,0,,I'll take care of it.
+Dialogue: 10,0:05:17.83,0:05:19.79,Default,,0,0,0,,With that decided, let's start training!
+Dialogue: 10,0:05:19.79,0:05:20.42,Default,,0,0,0,,Training!
+Dialogue: 10,0:05:20.66,0:05:21.92,Default,,0,0,0,,Training, you say?
+Dialogue: 10,0:05:21.92,0:05:22.68,Default,,0,0,0,,Right this instant?
+Dialogue: 10,0:05:22.68,0:05:23.34,Default,,0,0,0,,That's right!
+Dialogue: 10,0:05:23.59,0:05:24.09,Default,,0,0,0,,Where?!
+Dialogue: 10,0:05:24.66,0:05:25.47,Default,,0,0,0,,Over there!
+Dialogue: 10,0:05:26.64,0:05:28.52,Default,,0,0,0,,Okay! Okay!
+Dialogue: 10,0:05:29.42,0:05:33.42,Default,,0,0,0,,{\i1}And so we ended up participating in a tomfoolery of a baseball tournament.
+Dialogue: 10,0:05:33.42,0:05:35.06,Default,,0,0,0,,{\i1}Why is that?
+Dialogue: 10,0:05:35.06,0:05:37.15,Default,,0,0,0,,{\i1}The answer is simple.
+Dialogue: 10,0:05:37.15,0:05:39.69,Default,,0,0,0,,{\i1}Basically, Haruhi was just...
+Dialogue: 10,0:05:39.69,0:05:41.19,Default,,0,0,0,,{\i1}bored.
+Dialogue: 10,0:05:43.24,0:05:44.50,Default,,0,0,0,,Hey, you.
+Dialogue: 10,0:05:44.50,0:05:46.07,Default,,0,0,0,,Let us use this place.
+Dialogue: 10,0:05:46.07,0:05:48.08,Default,,0,0,0,,And your baseball equipment, too.
+Dialogue: 10,0:05:48.08,0:05:49.12,Default,,0,0,0,,What are you talking about?
+Dialogue: 10,0:05:49.53,0:05:53.88,Default,,0,0,0,,We have to practice baseball right away.\N You're in the way, so leave.
+Dialogue: 10,0:05:53.88,0:05:55.61,Default,,0,0,0,,Like hell we're gonna leave!
+Dialogue: 10,0:05:55.61,0:05:57.09,Default,,0,0,0,,It's just for a little while!
+Dialogue: 10,0:05:57.09,0:05:58.42,Default,,0,0,0,,Right, Mikuru-chan?
+Dialogue: 10,0:06:01.95,0:06:03.24,Default,,0,0,0,,Um...
+Dialogue: 10,0:06:04.61,0:06:06.09,Default,,0,0,0,,{\i1}A predictable adolescent response.
+Dialogue: 10,0:06:07.91,0:06:09.85,Default,,0,0,0,,Okay! Let's start with a thousand hits!
+Dialogue: 10,0:06:09.85,0:06:11.29,Default,,0,0,0,,Here we go!
+Dialogue: 10,0:06:18.13,0:06:21.85,Default,,0,0,0,,The future of the SOS Brigade rests upon that ball!
+Dialogue: 10,0:06:21.85,0:06:23.65,Default,,0,0,0,,Catch it!
+Dialogue: 10,0:06:23.65,0:06:27.74,Default,,0,0,0,,{\i1}This is the first I've heard about our future resting upon such a minuscule ball.
+Dialogue: 10,0:06:36.18,0:06:37.52,Default,,0,0,0,,Another round!
+Dialogue: 10,0:06:37.52,0:06:39.63,Default,,0,0,0,,Mikuru-chan! Here we go!
+Dialogue: 10,0:06:43.42,0:06:44.82,Default,,0,0,0,,It hurts!
+Dialogue: 10,0:06:49.86,0:06:51.18,Default,,0,0,0,,Are you okay?
+Dialogue: 10,0:06:51.18,0:06:52.15,Default,,0,0,0,,Can you stand?
+Dialogue: 10,0:06:53.71,0:06:54.88,Default,,0,0,0,,You mustn't, Kyon-kun.
+Dialogue: 10,0:06:54.88,0:06:57.06,Default,,0,0,0,,If you're nice to me... it'll happen again...
+Dialogue: 10,0:06:59.00,0:07:00.43,Default,,0,0,0,,Hey! Kyon!
+Dialogue: 10,0:07:00.43,0:07:01.27,Default,,0,0,0,,Mikuru-chan!
+Dialogue: 10,0:07:01.27,0:07:02.82,Default,,0,0,0,,Come back here!
+Dialogue: 10,0:07:02.82,0:07:04.05,Default,,0,0,0,,She's retiring due to injury!
+Dialogue: 10,0:07:04.86,0:07:06.11,Default,,0,0,0,,That's enough.
+Dialogue: 10,0:07:06.11,0:07:08.19,Default,,0,0,0,,Next, the baseball team, go take the field!
+Dialogue: 10,0:07:08.19,0:07:09.57,Default,,0,0,0,,Why us?
+Dialogue: 10,0:07:15.23,0:07:16.33,Default,,0,0,0,,Okay!
+Dialogue: 10,0:07:16.76,0:07:18.42,Default,,0,0,0,,That's enough for today.
+Dialogue: 10,0:07:20.47,0:07:22.07,Default,,0,0,0,,Quite amazing.
+Dialogue: 10,0:07:22.07,0:07:24.76,Default,,0,0,0,,That was exactly one thousand.
+Dialogue: 10,0:07:24.76,0:07:27.96,Default,,0,0,0,,The fact that you counted to one thousand is what's amazing.
+Dialogue: 10,0:07:28.83,0:07:29.55,Default,,0,0,0,,Hey, Nagato.
+Dialogue: 10,0:07:30.16,0:07:33.71,Default,,0,0,0,,Could you make it rain on the day of the game?
+Dialogue: 10,0:07:33.71,0:07:35.96,Default,,0,0,0,,A huge one that'll cancel the game.
+Dialogue: 10,0:07:35.96,0:07:37.37,Default,,0,0,0,,It is possible.
+Dialogue: 10,0:07:37.37,0:07:39.12,Default,,0,0,0,,However, it is not recommended.
+Dialogue: 10,0:07:39.12,0:07:39.66,Default,,0,0,0,,Why's that?
+Dialogue: 10,0:07:39.66,0:07:42.29,Default,,0,0,0,,Alterations to the local environmental data
+Dialogue: 10,0:07:42.29,0:07:46.13,Default,,0,0,0,,may result in aftereffects to this planet's ecosystem.
+Dialogue: 10,0:07:46.13,0:07:47.98,Default,,0,0,0,,How long will these aftereffects last?
+Dialogue: 10,0:07:47.98,0:07:50.13,Default,,0,0,0,,Between a few centuries and ten millennia.
+Dialogue: 10,0:07:52.12,0:07:53.95,Default,,0,0,0,,Then I guess we probably shouldn't.
+Dialogue: 10,0:07:54.50,0:07:55.45,Default,,0,0,0,,Yes.
+Dialogue: 10,0:08:00.59,0:08:01.58,Default,,0,0,0,,{\i1}And just like that,
+Dialogue: 10,0:08:01.58,0:08:03.21,Default,,0,0,0,,{\i1}here comes the day of the match!
+Dialogue: 10,0:08:03.85,0:08:05.40,Default,,0,0,0,,{\i1}It really didn't need to come.
+Dialogue: 10,0:08:08.59,0:08:10.15,Default,,0,0,0,,So you're Kyon-kun?
+Dialogue: 10,0:08:10.15,0:08:12.09,Default,,0,0,0,,I've heard a lot about you from Mikuru!
+Dialogue: 10,0:08:14.90,0:08:15.77,Default,,0,0,0,,Um.
+Dialogue: 10,0:08:15.77,0:08:17.88,Default,,0,0,0,,This is my friend, Tsuruya-san.
+Dialogue: 10,0:08:17.88,0:08:18.93,Default,,0,0,0,,I'm Taniguchi!
+Dialogue: 10,0:08:18.93,0:08:20.40,Default,,0,0,0,,It's a pleasure to meet you.
+Dialogue: 10,0:08:20.73,0:08:21.77,Default,,0,0,0,,I'm Kunikida.
+Dialogue: 10,0:08:21.77,0:08:22.81,Default,,0,0,0,,Man...
+Dialogue: 10,0:08:22.81,0:08:25.65,Default,,0,0,0,,I couldn't turn down a request from my buddy Kyon!
+Dialogue: 10,0:08:25.62,0:08:26.75,Default,,0,0,0,,{\an8\3c&H000000&}Taniguchi-kun
+Dialogue: 10,0:08:25.65,0:08:26.82,Default,,0,0,0,,{\i1}Oh, boy...
+Dialogue: 10,0:08:26.75,0:08:28.06,Default,,0,0,0,,{\an8\3c&H000000&}and Kunikida-kun, right?
+Dialogue: 10,0:08:28.06,0:08:29.36,Default,,0,0,0,,{\an8\3c&H000000&}I'll remember that!
+Dialogue: 10,0:08:28.15,0:08:28.95,Default,,0,0,0,,Kyon!
+Dialogue: 10,0:08:29.72,0:08:30.87,Default,,0,0,0,,{\an8\3c&H000000&}Let's have fun today!
+Dialogue: 10,0:08:29.78,0:08:30.87,Default,,0,0,0,,Come here for a second.
+Dialogue: 10,0:08:32.16,0:08:33.85,Default,,0,0,0,,What are you thinking?!
+Dialogue: 10,0:08:33.85,0:08:37.31,Default,,0,0,0,,You're going to have that thing play baseball?
+Dialogue: 10,0:08:35.60,0:08:38.28,Default,,0,0,0,,{\an8\3c&H000000&}Hey, I watched a game the other day.
+Dialogue: 10,0:08:37.31,0:08:38.92,Default,,0,0,0,,"Thing" is a bit rude now.
+Dialogue: 10,0:08:38.28,0:08:39.49,Default,,0,0,0,,{\an8\3c&H000000&}The catcher...
+Dialogue: 10,0:08:38.92,0:08:40.86,Default,,0,0,0,,That "thing" is still my sister.
+Dialogue: 10,0:08:40.86,0:08:44.59,Default,,0,0,0,,She introduced herself as an 11-year-old fifth grader.
+Dialogue: 10,0:08:44.59,0:08:47.73,Default,,0,0,0,,She's such a sweet little girl that it's hard to believe she's related to you.
+Dialogue: 10,0:08:44.62,0:08:46.84,Default,,0,0,0,,{\an8\3c&H000000&}He hit a home run!
+Dialogue: 10,0:08:48.40,0:08:52.56,Default,,0,0,0,,Anyway, the baseball tournament we're entering is open to the general public!
+Dialogue: 10,0:08:52.56,0:08:53.84,Default,,0,0,0,,This isn't Little League!
+Dialogue: 10,0:08:54.15,0:08:55.87,Default,,0,0,0,,{\i1}I know that, Haruhi-san!
+Dialogue: 10,0:08:55.87,0:08:58.44,Default,,0,0,0,,{\i1}That is exactly why I brought my sister!
+Dialogue: 10,0:08:58.44,0:08:59.85,Default,,0,0,0,,{\i1}Our chance of victory is nil.
+Dialogue: 10,0:08:59.85,0:09:01.78,Default,,0,0,0,,{\i1}Regardless, this is Haruhi we're talking about.
+Dialogue: 10,0:09:01.78,0:09:03.51,Default,,0,0,0,,{\i1}Watch us end up winning by accident!
+Dialogue: 10,0:09:03.51,0:09:05.49,Default,,0,0,0,,{\i1}That would definitely be a pain in the ass.
+Dialogue: 10,0:09:05.49,0:09:07.60,Default,,0,0,0,,{\i1}If we add a fifth grader into the mix,
+Dialogue: 10,0:09:05.86,0:09:10.36,Default,,0,0,0,,{\an8\3c&H000000&}That's why I was really happy when I got to come along today!
+Dialogue: 10,0:09:07.60,0:09:09.66,Default,,0,0,0,,{\i1}it'd be a joke if we won.
+Dialogue: 10,0:09:11.27,0:09:12.53,Default,,0,0,0,,Very well.
+Dialogue: 10,0:09:12.53,0:09:14.19,Default,,0,0,0,,It's a good enough handicap.
+Dialogue: 10,0:09:14.19,0:09:16.29,Default,,0,0,0,,I'd feel bad if we slaughtered the other team.
+Dialogue: 10,0:09:16.29,0:09:18.10,Default,,0,0,0,,{\i1}Apparently, she seriously intends on winning.
+Dialogue: 10,0:09:22.58,0:09:24.07,Default,,0,0,0,,By the way,
+Dialogue: 10,0:09:24.07,0:09:26.28,Default,,0,0,0,,we haven't decided on a batting order or positions yet.
+Dialogue: 10,0:09:26.28,0:09:27.04,Default,,0,0,0,,What are we going to do?
+Dialogue: 10,0:09:27.04,0:09:28.96,Default,,0,0,0,,I already thought that through.
+Dialogue: 10,0:09:28.96,0:09:31.64,Default,,0,0,0,,You don't have any problems with deciding through this, right?
+Dialogue: 10,0:09:31.64,0:09:34.25,Default,,0,0,0,,One for batting order and one for field position.
+Dialogue: 10,0:09:34.25,0:09:37.03,Default,,0,0,0,,Also, I'm the pitcher and lead-off.
+Dialogue: 10,0:09:37.03,0:09:39.52,Default,,0,0,0,,So all you came up with was a method to decide.
+Dialogue: 10,0:09:39.78,0:09:40.63,Default,,0,0,0,,What?
+Dialogue: 10,0:09:40.63,0:09:42.15,Default,,0,0,0,,Do you have a problem with that?
+Dialogue: 10,0:09:42.15,0:09:43.88,Default,,0,0,0,,It's a democratic method.
+Dialogue: 10,0:09:43.88,0:09:46.67,Default,,0,0,0,,They used lottery to choose their government in ancient Greece!
+Dialogue: 10,0:09:47.02,0:09:51.79,Default,,0,0,0,,{\i1}Don't compare the ancient Greek government system to modern Japan batting order selection!
+Dialogue: 10,0:09:51.79,0:09:55.54,Default,,0,0,0,,{\i1}And you're the only one who gets to choose your own position. How is that democratic?
+Dialogue: 10,0:09:56.16,0:09:57.36,Default,,0,0,0,,{\i1}Oh, well.
+Dialogue: 10,0:09:57.36,0:09:59.19,Default,,0,0,0,,{\i1}Looks like I'll get to go home even sooner than expected.
+Dialogue: 10,0:09:59.19,0:10:04.17,Default,,0,0,0,,{\i1}After all, we were just told that our first opponents are a college team, the Kamigahara Pirates.
+Dialogue: 10,0:10:04.17,0:10:06.84,Default,,0,0,0,,{\i1}The leading candidate to win this tournament.
+Dialogue: 10,0:10:06.84,0:10:09.62,Default,,0,0,0,,{\i1}The game is called at ten runs,
+Dialogue: 10,0:10:09.62,0:10:13.01,Default,,0,0,0,,{\i1}so now would be a good time to start packing up to go home.
+Dialogue: 10,0:10:15.84,0:10:17.20,Default,,0,0,0,,Play ball!
+Dialogue: 10,0:10:30.99,0:10:33.23,Default,,0,0,0,,That was a totally weak pitch!
+Dialogue: 10,0:10:33.23,0:10:35.17,Default,,0,0,0,,The rest of you follow my lead!
+Dialogue: 10,0:10:38.55,0:10:39.87,Default,,0,0,0,,Please go easy on me...
+Dialogue: 10,0:10:40.25,0:10:40.87,Default,,0,0,0,,Strike!
+Dialogue: 10,0:10:42.08,0:10:44.59,Default,,0,0,0,,{\i1}How dare you throw a real pitch at Asahina-san?!
+Dialogue: 10,0:10:44.59,0:10:47.18,Default,,0,0,0,,{\i1}If you hit her, there will immediate brawling! A brawling bash!
+Dialogue: 10,0:10:49.10,0:10:49.81,Default,,0,0,0,,Strike!
+Dialogue: 10,0:10:49.81,0:10:51.30,Default,,0,0,0,,Mikuru-chan!
+Dialogue: 10,0:10:51.30,0:10:52.90,Default,,0,0,0,,Swing like this!
+Dialogue: 10,0:10:52.90,0:10:54.12,Default,,0,0,0,,Like this!
+Dialogue: 10,0:10:54.84,0:10:55.65,Default,,0,0,0,,Strikeout!
+Dialogue: 10,0:10:56.84,0:10:57.98,Default,,0,0,0,,Hey!
+Dialogue: 10,0:10:57.98,0:10:59.85,Default,,0,0,0,,Why aren't you swinging the bat?!
+Dialogue: 10,0:11:00.17,0:11:00.74,Default,,0,0,0,,Strike!
+Dialogue: 10,0:11:01.20,0:11:01.64,Default,,0,0,0,,Strike!
+Dialogue: 10,0:11:02.06,0:11:03.43,Default,,0,0,0,,Strikeout!
+Dialogue: 10,0:11:03.43,0:11:04.61,Default,,0,0,0,,Yuki!
+Dialogue: 10,0:11:04.61,0:11:06.44,Default,,0,0,0,,You can't hit the ball if you don't swing!
+Dialogue: 10,0:11:06.98,0:11:07.76,Default,,0,0,0,,Kyon!
+Dialogue: 10,0:11:07.76,0:11:09.45,Default,,0,0,0,,You better get a hit!
+Dialogue: 10,0:11:09.45,0:11:10.67,Default,,0,0,0,,You're cleanup!
+Dialogue: 10,0:11:10.67,0:11:13.19,Default,,0,0,0,,{\i1}What can you possibly expect from a cleanup chosen through lottery?
+Dialogue: 10,0:11:15.27,0:11:16.03,Default,,0,0,0,,Strike!
+Dialogue: 10,0:11:16.67,0:11:19.03,Default,,0,0,0,,{\i1}Haruhi doubled off this pitch?
+Dialogue: 10,0:11:19.62,0:11:20.26,Default,,0,0,0,,Strike!
+Dialogue: 10,0:11:28.33,0:11:30.33,Default,,0,0,0,,Strikeout!
+Dialogue: 10,0:11:30.33,0:11:31.31,Default,,0,0,0,,Moron!
+Dialogue: 10,0:11:31.31,0:11:33.07,Default,,0,0,0,,What are you doing?!
+Dialogue: 10,0:11:31.78,0:11:32.63,Default,,0,0,0,,{\i1\an8}Crap.
+Dialogue: 10,0:11:35.29,0:11:36.76,Default,,0,0,0,,Let's shut them out!
+Dialogue: 10,0:11:41.51,0:11:41.97,Default,,0,0,0,,Play!
+Dialogue: 10,0:11:44.67,0:11:45.49,Default,,0,0,0,,Strike!
+Dialogue: 10,0:11:48.82,0:11:49.21,Default,,0,0,0,,Strike!
+Dialogue: 10,0:11:50.83,0:11:51.96,Default,,0,0,0,,Strikeout!
+Dialogue: 10,0:11:52.34,0:11:53.57,Default,,0,0,0,,Nice pitching!
+Dialogue: 10,0:11:53.93,0:11:55.79,Default,,0,0,0,,Too easy! Too easy!
+Dialogue: 10,0:12:01.53,0:12:02.48,Default,,0,0,0,,Foul ball!
+Dialogue: 10,0:12:17.77,0:12:20.71,Default,,0,0,0,,{\i1}If all you can throw is fastballs in the strike zone,
+Dialogue: 10,0:12:20.09,0:12:21.94,Default,,0,0,0,,{\an8}I got it! I got it!
+Dialogue: 10,0:12:20.71,0:12:23.23,Default,,0,0,0,,{\i1}once they figure that out, you're going to get hit.
+Dialogue: 10,0:12:23.23,0:12:27.43,Default,,0,0,0,,{\i1}And our defense has more holes than an anthill in a savanna.
+Dialogue: 10,0:12:25.90,0:12:26.68,Default,,0,0,0,,{\an8}No!
+Dialogue: 10,0:12:26.68,0:12:27.64,Default,,0,0,0,,{\an8}U-Um...
+Dialogue: 10,0:12:27.43,0:12:28.24,Default,,0,0,0,,{\i1}Like a sieve!
+Dialogue: 10,0:12:29.85,0:12:32.56,Default,,0,0,0,,{\i1}The fact that we only gave up two runs this inning
+Dialogue: 10,0:12:30.33,0:12:31.83,Default,,0,0,0,,{\an8}Great play!
+Dialogue: 10,0:12:32.56,0:12:35.77,Default,,0,0,0,,{\i1}must be because the other team's goddess of victory is running late.
+Dialogue: 10,0:12:35.77,0:12:38.82,Default,,0,0,0,,{\i1}I suppose that everyone wants to take it easy on Sunday.
+Dialogue: 10,0:12:36.07,0:12:37.57,Default,,0,0,0,,{\an8}Way to go!
+Dialogue: 10,0:12:38.82,0:12:39.60,Default,,0,0,0,,{\an8}Strikeout!
+Dialogue: 10,0:12:38.82,0:12:42.28,Default,,0,0,0,,{\i1}Continuing, our offensive in the top of the next inning came to an abrupt end,
+Dialogue: 10,0:12:39.60,0:12:40.33,Default,,0,0,0,,{\an8}Strikeout!
+Dialogue: 10,0:12:40.33,0:12:40.82,Default,,0,0,0,,{\an8}Strikeout!
+Dialogue: 10,0:12:42.28,0:12:45.43,Default,,0,0,0,,{\i1}and our opponents easily built up their lead in the bottom.
+Dialogue: 10,0:12:45.43,0:12:47.54,Default,,0,0,0,,{\i1}It looks like we can end this in the next inning.
+Dialogue: 10,0:12:50.62,0:12:51.63,Default,,0,0,0,,Out!
+Dialogue: 10,0:12:52.03,0:12:53.61,Default,,0,0,0,,That's a toughie.
+Dialogue: 10,0:12:53.86,0:12:56.13,Default,,0,0,0,,Just getting the bat on the ball took everything I had.
+Dialogue: 10,0:12:57.34,0:12:59.36,Default,,0,0,0,,It looks like we're going to need that.
+Dialogue: 10,0:13:00.86,0:13:02.45,Default,,0,0,0,,Hey! Timeout!
+Dialogue: 10,0:13:04.56,0:13:06.10,Default,,0,0,0,,W-Wait!
+Dialogue: 10,0:13:06.10,0:13:07.27,Default,,0,0,0,,Suzumiya-san!
+Dialogue: 10,0:13:07.27,0:13:09.22,Default,,0,0,0,,S-Stop it!
+Dialogue: 10,0:13:08.10,0:13:09.22,Default-Alt,,0,0,0,,Stupid! Come on!
+Dialogue: 10,0:13:09.22,0:13:11.60,Default,,0,0,0,,Get undressed and change!
+Dialogue: 10,0:13:14.77,0:13:15.94,Default,,0,0,0,,Mikuru!
+Dialogue: 10,0:13:15.03,0:13:16.14,Default-Alt,,0,0,0,,Looking good there.
+Dialogue: 10,0:13:15.94,0:13:17.58,Default,,0,0,0,,Can I take a picture?
+Dialogue: 10,0:13:17.58,0:13:19.20,Default,,0,0,0,,It's so cute!
+Dialogue: 10,0:13:19.20,0:13:20.78,Default,,0,0,0,,It might go better with a ponytail.
+Dialogue: 10,0:13:25.16,0:13:25.84,Default,,0,0,0,,Come on.
+Dialogue: 10,0:13:25.84,0:13:26.49,Default,,0,0,0,,Start cheering.
+Dialogue: 10,0:13:26.93,0:13:28.84,Default,,0,0,0,,Um... How do I do that?
+Dialogue: 10,0:13:28.84,0:13:30.29,Default,,0,0,0,,Like this!
+Dialogue: 10,0:13:30.29,0:13:32.90,Default,,0,0,0,,C'mon! Yell it loud and clear!
+Dialogue: 10,0:13:32.90,0:13:34.25,Default,,0,0,0,,E-Everybody!
+Dialogue: 10,0:13:34.25,0:13:35.50,Default,,0,0,0,,Please hit the ball!
+Dialogue: 10,0:13:35.74,0:13:38.01,Default,,0,0,0,,Please do your best!
+Dialogue: 10,0:13:38.58,0:13:39.63,Default,,0,0,0,,Just watch me!
+Dialogue: 10,0:13:40.22,0:13:40.88,Default,,0,0,0,,Strikeout!
+Dialogue: 10,0:13:41.42,0:13:42.92,Default,,0,0,0,,There's no way I can hit that.
+Dialogue: 10,0:13:43.59,0:13:44.26,Default,,0,0,0,,No matter.
+Dialogue: 10,0:13:44.26,0:13:45.85,Default,,0,0,0,,I wasn't expecting anything from you.
+Dialogue: 10,0:14:00.49,0:14:01.05,Default,,0,0,0,,Safe!
+Dialogue: 10,0:14:01.49,0:14:02.62,Default,,0,0,0,,Mikuru-chan!
+Dialogue: 10,0:14:02.62,0:14:04.61,Default,,0,0,0,,You better hit it this time!
+Dialogue: 10,0:14:03.60,0:14:05.77,Default-Alt,,0,0,0,,Mikuru! You can do it!
+Dialogue: 10,0:14:04.61,0:14:06.08,Default,,0,0,0,,Asahina-san!
+Dialogue: 10,0:14:09.37,0:14:10.04,Default,,0,0,0,,Strike!
+Dialogue: 10,0:14:10.04,0:14:11.13,Default,,0,0,0,,Mikuru-chan!
+Dialogue: 10,0:14:11.13,0:14:13.28,Default,,0,0,0,,This! This!
+Dialogue: 10,0:14:13.28,0:14:14.77,Default,,0,0,0,,What is she doing?
+Dialogue: 10,0:14:15.48,0:14:19.15,Default,,0,0,0,,Is she trying to reduce the magic points of the opposing pitcher?
+Dialogue: 10,0:14:19.15,0:14:21.76,Default,,0,0,0,,It would appear that she's giving a sign.
+Dialogue: 10,0:14:22.10,0:14:23.80,Default,,0,0,0,,Did we ever decide on any signs?
+Dialogue: 10,0:14:23.80,0:14:24.68,Default,,0,0,0,,No.
+Dialogue: 10,0:14:25.03,0:14:29.21,Default,,0,0,0,,However, she's probably signaling for a squeeze.
+Dialogue: 10,0:14:29.21,0:14:32.20,Default,,0,0,0,,A squeeze towards first with two outs and strikes?{スリーバント = bunting on two strikes}
+Dialogue: 10,0:14:32.61,0:14:36.36,Default,,0,0,0,,Even one of those lame duck managers could do a better job than this.
+Dialogue: 10,0:14:36.70,0:14:41.76,Default,,0,0,0,,Presuming that Asahina-san's chances of hitting the ball are practically none,
+Dialogue: 10,0:14:41.76,0:14:45.88,Default,,0,0,0,,using a squeeze when least expected to surprise the opposing team
+Dialogue: 10,0:14:45.88,0:14:48.96,Default,,0,0,0,,may possibly cause the infield to commit an error,
+Dialogue: 10,0:14:48.96,0:14:55.06,Default,,0,0,0,,or perhaps she thinks that even Asahina-san can at least manage to make contact with the ball.
+Dialogue: 10,0:14:55.50,0:14:57.30,Default,,0,0,0,,They've all figured it out, though.
+Dialogue: 10,0:14:58.65,0:14:59.44,Default,,0,0,0,,Strike!
+Dialogue: 10,0:15:00.47,0:15:01.55,Default,,0,0,0,,Strikeout!
+Dialogue: 10,0:15:01.55,0:15:02.68,Default,,0,0,0,,Mikuru-chan!
+Dialogue: 10,0:15:02.68,0:15:05.43,Default,,0,0,0,,Come over here and buckle down for some pain!
+Dialogue: 10,0:15:05.43,0:15:06.95,Default,,0,0,0,,This is punishment! Punishment!
+Dialogue: 10,0:15:06.95,0:15:09.97,Default,,0,0,0,,Let everyone look at your funny face.
+Dialogue: 10,0:15:09.97,0:15:11.67,Default,,0,0,0,,Please stop...
+Dialogue: 10,0:15:11.67,0:15:12.86,Default,,0,0,0,,Are you an idiot?
+Dialogue: 10,0:15:14.15,0:15:16.85,Default,,0,0,0,,It's your fault for giving signs that make no sense.
+Dialogue: 10,0:15:16.85,0:15:19.23,Default,,0,0,0,,Just steal home by yourself or whatever.
+Dialogue: 10,0:15:28.63,0:15:30.41,Default,,0,0,0,,Things have taken a bad turn.
+Dialogue: 10,0:15:30.69,0:15:32.47,Default,,0,0,0,,I really don't want to hear it, but go ahead.
+Dialogue: 10,0:15:32.47,0:15:36.17,Default,,0,0,0,,Closed space has appeared on a scale never before witnessed.
+Dialogue: 10,0:15:36.17,0:15:38.89,Default,,0,0,0,,It appears to be expanding at an alarming rate.
+Dialogue: 10,0:15:40.39,0:15:43.38,Default,,0,0,0,,As long as Suzumiya-san retains her foul mood, it will continue to expand,
+Dialogue: 10,0:15:43.87,0:15:47.03,Default,,0,0,0,,and those will also continue to rampage around.
+Dialogue: 10,0:15:47.03,0:15:49.14,Default,,0,0,0,,Just because we're losing?
+Dialogue: 10,0:15:49.14,0:15:51.20,Default,,0,0,0,,She's so full of it.
+Dialogue: 10,0:15:51.20,0:15:53.21,Default,,0,0,0,,You sound as though it doesn't concern yourself,
+Dialogue: 10,0:15:53.21,0:15:56.28,Default,,0,0,0,,but this incident is largely due to you.
+Dialogue: 10,0:15:56.28,0:15:59.90,Default,,0,0,0,,After all, we drew lots to determine the batting order.
+Dialogue: 10,0:16:00.68,0:16:03.23,Default,,0,0,0,,And consequently, you became cleanup.
+Dialogue: 10,0:16:03.23,0:16:04.71,Default,,0,0,0,,I'm not particularly happy about it.
+Dialogue: 10,0:16:04.71,0:16:06.57,Default,,0,0,0,,You became the cleanup batter
+Dialogue: 10,0:16:06.57,0:16:08.89,Default,,0,0,0,,because Suzumiya-san desired it.
+Dialogue: 10,0:16:08.89,0:16:10.41,Default,,0,0,0,,It wasn't coincidence.
+Dialogue: 10,0:16:10.73,0:16:15.41,Default,,0,0,0,,And then she was disappointed by your dismal performance.
+Dialogue: 10,0:16:15.68,0:16:17.01,Default,,0,0,0,,So sorry about that.
+Dialogue: 10,0:16:17.01,0:16:17.66,Default,,0,0,0,,In any case,
+Dialogue: 10,0:16:18.13,0:16:21.97,Default,,0,0,0,,let us do everything possible to prevent the game from being called this inning.
+Dialogue: 10,0:16:21.97,0:16:24.23,Default,,0,0,0,,If the game ends now,
+Dialogue: 10,0:16:24.23,0:16:26.13,Default,,0,0,0,,it will mean the end of this world.
+Dialogue: 10,0:16:26.13,0:16:26.99,Default,,0,0,0,,Come on!
+Dialogue: 10,0:16:26.99,0:16:28.05,Default,,0,0,0,,We're starting!
+Dialogue: 10,0:16:28.05,0:16:30.91,Default,,0,0,0,,We must do all we can to hold them to two runs.
+Dialogue: 10,0:16:35.64,0:16:38.39,Default,,0,0,0,,{\i1}Two outs. Runners on first and second.
+Dialogue: 10,0:16:38.67,0:16:40.51,Default,,0,0,0,,{\i1}Current score: 0-9.
+Dialogue: 10,0:16:40.51,0:16:42.62,Default,,0,0,0,,{\i1}The game will be over in another run.
+Dialogue: 10,0:16:45.44,0:16:47.15,Default,,0,0,0,,It's coming towards me!
+Dialogue: 10,0:16:48.40,0:16:49.40,Default,,0,0,0,,{\i1}Make it...
+Dialogue: 10,0:16:49.40,0:16:50.56,Default,,0,0,0,,{\i1}Make it!
+Dialogue: 10,0:16:52.13,0:16:53.62,Default,,0,0,0,,Amazing!
+Dialogue: 10,0:16:53.62,0:16:54.68,Default,,0,0,0,,Nice play!
+Dialogue: 10,0:16:54.68,0:16:56.15,Default,,0,0,0,,Way to go, you!
+Dialogue: 10,0:16:55.06,0:16:56.62,Default-Alt,,0,0,0,,That's my buddy!
+Dialogue: 10,0:17:01.77,0:17:03.67,Default,,0,0,0,,Picking up where we left off...
+Dialogue: 10,0:17:03.67,0:17:05.15,Default,,0,0,0,,Your face is really close. What do you want?
+Dialogue: 10,0:17:05.15,0:17:09.11,Default,,0,0,0,,During the previous incident, when you and Suzumiya-san were in the other world,
+Dialogue: 10,0:17:09.11,0:17:10.69,Default,,0,0,0,,how did you make it back?
+Dialogue: 10,0:17:10.69,0:17:12.11,Default,,0,0,0,,Don't remind me of that.
+Dialogue: 10,0:17:12.62,0:17:14.20,Default,,0,0,0,,If we use that method,
+Dialogue: 10,0:17:14.20,0:17:16.34,Default,,0,0,0,,it may get us out of this crisis again.
+Dialogue: 10,0:17:16.34,0:17:17.30,Default,,0,0,0,,I refuse.
+Dialogue: 10,0:17:17.30,0:17:19.13,Default,,0,0,0,,I thought you would say that.
+Dialogue: 10,0:17:19.13,0:17:21.73,Default,,0,0,0,,Then I shall go secure our means to victory.
+Dialogue: 10,0:17:22.54,0:17:23.62,Default,,0,0,0,,After all,
+Dialogue: 10,0:17:23.62,0:17:26.11,Default,,0,0,0,,her interests should coincide with ours.
+Dialogue: 10,0:17:29.36,0:17:31.38,Default,,0,0,0,,Nagato-san's finally...
+Dialogue: 10,0:17:31.86,0:17:34.11,Default,,0,0,0,,Is something up with her?
+Dialogue: 10,0:17:34.11,0:17:36.20,Default,,0,0,0,,She seems to be reciting an incantation.
+Dialogue: 10,0:17:36.20,0:17:37.23,Default,,0,0,0,,Incantation?
+Dialogue: 10,0:17:37.23,0:17:38.93,Default,,0,0,0,,What's that?
+Dialogue: 10,0:17:38.93,0:17:40.28,Default,,0,0,0,,Um...
+Dialogue: 10,0:17:40.28,0:17:41.82,Default,,0,0,0,,Classified information.
+Dialogue: 10,0:17:42.96,0:17:44.38,Default,,0,0,0,,An incantation, huh...
+Dialogue: 10,0:17:56.78,0:17:58.10,Default,,0,0,0,,That was incredible!
+Dialogue: 10,0:17:58.10,0:17:59.79,Default,,0,0,0,,Where are you hiding that strength?
+Dialogue: 10,0:18:00.37,0:18:03.34,Default,,0,0,0,,This has been modified with a boost in attribute data.
+Dialogue: 10,0:18:03.34,0:18:04.13,Default,,0,0,0,,What's that mean?
+Dialogue: 10,0:18:04.13,0:18:05.43,Default,,0,0,0,,Homing mode.
+Dialogue: 10,0:18:07.69,0:18:09.03,Default,,0,0,0,,{\i1}That ball's gone!
+Dialogue: 10,0:18:10.17,0:18:11.90,Default,,0,0,0,,{\i1}I see. Homing mode, is it.
+Dialogue: 10,0:18:12.53,0:18:13.15,Default,,0,0,0,,{\i1}Oh, boy...
+Dialogue: 10,0:18:13.15,0:18:15.05,Default,,0,0,0,,{\i1}There's a limit to ridiculousness.
+Dialogue: 10,0:18:22.62,0:18:24.02,Default,,0,0,0,,{\i1}Whatever the case,
+Dialogue: 10,0:18:24.02,0:18:25.87,Default,,0,0,0,,{\i1}any more of this and we'll be in trouble.
+Dialogue: 10,0:18:25.87,0:18:27.97,Default,,0,0,0,,{\i1}In a variety of ways.
+Dialogue: 10,0:18:28.79,0:18:30.26,Default,,0,0,0,,That's enough.
+Dialogue: 10,0:18:31.14,0:18:31.98,Default,,0,0,0,,I see.
+Dialogue: 10,0:18:32.36,0:18:33.04,Default,,0,0,0,,Strike!
+Dialogue: 10,0:18:33.04,0:18:33.56,Default,,0,0,0,,Strike!
+Dialogue: 10,0:18:33.56,0:18:33.86,Default,,0,0,0,,Strike!
+Dialogue: 10,0:18:34.50,0:18:35.91,Default,,0,0,0,,{\i1}I'd forgotten,
+Dialogue: 10,0:18:35.91,0:18:39.03,Default,,0,0,0,,{\i1}but there is a time limit of ninety minutes per game.
+Dialogue: 10,0:18:39.03,0:18:40.96,Default,,0,0,0,,{\i1}Which means the next inning will be dropped.
+Dialogue: 10,0:18:40.96,0:18:43.75,Default,,0,0,0,,{\i1}If we last through this inning, we'll win.
+Dialogue: 10,0:18:44.29,0:18:45.87,Default,,0,0,0,,Is it really okay for us to win?
+Dialogue: 10,0:18:46.12,0:18:48.00,Default,,0,0,0,,We cannot afford the alternative.
+Dialogue: 10,0:18:48.00,0:18:49.74,Default,,0,0,0,,Thanks to our efforts,
+Dialogue: 10,0:18:49.74,0:18:53.29,Default,,0,0,0,,the expansion of closed space has been checked.
+Dialogue: 10,0:18:53.29,0:18:56.11,Default,,0,0,0,,But if they make a comeback now, it'll be a walk-off loss.
+Dialogue: 10,0:18:56.52,0:19:00.38,Default,,0,0,0,,{\i1}There's no need to think about how bad of a mood Haruhi will be in then.
+Dialogue: 10,0:19:00.38,0:19:01.62,Default,,0,0,0,,I have an idea concerning that.
+Dialogue: 10,0:19:03.86,0:19:04.71,Default,,0,0,0,,Seriously?
+Dialogue: 10,0:19:04.71,0:19:05.87,Default,,0,0,0,,Very serious.
+Dialogue: 10,0:19:06.60,0:19:10.60,Default,,0,0,0,,It's our only hope of making it through this inning while giving up a minimal number of runs.
+Dialogue: 10,0:19:11.07,0:19:12.26,Default,,0,0,0,,{\i1}Oh, boy...
+Dialogue: 10,0:19:16.63,0:19:17.80,Default,,0,0,0,,Ball!
+Dialogue: 10,0:19:17.80,0:19:18.65,Default,,0,0,0,,Hey!
+Dialogue: 10,0:19:18.65,0:19:19.77,Default,,0,0,0,,Be serious about it!
+Dialogue: 10,0:19:19.77,0:19:21.05,Default,,0,0,0,,I let you take my place,
+Dialogue: 10,0:19:21.05,0:19:23.18,Default,,0,0,0,,so if you lose, you have to treat everyone!
+Dialogue: 10,0:19:23.18,0:19:24.76,Default,,0,0,0,,{\i1}I know.
+Dialogue: 10,0:19:24.76,0:19:28.06,Default,,0,0,0,,{\i1}After all, the fate of the world rests on my pitching.
+Dialogue: 10,0:19:28.63,0:19:30.79,Default,,0,0,0,,{\i1}The world sure isn't worth much these days.
+Dialogue: 10,0:19:35.05,0:19:37.03,Default,,0,0,0,,{\i1}Thanks to this "Mysterious Ball,"
+Dialogue: 10,0:19:35.59,0:19:36.09,Default,,0,0,0,,{\an8}Strike!
+Dialogue: 10,0:19:37.03,0:19:39.68,Default,,0,0,0,,{\i1}as christened by yours truly,
+Dialogue: 10,0:19:39.68,0:19:41.45,Default,,0,0,0,,{\i1}it appears we've avoided destruction.
+Dialogue: 10,0:19:43.60,0:19:45.10,Default,,0,0,0,,S-Strike two!
+Dialogue: 10,0:19:45.75,0:19:46.60,Default,,0,0,0,,Strikeout!
+Dialogue: 10,0:19:47.95,0:19:51.13,Default,,0,0,0,,{\i1}The next pitcher struck out in three pitches,
+Dialogue: 10,0:19:49.22,0:19:50.53,Default,,0,0,0,,{\an8}Strikeout!
+Dialogue: 10,0:19:51.49,0:19:54.61,Default,,0,0,0,,{\i1}and what would probably be the last batter had chalked up two strikes.
+Dialogue: 10,0:19:53.60,0:19:54.61,Default,,0,0,0,,{\an8}Strike two!
+Dialogue: 10,0:19:54.61,0:19:55.41,Default,,0,0,0,,Kyon!
+Dialogue: 10,0:19:55.41,0:19:57.11,Default,,0,0,0,,Finish it with the next pitch!
+Dialogue: 10,0:19:57.52,0:20:00.08,Default,,0,0,0,,{\i1}I don't need you to tell me to end the game.
+Dialogue: 10,0:20:00.08,0:20:02.26,Default,,0,0,0,,{\i1}Sorry, Kamigahara Pirates.
+Dialogue: 10,0:20:04.61,0:20:05.31,Default,,0,0,0,,Lucky!
+Dialogue: 10,0:20:05.69,0:20:06.73,Default,,0,0,0,,It's a wild pitch, Nagato!
+Dialogue: 10,0:20:07.28,0:20:08.90,Default,,0,0,0,,Pick up the ball and throw it!
+Dialogue: 10,0:20:11.73,0:20:13.15,Default,,0,0,0,,Hurry up!
+Dialogue: 10,0:20:16.99,0:20:18.24,Default,,0,0,0,,Second!
+Dialogue: 10,0:20:17.35,0:20:18.24,Default,,0,0,0,,{\an8\3c&H000000&}Here!
+Dialogue: 10,0:20:19.67,0:20:20.03,Default,,0,0,0,,Huh?
+Dialogue: 10,0:20:23.58,0:20:25.14,Default,,0,0,0,,I'm terribly sorry.
+Dialogue: 10,0:20:25.14,0:20:28.58,Default,,0,0,0,,We happen to be a slightly unreasonable group.
+Dialogue: 10,0:20:28.58,0:20:30.08,Default,,0,0,0,,G-Game over!
+Dialogue: 10,0:20:30.99,0:20:33.24,Default,,0,0,0,,{\i1}Thanks to Nagato's bogus magic,
+Dialogue: 10,0:20:33.24,0:20:35.38,Default,,0,0,0,,{\i1}we've ended up winning, but...
+Dialogue: 10,0:20:35.38,0:20:38.00,Default,,0,0,0,,What shall we do about the next game?
+Dialogue: 10,0:20:38.38,0:20:40.47,Default,,0,0,0,,{\i1}Continuing on to the next round
+Dialogue: 10,0:20:40.47,0:20:43.09,Default,,0,0,0,,{\i1}would be inexcusable to the Kamigahara Pirates. Besides...
+Dialogue: 10,0:20:43.39,0:20:47.85,Default,,0,0,0,,The truth is that I need to go help my colleagues soon.
+Dialogue: 10,0:20:47.85,0:20:49.87,Default,,0,0,0,,{\i1}We'll be short on members, too.
+Dialogue: 10,0:20:49.87,0:20:50.94,Default,,0,0,0,,Let's forfeit.
+Dialogue: 10,0:20:50.94,0:20:52.47,Default,,0,0,0,,That sounds best.
+Dialogue: 10,0:20:52.47,0:20:56.22,Default,,0,0,0,,It would appear that it is a bad idea to allow Suzumiya-san to be bored.
+Dialogue: 10,0:20:56.22,0:20:58.74,Default,,0,0,0,,We should take that into consideration during future endeavors.
+Dialogue: 10,0:20:59.78,0:21:01.47,Default,,0,0,0,,You've had your fun, right?
+Dialogue: 10,0:21:01.78,0:21:04.25,Default,,0,0,0,,Koizumi had to leave because something came up.
+Dialogue: 10,0:21:04.25,0:21:07.71,Default,,0,0,0,,My legs and arms are completely worn out.
+Dialogue: 10,0:21:13.40,0:21:16.45,Default,,0,0,0,,If it's okay with you, I guess that's fine.
+Dialogue: 10,0:21:16.45,0:21:17.98,Default,,0,0,0,,I'm pretty hungry anyway.
+Dialogue: 10,0:21:17.98,0:21:19.98,Default,,0,0,0,,Let's go have lunch!
+Dialogue: 10,0:21:19.98,0:21:20.99,Default,,0,0,0,,You got it.
+Dialogue: 10,0:21:22.20,0:21:23.56,Default,,0,0,0,,Thank you so much!
+Dialogue: 10,0:21:23.56,0:21:24.73,Default,,0,0,0,,Not at all.
+Dialogue: 10,0:21:24.73,0:21:26.07,Default,,0,0,0,,I'll be going then.
+Dialogue: 10,0:21:26.60,0:21:27.70,Default,,0,0,0,,Wait.
+Dialogue: 10,0:21:28.14,0:21:29.70,Default,,0,0,0,,About that bat...
+Dialogue: 10,0:21:32.19,0:21:34.40,Default,,0,0,0,,I didn't know I had it in me.
+Dialogue: 10,0:21:32.68,0:21:34.47,Default,,0,0,0,,{\an8\3c&H000000&}So you're Nagato Yuki-chan?
+Dialogue: 10,0:21:34.40,0:21:36.21,Default,,0,0,0,,I must have talent for baseball.
+Dialogue: 10,0:21:34.47,0:21:36.21,Default,,0,0,0,,{\an8\3c&H000000&}I've heard a lot about you from Mikuru.
+Dialogue: 10,0:21:36.21,0:21:38.30,Default,,0,0,0,,Everybody eat up!
+Dialogue: 10,0:21:38.30,0:21:39.71,Default,,0,0,0,,It's all Kyon's treat!
+Dialogue: 10,0:21:40.65,0:21:42.09,Default,,0,0,0,,{\i1}Oh, well.
+Dialogue: 10,0:21:42.09,0:21:44.72,Default,,0,0,0,,{\i1}I managed to get my hands on some unexpected extra cash.
+Dialogue: 10,0:21:45.08,0:21:47.90,Default,,0,0,0,,{\i1}Here's to the success of the Kamigahara Pirates.
+Dialogue: 10,0:21:52.94,0:21:54.80,Default,,0,0,0,,C'mon! C'mon! Swing harder!
+Dialogue: 10,0:21:59.36,0:22:01.38,Default,,0,0,0,,Sorry I'm late!
+Dialogue: 10,0:22:01.65,0:22:02.25,Default,,0,0,0,,Hey!
+Dialogue: 10,0:22:02.25,0:22:03.94,Default,,0,0,0,,Which one do you want to do next?
+Dialogue: 10,0:22:03.94,0:22:07.10,Default,,0,0,0,,How many people do you need for soccer and American football?
+Dialogue: 10,0:22:07.10,0:22:09.31,Default,,0,0,0,,Will the members from last time be enough?
+Dialogue: 10,0:22:09.65,0:22:12.33,Default,,0,0,0,,{\i1}As I watched Haruhi's first-class smile,
+Dialogue: 10,0:22:12.33,0:22:15.91,Default,,0,0,0,,{\i1}I considered which one would require less people.
+Dialogue: 10,0:22:16.29,0:22:17.57,Default,,0,0,0,,{\i1}American football! No!
+Dialogue: 10,0:22:17.57,0:22:18.98,Default,,0,0,0,,{\i1}Make it Japanese croquet!
+Dialogue: 0,0:00:56.62,0:00:56.70,HaruhiNote,,0,0,0,,{\fscy110\fscx80\bord0.012\be1\frz13\fs43.2\b1\pos(229.818,117.6)}Ninth
+Dialogue: 0,0:00:56.62,0:00:56.70,HaruhiNote,,0,0,0,,{\fscx75\bord0.012\be1\frz3\fs36\b1\pos(788.364,58.8)}City
+Dialogue: 0,0:00:56.62,0:00:56.70,HaruhiNote,,0,0,0,,{\fscx75\bord0.012\be1\frz2\fs36\b1\pos(800,91.2)}Amateur
+Dialogue: 0,0:00:56.62,0:00:56.70,HaruhiNote,,0,0,0,,{\fscy110\fscx50\bord0.012\be1\frz10\fs60\b1\pos(295.273,523.2)}Baseball
+Dialogue: 0,0:00:56.62,0:00:56.70,HaruhiNote,,0,0,0,,{\fscy110\fscx52\bord0.012\be1\frz8\fs55.2\b1\pos(333.091,565.2)}Tournament
+Dialogue: 0,0:00:56.69,0:00:56.79,HaruhiNote,,0,0,0,,{\fscx80\bord0.012\be1\frz10\fs43.2\b1\pos(234.182,85.2)}Ninth
+Dialogue: 0,0:00:56.69,0:00:56.79,HaruhiNote,,0,0,0,,{\fscx75\bord0.012\be1\frz1\fs36\b1\pos(788.364,57.6)}City
+Dialogue: 0,0:00:56.69,0:00:56.79,HaruhiNote,,0,0,0,,{\fscx75\bord0.012\be1\frz1\fs36\b1\pos(800,90)}Amateur
+Dialogue: 0,0:00:56.69,0:00:56.79,HaruhiNote,,0,0,0,,{\fscx55\bord0.012\be1\frz5\fs60\b1\pos(264.727,492)}Baseball
+Dialogue: 0,0:00:56.69,0:00:56.79,HaruhiNote,,0,0,0,,{\fscx57\bord0.012\be1\frz5\fs55.2\b1\pos(299.636,542.4)}Tournament
+Dialogue: 0,0:00:56.79,0:00:59.75,HaruhiNote,,0,0,0,,{\fscx80\bord0.012\be1\fs43.2\b1\pos(234.182,60)}Ninth
+Dialogue: 0,0:00:56.79,0:00:59.75,HaruhiNote,,0,0,0,,{\fscx80\bord0.012\be1\fs36\b1\pos(789.818,55.2)}City
+Dialogue: 0,0:00:56.79,0:00:59.75,HaruhiNote,,0,0,0,,{\fscx80\bord0.012\be1\fs36\b1\pos(801.455,87.6)}Amateur
+Dialogue: 0,0:00:56.79,0:00:59.75,HaruhiNote,,0,0,0,,{\fscx60\bord0.012\be1\fs60\b1\pos(240,459.6)}Baseball
+Dialogue: 0,0:00:56.79,0:00:59.75,HaruhiNote,,0,0,0,,{\fscx60\bord0.012\be1\fs55.2\b1\pos(272,516)}Tournament
+Dialogue: 0,0:00:56.62,0:00:56.70,HaruhiNoteMikuru,,0,0,0,,{\fscx59\fscy97\bord0\1a&H66&\frz5\fs48\pos(552.727,550.8)}Accepting Teams
+Dialogue: 0,0:00:56.69,0:00:56.79,HaruhiNoteMikuru,,0,0,0,,{\fscx60\fscy100\bord0\1a&H66&\frz3\fs48\pos(525.091,536.4)}Accepting Teams
+Dialogue: 0,0:00:56.79,0:00:59.75,HaruhiNoteMikuru,,0,0,0,,{\b0\fscx60\bord0\1a&H66&\fs48\pos(500.364,528)}Accepting Teams
+Dialogue: 0,0:12:37.57,0:12:38.82,HaruhiNote,,0,0,0,,{\bord0\blur0.5\fry20\fax0.2\frz348.7\1c&HFFFFFF\1a&H77&\fs33.6\pos(306.909,278.4)}SOS Brigade
+Dialogue: 0,0:12:37.57,0:12:38.82,HaruhiNote,,0,0,0,,{\bord0\fax0.15\blur0.5\fry20\1c&HFFFFFF\1a&H77&\fs33.6\pos(210.909,319.2)\frz351.6}Kamigahara
+Dialogue: 0,0:12:37.57,0:12:38.82,HaruhiNote,,0,0,0,,{\bord0\fry40\1c&HFFFFFF\1a&H77&\frz0\fs33.6\pos(301.091,512.4)}Pirates
+Dialogue: 0,0:12:40.82,0:12:44.58,HaruhiNote,,0,0,0,,{\bord0\blur0.5\fry20\fax0.2\frz348.7\1c&HFFFFFF\1a&H77&\fs33.6\pos(306.909,278.4)}SOS Brigade
+Dialogue: 0,0:12:40.82,0:12:44.58,HaruhiNote,,0,0,0,,{\bord0\fax0.15\blur0.5\fry20\1c&HFFFFFF\1a&H77&\fs33.6\pos(210.909,319.2)\frz351.6}Kamigahara
+Dialogue: 0,0:12:40.82,0:12:44.58,HaruhiNote,,0,0,0,,{\bord0\fry40\1c&HFFFFFF\1a&H77&\frz0\fs33.6\pos(301.091,512.4)}Pirates
+Dialogue: 0,0:16:38.39,0:16:42.62,HaruhiNote,,0,0,0,,{\bord0\blur0.5\fry20\fax0.2\frz348.7\1c&HFFFFFF\1a&H77&\fs33.6\pos(306.909,278.4)}SOS Brigade
+Dialogue: 0,0:16:38.39,0:16:42.62,HaruhiNote,,0,0,0,,{\bord0\fax0.15\blur0.5\fry20\1c&HFFFFFF\1a&H77&\fs33.6\pos(210.909,319.2)\frz351.6}Kamigahara
+Dialogue: 0,0:16:38.39,0:16:42.62,HaruhiNote,,0,0,0,,{\bord0\fry40\1c&HFFFFFF\1a&H77&\frz0\fs33.6\pos(301.091,512.4)}Pirates
+Dialogue: 0,0:09:46.67,0:09:50.65,HaruhiNoteMikuru,,0,0,0,,{\b0\bord0.72\frx20\fry10\frz-90\fs43.2\fscx110\pos(-14.545,248.4)\3a&H55&}Taniguchi
+Dialogue: 0,0:09:46.67,0:09:50.65,HaruhiNoteMikuru,,0,0,0,,{\b0\bord0.72\frx20\fry10\frz-90\fs38.4\fscx110\pos(90.182,211.2)\3a&H55&}Yuki
+Dialogue: 0,0:09:46.67,0:09:50.65,HaruhiNoteMikuru,,0,0,0,,{\b0\bord0.72\frx20\fry10\frz-89\fs38.4\fscx110\pos(194.909,240)\3a&H55&}Tsuruya-san
+Dialogue: 0,0:09:46.67,0:09:50.65,HaruhiNoteMikuru,,0,0,0,,{\b0\bord0.72\frx20\fry10\frz-70\fs40.8\fscx110\pos(353.455,142.8)\3a&H55&}Kyon
+Dialogue: 0,0:09:46.67,0:09:50.65,HaruhiNoteMikuru,,0,0,0,,{\b0\bord0.72\frx20\fry10\frz-70\fs36\fscx90\pos(453.818,139.2)\3a&H55&}Mikuru-chan
+Dialogue: 0,0:09:46.67,0:09:50.65,HaruhiNoteMikuru,,0,0,0,,{\b0\bord0.72\frx20\fry10\frz-66\fs33.6\fscx85\pos(536.727,96)\3a&H55&}Koizumi-kun
+Dialogue: 0,0:09:48.19,0:09:50.65,HaruhiNoteMikuru,,0,0,0,,{\b0\bord0.72\frx20\fry10\frz-66\fs33.6\fscx85\pos(612.364,55.2)\fad(200,0)\3a&H55&}Kunikida
+Dialogue: 0,0:09:48.32,0:09:50.65,HaruhiNoteMikuru,,0,0,0,,{\b0\bord0.72\frx20\fry10\frz-68\fs33.6\fscx85\fad(200,0)\pos(699.636,42)\3a&H55&}Kyon's Sister
+Dialogue: 0,0:09:48.98,0:09:50.65,HaruhiNoteMikuru,,0,0,0,,{\b0\bord0.72\frx20\fry10\frz-68\fs33.6\fscx85\fad(200,0)\3a&H55&\pos(792.727,10.8)}Tsuruya-san
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=15}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(400,97.6,399.99,-768.79,19,3981)}Name
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=14}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(730.4,98.4,730.39,-767.99,19,3981)}Position
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=13}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs52.8\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(398.4,218.4,398.39,-647.99,19,3981)}Suzumiya Haruhi
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=12}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\fs72\b0\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(730.4,218.4,730.39,-647.99,19,3981)}Pitcher
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=11}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs60\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(400.8,356.8,400.79,-509.59,19,3981)}Mikuru-chan
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=10}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(728.8,359.2,728.79,-507.19,19,3981)}Right
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=9}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(399.2,496.8,399.19,-369.59,19,3981)}Yuki
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=8}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(728,496,727.99,-370.39,19,3981)}Center
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=23}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs84\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(399.2,625.09,399.2,-241.3,19,3981)}Kyon
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=22}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(726.4,626.69,726.4,-239.7,19,3981)}Second
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=21}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(398.4,762.69,398.4,-103.7,19,3981)}Kyon's Sister
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=20}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(728,763.49,728,-102.9,19,3981)}Left
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=19}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(396.8,899.49,396.8,33.1,19,3981)}Koizumi-kun
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=18}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(727.2,898.69,727.2,32.3,19,3981)}Catcher
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=17}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(399.2,1034.69,399.2,168.3,19,3981)}Kunikida
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=16}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(728,1033.09,728,166.7,19,3981)}First
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=27}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(397.61,1169.59,397.6,303.2,19,3981)}Tsuruya-san
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=26}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(726.41,1172.79,726.4,306.4,19,3981)}Third
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=25}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(396.01,1306.39,396,440,19,3981)}Taniguchi
+Dialogue: 2,0:09:56.16,0:10:00.16,HaruhiNoteMikuru,,0,0,0,,{=24}{\clip()\t(19,3981,\clip())\frz0\t(19,3981,\frz0)\fscy118\t(19,3981,\fscy118)\alpha&H00&\an5\fscx90\t(19,3981,\fscx90)\b0\fs72\bord0.72\t(19,3981,\bord0.72)\3a&H55&\move(725.61,1307.99,725.6,441.6,19,3981)}Short
+Dialogue: 1,0:09:56.16,0:10:00.16,Signs,,0,0,0,,{=1}{\clip()\t(19,3981,\clip())\fscx100\t(19,3981,\fscx100)\frz0\t(19,3981,\frz0)\fscy100\t(19,3981,\fscy100)\alpha&H00&\p1\an7\move(0,0,-0.01,-866.39,19,3981)\c&HE7E7E5&}m 260 67.2 l 544 60.8 547.2 136.8 256.8 138.4 m 570.4 58.4 l 881.6 60 885.6 136.8 568.8 139.2 m 256 156.4 l 552 155.2 551.2 282.4 251.2 283.2 m 571.2 157.6 l 884 158.4 884.8 280.8 576 281.6 m 254.4 304 l 547.2 301.6 552 417.6 252 416.8 m 576.8 303.2 l 885.6 301.6 889.6 415.2 573.6 416 m 256.8 439.2 l 547.2 434.4 548 551.2 254.4 551.2 m 572 437.6 l 884 436 885.6 552 572.8 552
+Dialogue: 1,0:09:56.16,0:10:00.16,Signs,,0,0,0,,{=5}{\clip()\t(19,3981,\clip())\fscx100\t(19,3981,\fscx100)\frz0\t(19,3981,\frz0)\fscy100\t(19,3981,\fscy100)\alpha&H00&\p1\an7\move(0,556.29,0,-310.1,19,3981)\c&HE7E7E5&}m 248.8 16.8 l 554.4 11.2 554.4 136 249.6 131.2 m 564.8 15.2 l 893.6 13.6 892.8 133.6 564 131.2
+Dialogue: 1,0:09:56.16,0:10:00.16,Signs,,0,0,0,,{=4}{\clip()\t(19,3981,\clip())\fscx100\t(19,3981,\fscx100)\frz0\t(19,3981,\frz0)\fscy100\t(19,3981,\fscy100)\alpha&H00&\p1\an7\c&HE7E7E5&\move(1.6,692.29,1.6,-174.1,19,3981)}m 248.8 16.8 l 554.4 11.2 554.4 136 249.6 131.2 m 564.8 15.2 l 893.6 13.6 892.8 133.6 564 131.2
+Dialogue: 1,0:09:56.16,0:10:00.16,Signs,,0,0,0,,{=3}{\clip()\t(19,3981,\clip())\fscx100\t(19,3981,\fscx100)\frz0\t(19,3981,\frz0)\fscy100\t(19,3981,\fscy100)\alpha&H00&\p1\an7\c&HE7E7E5&\move(-0.8,828.29,-0.8,-38.1,19,3981)}m 248.8 16.8 l 554.4 11.2 554.4 136 249.6 131.2 m 564.8 15.2 l 893.6 13.6 892.8 133.6 564 131.2
+Dialogue: 1,0:09:56.16,0:10:00.16,Signs,,0,0,0,,{=2}{\clip()\t(19,3981,\clip())\fscx100\t(19,3981,\fscx100)\frz0\t(19,3981,\frz0)\fscy100\t(19,3981,\fscy100)\alpha&H00&\p1\an7\c&HE7E7E5&\move(-0.8,961.09,-0.8,94.7,19,3981)}m 248.8 16.8 l 554.4 11.2 554.4 136 249.6 131.2 m 564.8 15.2 l 893.6 13.6 892.8 133.6 564 131.2
+Dialogue: 1,0:09:56.16,0:10:00.16,Signs,,0,0,0,,{=7}{\clip()\t(19,3981,\clip())\fscx100\t(19,3981,\fscx100)\frz0\t(19,3981,\frz0)\fscy100\t(19,3981,\fscy100)\alpha&H00&\p1\an7\c&HE7E7E5&\move(0.01,1098.39,0,232,19,3981)}m 248.8 16.8 l 554.4 11.2 554.4 136 249.6 131.2 m 564.8 15.2 l 893.6 13.6 892.8 133.6 564 131.2
+Dialogue: 1,0:09:56.16,0:10:00.16,Signs,,0,0,0,,{=6}{\clip()\t(19,3981,\clip())\fscx100\t(19,3981,\fscx100)\frz0\t(19,3981,\frz0)\fscy100\t(19,3981,\fscy100)\alpha&H00&\p1\an7\c&HE7E7E5&\move(0.01,1235.19,0,368.8,19,3981)}m 248.8 16.8 l 554.4 11.2 554.4 136 249.6 131.2 m 564.8 15.2 l 893.6 13.6 892.8 133.6 564 131.2
+Dialogue: 0,0:02:58.82,0:03:03.79,HaruhiTitleOverlay,,0,0,0,,{\an1\fs33.6\fad(490,460)\pos(150.04,64.4)}The Boredom of Haruhi Suzumiya
+Dialogue: 0,0:22:03.28,0:22:03.47,HaruhiTitleOverlay,,0,0,0,,{\an2\frz10\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(56.727,94.8)}Soccer
+Dialogue: 0,0:22:03.28,0:22:03.47,HaruhiTitleOverlay,,0,0,0,,{\an2\frz5\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(209.455,456)}Tournament
+Dialogue: 0,0:22:03.28,0:22:03.47,HaruhiTitleOverlay,,0,0,0,,{\fscx95\frz-3\an2\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(914.909,69.6)}American
+Dialogue: 0,0:22:03.28,0:22:03.47,HaruhiTitleOverlay,,0,0,0,,{\fscx90\fscy100\an2\frz0\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(968.727,222)}Football
+Dialogue: 0,0:22:03.28,0:22:03.47,HaruhiTitleOverlay,,0,0,0,,{\fscx90\an2\frz3\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(984.727,381.6)}Tournament
+Dialogue: 0,0:22:03.47,0:22:07.10,HaruhiTitleOverlay,,0,0,0,,{\an2\frz8\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(50.909,82.8)}Soccer
+Dialogue: 0,0:22:03.47,0:22:07.10,HaruhiTitleOverlay,,0,0,0,,{\an2\frz4\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(197.818,451.2)}Tournament
+Dialogue: 0,0:22:03.47,0:22:07.10,HaruhiTitleOverlay,,0,0,0,,{\an2\frz-10\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(912,78)}American
+Dialogue: 0,0:22:03.47,0:22:07.10,HaruhiTitleOverlay,,0,0,0,,{\an2\frz-10\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(968.727,255.6)}Football
+Dialogue: 0,0:22:03.47,0:22:07.10,HaruhiTitleOverlay,,0,0,0,,{\an2\frz-10\shad0\1c&H000000&\3c&H000000&\bord0.012\be1\pos(1010.909,417.6)}Tournament
+Dialogue: 0,0:01:20.98,0:01:21.02,HaruhiOPTL,chptr,0,0,0,,{OP}
+Dialogue: 0,0:01:25.09,0:01:29.95,HaruhiOPTL,,0,0,0,,{\fad(300,900)\be1}The answer is always in my heart
+Dialogue: 0,0:01:40.21,0:01:46.25,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}I wonder why... I'm the one who chose you
+Dialogue: 0,0:01:46.58,0:01:52.62,HaruhiOPTL,,0,0,0,,{\fad(100,100)\be1}It can no longer be stopped. Destiny was determined long ago
+Dialogue: 0,0:01:52.62,0:01:54.72,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe!
+Dialogue: 0,0:01:55.49,0:01:58.96,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Doing what everyone else does is no fun
+Dialogue: 0,0:01:58.96,0:02:00.89,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}You'll be right!
+Dialogue: 0,0:02:01.56,0:02:08.10,HaruhiOPTL,,0,0,0,,{\fad(200,1200)\be1}Only do the things you can truly experience
+Dialogue: 1,0:02:07.50,0:02:10.10,HaruhiOPTL,,0,0,0,,{\fad(720,0)\be1}It's an adventure, right? Right?
+Dialogue: 0,0:02:10.10,0:02:14.39,HaruhiOPTL,,0,0,0,,{\be1}We live in a world where truth becomes fiction
+Dialogue: 0,0:02:14.39,0:02:18.48,HaruhiOPTL,,0,0,0,,{\be1}Dreams are what make you strong
+Dialogue: 0,0:02:18.48,0:02:21.44,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}They aren't for anyone else
+Dialogue: 0,0:02:21.78,0:02:24.79,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Please come with me
+Dialogue: 0,0:02:24.99,0:02:30.42,HaruhiOPTL,,0,0,0,,{\fad(200,0)\be1}Watch me be free as a bird
+Dialogue: 0,0:02:30.42,0:02:36.10,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}The moment tomorrow when today turns from present to past is a miracle
+Dialogue: 0,0:02:36.11,0:02:42.19,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}Let's take hold of our future
+Dialogue: 0,0:02:42.55,0:02:47.44,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe you
+Dialogue: 0,0:02:51.03,0:02:51.07,HaruhiOPTL,chptr,0,0,0,,{Episode}
+Dialogue: 0,0:22:20.03,0:22:20.07,HaruhiEDTL,chptr,0,0,0,,{ED}
+Dialogue: 0,0:22:22.53,0:22:22.58,HaruhiEDTL,,0,0,0,,{haruhi red ghost}
+Dialogue: 0,0:22:27.80,0:22:33.33,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}If we can solve all the mysteries on this planet...
+Dialogue: 0,0:22:33.42,0:22:36.87,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...we can all go anywhere we want!
+Dialogue: 0,0:22:37.08,0:22:38.55,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}Even to the end of time!
+Dialogue: 0,0:22:39.54,0:22:43.92,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}These looping feelings...
+Dialogue: 0,0:22:43.92,0:22:49.71,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}...warp everyone in to play with imagination!
+Dialogue: 0,0:22:49.79,0:22:52.46,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}One clear, sunshiny day...
+Dialogue: 0,0:22:52.56,0:22:55.04,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...happiness greater than magic...
+Dialogue: 0,0:22:55.04,0:22:59.97,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...will pour down with no end in sight. It could happen!
+Dialogue: 0,0:23:00.97,0:23:06.22,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}When we meet again tomorrow we'll be smiling and humming!
+Dialogue: 0,0:23:06.22,0:23:09.32,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Let's bring together happiness!
+Dialogue: 0,0:23:09.34,0:23:11.73,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}It's an easy thing to do!
+Dialogue: 0,0:23:11.77,0:23:16.51,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Keep on chasing! Try to catch it!
+Dialogue: 0,0:23:16.65,0:23:20.36,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}We love big dreams, right?
+Dialogue: 0,0:22:07.10,0:22:07.10,HaruhiTitleOverlay,,0,0,0,,
+Dialogue: 0,0:01:25.11,0:01:29.99,HaruhiOPRo,,0,0,0,,{\fad(300,900)\be1}kotae wa itsumo watashi no mune ni
+Dialogue: 0,0:01:40.25,0:01:46.29,HaruhiOPRo,,0,0,0,,{\fad(0,200)\be1}nande daro anata wo eranda watashi desu
+Dialogue: 0,0:01:46.63,0:01:52.68,HaruhiOPRo,,0,0,0,,{\fad(100,100)\be1}mou tomaranai unmeisama kara kimerareta kedo
+Dialogue: 0,0:01:55.51,0:01:59.02,HaruhiOPRo,,0,0,0,,{\fad(200,200)\be1}mane dake ja tsumaranai no
+Dialogue: 0,0:02:01.60,0:02:08.15,HaruhiOPRo,,0,0,0,,{\fad(200,1200)\be1}kanjiru mama kanjiru koto dake wo suru yo
+Dialogue: 1,0:02:07.52,0:02:10.15,HaruhiOPRo,,0,0,0,,{\fad(720,0)\be1}bouken desho desho?
+Dialogue: 0,0:02:10.15,0:02:14.41,HaruhiOPRo,,0,0,0,,{\be1}honto ga uso ni kawaru sekai de
+Dialogue: 0,0:02:14.41,0:02:18.53,HaruhiOPRo,,0,0,0,,{\be1}yume ga aru kara tsuyoku naru no yo
+Dialogue: 0,0:02:18.53,0:02:21.50,HaruhiOPRo,,0,0,0,,{\fad(0,200)\be1}dare no tame ja nai
+Dialogue: 0,0:02:21.83,0:02:24.83,HaruhiOPRo,,0,0,0,,{\fad(200,200)\be1}issho ni kite kudasai
+Dialogue: 0,0:02:25.04,0:02:30.46,HaruhiOPRo,,0,0,0,,{\fad(200,0)\be1}doko made mo jiyuu na watashi wo mite yo ne
+Dialogue: 0,0:02:30.46,0:02:36.14,HaruhiOPRo,,0,0,0,,{\fad(0,400)\be1}ashita kako ni natta kyou no ima ga kiseki
+Dialogue: 0,0:02:36.14,0:02:42.22,HaruhiOPRo,,0,0,0,,{\fad(0,400)\be1}tsukamou mirai wo
+Dialogue: 0,0:22:27.78,0:22:33.33,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}nazo nazo mitai ni chikyuugi wo tokiakashitara
+Dialogue: 0,0:22:33.41,0:22:36.88,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}minna de dokomade mo ikeru ne
+Dialogue: 0,0:22:37.09,0:22:38.55,HaruhiEDRo,,0,0,0,,{\be1\fad(100,0)}jikan no hate made
+Dialogue: 0,0:22:39.55,0:22:43.93,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}wapu de rupu na kono omoi wa
+Dialogue: 0,0:22:43.93,0:22:49.72,HaruhiEDRo,,0,0,0,,{\be1\fad(100,0)}nani mo ka mo wo makikonda souzou de asobou
+Dialogue: 0,0:22:49.76,0:22:52.43,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}aru hareta hi no koto
+Dialogue: 0,0:22:52.56,0:22:55.02,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}mahou ijou no yukai ga
+Dialogue: 0,0:22:55.02,0:22:59.98,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}kagirinaku furisosogu fukanou ja nai wa
+Dialogue: 0,0:23:00.98,0:23:06.20,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}ashita mata au toki warai nagara hamingu
+Dialogue: 0,0:23:06.20,0:23:09.33,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}ureshisa wo atsume you
+Dialogue: 0,0:23:09.33,0:23:11.74,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}kantan nanda yo konnano
+Dialogue: 0,0:23:11.74,0:23:16.50,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}oikakete ne tsukamaetemite
+Dialogue: 0,0:23:16.62,0:23:20.34,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}ooki na yume yume suki deshou?

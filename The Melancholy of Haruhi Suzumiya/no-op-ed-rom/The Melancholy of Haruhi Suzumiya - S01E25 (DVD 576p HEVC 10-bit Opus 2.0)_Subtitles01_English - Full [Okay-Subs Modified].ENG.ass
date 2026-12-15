@@ -1,0 +1,909 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1024
+PlayResY: 576
+LayoutResX: 1024
+LayoutResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,35,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.82,0.8,2,150,150,32,1
+Style: Default-Movie,Arial,36,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,160,160,40,1
+Style: Haruhi00MikuruTitle,GosmickSans,38,&H00D14EE9,&H004080FF,&H140B3814,&H3C000000,-1,0,0,0,102.273,140,0,0,1,3.6,0,5,0,0,0,1
+Style: Haruhi00OPTL,GosmickSans,31,&H00E8E7FC,&H008D8C99,&H00474655,&H00000000,0,-1,0,0,102.273,118,0,0,1,1.2,2.4,2,14,14,6,1
+Style: Haruhi00FilmCred,Myriad Pro,31,&H00FFFFFF,&H004080FF,&H14FFFFFF,&H82000000,0,0,0,0,102.273,125,0,0,1,0.012,2.4,4,0,0,0,0
+Style: Haruhi00SignBig,Komika Text Kaps,26,&H001D1C1F,&H004080FF,&H141D1C1F,&H3C000000,-1,0,0,0,92.0455,140,0,0,1,0.36,0,5,0,0,0,0
+Style: Haruhi00SignSmall,Komika Text,26,&H00000000,&H004080FF,&H00000000,&H00000000,0,0,0,0,102.273,150,0,0,1,0.36,0,5,0,0,0,0
+Style: Haruhi00FilmTitle,Warnock Pro Light Display,36,&H00FFFFFF,&H004080FF,&H64FFFFFF,&H82000000,0,0,0,0,102.273,118,0,0,1,0.6,0,4,0,0,0,0
+Style: Haruhi00SignSmall2,Komika Text,34,&H001D1C1F,&H004080FF,&H001D1C1F,&H00000000,0,0,0,0,92.0455,150,0,0,1,0.48,0,5,0,0,0,0
+Style: Haruhi00SignBig2,Komika Text Kaps,41,&H001D1C1F,&H004080FF,&H141D1C1F,&H3C000000,-1,0,0,0,92.0455,150,0,0,1,0.48,0,5,0,0,0,0
+Style: Haruhi00Gun,Komika Text,19,&H00E6E6E6,&H004080FF,&HFFE6E6E6,&H00000000,0,0,0,0,102.273,110,0,0,1,0.48,0,1,0,0,0,0
+Style: Haruhi00FilmEndingCred,Myriad Pro,23,&H00EEEEEE,&H004080FF,&H96FFFFFF,&HC8A2A2A2,0,0,0,0,92.0455,118,0,0,1,0.84,1.2,1,0,0,0,0
+Style: HaruhiNote,Marker SD,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,92.0455,118,0,0,1,0.12,0,2,15,15,12,0
+Style: HaruhiSignSerif,Warnock Pro Light Display,24,&H00262626,&H0000FFFF,&H32000000,&H00000000,-1,0,0,0,102.273,118,0,0,1,0.12,0,2,15,15,12,0
+Style: HaruhiCaption,Verdana,23,&H00FFFFFF,&H004080FF,&H64000000,&H32000000,0,0,0,0,102.273,135,0,0,1,1.2,1.8,8,15,15,9,0
+Style: HaruhiEDTL,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.16,118,0.744,0,1,2.4,0,1,15,15,9,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 1,0:00:01.97,0:00:04.36,Haruhi00OPRo,,0,0,0,,mi mi mirakuru mikurun run
+Comment: 1,0:00:04.36,0:00:07.34,Haruhi00OPRo,,0,0,0,,mi mi mirakuru mikurun run
+Comment: 1,0:00:12.67,0:00:18.53,Haruhi00OPRo,,0,0,0,,sugao ni "suki" to ienai kimi mo
+Comment: 1,0:00:18.53,0:00:23.54,Haruhi00OPRo,,0,0,0,,yuuki wo dashite (Hey Attack!)
+Comment: 1,0:00:23.85,0:00:32.78,Haruhi00OPRo,,0,0,0,,koi no majinai mikuru bi-mu kakete ageru wa
+Comment: 1,0:00:34.16,0:00:40.66,Haruhi00OPRo,,0,0,0,,mirai kara yatte kita oshama na kyu-piddo
+Comment: 1,0:00:40.66,0:00:45.43,Haruhi00OPRo,,0,0,0,,itsumo minna no yume wo hakobu no
+Comment: 1,0:00:45.43,0:00:51.73,Haruhi00OPRo,,0,0,0,,yoru wa hitori hoshi-tachi ni negai wo kakeru
+Comment: 1,0:00:51.73,0:00:58.06,Haruhi00OPRo,,0,0,0,,asu mo ano hito ni aemasu youni
+Comment: 1,0:00:58.37,0:00:59.62,Haruhi00OPRo,,0,0,0,,Come on! Let's dance!
+Comment: 1,0:00:59.62,0:01:02.87,Haruhi00OPRo,,0,0,0,,Come on! Let's dance! Baby!
+Comment: 1,0:01:02.87,0:01:09.55,Haruhi00OPRo,,0,0,0,,namida wo fuite hashiridashitara
+Comment: 1,0:01:09.55,0:01:10.80,Haruhi00OPRo,,0,0,0,,Come on! Let's dance!
+Comment: 1,0:01:10.80,0:01:14.35,Haruhi00OPRo,,0,0,0,,Come on! Let's dance! Baby!
+Comment: 1,0:01:14.35,0:01:22.10,Haruhi00OPRo,,0,0,0,,sora no kanata he Special Generation
+Comment: 1,0:01:22.60,0:01:26.20,Haruhi00OPRo,,0,0,0,,"itsu ni nattara, otona ni nareru no kana?"
+Comment: 1,0:01:26.20,0:01:29.98,Haruhi00OPRo,,0,0,0,,koi no majikaru mikurun run (Ah)
+
+Dialogue: 1,0:01:42.27,0:01:44.78,Default-Movie,,0,0,0,,{\i1}Her name was Asahina Mikuru.
+Dialogue: 1,0:01:45.25,0:01:48.46,Default-Movie,,0,0,0,,{\i1}At first glance, a quite ordinary, industrious, and sweet girl,
+Dialogue: 1,0:01:48.46,0:01:51.87,Default-Movie,,0,0,0,,{\i1}but in truth, she was a combat waitress from the future.
+Dialogue: 0,0:01:52.42,0:01:54.87,Default-Movie,,0,0,0,,{\i1}As for why she came from the future or why she's a waitress,
+Dialogue: 0,0:01:54.87,0:01:56.46,Default-Movie,,0,0,0,,{\i1}those are just minor details.
+Dialogue: 0,0:01:56.94,0:01:58.81,Default-Movie,,0,0,0,,{\i1}They were created with the story
+Dialogue: 0,0:01:58.81,0:02:03.24,Default-Movie,,0,0,0,,{\i1}and are part of the strange setting that has been thrust upon us.
+Dialogue: 0,0:02:05.12,0:02:07.78,Default-Movie,,0,0,0,,Sorry to bother you!
+Dialogue: 0,0:02:07.78,0:02:11.43,Default-Movie,,0,0,0,,A large amount of fresh cabbage came in today!
+Dialogue: 0,0:02:12.32,0:02:14.69,Default-Movie,,0,0,0,,Just for the next hour,
+Dialogue: 0,0:02:15.17,0:02:17.99,Default-Movie,,0,0,0,,each head of cabbage is half off!
+Dialogue: 0,0:02:18.71,0:02:19.73,Default-Movie,,0,0,0,,{\i1}Incidentally...
+Dialogue: 0,0:02:19.73,0:02:22.03,Default-Movie,,0,0,0,,{\i1}It's been established that she's a combat waitress,
+Dialogue: 0,0:02:22.03,0:02:25.59,Default-Movie,,0,0,0,,{\i1}so why does she suddenly appear in a bunny girl costume?
+Dialogue: 0,0:02:25.59,0:02:31.33,Default-Movie,,0,0,0,,{\i1}That is because of her day job of attracting customers to this local shopping district.
+Dialogue: 0,0:02:31.79,0:02:32.99,Default-Movie,,0,0,0,,Oh, my!
+Dialogue: 0,0:02:32.99,0:02:36.36,Default-Movie,,0,0,0,,That's some cheap cabbage there!
+Dialogue: 0,0:02:37.80,0:02:40.08,Default-Movie,,0,0,0,,W-We should buy some right away!
+Dialogue: 0,0:02:42.40,0:02:43.66,Default-Movie,,0,0,0,,Mikuru-chan!
+Dialogue: 0,0:02:43.66,0:02:45.43,Default-Movie,,0,0,0,,I see you're working hard today.
+Dialogue: 0,0:02:45.43,0:02:46.25,Default-Movie,,0,0,0,,Y-Yes!
+Dialogue: 0,0:02:46.25,0:02:47.36,Default-Movie,,0,0,0,,I'm trying hard!
+Dialogue: 0,0:02:48.08,0:02:51.11,Default-Movie,,0,0,0,,{\i1}Mikuru responded cheerfully in her costume that was trying too hard.
+Dialogue: 0,0:02:51.54,0:02:55.43,Default-Movie,,0,0,0,,{\i1}With her innocent charm, the cabbages sold out in an instant.
+Dialogue: 0,0:02:56.30,0:02:58.26,Default-Movie,,0,0,0,,Thanks for always helping out.
+Dialogue: 0,0:02:58.26,0:03:01.08,Default-Movie,,0,0,0,,It's not much, but please accept it.
+Dialogue: 0,0:03:01.69,0:03:03.68,Default-Movie,,0,0,0,,No! Please don't say that!
+Dialogue: 0,0:03:04.86,0:03:07.14,Default-Movie,,0,0,0,,I should be the one apologizing.
+Dialogue: 0,0:03:08.10,0:03:10.69,Default-Movie,,0,0,0,,This is all I am able to do...
+Dialogue: 0,0:03:16.79,0:03:21.61,Default-Movie,,0,0,0,,Then, I have to go to the butcher's now.
+Dialogue: 0,0:03:21.61,0:03:23.08,Default-Movie,,0,0,0,,Goodbye... oh!
+Dialogue: 0,0:03:23.64,0:03:24.94,Default-Movie,,0,0,0,,Bye bye!
+Dialogue: 0,0:03:27.13,0:03:31.75,Default-Movie,,0,0,0,,{\i1}By now, she had become an irreplaceable mascot character for this shopping district
+Dialogue: 0,0:03:31.75,0:03:34.59,Default-Movie,,0,0,0,,{\i1}and was loved by the local residents.
+Dialogue: 0,0:03:34.59,0:03:35.59,Default-Movie,,0,0,0,,{\i1}Hang in there, Mikuru!
+Dialogue: 0,0:03:35.96,0:03:40.31,Default-Movie,,0,0,0,,{\i1}Bring the customers back from that large department store that opened last year.
+Dialogue: 0,0:03:41.06,0:03:46.23,Default-Movie,,0,0,0,,{\i1}The fate of this region's economy and mom and pop stores rest solely upon your shoulders.
+Dialogue: 0,0:03:46.23,0:03:49.22,Default-Movie,,0,0,0,,{\i1}However, this has nothing to do with our story.
+Dialogue: 0,0:03:54.15,0:03:56.26,Default-Movie,,0,0,0,,{\i1}Moving along to the actual story...
+Dialogue: 0,0:03:56.26,0:03:58.65,Default-Movie,,0,0,0,,{\i1}As you know, she is a combat waitress,
+Dialogue: 0,0:03:58.65,0:04:03.88,Default-Movie,,0,0,0,,{\i1}and her mission is basically to secretly protect a certain boy.
+Dialogue: 0,0:04:04.90,0:04:07.53,Default-Movie,,0,0,0,,{\i1}The boy's name was Koizumi Itsuki.
+Dialogue: 0,0:04:07.89,0:04:10.65,Default-Movie,,0,0,0,,{\i1}At first glance, a quite ordinary, carefree high school student,
+Dialogue: 0,0:04:10.65,0:04:12.99,Default-Movie,,0,0,0,,{\i1}but in truth, he was an esper.
+Dialogue: 0,0:04:12.99,0:04:15.57,Default-Movie,,0,0,0,,{\i1}However, he had yet to realize that.
+Dialogue: 0,0:04:15.98,0:04:17.86,Default-Movie,,0,0,0,,{\i1}It appeared that something was needed
+Dialogue: 0,0:04:17.86,0:04:22.25,Default-Movie,,0,0,0,,{\i1}to trigger the awakening of the super incredible power within him.
+Dialogue: 0,0:04:26.51,0:04:30.34,Default-Movie,,0,0,0,,{\i1}It appears that she was unable to approach the older student she admired.
+Dialogue: 0,0:04:30.34,0:04:32.01,Default-Movie,,0,0,0,,{\i1}Although the two of \Nthem look the same age.
+Dialogue: 0,0:04:32.01,0:04:32.99,Default-Movie,,0,0,0,,{\i1}In any case,
+Dialogue: 0,0:04:32.99,0:04:35.88,Default-Movie,,0,0,0,,{\i1}we'll say it was just a sigh of relief when she saw that Itsuki was safe.
+Dialogue: 0,0:04:36.82,0:04:38.12,Default-Movie,,0,0,0,,{\i1}And afterwards,
+Dialogue: 0,0:04:38.12,0:04:40.84,Default-Movie,,0,0,0,,{\i1}Mikuru, continuing to work in her licentious costume,
+Dialogue: 0,0:04:41.46,0:04:45.88,Default-Movie,,0,0,0,,{\i1}eventually returned to the stationery store where she was currently residing.
+Dialogue: 0,0:04:49.60,0:04:50.81,Default-Movie,,0,0,0,,Welcome back.
+Dialogue: 0,0:04:51.53,0:04:53.56,Default-Movie,,0,0,0,,How was work, Mikuru-chan?
+Dialogue: 0,0:04:53.86,0:04:56.06,Default-Movie,,0,0,0,,Um... It was okay.
+Dialogue: 0,0:04:56.06,0:04:58.28,Default-Movie,,0,0,0,,There were a lot of customers today...
+Dialogue: 0,0:04:58.87,0:05:00.28,Default-Movie,,0,0,0,,It was good business!
+Dialogue: 0,0:05:01.92,0:05:04.89,Default-Movie,,0,0,0,,That is good to hear.
+Dialogue: 0,0:05:15.49,0:05:17.30,Default-Movie,,0,0,0,,{\i1}Today's work was done.
+Dialogue: 0,0:05:17.75,0:05:21.18,Default-Movie,,0,0,0,,{\i1}Mikuru could finally\N remove that sleazy costume
+Dialogue: 0,0:05:21.18,0:05:23.96,Default-Movie,,0,0,0,,{\i1}and dress in a casual manner.
+Dialogue: 0,0:05:25.06,0:05:26.45,Default-Movie,,0,0,0,,{\i1}Just to make things clear,
+Dialogue: 0,0:05:26.45,0:05:28.55,Default-Movie,,0,0,0,,{\i1}no further filming was done of the changing scene.
+Dialogue: 0,0:05:28.55,0:05:31.54,Default-Movie,,0,0,0,,{\i1}I have no words of comfort to offer your dejected spirits. I'm not lying.
+Dialogue: 0,0:05:38.63,0:05:42.26,Default-Movie,,0,0,0,,{\i1}And without any buildup or fanfare, we now see Nagato Yuki.
+Dialogue: 0,0:05:42.74,0:05:46.36,Default-Movie,,0,0,0,,{\i1}Even if she were ordinary, she sure doesn't look like a normal person,
+Dialogue: 0,0:05:46.36,0:05:49.77,Default-Movie,,0,0,0,,{\i1}and naturally, she was\N actually an evil magician.
+Dialogue: 0,0:05:49.77,0:05:50.96,Default-Movie,,0,0,0,,{\i1}And an alien on top of that.
+Dialogue: 0,0:05:52.27,0:05:53.64,Default-Movie,,0,0,0,,{\i1}But I'm wondering...
+Dialogue: 0,0:05:53.64,0:05:58.51,Default-Movie,,0,0,0,,{\i1}This scene seems to be intended to show us Yuki has something planned for Itsuki.
+Dialogue: 0,0:05:58.51,0:06:02.81,Default-Movie,,0,0,0,,{\i1}But there is no point in her staying behind at school when Itsuki has already gone home,
+Dialogue: 0,0:06:02.81,0:06:04.81,Default-Movie,,0,0,0,,{\i1}and a short while back one could tell it was near sunset,
+Dialogue: 0,0:06:04.81,0:06:06.92,Default-Movie,,0,0,0,,{\i1}yet right now it appears to be noon.
+Dialogue: 0,0:06:06.92,0:06:08.38,Default-Movie,,0,0,0,,{\i1}Filming at whim is fine,
+Dialogue: 0,0:06:08.38,0:06:11.38,Default-Movie,,0,0,0,,{\i1}but at least do some editing to prevent awkward cuts like these.
+Dialogue: 0,0:06:12.47,0:06:16.17,Default-Movie,,0,0,0,,{\i1}Zipping along, Mikuru and Yuki had their first confrontation.
+Dialogue: 0,0:06:16.17,0:06:19.95,Default-Movie,,0,0,0,,{\i1}As for all the happenings that led from their first meeting to their fated relationship,
+Dialogue: 0,0:06:19.95,0:06:24.00,Default-Movie,,0,0,0,,{\i1}I'll have to allow the viewers to imagine each girl's circumstances.
+Dialogue: 0,0:06:24.00,0:06:25.09,Default-Movie,,0,0,0,,{\i1}For the following scene,
+Dialogue: 0,0:06:25.09,0:06:28.04,Default-Movie,,0,0,0,,{\i1}if production actually went according to plan,
+Dialogue: 0,0:06:28.04,0:06:29.36,Default-Movie,,0,0,0,,{\i1}it will be a great blessing.
+Dialogue: 0,0:06:34.00,0:06:35.13,Default-Movie,,0,0,0,,Koizumi-kun!
+Dialogue: 0,0:06:35.84,0:06:39.54,Default-Movie,,0,0,0,,Itsuki-kun will not fall into your hands!
+Dialogue: 0,0:06:39.90,0:06:41.82,Default-Movie,,0,0,0,,I will prochect him!
+Dialogue: 0,0:06:49.77,0:06:51.14,Default-Movie,,0,0,0,,{\i1}Allow me to explain.
+Dialogue: 0,0:06:51.14,0:06:53.17,Default-Movie,,0,0,0,,{\i1}This typical-looking stick
+Dialogue: 0,0:06:53.17,0:06:56.54,Default-Movie,,0,0,0,,{\i1}is a magic wand called "Starring Inferno."
+Dialogue: 0,0:06:58.29,0:07:00.63,Default-Movie,,0,0,0,,I-In that case, I'll use my trump card!
+Dialogue: 0,0:07:04.26,0:07:05.57,Default-Movie,,0,0,0,,Mi-Mi—
+Dialogue: 0,0:07:05.57,0:07:07.28,Default-Movie,,0,0,0,,Mikuru Beam!
+Dialogue: 0,0:07:07.62,0:07:09.17,Default-Movie,,0,0,0,,{\i1}Allow me to explain.
+Dialogue: 0,0:07:09.17,0:07:12.75,Default-Movie,,0,0,0,,{\i1}The Mikuru Beam is a very dangerous beam attack
+Dialogue: 0,0:07:12.75,0:07:14.94,Default-Movie,,0,0,0,,{\i1}that comes out of Asahina Mikuru's left eye.
+Dialogue: 0,0:07:14.94,0:07:16.53,Default-Movie,,0,0,0,,{\an8}Cut! Cut!
+Dialogue: 0,0:07:15.62,0:07:19.42,Default-Movie,,0,0,0,,{\i1}What unexpected turn\N of events will come next?
+Dialogue: 0,0:07:16.53,0:07:17.81,Default-Movie,,0,0,0,,{\an8}Hey, Yuki!
+Dialogue: 0,0:07:17.81,0:07:18.85,Default-Movie,,0,0,0,,{\an8}What are you doing?
+Dialogue: 0,0:07:18.85,0:07:21.24,Default-Movie,,0,0,0,,{\an8}This wasn't part of the plan!
+Dialogue: 0,0:07:19.42,0:07:21.24,Default-Movie,,0,0,0,,{\i1}What will be the fate of Mikuru?
+Dialogue: 0,0:07:19.95,0:07:21.24,Default-Movie,,0,0,0,,{\an8}{\3c&H343474&}Hey, Nagato!
+Dialogue: 0,0:07:21.24,0:07:23.09,Default-Movie,,0,0,0,,{\i1}Why did Itsuki suddenly show up?
+Dialogue: 0,0:07:25.56,0:07:27.38,Default-Movie,,0,0,0,,Th-This store...
+Dialogue: 0,0:07:27.78,0:07:28.76,Default-Movie,,0,0,0,,Um...
+Dialogue: 0,0:07:29.12,0:07:31.33,Default-Movie,,0,0,0,,...has a very friendly owner!
+Dialogue: 0,0:07:31.99,0:07:34.00,Default-Movie,,0,0,0,,And he's a nice guy!
+Dialogue: 0,0:07:34.51,0:07:38.71,Default-Movie,,0,0,0,,This store has been around since the current owner, Eijirou-san's grandfather!
+Dialogue: 0,0:07:39.29,0:07:43.28,Default-Movie,,0,0,0,,Th-They carry everything from batteries to refrigerators!
+Dialogue: 0,0:07:44.63,0:07:46.14,Default-Movie,,0,0,0,,U-Um...
+Dialogue: 0,0:07:46.14,0:07:47.46,Default-Movie,,0,0,0,,Also...
+Dialogue: 0,0:07:48.08,0:07:52.55,Default-Movie,,0,0,0,,A-Anyway, please visit Ohmori Electronics!
+Dialogue: 0,0:07:55.94,0:07:58.42,Default-Movie,,0,0,0,,{\i1}After being defeated by Yuki in their first encounter,
+Dialogue: 0,0:07:58.42,0:07:59.57,Default-Movie,,0,0,0,,{\i1}Mikuru was troubled.
+Dialogue: 0,0:08:00.73,0:08:03.73,Default-Movie,,0,0,0,,The Mikuru Beam doesn't work...
+Dialogue: 0,0:08:04.19,0:08:05.63,Default-Movie,,0,0,0,,I have to do something!
+Dialogue: 0,0:08:11.56,0:08:14.13,Default-Movie,,0,0,0,,{\i1}It seems that Mikuru wasn't a transforming superhero.
+Dialogue: 0,0:08:14.13,0:08:15.76,Default-Movie,,0,0,0,,{\i1}She actually had to physically change.
+Dialogue: 0,0:08:16.86,0:08:20.55,Default-Movie,,0,0,0,,{\i1}And apparently, she has to go to work again today.
+Dialogue: 0,0:08:22.20,0:08:23.53,Default-Movie,,0,0,0,,{\i1}At that moment,
+Dialogue: 0,0:08:23.53,0:08:26.65,Default-Movie,,0,0,0,,{\i1}Itsuki was walking down the street with the usual vacant look on his face.
+Dialogue: 0,0:08:32.52,0:08:33.67,Default-Movie,,0,0,0,,Who are you?
+Dialogue: 0,0:08:34.67,0:08:38.54,Default-Movie,,0,0,0,,I am a magic-wielding alien.
+Dialogue: 0,0:08:39.83,0:08:41.50,Default-Movie,,0,0,0,,Really...
+Dialogue: 0,0:08:42.09,0:08:42.84,Default-Movie,,0,0,0,,Really.
+Dialogue: 0,0:08:43.75,0:08:45.37,Default-Movie,,0,0,0,,What do you want with me?
+Dialogue: 0,0:08:46.60,0:08:49.60,Default-Movie,,0,0,0,,You possess a hidden power.
+Dialogue: 0,0:08:49.60,0:08:51.51,Default-Movie,,0,0,0,,I am after that power.
+Dialogue: 0,0:08:52.24,0:08:54.97,Default-Movie,,0,0,0,,If I say that it's too much trouble, what would you do?
+Dialogue: 0,0:08:55.70,0:09:00.44,Default-Movie,,0,0,0,,I will use forceful measures to take you if I must.
+Dialogue: 0,0:09:01.24,0:09:03.51,Default-Movie,,0,0,0,,What are these forceful measures you speak of?
+Dialogue: 0,0:09:03.81,0:09:04.69,Default-Movie,,0,0,0,,Like this.
+Dialogue: 0,0:09:06.03,0:09:07.59,Default-Movie,,0,0,0,,Look out!
+Dialogue: 0,0:09:09.65,0:09:10.33,Default-Movie,,0,0,0,,Ow!
+Dialogue: 0,0:09:13.41,0:09:14.79,Default-Movie,,0,0,0,,Owie...
+Dialogue: 0,0:09:14.79,0:09:18.16,Default-Movie,,0,0,0,,I-I won't let you have your way!
+Dialogue: 0,0:09:18.94,0:09:21.38,Default-Movie,,0,0,0,,I shall back off for now.
+Dialogue: 0,0:09:21.84,0:09:24.28,Default-Movie,,0,0,0,,However, you won't be so lucky next time.
+Dialogue: 0,0:09:24.79,0:09:28.53,Default-Movie,,0,0,0,,Use this opportunity\N to prepare your tombstone.
+Dialogue: 0,0:09:29.20,0:09:34.03,Default-Movie,,0,0,0,,Next time, I shall not\N hesitate to destroy you.
+Dialogue: 0,0:09:41.29,0:09:43.00,Default-Movie,,0,0,0,,Who are you?
+Dialogue: 0,0:09:44.97,0:09:47.86,Default-Movie,,0,0,0,,I'm just a bunny girl who happened along!
+Dialogue: 0,0:09:47.86,0:09:49.35,Default-Movie,,0,0,0,,That's all.
+Dialogue: 0,0:09:49.35,0:09:50.73,Default-Movie,,0,0,0,,Goodbye now!
+Dialogue: 0,0:09:57.62,0:09:59.60,Default-Movie,,0,0,0,,Who is she?
+Dialogue: 0,0:10:00.28,0:10:04.77,Default-Movie,,0,0,0,,{\i1}With a forced look of wonder on his face, Itsuki watched Mikuru leave.
+Dialogue: 0,0:10:04.77,0:10:06.63,Default-Movie,,0,0,0,,{\i1}And what's with this pan up?
+Dialogue: 0,0:10:07.09,0:10:09.88,Default-Movie,,0,0,0,,{\i1}And once again,\N a number of scenes are omitted.
+Dialogue: 0,0:10:09.88,0:10:11.76,Default-Movie,,0,0,0,,{\i1}Various things happened afterwards...
+Dialogue: 0,0:10:11.76,0:10:14.36,Default-Movie,,0,0,0,,{\i1}and they found themselves in battle again.
+Dialogue: 0,0:10:14.36,0:10:15.01,Default-Movie,,0,0,0,,{\i1}Maybe.
+Dialogue: 0,0:10:15.53,0:10:19.00,Default-Movie,,0,0,0,,Th-That isn't enough to make me give up!
+Dialogue: 0,0:10:19.00,0:10:21.39,Default-Movie,,0,0,0,,E-Evil alien, Yuki-san!
+Dialogue: 0,0:10:22.08,0:10:26.08,Default-Movie,,0,0,0,,Quietly leave Earth at once!
+Dialogue: 0,0:10:29.45,0:10:32.42,Default-Movie,,0,0,0,,You should be the one\N to vanish from this time.
+Dialogue: 0,0:10:33.00,0:10:35.44,Default-Movie,,0,0,0,,He will fall into our hands.
+Dialogue: 0,0:10:36.16,0:10:38.87,Default-Movie,,0,0,0,,He is valuable to us.
+Dialogue: 0,0:10:38.87,0:10:42.71,Default-Movie,,0,0,0,,Thus, we will start by invading Earth.
+Dialogue: 0,0:10:42.98,0:10:45.39,Default-Movie,,0,0,0,,I-I won't let you do that!
+Dialogue: 0,0:10:45.70,0:10:47.66,Default-Movie,,0,0,0,,Even if it costs me my life!
+Dialogue: 0,0:10:48.25,0:10:51.44,Default-Movie,,0,0,0,,Then we shall take your life.
+Dialogue: 0,0:11:02.95,0:11:03.96,Default-Movie,,0,0,0,,Tsuruya-san!
+Dialogue: 0,0:11:03.96,0:11:05.58,Default-Movie,,0,0,0,,Not you, too!
+Dialogue: 0,0:11:05.93,0:11:07.63,Default-Movie,,0,0,0,,Come to your senses!
+Dialogue: 0,0:11:10.69,0:11:12.87,Default-Movie,,0,0,0,,It's hard to take you seriously in that outfit...
+Dialogue: 0,0:11:14.69,0:11:16.46,Default-Movie,,0,0,0,,Sorry, Mikuru.
+Dialogue: 0,0:11:16.46,0:11:18.52,Default-Movie,,0,0,0,,I'm being mind-controlled, you see.
+Dialogue: 0,0:11:19.35,0:11:21.16,Default-Movie,,0,0,0,,Really, I'm sorry.
+Dialogue: 0,0:11:22.61,0:11:27.27,Default-Movie,,0,0,0,,{\an8\i1}That Starring Inferno wand sent out magic or electromagnetic waves or something,
+Dialogue: 0,0:11:22.71,0:11:24.67,Default-Movie,,0,0,0,,Now, Mikuru.
+Dialogue: 0,0:11:24.67,0:11:27.49,Default-Movie,,0,0,0,,Prepare yourself.
+Dialogue: 0,0:11:27.27,0:11:32.32,Default-Movie,,0,0,0,,{\an8\i1}and turned Tsuruya-san and the other two into mind-controlled puppets.
+Dialogue: 0,0:11:32.32,0:11:33.97,Default-Movie,,0,0,0,,{\an8\i1}Now Mikuru cannot fight back.
+Dialogue: 0,0:11:33.97,0:11:35.01,Default-Movie,,0,0,0,,{\an8\i1}What will you do, Mikuru?
+Dialogue: 0,0:11:38.43,0:11:39.75,Default-Movie,,0,0,0,,{\i1}She couldn't do anything at all.
+Dialogue: 0,0:11:41.14,0:11:42.22,Default-Movie,,0,0,0,,What is the matter?
+Dialogue: 0,0:11:43.43,0:11:44.74,Default-Movie,,0,0,0,,Grab my hand.
+Dialogue: 0,0:11:44.74,0:11:45.68,Default-Movie,,0,0,0,,Calm down.
+Dialogue: 0,0:11:47.04,0:11:51.42,Default-Movie,,0,0,0,,{\i1}By the way, where was Itsuki before he suddenly showed up?
+Dialogue: 0,0:11:51.42,0:11:53.66,Default-Movie,,0,0,0,,{\i1}I get the feeling he was accidentally on screen a while ago.
+Dialogue: 0,0:11:55.02,0:11:56.65,Default-Movie,,0,0,0,,It was cold...
+Dialogue: 0,0:11:57.34,0:12:00.49,Default-Movie,,0,0,0,,What were you doing in this place?
+Dialogue: 0,0:12:02.41,0:12:03.31,Default-Movie,,0,0,0,,Um...
+Dialogue: 0,0:12:03.66,0:12:06.51,Default-Movie,,0,0,0,,A bad person threw me into the lake, and...
+Dialogue: 0,0:12:07.31,0:12:09.30,Default-Movie,,0,0,0,,You're supposed to faint!
+Dialogue: 0,0:12:11.62,0:12:13.29,Default-Movie,,0,0,0,,Get a hold of yourself.
+Dialogue: 0,0:12:13.29,0:12:15.10,Default-Movie,,0,0,0,,{\i1}Normally, one would call an ambulance
+Dialogue: 0,0:12:15.10,0:12:18.23,Default-Movie,,0,0,0,,{\i1}or ask for help from\N one of the nearby residents,
+Dialogue: 0,0:12:18.23,0:12:22.75,Default-Movie,,0,0,0,,{\i1}but this particular boy decided to carry the unconscious, innocent girl...
+Dialogue: 0,0:12:22.75,0:12:25.22,Default-Movie,,0,0,0,,{\i1}And where the hell\N are you taking her, bastard?
+Dialogue: 0,0:12:25.22,0:12:30.41,Default-Movie,,0,0,0,,{\i1}First of all, where did Yuki and those others disappear to without delivering the final blow?
+Dialogue: 0,0:12:30.84,0:12:34.54,Default-Movie,,0,0,0,,{\i1}Leaving various mysteries and inconsistencies completely unaddressed,
+Dialogue: 0,0:12:34.54,0:12:37.15,Default-Movie,,0,0,0,,{\i1}this story has finally reached\N the midway point.
+Dialogue: 0,0:12:37.15,0:12:37.79,Default-Movie,,0,0,0,,{\i1}Wait.
+Dialogue: 0,0:12:37.79,0:12:39.48,Default-Movie,,0,0,0,,{\i1}It's only half over?
+Dialogue: 0,0:12:45.28,0:12:47.84,Default-Movie,,0,0,0,,{\i1}This appears to be Itsuki's home.
+Dialogue: 0,0:12:48.20,0:12:54.04,Default-Movie,,0,0,0,,{\i1}What I really want to know is why Mikuru is being carried in that suggestive state of dress.
+Dialogue: 0,0:12:54.04,0:12:55.80,Default-Movie,,0,0,0,,{\i1}Perhaps, while she was unconscious,
+Dialogue: 0,0:12:55.80,0:12:58.76,Default-Movie,,0,0,0,,{\i1}Itsuki gave Mikuru a bath?!
+Dialogue: 0,0:12:58.76,0:13:00.03,Default-Movie,,0,0,0,,{\i1}Yes! That has to be it!
+Dialogue: 0,0:13:00.36,0:13:02.18,Default-Movie,,0,0,0,,{\i1}If that were the case, each one of us
+Dialogue: 0,0:13:02.18,0:13:06.16,Default-Movie,,0,0,0,,{\i1}would feel our doubt transform into rage and then into murderous intent,
+Dialogue: 0,0:13:06.16,0:13:08.86,Default-Movie,,0,0,0,,{\i1}but for now, let us suppress\N those boiling feelings
+Dialogue: 0,0:13:08.86,0:13:10.85,Default-Movie,,0,0,0,,{\i1}and not think too much about the matter.
+Dialogue: 0,0:13:10.85,0:13:12.68,Default-Movie,,0,0,0,,{\i1}There is no way a person on screen
+Dialogue: 0,0:13:12.68,0:13:16.48,Default-Movie,,0,0,0,,{\i1}would act in such a realistic manner as we are imagining.
+Dialogue: 0,0:13:24.73,0:13:25.38,Default-Movie,,0,0,0,,{\i1}Wait.
+Dialogue: 0,0:13:25.38,0:13:27.11,Default-Movie,,0,0,0,,{\i1}What's this out of the blue?
+Dialogue: 0,0:13:27.11,0:13:28.86,Default-Movie,,0,0,0,,{\i1}If your face gets any closer,
+Dialogue: 0,0:13:28.86,0:13:32.29,Default-Movie,,0,0,0,,{\i1}somebody who isn't supposed to be in this scene is going to walk over and kick your ass! Hey!
+Dialogue: 0,0:13:32.79,0:13:34.08,Default-Movie,,0,0,0,,Halt.
+Dialogue: 0,0:13:36.09,0:13:37.57,Default-Movie,,0,0,0,,Koizumi Itsuki.
+Dialogue: 0,0:13:38.02,0:13:40.77,Default-Movie,,0,0,0,,You should not choose her.
+Dialogue: 0,0:13:41.44,0:13:47.88,Default-Movie,,0,0,0,,Your power will be validated after becoming one with mine.
+Dialogue: 0,0:13:48.63,0:13:49.30,Default-Movie,,0,0,0,,What?
+Dialogue: 0,0:13:49.30,0:13:50.89,Default-Movie,,0,0,0,,Whatever do you mean?
+Dialogue: 0,0:13:50.89,0:13:54.10,Default-Movie,,0,0,0,,{\i1}Shouldn't you first be surprised about Yuki showing up in the window?
+Dialogue: 0,0:13:54.56,0:13:59.32,Default-Movie,,0,0,0,,All I can say now is that you have two choices before you.
+Dialogue: 0,0:13:59.32,0:14:03.76,Default-Movie,,0,0,0,,You can join me in advancing this universe towards its true form,
+Dialogue: 0,0:14:03.76,0:14:07.21,Default-Movie,,0,0,0,,or join with her and pluck out the possibilities of the future.
+Dialogue: 0,0:14:08.64,0:14:11.41,Default-Movie,,0,0,0,,{\i1}Itsuki was deeply troubled.
+Dialogue: 0,0:14:11.41,0:14:13.20,Default-Movie,,0,0,0,,{\i1}However, Nagato's...
+Dialogue: 0,0:14:13.20,0:14:16.34,Default-Movie,,0,0,0,,{\i1}I mean, Yuki's words were directed at Itsuki, right?
+Dialogue: 0,0:14:16.98,0:14:18.51,Default-Movie,,0,0,0,,I see.
+Dialogue: 0,0:14:18.51,0:14:19.94,Default-Movie,,0,0,0,,In any case, he...
+Dialogue: 0,0:14:19.94,0:14:22.19,Default-Movie,,0,0,0,,No. In this scene, it would be me.
+Dialogue: 0,0:14:22.19,0:14:24.28,Default-Movie,,0,0,0,,I am the key, correct?
+Dialogue: 0,0:14:24.28,0:14:27.19,Default-Movie,,0,0,0,,And that key itself is unable to affect anything.
+Dialogue: 0,0:14:27.19,0:14:30.92,Default-Movie,,0,0,0,,The key is merely a means to open the door.
+Dialogue: 0,0:14:30.92,0:14:34.06,Default-Movie,,0,0,0,,When the door is opened,\N something will change.
+Dialogue: 0,0:14:34.06,0:14:36.08,Default-Movie,,0,0,0,,Most likely, what will change is...
+Dialogue: 0,0:14:39.20,0:14:41.40,Default-Movie,,0,0,0,,I understand, Yuki-san.
+Dialogue: 0,0:14:41.40,0:14:44.20,Default-Movie,,0,0,0,,However, I currently do not have the right to decide.
+Dialogue: 0,0:14:44.20,0:14:47.62,Default-Movie,,0,0,0,,I believe that it is too early to make a choice.
+Dialogue: 0,0:14:47.93,0:14:50.91,Default-Movie,,0,0,0,,Can we put this matter on hold?
+Dialogue: 0,0:14:50.91,0:14:54.35,Default-Movie,,0,0,0,,We still need time to think.
+Dialogue: 0,0:14:54.83,0:14:57.60,Default-Movie,,0,0,0,,If you are willing to tell the whole truth, however,
+Dialogue: 0,0:14:57.60,0:14:58.75,Default-Movie,,0,0,0,,it's a different story.
+Dialogue: 0,0:14:59.44,0:15:01.92,Default-Movie,,0,0,0,,The time for that will come in the near future.
+Dialogue: 0,0:15:02.58,0:15:05.31,Default-Movie,,0,0,0,,However, it is certain that the time is not now.
+Dialogue: 0,0:15:05.85,0:15:10.83,Default-Movie,,0,0,0,,We have a custom of considering a lack of information a critical flaw.
+Dialogue: 0,0:15:11.53,0:15:16.79,Default-Movie,,0,0,0,,The potential stages will be unable to proceed in a clear fashion.
+Dialogue: 0,0:15:16.79,0:15:18.79,Default-Movie,,0,0,0,,{\i1}Foreshadowing tends to sound dramatic.
+Dialogue: 0,0:15:18.79,0:15:20.95,Default-Movie,,0,0,0,,{\i1}It was still an incomprehensible conversation,
+Dialogue: 0,0:15:20.95,0:15:25.24,Default-Movie,,0,0,0,,{\i1}but Itsuki and Yuki seemed to reach some kind of mutual understanding for some reason.
+Dialogue: 0,0:15:27.79,0:15:32.27,Default-Movie,,0,0,0,,Th-This model shop was apparently opened last year
+Dialogue: 0,0:15:32.27,0:15:35.97,Default-Movie,,0,0,0,,after Yamatsuchi Keiji (28) escaped his life as a white-collar worker!
+Dialogue: 0,0:15:36.73,0:15:40.55,Default-Movie,,0,0,0,,It coincided with his hobby,\N so he just went for it!
+Dialogue: 0,0:15:41.20,0:15:44.97,Default-Movie,,0,0,0,,S-Sure enough, he hasn't experienced the sales growth he'd like...
+Dialogue: 0,0:15:45.38,0:15:46.04,Default-Movie,,0,0,0,,Um...
+Dialogue: 0,0:15:46.04,0:15:54.50,Default-Movie,,0,0,0,,Growth for this year's first quarter is about eighty percent of what it was last year apparently,
+Dialogue: 0,0:15:54.50,0:15:57.37,Default-Movie,,0,0,0,,so everyone be sure to stop by!
+Dialogue: 0,0:16:01.26,0:16:02.58,Default-Movie,,0,0,0,,You want me to hold it?
+Dialogue: 0,0:16:09.44,0:16:12.32,Default-Movie,,0,0,0,,Y-You mustn't fire this at people!
+Dialogue: 0,0:16:12.32,0:16:14.89,Default-Movie,,0,0,0,,Settle for shooting empty cans and such!
+Dialogue: 0,0:16:15.71,0:16:16.75,Default-Movie,,0,0,0,,You want me to shoot?
+Dialogue: 0,0:16:22.31,0:16:26.52,Default-Movie,,0,0,0,,{\i1}Well, the story's pretty much disappeared at this point,
+Dialogue: 0,0:16:26.52,0:16:28.17,Default-Movie,,0,0,0,,{\i1}but here's some unexpected development!
+Dialogue: 0,0:16:28.47,0:16:31.79,Default-Movie,,0,0,0,,{\i1}Mikuru and Itsuki have begun living together.
+Dialogue: 0,0:16:31.79,0:16:36.21,Default-Movie,,0,0,0,,{\i1}A development into a newlyweds story that makes you wonder
+Dialogue: 0,0:16:36.21,0:16:38.11,Default-Movie,,0,0,0,,{\i1}what the sci-fi battles before were about.
+Dialogue: 0,0:16:38.11,0:16:39.63,Default-Movie,,0,0,0,,{\i1}With arousing situations at every corner,
+Dialogue: 0,0:16:39.63,0:16:43.32,Default-Movie,,0,0,0,,{\i1}perhaps this is a quick way out of the rut in the plot.
+Dialogue: 0,0:16:45.61,0:16:48.07,Default-Movie,,0,0,0,,{\an8\i1}Whether or not that's the case, who is this?
+Dialogue: 0,0:16:45.84,0:16:47.24,Default-Movie,,0,0,0,,Come on, Shami.
+Dialogue: 0,0:16:47.24,0:16:48.72,Default-Movie,,0,0,0,,Say hi.
+Dialogue: 0,0:16:48.07,0:16:49.81,Default-Movie,,0,0,0,,{\an8\i1}Is she supposed to be Itsuki's little sister?
+Dialogue: 0,0:16:48.72,0:16:49.49,Default-Movie,,0,0,0,,Here!
+Dialogue: 0,0:16:49.81,0:16:53.08,Default-Movie,,0,0,0,,{\an8\i1}And wasn't this cat on Yuki's shoulder just a moment ago?
+Dialogue: 0,0:16:50.49,0:16:51.97,Default-Movie,,0,0,0,,I'm Shami!
+Dialogue: 0,0:16:51.97,0:16:53.08,Default-Movie,,0,0,0,,Nice to meet you!
+Dialogue: 0,0:16:53.90,0:16:55.87,Default-Movie,,0,0,0,,{\i1}On the other hand, Yuki refuses to lose.
+Dialogue: 0,0:16:55.87,0:16:58.55,Default-Movie,,0,0,0,,{\i1}What's this? She's transferred into Itsuki's high school.
+Dialogue: 0,0:17:00.93,0:17:03.13,Default-Movie,,0,0,0,,{\i1}Using sex appeal as the new strategy,
+Dialogue: 0,0:17:03.13,0:17:05.38,Default-Movie,,0,0,0,,{\i1}Yuki attempted to ensnare Itsuki.
+Dialogue: 0,0:17:05.38,0:17:10.21,Default-Movie,,0,0,0,,{\i1}However, is it just my imagination that it seems odd for her to use such a direct method?
+Dialogue: 0,0:17:17.06,0:17:20.02,Default-Movie,,0,0,0,,{\i1}Eventually, Mikuru transferred into the same high school.
+Dialogue: 0,0:17:23.16,0:17:26.08,Default-Movie,,0,0,0,,{\i1}We'll ignore the fact that if her role was to watch over him,
+Dialogue: 0,0:17:26.08,0:17:29.49,Default-Movie,,0,0,0,,{\i1}why didn't she sneak into the school in the first place?
+Dialogue: 0,0:17:29.49,0:17:33.25,Default-Movie,,0,0,0,,{\i1}Yuki and Mikuru's battle turned into that of an intense romantic comedy.
+Dialogue: 0,0:17:33.25,0:17:35.74,Default-Movie,,0,0,0,,{\i1}This is just a love triangle now.
+Dialogue: 0,0:17:38.82,0:17:40.41,Default-Movie,,0,0,0,,{\i1}Or so you would think, but...
+Dialogue: 0,0:17:40.41,0:17:43.32,Default-Movie,,0,0,0,,{\i1}It appears they had formed a truce while at school.
+Dialogue: 0,0:17:43.32,0:17:46.47,Default-Movie,,0,0,0,,{\i1}Or perhaps they both happened to remember their true duty.
+Dialogue: 0,0:17:46.47,0:17:49.88,Default-Movie,,0,0,0,,{\i1}They returned to their costume of combat waitress and alien magician
+Dialogue: 0,0:17:49.88,0:17:52.13,Default-Movie,,0,0,0,,{\i1}and continued their pedestrian battles.
+Dialogue: 0,0:17:52.13,0:17:54.46,Default-Movie,,0,0,0,,{\i1}Indeed, what will happen now?!
+Dialogue: 0,0:17:54.46,0:17:56.61,Default-Movie,,0,0,0,,{\i1}I'm the cameraman,\N and I haven't the slightest!
+Dialogue: 0,0:17:56.61,0:17:58.40,Default-Movie,,0,0,0,,{\i1}The suspense is killing me!
+Dialogue: 0,0:17:58.40,0:18:00.08,Default-Movie,,0,0,0,,{\i1}What a dramatic turn of events.
+Dialogue: 0,0:18:09.35,0:18:12.59,Default-Movie,,0,0,0,,{\i1}And so this incoherent story
+Dialogue: 0,0:18:12.59,0:18:14.82,Default-Movie,,0,0,0,,{\i1}takes an unnatural turn\N towards a conclusion.
+Dialogue: 0,0:18:15.31,0:18:17.28,Default-Movie,,0,0,0,,{\i1}The director of this film
+Dialogue: 0,0:18:17.28,0:18:21.17,Default-Movie,,0,0,0,,{\i1}probably thought that there should be an ending, regardless of what the ending was.
+Dialogue: 0,0:18:21.17,0:18:23.27,Default-Movie,,0,0,0,,{\i1}Though I get the feeling that it's a bit late.
+Dialogue: 0,0:18:23.27,0:18:24.33,Default-Movie,,0,0,0,,{\i1}At any rate,
+Dialogue: 0,0:18:24.33,0:18:26.36,Default-Movie,,0,0,0,,{\i1}Yuki has challenged her to a final battle.
+Dialogue: 0,0:18:26.36,0:18:27.61,Default-Movie,,0,0,0,,I see!
+Dialogue: 0,0:18:27.61,0:18:29.34,Default-Movie,,0,0,0,,{\i1}What did she just see?
+Dialogue: 0,0:18:30.19,0:18:31.69,Default-Movie,,0,0,0,,What's up, Mikuru?
+Dialogue: 0,0:18:31.69,0:18:34.75,Default-Movie,,0,0,0,,You look like you're being stalked by some old geezer.
+Dialogue: 0,0:18:34.75,0:18:37.19,Default-Movie,,0,0,0,,Did Mizumushi just fire you or something?
+Dialogue: 0,0:18:39.17,0:18:41.36,Default-Movie,,0,0,0,,The time has finally come!
+Dialogue: 0,0:18:41.84,0:18:45.31,Default-Movie,,0,0,0,,I must go to the final battle!
+Dialogue: 0,0:18:46.18,0:18:48.10,Default-Movie,,0,0,0,,That sounds amazing.
+Dialogue: 0,0:18:48.10,0:18:49.81,Default-Movie,,0,0,0,,We're counting on you, Mikuru.
+Dialogue: 0,0:18:49.81,0:18:50.78,Default-Movie,,0,0,0,,Earth is in your ha—
+Dialogue: 0,0:18:51.54,0:18:54.93,Default-Movie,,0,0,0,,{\an8\i1}I'm finding that I have to clear things up quite often.
+Dialogue: 0,0:18:53.78,0:18:55.08,Default-Movie,,0,0,0,,I'll do my best...
+Dialogue: 0,0:18:54.93,0:18:56.62,Default-Movie,,0,0,0,,{\an8\i1}It's quite natural to think
+Dialogue: 0,0:18:56.62,0:19:00.74,Default-Movie,,0,0,0,,{\an8\i1}that Mikuru and Tsuruya-san met each other after Mikuru transferred,
+Dialogue: 0,0:19:00.74,0:19:06.48,Default-Movie,,0,0,0,,{\an8\i1}so having Tsuruya-san appear in that lake scene was obviously a production mistake.
+Dialogue: 0,0:19:06.48,0:19:08.80,Default-Movie,,0,0,0,,{\an8\i1}Also, when unable to transition into the next scene,
+Dialogue: 0,0:19:08.80,0:19:10.12,Default-Movie,,0,0,0,,{\an8\i1}why not do a shot of the sky?
+Dialogue: 0,0:19:11.23,0:19:13.91,Default-Movie,,0,0,0,,{\i1}And so, this is finally the climax scene.
+Dialogue: 0,0:19:14.77,0:19:18.05,Default-Movie,,0,0,0,,Why don't we settle this once and for all?
+Dialogue: 0,0:19:18.43,0:19:22.31,Default-Movie,,0,0,0,,We do not have much time remaining.
+Dialogue: 0,0:19:22.31,0:19:25.44,Default-Movie,,0,0,0,,We must end this before\N our lunch break is over.
+Dialogue: 0,0:19:25.74,0:19:28.16,Default-Movie,,0,0,0,,I must concur on that point,
+Dialogue: 0,0:19:28.16,0:19:32.54,Default-Movie,,0,0,0,,but Itsuki-kun will definitely pick me!
+Dialogue: 0,0:19:33.74,0:19:35.82,Default-Movie,,0,0,0,,I have faith in him!
+Dialogue: 0,0:19:35.82,0:19:40.65,Default-Movie,,0,0,0,,Unfortunately, I have no intention of respecting his personal wishes.
+Dialogue: 0,0:19:40.99,0:19:43.40,Default-Movie,,0,0,0,,I shall take his power.
+Dialogue: 0,0:19:43.40,0:19:48.09,Default-Movie,,0,0,0,,{\i1}In that case, why don't you go capture Itsuki right away, or am I the only one who can see that?
+Dialogue: 0,0:19:48.09,0:19:50.07,Default-Movie,,0,0,0,,I won't let you!
+Dialogue: 0,0:19:50.07,0:19:53.92,Default-Movie,,0,0,0,,That is why I have come from the future!
+Dialogue: 0,0:20:18.16,0:20:19.57,Default-Movie,,0,0,0,,Hey, Mikuru-chan!
+Dialogue: 0,0:20:19.57,0:20:20.84,Default-Movie,,0,0,0,,Fight back! Fight back!
+Dialogue: 0,0:20:20.84,0:20:21.66,Default-Movie,,0,0,0,,Hey! What do you think you're—
+Dialogue: 0,0:20:21.92,0:20:24.04,Default-Movie,,0,0,0,,{\i1}Completely ignoring\N the lecturing of the teachers
+Dialogue: 0,0:20:24.04,0:20:26.25,Default-Movie,,0,0,0,,{\i1}who came running upon hearing fireworks and firecrackers,
+Dialogue: 0,0:20:26.25,0:20:28.37,Default-Movie,,0,0,0,,{\i1}Mikuru was finally cornered.
+Dialogue: 0,0:20:30.04,0:20:31.59,Default-Movie,,0,0,0,,It's really high...
+Dialogue: 0,0:20:32.29,0:20:34.65,Default-Movie,,0,0,0,,All things must come to an end.
+Dialogue: 0,0:20:34.99,0:20:36.67,Default-Movie,,0,0,0,,Accept your fate.
+Dialogue: 0,0:20:38.24,0:20:41.60,Default-Movie,,0,0,0,,{\i1}Yuki's finishing blow strikes Mikuru.
+Dialogue: 0,0:20:41.60,0:20:43.86,Default-Movie,,0,0,0,,{\i1}The effects apparently are not working,
+Dialogue: 0,0:20:43.86,0:20:46.25,Default-Movie,,0,0,0,,{\i1}but there aren't any scenes left to raise the tension,
+Dialogue: 0,0:20:46.25,0:20:48.40,Default-Movie,,0,0,0,,{\i1}so please use your imagination\N to cover the rest!
+Dialogue: 0,0:20:48.40,0:20:49.88,Default-Movie,,0,0,0,,{\i1}She is in a desperate situation!
+Dialogue: 0,0:20:49.88,0:20:51.30,Default-Movie,,0,0,0,,{\i1}What will happen to Mikuru?!
+Dialogue: 0,0:20:55.56,0:20:56.86,Default-Movie,,0,0,0,,Are you okay?
+Dialogue: 0,0:20:57.30,0:20:59.53,Default-Movie,,0,0,0,,Yuki-san. Please stop this.
+Dialogue: 0,0:21:01.42,0:21:03.42,Default-Movie,,0,0,0,,There is no need to consider his words.
+Dialogue: 0,0:21:03.42,0:21:06.90,Default-Movie,,0,0,0,,Why don't you just take control of his mind?
+Dialogue: 0,0:21:03.73,0:21:05.54,Default-Movie,,0,0,0,,{\an8}Hey, Shamisen! Stop talking!
+Dialogue: 0,0:21:05.54,0:21:06.86,Default-Movie,,0,0,0,,{\an8}Hey! Stop!
+Dialogue: 0,0:21:06.90,0:21:08.56,Default-Movie,,0,0,0,,From my observations,
+Dialogue: 0,0:21:08.56,0:21:11.55,Default-Movie,,0,0,0,,you possess the ability to do just that.
+Dialogue: 0,0:21:12.88,0:21:14.64,Default-Movie,,0,0,0,,That was ventriloquism.
+Dialogue: 0,0:21:16.57,0:21:19.36,Default-Movie,,0,0,0,,Take this, Koizumi Itsuki.
+Dialogue: 0,0:21:19.36,0:21:23.09,Default-Movie,,0,0,0,,I shall take control of your will.
+Dialogue: 0,0:21:24.93,0:21:25.64,Default-Movie,,0,0,0,,Very well!
+Dialogue: 0,0:21:29.81,0:21:30.74,Default-Movie,,0,0,0,,No regrets.
+Dialogue: 0,0:21:30.74,0:21:32.14,Default-Movie,,0,0,0,,Meow!
+Dialogue: 0,0:21:36.48,0:21:38.69,Default-Movie,,0,0,0,,It's over, Asahina-san.
+Dialogue: 0,0:21:43.10,0:21:46.86,Default-Movie,,0,0,0,,{\i1}Itsuki was awakened\N to his logic-defying power,
+Dialogue: 0,0:21:46.86,0:21:50.12,Default-Movie,,0,0,0,,{\i1}and Yuki was sent flying\N into the depths of space.
+Dialogue: 0,0:21:50.12,0:21:52.19,Default-Movie,,0,0,0,,{\i1}Peace had returned to the world.
+Dialogue: 0,0:21:52.19,0:21:53.84,Default-Movie,,0,0,0,,{\i1}Thank you, Asahina Mikuru.
+Dialogue: 0,0:21:53.84,0:21:55.72,Default-Movie,,0,0,0,,{\i1}Thank you, Koizumi Itsuki.
+Dialogue: 0,0:21:55.72,0:21:58.34,Default-Movie,,0,0,0,,{\i1}All's well that ends well.
+Dialogue: 0,0:21:59.48,0:22:01.56,Default-Movie,,0,0,0,,{\i1}Wait, we're ending with a pan up, too?
+Dialogue: 1,0:22:08.56,0:22:10.78,Default-Movie,,0,0,0,,{\i1\an8}This story is a work of fiction.
+Dialogue: 1,0:22:10.78,0:22:13.26,Default-Movie,,0,0,0,,{\i1\an8}There is no relation to any real people, organizations, events,
+Dialogue: 1,0:22:13.26,0:22:17.13,Default-Movie,,0,0,0,,{\i1\an8}or other names and phenomena.
+Dialogue: 1,0:22:17.13,0:22:18.25,Default-Movie,,0,0,0,,{\i1\an8}It's all made up.
+Dialogue: 1,0:22:18.62,0:22:22.00,Default-Movie,,1,1,0,,{\i1\an8}If anything seems familiar, it's just your imagination.
+Dialogue: 0,0:22:22.58,0:22:24.04,Default-Movie,,0,0,0,,{\i1\an8}The commercials are an exception.
+Dialogue: 0,0:22:24.04,0:22:27.13,Default-Movie,,0,0,0,,{\i1\an8}Here's a shout-out to Ohmori Electronics and Yamatsuchi Model Shop!
+Dialogue: 0,0:22:27.13,0:22:29.05,Default-Movie,,0,0,0,,{\i1\an8}Give them lots of business!
+Dialogue: 0,0:22:30.41,0:22:31.80,Default-Movie,,0,0,0,,{\i1\an8}Say it again?
+Dialogue: 0,0:22:32.54,0:22:34.89,Default-Movie,,0,0,0,,{\i1\an8}This story is a work of fiction.
+Dialogue: 0,0:22:34.89,0:22:37.75,Default-Movie,,1,1,0,,{\i1\an8}There is no relation to any real people, organizations...
+Dialogue: 0,0:22:37.75,0:22:39.03,Default-Movie,,0,0,0,,{\i1\an8}Say, Kyon.
+Dialogue: 0,0:22:39.03,0:22:41.66,Default-Movie,,0,0,0,,{\i1\an8}Why do I have to say this?
+Dialogue: 0,0:22:41.11,0:22:42.35,Default,,0,0,0,,It's done!
+Dialogue: 0,0:22:41.66,0:22:43.06,Default-Movie,,0,0,0,,{\i1\an8}Isn't it obvious?
+Dialogue: 0,0:22:47.42,0:22:48.76,Default,,0,0,0,,It's really well done!
+Dialogue: 0,0:22:49.14,0:22:51.98,Default,,0,0,0,,Nothing is impossible for the SOS Brigade!
+Dialogue: 0,0:22:51.98,0:22:53.42,Default,,0,0,0,,Isn't that right, Kyon?
+Dialogue: 0,0:22:53.71,0:22:56.32,Default,,0,0,0,,{\i1}Are you planning on showing this to the public?
+Dialogue: 0,0:22:57.01,0:23:01.23,Default,,0,0,0,,You'll all be getting a bonus once the festival prize is ours!
+Dialogue: 0,0:23:01.23,0:23:03.00,Default,,0,0,0,,Maybe we should have charged viewers...
+Dialogue: 0,0:23:03.00,0:23:05.17,Default,,0,0,0,,Perhaps I could go negotiate with the sponsors now.
+Dialogue: 0,0:23:05.17,0:23:07.19,Default,,0,0,0,,We could recover all production costs
+Dialogue: 0,0:23:05.85,0:23:09.42,Default,,0,0,0,,{\i1\an8}Time to just forget about the festival and go to sleep somewhere.
+Dialogue: 0,0:23:07.19,0:23:09.97,Default,,0,0,0,,or even earn enough to cover the next movie!
+Dialogue: 0,0:23:09.97,0:23:10.95,Default,,0,0,0,,Right, Kyon?
+Dialogue: 0,0:00:10.49,0:00:10.74,Haruhi00FilmCred,,0,0,0,,{\move(845.091,388.8,333.091,388.8)\be1\clip(0,0,872,576)}Asahina Mikuru
+Dialogue: 0,0:00:10.49,0:00:10.74,Haruhi00FilmCred,,0,0,0,,{\move(1120,432,634.182,432)\fs40.8\clip(0,0,872,576)\be1}Asahina Mikuru
+Dialogue: 0,0:00:10.74,0:00:14.95,Haruhi00FilmCred,,0,0,0,,{\pos(286.545,388.8)\be1}Asahina Mikuru
+Dialogue: 0,0:00:10.74,0:00:14.95,Haruhi00FilmCred,,0,0,0,,{\pos(574.545,432)\fs40.8\be1}Asahina Mikuru
+Dialogue: 0,0:00:15.08,0:00:15.33,Haruhi00FilmCred,,0,0,0,,{\move(845.091,398.4,333.091,398.4)\be1\clip(0,0,872,576)}Koizumi Itsuki
+Dialogue: 0,0:00:15.08,0:00:15.33,Haruhi00FilmCred,,0,0,0,,{\move(1079.273,441.6,586.182,441.6)\fs40.8\clip(0,0,872,576)\be1}Koizumi Itsuki
+Dialogue: 0,0:00:15.33,0:00:18.53,Haruhi00FilmCred,,0,0,0,,{\pos(286.545,398.4)\be1}Koizumi Itsuki
+Dialogue: 0,0:00:15.33,0:00:18.53,Haruhi00FilmCred,,0,0,0,,{\pos(530.909,441.6)\fs40.8\be1}Koizumi Itsuki
+Dialogue: 0,0:00:19.08,0:00:19.33,Haruhi00FilmCred,,0,0,0,,{\move(855.273,384,375.273,384)\be1\clip(0,0,872,576)}Nagato Yuki
+Dialogue: 0,0:00:19.08,0:00:19.33,Haruhi00FilmCred,,0,0,0,,{\move(1050.182,429.6,574.545,429.6)\fs40.8\clip(0,0,872,576)\be1}Nagato Yuki
+Dialogue: 0,0:00:19.33,0:00:23.54,Haruhi00FilmCred,,0,0,0,,{\pos(325.818,384)\be1}Nagato Yuki
+Dialogue: 0,0:00:19.33,0:00:23.54,Haruhi00FilmCred,,0,0,0,,{\pos(523.636,429.6)\fs40.8\be1}Nagato Yuki
+Dialogue: 0,0:00:58.91,0:00:59.20,Haruhi00FilmCred,,0,0,0,,{\move(848,418.8,299.636,418.8)\be1\clip(0,0,872,576)}Planning
+Dialogue: 0,0:00:58.91,0:00:59.20,Haruhi00FilmCred,,0,0,0,,{\move(1042.909,415.2,494.545,415.2)\fs40.8\clip(0,0,872,576)\be1}Suzumiya Haruhi
+Dialogue: 0,0:00:59.20,0:01:05.13,Haruhi00FilmCred,,0,0,0,,{\pos(250.182,418.8)\be1}Planning
+Dialogue: 0,0:00:59.20,0:01:05.13,Haruhi00FilmCred,,0,0,0,,{\pos(443.636,415.2)\fs40.8\be1}Suzumiya Haruhi
+Dialogue: 0,0:01:05.63,0:01:05.92,Haruhi00FilmCred,,0,0,0,,{\move(868.364,418.8,304,418.8)\be1\clip(0,0,872,576)}Scenario
+Dialogue: 0,0:01:05.63,0:01:05.92,Haruhi00FilmCred,,0,0,0,,{\move(1058.909,415.2,498.909,415.2)\fs40.8\clip(0,0,872,576)\be1}Suzumiya Haruhi
+Dialogue: 0,0:01:05.92,0:01:10.26,Haruhi00FilmCred,,0,0,0,,{\pos(250.182,418.8)\be1}Scenario
+Dialogue: 0,0:01:05.92,0:01:10.26,Haruhi00FilmCred,,0,0,0,,{\pos(443.636,415.2)\fs40.8\be1}Suzumiya Haruhi
+Dialogue: 0,0:01:10.75,0:01:11.04,Haruhi00FilmCred,,0,0,0,,{\move(853.818,418.8,311.273,418.8)\be1\clip(0,0,872,576)}Direction
+Dialogue: 0,0:01:10.75,0:01:11.04,Haruhi00FilmCred,,0,0,0,,{\move(1054.545,415.2,504.727,415.2)\fs40.8\clip(0,0,872,576)\be1}Suzumiya Haruhi
+Dialogue: 0,0:01:11.05,0:01:15.10,Haruhi00FilmCred,,0,0,0,,{\pos(250.182,418.8)\be1}Direction
+Dialogue: 0,0:01:11.05,0:01:15.10,Haruhi00FilmCred,,0,0,0,,{\pos(445.091,415.2)\fs40.8\be1}Suzumiya Haruhi
+Dialogue: 0,0:01:15.47,0:01:15.84,Haruhi00FilmCred,,0,0,0,,{\move(853.818,438,274.909,438)\be1\clip(0,0,872,576)}Other Menial Tasks
+Dialogue: 0,0:01:15.47,0:01:15.84,Haruhi00FilmCred,,0,0,0,,{\move(1237.818,434.4,661.818,434.4)\fs40.8\clip(0,0,872,576)\be1}Kyon
+Dialogue: 0,0:01:15.84,0:01:19.60,Haruhi00FilmCred,,0,0,0,,{\pos(229.818,438)\be1}Other Menial Tasks
+Dialogue: 0,0:01:15.84,0:01:19.60,Haruhi00FilmCred,,0,0,0,,{\pos(616.727,434.4)\fs40.8\be1}Kyon
+Dialogue: 0,0:01:22.64,0:01:22.93,Haruhi00FilmCred,,0,0,0,,{\move(910.545,418.8,369.455,418.8)\be1\clip(0,0,872,576)}Production
+Dialogue: 0,0:01:22.64,0:01:22.93,Haruhi00FilmCred,,0,0,0,,{\move(1105.455,415.2,565.818,415.2)\fs40.8\clip(0,0,872,576)\be1}SOS Brigade
+Dialogue: 0,0:01:22.93,0:01:25.00,Haruhi00FilmCred,,0,0,0,,{\pos(306.909,418.8)\be1}Production
+Dialogue: 0,0:01:22.93,0:01:25.00,Haruhi00FilmCred,,0,0,0,,{\pos(504.727,415.2)\fs40.8\be1}SOS Brigade
+Dialogue: 0,0:01:25.48,0:01:25.76,Haruhi00FilmCred,,0,0,0,,{\move(855.273,418.8,308.364,418.8)\be1\clip(0,0,872,576)}Director
+Dialogue: 0,0:01:25.48,0:01:25.76,Haruhi00FilmCred,,0,0,0,,{\move(1048.727,415.2,503.273,415.2)\fs40.8\clip(0,0,872,576)\be1}Suzumiya Haruhi
+Dialogue: 0,0:01:25.76,0:01:29.98,Haruhi00FilmCred,,0,0,0,,{\pos(251.636,418.8)\be1}Director
+Dialogue: 0,0:01:25.76,0:01:29.98,Haruhi00FilmCred,,0,0,0,,{\pos(446.545,415.2)\fs40.8\be1}Suzumiya Haruhi
+Dialogue: 0,0:22:06.97,0:22:16.02,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(493.091,612,493.091,-1.2)\fs24}Cast
+Dialogue: 0,0:22:07.76,0:22:16.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(568.727,612,568.727,-3.6)\fs26.4}Asahina Mikuru
+Dialogue: 0,0:22:07.76,0:22:16.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(341.818,619.2,341.818,3.6)}Asahina Mikuru
+Dialogue: 0,0:22:08.76,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(712.727,618,712.727,4.8)\fs26.4}Koizumi Itsuki
+Dialogue: 0,0:22:08.76,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(221.091,618,221.091,2.4)}Koizumi Itsuki
+Dialogue: 0,0:22:09.30,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(712.727,616.8,712.727,39.6)\fs26.4}Nagato Yuki
+Dialogue: 0,0:22:09.30,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(261.818,615.6,261.818,38.4)}Nagato Yuki
+Dialogue: 0,0:22:10.35,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(712.727,613.2,712.727,108)\fs26.4}Tsuruya-san
+Dialogue: 0,0:22:10.35,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(261.818,614.4,261.818,108)}Tsuruya-san
+Dialogue: 0,0:22:10.89,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(641.455,612,641.455,142.8)\fs26.4}Taniguchi
+Dialogue: 0,0:22:10.89,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(346.182,612,346.182,142.8)}Boy A
+Dialogue: 0,0:22:11.39,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(674.909,613.2,674.909,178.8)\fs26.4}Kunikida
+Dialogue: 0,0:22:11.39,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(346.182,613.2,346.182,178.8)}Boy B
+Dialogue: 0,0:22:12.39,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(568.727,606,568.727,237.6)\fs24}Kyon's Sister (debut)
+Dialogue: 0,0:22:12.39,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(362.182,606,362.182,237.6)\fs24}Itsuki's Sister
+Dialogue: 0,0:22:12.93,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(714.182,614.4,714.182,284.4)\fs21.6\fscx81.818}Morimura Kiyosumi
+Dialogue: 0,0:22:12.93,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(168.727,615.6,168.727,284.4)\fs19.2\fscx76.705}Morimura Kiyosumi-san
+Dialogue: 0,0:22:13.43,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(714.182,616.8,714.182,320.4)\fs21.6\fscx81.818}Suzuki Yuusuke
+Dialogue: 0,0:22:13.43,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(193.455,615.6,193.455,319.2)\fs19.2\fscx76.705}Suzuki Yuusuke-san
+Dialogue: 0,0:22:14.02,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(205.091,614.4,205.091,356.4)\fs26.4\fscx76.705}People of Iwaigawa
+Dialogue: 0,0:22:14.02,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(695.273,612,695.273,354)\fs26.4\fscx76.705}Shopping District
+Dialogue: 0,0:22:14.56,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(205.091,612,205.091,390)\fs26.4\fscx76.705}People of Iwaigawa
+Dialogue: 0,0:22:14.56,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(695.273,609.6,695.273,390)\fs26.4\fscx76.705}Neighborhood Ass.
+Dialogue: 0,0:22:15.06,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(282.182,613.2,282.182,426)\fs26.4\fscx76.705}Old Ladies
+Dialogue: 0,0:22:15.06,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(695.273,613.2,695.273,426)\fs26.4\fscx76.705}of Iwaigawa
+Dialogue: 0,0:22:16.06,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(414.545,649.2,414.545,529.2)}Cat
+Dialogue: 0,0:22:16.06,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(746.182,649.2,746.182,529.2)\fs28.8}Shamisen
+Dialogue: 0,0:22:17.06,0:22:17.81,Haruhi00FilmEndingCred,,0,0,0,,{\be1\move(488.727,609.6,488.727,555.6)\fs21.6}Staff
+Dialogue: 0,0:01:37.91,0:01:41.41,Haruhi00FilmTitle,,0,0,0,,{\3a&H00&\bord0.5\alpha&H00&\blur1\c&HFFFFFE&\an6\pos(857.44,547.93)}Iwaigawa Shopping District
+Dialogue: 0,0:01:37.91,0:01:41.41,Haruhi00FilmTitle,,0,0,0,,{\shad1.2\fs24\alpha&H00\4a&H44\bord2.04\1c&HA96957\3c&HD0D0D0\be1\pos(375.273,19.2)}Iwaigawa Shopping District
+Dialogue: 0,0:01:37.91,0:01:41.41,Haruhi00FilmTitle,,0,0,0,,{\bord1.2\fscy110\1c&HDED9DF\frx-10\frz15.5\be1\pos(449.455,436.8)}First Street
+Dialogue: 0,0:01:41.41,0:01:44.79,Haruhi00FilmTitle,,0,0,0,,{\3a&H00&\bord0.5\alpha&H00&\blur1\c&HFFFFFE&\an6\pos(857.44,547.93)}Morimura Fruits and Vegetables
+Dialogue: 0,0:02:55.42,0:03:01.36,Haruhi00FilmTitle,,0,0,0,,{\3a&H00&\bord0.5\alpha&H00&\blur1\c&HFFFFFE&\an6\pos(858.67,24.66)}Morimura Kiyosumi-san (46)
+Dialogue: 0,0:04:35.87,0:04:40.84,Haruhi00FilmTitle,,0,0,0,,{\3a&H00&\bord0.5\alpha&H00&\blur1\c&HFFFFFE&\an6\pos(852,28)}Kumai's Butcher Shop
+Dialogue: 0,0:04:40.84,0:04:46.85,Haruhi00FilmTitle,,0,0,0,,{\3a&H00&\bord0.5\alpha&H00&\blur1\c&HFFFFFE&\an6\pos(847.33,24.66)}Suzuki Stationery
+Dialogue: 0,0:04:46.85,0:04:53.56,Haruhi00FilmTitle,,0,0,0,,{\3a&H00&\bord0.5\alpha&H00&\blur1\c&HFFFFFE&\an6\pos(855.33,26)}Suzuki Yuusuke-san (65)
+Dialogue: 0,0:17:12.22,0:17:14.40,Haruhi00FilmTitle,,0,0,0,,{\bord0.012\frz0.5\fs22.8\be1\1c&H555555&\3c&H555555&\clip(0,0,872,576)\pos(788.364,202.8)}North Prefect
+Dialogue: 0,0:17:29.06,0:17:33.90,Haruhi00FilmTitle,,0,0,0,,{\bord0.012\frz0.5\fs22.8\be1\1c&H444444&\3c&H444444&\clip(0,0,872,576)\pos(781.091,205.2)}North Prefect
+Dialogue: 0,0:06:44.21,0:06:44.26,Haruhi00Gun,,0,0,0,,{\pos(42.182,190.8)\clip(161,0,876,576)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.26,0:06:44.30,Haruhi00Gun,,0,0,0,,{\pos(69.818,190.8)\clip(161,0,876,576)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.30,0:06:44.34,Haruhi00Gun,,0,0,0,,{\pos(84.364,190.8)\clip(161,0,876,576)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.34,0:06:44.38,Haruhi00Gun,,0,0,0,,{\pos(94.545,195.6)\clip(161,0,876,576)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.38,0:06:44.42,Haruhi00Gun,,0,0,0,,{\pos(100.364,195.6)\clip(161,0,876,576)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.42,0:06:44.46,Haruhi00Gun,,0,0,0,,{\pos(109.091,196.8)\clip(161,0,876,576)\be1\frz-0}Ages 10 and up
+Dialogue: 0,0:06:44.46,0:06:44.51,Haruhi00Gun,,0,0,0,,{\pos(110.545,201.6)\clip(161,0,876,576)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.51,0:06:44.55,Haruhi00Gun,,0,0,0,,{\pos(114.909,201.6)\clip(161,0,876,576)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.55,0:06:44.59,Haruhi00Gun,,0,0,0,,{\pos(128,205.2)\clip(161,0,876,576)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.59,0:06:44.63,Haruhi00Gun,,0,0,0,,{\pos(155.636,205.2)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.63,0:06:44.67,Haruhi00Gun,,0,0,0,,{\pos(173.091,205.2)\be1\frz-1}Ages 10 and up
+Dialogue: 0,0:06:44.67,0:06:44.71,Haruhi00Gun,,0,0,0,,{\be1\frz-0.5\pos(197.818,208.8)}Ages 10 and up
+Dialogue: 0,0:06:44.71,0:06:44.76,Haruhi00Gun,,0,0,0,,{\be1\frz-0.5\pos(226.909,208.8)}Ages 10 and up
+Dialogue: 0,0:06:44.76,0:06:44.80,Haruhi00Gun,,0,0,0,,{\be1\frz-0.5\pos(241.455,208.8)}Ages 10 and up
+Dialogue: 0,0:06:44.80,0:06:44.84,Haruhi00Gun,,0,0,0,,{\be1\frz-1\pos(277.818,204)}Ages 10 and up
+Dialogue: 0,0:06:44.84,0:06:44.88,Haruhi00Gun,,0,0,0,,{\be1\frz-1\pos(296.727,201.6)}Ages 10 and up
+Dialogue: 0,0:06:44.88,0:06:44.92,Haruhi00Gun,,0,0,0,,{\be1\frz-1\pos(309.818,200.4)}Ages 10 and up
+Dialogue: 0,0:06:44.92,0:06:44.96,Haruhi00Gun,,0,0,0,,{\be1\frz-1.3\pos(330.182,196.8)}Ages 10 and up
+Dialogue: 0,0:06:44.96,0:06:45.01,Haruhi00Gun,,0,0,0,,{\be1\frz-1.2\pos(334.545,196.8)}Ages 10 and up
+Dialogue: 0,0:06:45.01,0:06:45.05,Haruhi00Gun,,0,0,0,,{\be1\frz-1.2\pos(341.818,196.8)}Ages 10 and up
+Dialogue: 0,0:06:45.05,0:06:45.09,Haruhi00Gun,,0,0,0,,{\be1\frz-1\pos(352,194.4)}Ages 10 and up
+Dialogue: 0,0:06:45.09,0:06:45.13,Haruhi00Gun,,0,0,0,,{\be1\frz-1\pos(357.818,192)}Ages 10 and up
+Dialogue: 0,0:06:45.13,0:06:45.17,Haruhi00Gun,,0,0,0,,{\be1\frz-0\pos(360.727,194.4)}Ages 10 and up
+Dialogue: 0,0:06:45.17,0:06:45.21,Haruhi00Gun,,0,0,0,,{\be1\frz-0\pos(365.091,194.4)}Ages 10 and up
+Dialogue: 0,0:06:45.21,0:06:45.26,Haruhi00Gun,,0,0,0,,{\be1\frz-0\pos(368,194.4)}Ages 10 and up
+Dialogue: 0,0:06:45.26,0:06:45.30,Haruhi00Gun,,0,0,0,,{\be1\frz-0\pos(381.091,195.6)}Ages 10 and up
+Dialogue: 0,0:06:45.30,0:06:45.34,Haruhi00Gun,,0,0,0,,{\be1\frz-0\pos(404.364,195.6)}Ages 10 and up
+Dialogue: 0,0:06:45.34,0:06:45.38,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(417.455,196.8)}Ages 10 and up
+Dialogue: 0,0:06:45.38,0:06:45.42,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(439.273,198)}Ages 10 and up
+Dialogue: 0,0:06:45.42,0:06:45.46,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(443.636,199.2)}Ages 10 and up
+Dialogue: 0,0:06:45.46,0:06:45.51,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(445.091,198)}Ages 10 and up
+Dialogue: 0,0:06:45.51,0:06:45.55,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(448,198)}Ages 10 and up
+Dialogue: 0,0:06:45.55,0:06:45.59,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(449.455,199.2)}Ages 10 and up
+Dialogue: 0,0:06:45.59,0:06:45.63,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(458.182,201.6)}Ages 10 and up
+Dialogue: 0,0:06:45.63,0:06:45.67,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(482.909,202.8)}Ages 10 and up
+Dialogue: 0,0:06:45.67,0:06:45.71,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(504.727,196.8)}Ages 10 and up
+Dialogue: 0,0:06:45.71,0:06:45.76,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(512,195.6)}Ages 10 and up
+Dialogue: 0,0:06:45.76,0:06:45.80,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(516.364,195.6)}Ages 10 and up
+Dialogue: 0,0:06:45.80,0:06:45.84,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(517.818,189.6)}Ages 10 and up
+Dialogue: 0,0:06:45.84,0:06:45.88,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(520.727,189.6)}Ages 10 and up
+Dialogue: 0,0:06:45.88,0:06:45.92,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(529.455,201.6)}Ages 10 and up
+Dialogue: 0,0:06:45.92,0:06:45.97,Haruhi00Gun,,0,0,0,,{\be1\frz0.3\pos(555.636,201.6)}Ages 10 and up
+Dialogue: 0,0:06:45.97,0:06:46.01,Haruhi00Gun,,0,0,0,,{\be1\frz-1.2\pos(581.818,188.4)}Ages 10 and up
+Dialogue: 0,0:06:46.01,0:06:46.05,Haruhi00Gun,,0,0,0,,{\be1\frz-1\pos(593.455,186)}Ages 10 and up
+Dialogue: 0,0:06:46.05,0:06:46.09,Haruhi00Gun,,0,0,0,,{\be1\frz-1\pos(599.273,186)}Ages 10 and up
+Dialogue: 0,0:06:46.09,0:06:46.13,Haruhi00Gun,,0,0,0,,{\be1\frz-0.5\pos(605.091,181.2)}Ages 10 and up
+Dialogue: 0,0:06:46.13,0:06:46.17,Haruhi00Gun,,0,0,0,,{\be1\frz-0.5\pos(609.455,181.2)}Ages 10 and up
+Dialogue: 0,0:06:46.17,0:06:46.22,Haruhi00Gun,,0,0,0,,{\be1\frz-0.5\pos(625.455,181.2)}Ages 10 and up
+Dialogue: 0,0:06:46.22,0:06:46.26,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(638.545,177.6)}Ages 10 and up
+Dialogue: 0,0:06:46.26,0:06:46.30,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(660.364,177.6)}Ages 10 and up
+Dialogue: 0,0:06:46.30,0:06:46.34,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(669.091,178.8)}Ages 10 and up
+Dialogue: 0,0:06:46.34,0:06:46.38,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(672,183.6)}Ages 10 and up
+Dialogue: 0,0:06:46.38,0:06:46.42,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(674.909,184.8)}Ages 10 and up
+Dialogue: 0,0:06:46.42,0:06:46.47,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(679.273,186)}Ages 10 and up
+Dialogue: 0,0:06:46.47,0:06:46.51,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(682.182,190.8)}Ages 10 and up
+Dialogue: 0,0:06:46.51,0:06:46.55,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(688,192)}Ages 10 and up
+Dialogue: 0,0:06:46.55,0:06:46.59,Haruhi00Gun,,0,0,0,,{\be1\frz0\pos(693.818,202.8)}Ages 10 and up
+Dialogue: 0,0:06:46.59,0:06:46.63,Haruhi00Gun,,0,0,0,,{\be1\frz0\pos(708.364,202.8)}Ages 10 and up
+Dialogue: 0,0:06:46.63,0:06:46.72,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(709.818,214.8)}Ages 10 and up
+Dialogue: 0,0:06:46.72,0:06:46.76,Haruhi00Gun,,0,0,0,,{\be1\frz0.5\pos(709.818,213.6)}Ages 10 and up
+Dialogue: 0,0:06:46.76,0:06:46.80,Haruhi00Gun,,0,0,0,,{\be1\frz0\pos(712.727,204)}Ages 10 and up
+Dialogue: 0,0:06:46.80,0:06:46.84,Haruhi00Gun,,0,0,0,,{\be1\frz0\pos(717.091,202.8)}Ages 10 and up
+Dialogue: 0,0:06:46.84,0:06:46.90,Haruhi00Gun,,0,0,0,,{\be1\frz0\pos(721.455,202.8)}Ages 10 and up
+Dialogue: 0,0:00:04.31,0:00:04.35,Haruhi00MikuruTitle,,0,0,0,,{\pos(801.455,198)\frz-64\fscy105\fs66\be1\clip(0,0,872,576)}The Adventures of Asahina Mikuru
+Dialogue: 0,0:00:04.35,0:00:04.40,Haruhi00MikuruTitle,,0,0,0,,{\pos(656,111.6)\fscy125\frz-34\fs48\be1\clip(0,0,872,576)}The Adventures of Asahina Mikuru
+Dialogue: 0,0:00:04.40,0:00:09.96,Haruhi00MikuruTitle,,0,0,0,,{\blur0.6\pos(510.545,94.8)\be1\c&H0B3814&}The Adventures of Asahina Mikuru
+Dialogue: 1,0:00:04.40,0:00:09.96,Haruhi00MikuruTitle,,0,0,0,,{\bord0\blur0.6\pos(510.545,94.8)\be1\4a&HFF&}The Adventures of Asahina Mikuru
+Dialogue: 0,0:12:39.48,0:12:44.51,Haruhi00MikuruTitle,,0,0,0,,{\fs43.2\be1\fscx112.5\bord0\1a&HFE&\4a&H00&\4c&HD14EE9&\shad3.6\pos(273.455,80.4)}Mikuru
+Dialogue: 0,0:12:39.48,0:12:44.51,Haruhi00MikuruTitle,,0,0,0,,{\fs43.2\fscx112.5\bord0\4a&H00&\shad2.4\4c&FFFFFF&\pos(273.455,80.4)}Mikuru
+Dialogue: 0,0:12:39.48,0:12:44.51,Haruhi00MikuruTitle,,0,0,0,,{\be1\fs24\frz-15\fscx112.5\bord2.4\1c&H00BBEE&\3c&H00FFFF&\alpha&H88&\4c&HD14EE9&\pos(363.636,66)}Asahina
+Dialogue: 0,0:12:39.48,0:12:44.51,Haruhi00MikuruTitle,,0,0,0,,{\be1\fs21.6\frz12\fscx112.5\bord1.2\1c&H338833&\3c&H660000&\4c&HD14EE9&\pos(260.364,42)}The Adventures
+Dialogue: 0,0:12:39.48,0:12:44.51,Haruhi00MikuruTitle,,0,0,0,,{\be1\fs21.6\fscx112.5\bord0.12\1c&H2222BB&\3c&H2222BB&\pos(290.909,58.8)}of
+Dialogue: 1,0:00:01.97,0:00:04.36,Haruhi00OPTL,,0,0,0,,M-Mi! Miracle! Mikurun-run!
+Dialogue: 1,0:00:04.36,0:00:07.34,Haruhi00OPTL,,0,0,0,,Mi! Mi! Miracle! Mikurun-run!
+Dialogue: 1,0:00:12.67,0:00:18.53,Haruhi00OPTL,,0,0,0,,You who can't say "I like you" in person...
+Dialogue: 1,0:00:18.53,0:00:23.54,Haruhi00OPTL,,0,0,0,,...be brave! (Hey Attack!)
+Dialogue: 1,0:00:23.85,0:00:32.78,Haruhi00OPTL,,0,0,0,,A spell of love! I'll shoot you with my Mikuru Beam!
+Dialogue: 1,0:00:34.16,0:00:40.66,Haruhi00OPTL,,0,0,0,,A little cupid from the future...
+Dialogue: 1,0:00:40.66,0:00:45.43,Haruhi00OPTL,,0,0,0,,...who always carries everybody's dreams!
+Dialogue: 1,0:00:45.43,0:00:51.73,Haruhi00OPTL,,0,0,0,,At night, I sit alone wishing upon a star...
+Dialogue: 1,0:00:51.73,0:00:58.06,Haruhi00OPTL,,0,0,0,,...that I will see him again tomorrow!
+Dialogue: 1,0:00:58.37,0:00:59.62,Haruhi00OPTL,,0,0,0,,Come on! Let's dance!
+Dialogue: 1,0:00:59.62,0:01:02.87,Haruhi00OPTL,,0,0,0,,Come on! Let's dance! Baby!
+Dialogue: 1,0:01:02.87,0:01:09.55,Haruhi00OPTL,,0,0,0,,Brush away the tears and start running!
+Dialogue: 1,0:01:09.55,0:01:10.80,Haruhi00OPTL,,0,0,0,,Come on! Let's dance!
+Dialogue: 1,0:01:10.80,0:01:14.35,Haruhi00OPTL,,0,0,0,,Come on! Let's dance! Baby!
+Dialogue: 1,0:01:14.35,0:01:22.10,Haruhi00OPTL,,0,0,0,,Towards the far reaches of space! Special Generation!
+Dialogue: 1,0:01:22.60,0:01:26.20,Haruhi00OPTL,,0,0,0,,"When can I become an adult?"
+Dialogue: 1,0:01:26.20,0:01:29.98,Haruhi00OPTL,,0,0,0,,Love Magical Mikurun-run! (Ah!)
+Dialogue: 0,0:00:23.54,0:00:23.62,Haruhi00SignBig,,0,0,0,,{\pos(699.636,74.4)\fscx102.273\fscy140\an5\be1\frz-7}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:23.62,0:00:23.75,Haruhi00SignBig,,0,0,0,,{\pos(701.091,79.2)\fscx102.6\fscy140.32\an5\be1\frz-8}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:23.75,0:00:23.87,Haruhi00SignBig,,0,0,0,,{\pos(701.091,86.4)\fscx103.838\fscy141.53\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:23.87,0:00:24.00,Haruhi00SignBig,,0,0,0,,{\pos(711.273,73.2)\fscx102.774\fscy140.49\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:24.00,0:00:24.12,Haruhi00SignBig,,0,0,0,,{\pos(718.545,63.6)\fscx102.876\fscy140.59\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:24.12,0:00:25.12,Haruhi00SignBig,,0,0,0,,{\pos(722.909,57.6)\fscx102.232\fscy139.96\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:25.12,0:00:25.25,Haruhi00SignBig,,0,0,0,,{\pos(724.364,57.6)\fscx102.682\fscy140.4\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:25.25,0:00:25.37,Haruhi00SignBig,,0,0,0,,{\pos(724.364,58.8)\fscx102.273\fscy140\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:25.37,0:00:25.50,Haruhi00SignBig,,0,0,0,,{\pos(724.364,60)\fscx102.498\fscy140.22\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:25.50,0:00:25.62,Haruhi00SignBig,,0,0,0,,{\pos(722.909,61.2)\fscx102.743\fscy140.46\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:25.62,0:00:25.75,Haruhi00SignBig,,0,0,0,,{\pos(721.455,62.4)\fscx101.516\fscy140.26\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:25.75,0:00:27.96,Haruhi00SignBig,,0,0,0,,{\pos(720,63.6)\fscx101.802\fscy141.54\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:27.96,0:00:28.04,Haruhi00SignBig,,0,0,0,,{\pos(731.636,64.8)\fscx102.416\fscy140.14\an5\be1\frz-10}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:28.04,0:00:28.17,Haruhi00SignBig,,0,0,0,,{\pos(740.364,67.2)\fscx102.058\fscy139.79\an5\be1\frz-11.5}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:28.17,0:00:28.29,Haruhi00SignBig,,0,0,0,,{\pos(744.727,68.4)\fscx101.669\fscy139.41\an5\be1\frz-11}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:28.29,0:00:28.38,Haruhi00SignBig,,0,0,0,,{\pos(746.182,73.2)\fscx103.786\fscy141.48\an5\be1\frz-11}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:28.38,0:00:28.46,Haruhi00SignBig,,0,0,0,,{\pos(752,84)\fscx105.566\fscy143.22\an5\be1\frz-11}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:28.46,0:00:28.54,Haruhi00SignBig,,0,0,0,,{\pos(664.727,48)\fscx54.43\fscy143.22\an5\be1\frz-11}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:28.54,0:00:28.63,Haruhi00SignBig,,0,0,0,,{\pos(618.182,31.2)\fscx29.884\fscy133.22\an5\be1\frz-14}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:28.63,0:00:28.75,Haruhi00SignBig,,0,0,0,,{\fscx15.566\fscy133.22\an5\be1\frz-7\pos(586.182,33.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:44.79,0:01:44.87,Haruhi00SignBig,,0,0,0,,{\an5\be1\frz9\pos(334.545,180)}One Head of Cabbage
+Dialogue: 0,0:01:44.87,0:01:45.00,Haruhi00SignBig,,0,0,0,,{\an5\be1\frz6\pos(360.727,177.6)}One Head of Cabbage
+Dialogue: 0,0:01:45.00,0:01:45.12,Haruhi00SignBig,,0,0,0,,{\an5\be1\frz5\pos(382.545,175.2)}One Head of Cabbage
+Dialogue: 0,0:01:45.12,0:01:46.25,Haruhi00SignBig,,0,0,0,,{\an5\be1\frz4\pos(394.182,172.8)}One Head of Cabbage
+Dialogue: 0,0:01:46.25,0:01:46.37,Haruhi00SignBig,,0,0,0,,{\an5\be1\frz2\pos(397.091,159.6)}One Head of Cabbage
+Dialogue: 0,0:01:46.37,0:01:46.50,Haruhi00SignBig,,0,0,0,,{\an5\be1\frz0\pos(410.182,139.2)}One Head of Cabbage
+Dialogue: 0,0:01:46.50,0:01:46.62,Haruhi00SignBig,,0,0,0,,{\an5\be1\frz0\pos(420.364,112.8)}One Head of Cabbage
+Dialogue: 0,0:01:46.62,0:01:46.75,Haruhi00SignBig,,0,0,0,,{\an5\be1\frz-5\pos(408.727,108)}One Head of Cabbage
+Dialogue: 0,0:01:46.75,0:01:46.83,Haruhi00SignBig,,0,0,0,,{\an5\be1\frz0\pos(359.273,133.2)}One Head of Cabbage
+Dialogue: 0,0:01:46.83,0:01:46.96,Haruhi00SignBig,,0,0,0,,{\pos(308.364,160.8)\an5\be1\frz8}One Head of Cabbage
+Dialogue: 0,0:01:46.96,0:01:47.08,Haruhi00SignBig,,0,0,0,,{\pos(315.636,159.6)\an5\be1\frz8}One Head of Cabbage
+Dialogue: 0,0:01:47.08,0:01:47.16,Haruhi00SignBig,,0,0,0,,{\pos(328.727,157.2)\an5\be1\frz8}One Head of Cabbage
+Dialogue: 0,0:01:47.16,0:01:47.29,Haruhi00SignBig,,0,0,0,,{\pos(357.818,151.2)\an5\be1\frz8}One Head of Cabbage
+Dialogue: 0,0:01:47.29,0:01:47.92,Haruhi00SignBig,,0,0,0,,{\pos(366.545,148.8)\an5\be1\frz8}One Head of Cabbage
+Dialogue: 0,0:01:47.92,0:01:48.04,Haruhi00SignBig,,0,0,0,,{\pos(353.455,162)\an5\be1\frz9}One Head of Cabbage
+Dialogue: 0,0:01:48.04,0:01:48.12,Haruhi00SignBig,,0,0,0,,{\pos(347.636,171.6)\an5\be1\frz12}One Head of Cabbage
+Dialogue: 0,0:01:48.12,0:01:48.25,Haruhi00SignBig,,0,0,0,,{\pos(341.818,186)\an5\be1\frz14.5}One Head of Cabbage
+Dialogue: 0,0:01:48.25,0:01:48.46,Haruhi00SignBig,,0,0,0,,{\pos(338.909,190.8)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.46,0:01:48.50,Haruhi00SignBig,,0,0,0,,{\pos(337.455,187.2)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.50,0:01:48.54,Haruhi00SignBig,,0,0,0,,{\pos(337.455,182.4)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.54,0:01:48.58,Haruhi00SignBig,,0,0,0,,{\pos(334.545,182.4)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.58,0:01:48.62,Haruhi00SignBig,,0,0,0,,{\pos(336,178.8)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.62,0:01:48.67,Haruhi00SignBig,,0,0,0,,{\pos(334.545,170.4)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.67,0:01:48.71,Haruhi00SignBig,,0,0,0,,{\pos(336,169.2)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.71,0:01:48.75,Haruhi00SignBig,,0,0,0,,{\pos(330.182,160.8)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.75,0:01:48.79,Haruhi00SignBig,,0,0,0,,{\pos(331.636,156)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.79,0:01:48.83,Haruhi00SignBig,,0,0,0,,{\pos(330.182,150)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.83,0:01:48.87,Haruhi00SignBig,,0,0,0,,{\pos(330.182,141.6)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.87,0:01:48.92,Haruhi00SignBig,,0,0,0,,{\pos(325.818,138)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.92,0:01:48.96,Haruhi00SignBig,,0,0,0,,{\pos(327.273,133.2)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:48.96,0:01:49.00,Haruhi00SignBig,,0,0,0,,{\pos(327.273,123.6)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.00,0:01:49.04,Haruhi00SignBig,,0,0,0,,{\pos(325.818,116.4)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.04,0:01:49.08,Haruhi00SignBig,,0,0,0,,{\pos(324.364,108)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.08,0:01:49.12,Haruhi00SignBig,,0,0,0,,{\pos(324.364,98.4)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.12,0:01:49.17,Haruhi00SignBig,,0,0,0,,{\pos(318.545,90)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.17,0:01:49.21,Haruhi00SignBig,,0,0,0,,{\pos(318.545,81.6)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.21,0:01:49.25,Haruhi00SignBig,,0,0,0,,{\pos(321.455,79.2)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.25,0:01:49.29,Haruhi00SignBig,,0,0,0,,{\pos(314.182,68.4)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.29,0:01:49.33,Haruhi00SignBig,,0,0,0,,{\pos(311.273,58.8)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.33,0:01:49.38,Haruhi00SignBig,,0,0,0,,{\pos(309.818,52.8)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.38,0:01:49.42,Haruhi00SignBig,,0,0,0,,{\pos(311.273,39.6)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.42,0:01:49.46,Haruhi00SignBig,,0,0,0,,{\pos(299.636,26.4)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.46,0:01:49.50,Haruhi00SignBig,,0,0,0,,{\pos(302.545,18)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.50,0:01:49.54,Haruhi00SignBig,,0,0,0,,{\pos(299.636,7.2)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.54,0:01:49.58,Haruhi00SignBig,,0,0,0,,{\pos(298.182,-3.6)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.58,0:01:49.63,Haruhi00SignBig,,0,0,0,,{\pos(292.364,-10.8)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.63,0:01:49.67,Haruhi00SignBig,,0,0,0,,{\pos(289.455,-22.8)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:01:49.67,0:01:49.71,Haruhi00SignBig,,0,0,0,,{\pos(286.545,-30)\an5\be1\frz16}One Head of Cabbage
+Dialogue: 0,0:02:40.08,0:02:40.43,Haruhi00SignBig,,0,0,0,,{\pos(699.636,74.4)\fscx102.273\fscy140\an5\be1\frz-7}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:40.43,0:02:40.55,Haruhi00SignBig,,0,0,0,,{\pos(701.091,79.2)\fscx102.6\fscy140.32\an5\be1\frz-8}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:40.55,0:02:40.68,Haruhi00SignBig,,0,0,0,,{\pos(701.091,86.4)\fscx103.838\fscy141.53\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:40.68,0:02:40.80,Haruhi00SignBig,,0,0,0,,{\pos(711.273,73.2)\fscx102.774\fscy140.49\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:40.80,0:02:40.93,Haruhi00SignBig,,0,0,0,,{\pos(718.545,63.6)\fscx102.876\fscy140.59\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:40.93,0:02:41.93,Haruhi00SignBig,,0,0,0,,{\pos(722.909,57.6)\fscx102.232\fscy139.96\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:41.93,0:02:42.05,Haruhi00SignBig,,0,0,0,,{\pos(724.364,57.6)\fscx102.682\fscy140.4\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:42.05,0:02:42.18,Haruhi00SignBig,,0,0,0,,{\pos(724.364,58.8)\fscx102.273\fscy140\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:42.18,0:02:42.30,Haruhi00SignBig,,0,0,0,,{\pos(724.364,60)\fscx102.498\fscy140.22\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:42.30,0:02:42.43,Haruhi00SignBig,,0,0,0,,{\pos(722.909,61.2)\fscx102.743\fscy140.46\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:42.43,0:02:42.55,Haruhi00SignBig,,0,0,0,,{\pos(721.455,62.4)\fscx101.516\fscy140.26\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:42.55,0:02:44.76,Haruhi00SignBig,,0,0,0,,{\pos(720,63.6)\fscx101.802\fscy141.54\an5\be1\frz-9}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:44.76,0:02:44.85,Haruhi00SignBig,,0,0,0,,{\pos(731.636,64.8)\fscx102.416\fscy140.14\an5\be1\frz-10}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:44.85,0:02:44.97,Haruhi00SignBig,,0,0,0,,{\pos(740.364,67.2)\fscx102.058\fscy139.79\an5\be1\frz-11.5}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:44.97,0:02:45.10,Haruhi00SignBig,,0,0,0,,{\pos(744.727,68.4)\fscx101.669\fscy139.41\an5\be1\frz-11}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:45.10,0:02:45.18,Haruhi00SignBig,,0,0,0,,{\pos(746.182,73.2)\fscx103.786\fscy141.48\an5\be1\frz-11}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:45.18,0:02:45.26,Haruhi00SignBig,,0,0,0,,{\pos(752,84)\fscx105.566\fscy143.22\an5\be1\frz-11}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:45.26,0:02:45.35,Haruhi00SignBig,,0,0,0,,{\pos(664.727,48)\fscx54.43\fscy143.22\an5\be1\frz-11}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:45.35,0:02:45.43,Haruhi00SignBig,,0,0,0,,{\pos(618.182,31.2)\fscx29.884\fscy133.22\an5\be1\frz-14}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:02:45.43,0:02:45.56,Haruhi00SignBig,,0,0,0,,{\fscx15.566\fscy133.22\an5\be1\frz-7\pos(586.182,33.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:44.79,0:01:44.87,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-4\pos(526.545,405.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:44.87,0:01:45.00,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-7\pos(551.273,405.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:45.00,0:01:45.12,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-8\pos(565.818,412.8)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:45.12,0:01:46.25,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-10\pos(574.545,415.2)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:46.25,0:01:46.37,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-11\pos(577.455,402)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:46.37,0:01:46.50,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-13\pos(583.273,381.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:46.50,0:01:46.62,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-13\pos(592,357.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:46.62,0:01:46.75,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-18\pos(568.727,363.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:46.75,0:01:46.83,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-13\pos(539.636,376.8)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:46.83,0:01:46.96,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-5\pos(504.727,386.4)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:46.96,0:01:47.08,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-5\pos(513.455,385.2)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:47.08,0:01:47.16,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-5\pos(526.545,382.8)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:47.16,0:01:47.29,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-6\pos(551.273,382.8)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:47.29,0:01:47.92,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-7\pos(558.545,381.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:47.92,0:01:48.04,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-5\pos(555.636,388.8)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.04,0:01:48.12,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-4\pos(554.182,397.2)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.12,0:01:48.25,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-2\pos(552.727,403.2)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.25,0:01:48.46,Haruhi00SignBig2,,0,0,0,,{\pos(554.182,404.4)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.46,0:01:48.50,Haruhi00SignBig2,,0,0,0,,{\pos(554.182,402)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.50,0:01:48.54,Haruhi00SignBig2,,0,0,0,,{\pos(552.727,397.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.54,0:01:48.58,Haruhi00SignBig2,,0,0,0,,{\pos(551.273,397.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.58,0:01:48.62,Haruhi00SignBig2,,0,0,0,,{\pos(552.727,392.4)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.62,0:01:48.67,Haruhi00SignBig2,,0,0,0,,{\pos(551.273,385.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.67,0:01:48.71,Haruhi00SignBig2,,0,0,0,,{\pos(551.273,382.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.71,0:01:48.75,Haruhi00SignBig2,,0,0,0,,{\pos(546.909,375.6)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.75,0:01:48.79,Haruhi00SignBig2,,0,0,0,,{\pos(548.364,370.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.79,0:01:48.83,Haruhi00SignBig2,,0,0,0,,{\pos(546.909,363.6)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.83,0:01:48.87,Haruhi00SignBig2,,0,0,0,,{\pos(545.455,356.4)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.87,0:01:48.92,Haruhi00SignBig2,,0,0,0,,{\pos(542.545,351.6)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.92,0:01:48.96,Haruhi00SignBig2,,0,0,0,,{\pos(542.545,346.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:48.96,0:01:49.00,Haruhi00SignBig2,,0,0,0,,{\pos(544,338.4)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.00,0:01:49.04,Haruhi00SignBig2,,0,0,0,,{\pos(541.091,330)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.04,0:01:49.08,Haruhi00SignBig2,,0,0,0,,{\pos(539.636,321.6)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.08,0:01:49.12,Haruhi00SignBig2,,0,0,0,,{\pos(539.636,312)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.12,0:01:49.17,Haruhi00SignBig2,,0,0,0,,{\pos(533.818,304.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.17,0:01:49.21,Haruhi00SignBig2,,0,0,0,,{\pos(533.818,295.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.21,0:01:49.25,Haruhi00SignBig2,,0,0,0,,{\pos(535.273,294)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.25,0:01:49.29,Haruhi00SignBig2,,0,0,0,,{\pos(526.545,283.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.29,0:01:49.33,Haruhi00SignBig2,,0,0,0,,{\pos(525.091,274.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.33,0:01:49.38,Haruhi00SignBig2,,0,0,0,,{\pos(523.636,267.6)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.38,0:01:49.42,Haruhi00SignBig2,,0,0,0,,{\pos(523.636,255.6)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.42,0:01:49.46,Haruhi00SignBig2,,0,0,0,,{\pos(512,241.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.46,0:01:49.50,Haruhi00SignBig2,,0,0,0,,{\pos(513.455,231.6)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.50,0:01:49.54,Haruhi00SignBig2,,0,0,0,,{\pos(509.091,222)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.54,0:01:49.58,Haruhi00SignBig2,,0,0,0,,{\pos(506.182,210)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.58,0:01:49.63,Haruhi00SignBig2,,0,0,0,,{\pos(500.364,204)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.63,0:01:49.67,Haruhi00SignBig2,,0,0,0,,{\pos(494.545,193.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.67,0:01:49.71,Haruhi00SignBig2,,0,0,0,,{\pos(491.636,184.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.71,0:01:49.75,Haruhi00SignBig2,,0,0,0,,{\pos(490.182,175.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.75,0:01:49.79,Haruhi00SignBig2,,0,0,0,,{\pos(493.091,163.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.79,0:01:49.83,Haruhi00SignBig2,,0,0,0,,{\pos(488.727,153.6)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.83,0:01:49.88,Haruhi00SignBig2,,0,0,0,,{\pos(488.727,148.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.88,0:01:49.92,Haruhi00SignBig2,,0,0,0,,{\pos(485.818,136.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.92,0:01:49.96,Haruhi00SignBig2,,0,0,0,,{\pos(484.364,123.6)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:49.96,0:01:50.00,Haruhi00SignBig2,,0,0,0,,{\pos(478.545,114)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.00,0:01:50.04,Haruhi00SignBig2,,0,0,0,,{\pos(477.091,109.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.04,0:01:50.08,Haruhi00SignBig2,,0,0,0,,{\pos(478.545,100.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.08,0:01:50.13,Haruhi00SignBig2,,0,0,0,,{\pos(477.091,91.2)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.13,0:01:50.17,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-1\pos(471.273,81.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.17,0:01:50.21,Haruhi00SignBig2,,0,0,0,,{\pos(471.273,72)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.21,0:01:50.25,Haruhi00SignBig2,,0,0,0,,{\pos(472.727,64.8)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.25,0:01:50.29,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-1\pos(468.364,55.2)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.29,0:01:50.33,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-1\pos(464,45.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.33,0:01:50.38,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-1\pos(465.455,36)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.38,0:01:50.42,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-1\pos(464,24)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.42,0:01:50.46,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-1\pos(458.182,19.2)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.46,0:01:50.50,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-1\pos(459.636,9.6)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.50,0:01:50.54,Haruhi00SignBig2,,0,0,0,,{\an5\be1\frz-1\pos(453.818,-2.4)}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.54,0:01:50.58,Haruhi00SignBig2,,0,0,0,,{\pos(455.273,-8.4)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:01:50.58,0:01:50.63,Haruhi00SignBig2,,0,0,0,,{\pos(453.818,-20.4)\an5\be1\frz-1}Half off{\1c&H0000CE&\bord0.96} !!
+Dialogue: 0,0:00:23.54,0:00:23.62,Haruhi00SignSmall,,0,0,0,,{\pos(541.091,134.4)\frz1\be1}Limited offer
+Dialogue: 0,0:00:23.62,0:00:23.75,Haruhi00SignSmall,,0,0,0,,{\pos(541.091,136.8)\fscx102.6\fscy150.32\frz0.5\be1}Limited offer
+Dialogue: 0,0:00:23.75,0:00:23.87,Haruhi00SignSmall,,0,0,0,,{\pos(541.091,142.8)\fscx102.815\fscy150.53\frz-1\be1}Limited offer
+Dialogue: 0,0:00:23.87,0:00:24.00,Haruhi00SignSmall,,0,0,0,,{\pos(549.818,127.2)\fscx102.273\fscy150.49\frz-1.3\be1}Limited offer
+Dialogue: 0,0:00:24.00,0:00:24.12,Haruhi00SignSmall,,0,0,0,,{\pos(558.545,116.4)\fscx102.876\fscy150.59\frz-1\be1}Limited offer
+Dialogue: 0,0:00:24.12,0:00:25.12,Haruhi00SignSmall,,0,0,0,,{\pos(561.455,109.2)\fscx103.255\fscy149.96\frz-1.3\be1}Limited offer
+Dialogue: 0,0:00:25.12,0:00:25.25,Haruhi00SignSmall,,0,0,0,,{\pos(562.909,109.2)\fscx102.682\fscy150.4\frz-1.1\be1}Limited offer
+Dialogue: 0,0:00:25.25,0:00:25.37,Haruhi00SignSmall,,0,0,0,,{\pos(562.909,110.4)\fscx102.273\fscy150\frz-1.1\be1}Limited offer
+Dialogue: 0,0:00:25.37,0:00:25.50,Haruhi00SignSmall,,0,0,0,,{\pos(562.909,111.6)\fscx102.498\fscy150.22\frz-1.1\be1}Limited offer
+Dialogue: 0,0:00:25.50,0:00:25.62,Haruhi00SignSmall,,0,0,0,,{\pos(561.455,112.8)\fscx102.743\fscy150.46\frz-1.1\be1}Limited offer
+Dialogue: 0,0:00:25.62,0:00:25.75,Haruhi00SignSmall,,0,0,0,,{\pos(560,114)\fscx102.539\fscy150.26\frz-0.8\be1}Limited offer
+Dialogue: 0,0:00:25.75,0:00:27.96,Haruhi00SignSmall,,0,0,0,,{\pos(558.545,115.2)\fscx102.825\fscy150.54\frz-1.5\be1}Limited offer
+Dialogue: 0,0:00:27.96,0:00:28.04,Haruhi00SignSmall,,0,0,0,,{\pos(565.818,112.8)\fscx102.416\fscy150.14\frz-3.5\be1}Limited offer
+Dialogue: 0,0:00:28.04,0:00:28.17,Haruhi00SignSmall,,0,0,0,,{\pos(573.091,111.6)\fscx102.273\fscy150\frz-4.9\be1}Limited offer
+Dialogue: 0,0:00:28.17,0:00:28.29,Haruhi00SignSmall,,0,0,0,,{\pos(576,111.6)\fscx102.273\fscy150\frz-5.7\be1}Limited offer
+Dialogue: 0,0:00:28.29,0:00:28.38,Haruhi00SignSmall,,0,0,0,,{\pos(577.455,115.2)\fscx102.273\fscy150\frz-6.2\be1}Limited offer
+Dialogue: 0,0:00:28.38,0:00:28.46,Haruhi00SignSmall,,0,0,0,,{\pos(581.818,128.4)\fscx102.273\fscy150\frz-6.2\be1}Limited offer
+Dialogue: 0,0:00:28.46,0:00:28.54,Haruhi00SignSmall,,0,0,0,,{\pos(567.273,87.6)\fscx54.205\fscy130\frz-9.2\be1}Limited offer
+Dialogue: 0,0:00:28.54,0:00:28.63,Haruhi00SignSmall,,0,0,0,,{\pos(560,66)\fscx31.705\fscy120\frz-13.2\be1}Limited offer
+Dialogue: 0,0:00:28.63,0:00:28.75,Haruhi00SignSmall,,0,0,0,,{\pos(551.273,81.6)\fscx19.432\fscy90\frz19.2\be1}Limited offer
+Dialogue: 0,0:02:40.08,0:02:40.43,Haruhi00SignSmall,,0,0,0,,{\pos(541.091,134.4)\frz1\be1}Limited offer
+Dialogue: 0,0:02:40.43,0:02:40.55,Haruhi00SignSmall,,0,0,0,,{\pos(541.091,136.8)\fscx102.6\fscy150.32\frz0.5\be1}Limited offer
+Dialogue: 0,0:02:40.55,0:02:40.68,Haruhi00SignSmall,,0,0,0,,{\pos(541.091,142.8)\fscx102.815\fscy150.53\frz-1\be1}Limited offer
+Dialogue: 0,0:02:40.68,0:02:40.80,Haruhi00SignSmall,,0,0,0,,{\pos(549.818,127.2)\fscx102.273\fscy150.49\frz-1.3\be1}Limited offer
+Dialogue: 0,0:02:40.80,0:02:40.93,Haruhi00SignSmall,,0,0,0,,{\pos(558.545,116.4)\fscx102.876\fscy150.59\frz-1\be1}Limited offer
+Dialogue: 0,0:02:40.93,0:02:41.93,Haruhi00SignSmall,,0,0,0,,{\pos(561.455,109.2)\fscx103.255\fscy149.96\frz-1.3\be1}Limited offer
+Dialogue: 0,0:02:41.93,0:02:42.05,Haruhi00SignSmall,,0,0,0,,{\pos(562.909,109.2)\fscx102.682\fscy150.4\frz-1.1\be1}Limited offer
+Dialogue: 0,0:02:42.05,0:02:42.18,Haruhi00SignSmall,,0,0,0,,{\pos(562.909,110.4)\fscx102.273\fscy150\frz-1.1\be1}Limited offer
+Dialogue: 0,0:02:42.18,0:02:42.30,Haruhi00SignSmall,,0,0,0,,{\pos(562.909,111.6)\fscx102.498\fscy150.22\frz-1.1\be1}Limited offer
+Dialogue: 0,0:02:42.30,0:02:42.43,Haruhi00SignSmall,,0,0,0,,{\pos(561.455,112.8)\fscx102.743\fscy150.46\frz-1.1\be1}Limited offer
+Dialogue: 0,0:02:42.43,0:02:42.55,Haruhi00SignSmall,,0,0,0,,{\pos(560,114)\fscx102.539\fscy150.26\frz-0.8\be1}Limited offer
+Dialogue: 0,0:02:42.55,0:02:44.76,Haruhi00SignSmall,,0,0,0,,{\pos(558.545,115.2)\fscx102.825\fscy150.54\frz-1.5\be1}Limited offer
+Dialogue: 0,0:02:44.76,0:02:44.85,Haruhi00SignSmall,,0,0,0,,{\pos(565.818,112.8)\fscx102.416\fscy150.14\frz-3.5\be1}Limited offer
+Dialogue: 0,0:02:44.85,0:02:44.97,Haruhi00SignSmall,,0,0,0,,{\pos(573.091,111.6)\fscx102.273\fscy150\frz-4.9\be1}Limited offer
+Dialogue: 0,0:02:44.97,0:02:45.10,Haruhi00SignSmall,,0,0,0,,{\pos(576,111.6)\fscx102.273\fscy150\frz-5.7\be1}Limited offer
+Dialogue: 0,0:02:45.10,0:02:45.18,Haruhi00SignSmall,,0,0,0,,{\pos(577.455,115.2)\fscx102.273\fscy150\frz-6.2\be1}Limited offer
+Dialogue: 0,0:02:45.18,0:02:45.26,Haruhi00SignSmall,,0,0,0,,{\pos(581.818,128.4)\fscx102.273\fscy150\frz-6.2\be1}Limited offer
+Dialogue: 0,0:02:45.26,0:02:45.35,Haruhi00SignSmall,,0,0,0,,{\pos(567.273,87.6)\fscx54.205\fscy130\frz-9.2\be1}Limited offer
+Dialogue: 0,0:02:45.35,0:02:45.43,Haruhi00SignSmall,,0,0,0,,{\pos(560,66)\fscx31.705\fscy120\frz-13.2\be1}Limited offer
+Dialogue: 0,0:02:45.43,0:02:45.56,Haruhi00SignSmall,,0,0,0,,{\pos(551.273,81.6)\fscx19.432\fscy90\frz19.2\be1}Limited offer
+Dialogue: 0,0:04:18.44,0:04:22.91,Haruhi00SignSmall,,0,0,0,,{\3c&HEEEEEE&\bord1.8\be1\3a&H22&\fs19.2\pos(618.182,8.4)}Skirt steak
+Dialogue: 0,0:04:18.44,0:04:22.91,Haruhi00SignSmall,,0,0,0,,{\3c&HEEEEEE&\bord1.8\be1\3a&H22&\fs19.2\pos(618.182,26.4)}100 grams
+Dialogue: 1,0:04:18.44,0:04:22.91,Haruhi00SignSmall,,0,0,0,,{\1c&H4444BB&\3c&H000000&\bord1.8\3a&H22&\fs19.2\pos(618.182,49.2)}298 yen!!
+Dialogue: 0,0:04:18.44,0:04:22.91,Haruhi00SignSmall,,0,0,0,,{\1a&HFF&\3c&HEEEEEE&\be1\bord3\3a&H22&\fs19.2\pos(618.182,49.2)}298 yen!!
+Dialogue: 0,0:01:44.79,0:01:44.87,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz9\pos(305.455,520.8)}Limited offer
+Dialogue: 0,0:01:44.87,0:01:45.00,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz6\pos(324.364,511.2)}Limited offer
+Dialogue: 0,0:01:45.00,0:01:45.12,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz5\pos(338.909,516)}Limited offer
+Dialogue: 0,0:01:45.12,0:01:46.25,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz3\pos(344.727,511.2)}Limited offer
+Dialogue: 0,0:01:46.25,0:01:46.37,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz2\pos(352,494.4)}Limited offer
+Dialogue: 0,0:01:46.37,0:01:46.50,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz0\pos(354.909,471.6)}Limited offer
+Dialogue: 0,0:01:46.50,0:01:46.62,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz0\pos(359.273,442.8)}Limited offer
+Dialogue: 0,0:01:46.62,0:01:46.75,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz-5\pos(330.182,430.8)}Limited offer
+Dialogue: 0,0:01:46.75,0:01:46.83,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz0\pos(305.455,462)}Limited offer
+Dialogue: 0,0:01:46.83,0:01:46.96,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz8\pos(280.727,494.4)}Limited offer
+Dialogue: 0,0:01:46.96,0:01:47.08,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz8\pos(288,494.4)}Limited offer
+Dialogue: 0,0:01:47.08,0:01:47.16,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz8\pos(299.636,489.6)}Limited offer
+Dialogue: 0,0:01:47.16,0:01:47.29,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz7\pos(322.909,484.8)}Limited offer
+Dialogue: 0,0:01:47.29,0:01:47.92,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz6\pos(328.727,483.6)}Limited offer
+Dialogue: 0,0:01:47.92,0:01:48.04,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz8\pos(328.727,496.8)}Limited offer
+Dialogue: 0,0:01:48.04,0:01:48.12,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz9\pos(330.182,508.8)}Limited offer
+Dialogue: 0,0:01:48.12,0:01:48.25,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz11\pos(330.182,519.6)}Limited offer
+Dialogue: 0,0:01:48.25,0:01:48.46,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(331.636,526.8)}Limited offer
+Dialogue: 0,0:01:48.46,0:01:48.50,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(331.636,523.2)}Limited offer
+Dialogue: 0,0:01:48.50,0:01:48.54,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(330.182,518.4)}Limited offer
+Dialogue: 0,0:01:48.54,0:01:48.58,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(327.273,518.4)}Limited offer
+Dialogue: 0,0:01:48.58,0:01:48.62,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(328.727,513.6)}Limited offer
+Dialogue: 0,0:01:48.62,0:01:48.67,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(324.364,506.4)}Limited offer
+Dialogue: 0,0:01:48.67,0:01:48.71,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(324.364,505.2)}Limited offer
+Dialogue: 0,0:01:48.71,0:01:48.75,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(321.455,495.6)}Limited offer
+Dialogue: 0,0:01:48.75,0:01:48.79,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(322.909,490.8)}Limited offer
+Dialogue: 0,0:01:48.79,0:01:48.83,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(321.455,484.8)}Limited offer
+Dialogue: 0,0:01:48.83,0:01:48.87,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(320,476.4)}Limited offer
+Dialogue: 0,0:01:48.87,0:01:48.92,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(317.091,472.8)}Limited offer
+Dialogue: 0,0:01:48.92,0:01:48.96,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(317.091,468)}Limited offer
+Dialogue: 0,0:01:48.96,0:01:49.00,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(317.091,458.4)}Limited offer
+Dialogue: 0,0:01:49.00,0:01:49.04,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(315.636,450)}Limited offer
+Dialogue: 0,0:01:49.04,0:01:49.08,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(314.182,441.6)}Limited offer
+Dialogue: 0,0:01:49.08,0:01:49.12,Haruhi00SignSmall2,,0,0,0,,{\pos(314.182,432)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.12,0:01:49.17,Haruhi00SignSmall2,,0,0,0,,{\pos(308.364,424.8)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.17,0:01:49.21,Haruhi00SignSmall2,,0,0,0,,{\pos(308.364,415.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.21,0:01:49.25,Haruhi00SignSmall2,,0,0,0,,{\pos(309.818,412.8)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.25,0:01:49.29,Haruhi00SignSmall2,,0,0,0,,{\pos(302.545,403.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.29,0:01:49.33,Haruhi00SignSmall2,,0,0,0,,{\pos(299.636,394.8)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.33,0:01:49.38,Haruhi00SignSmall2,,0,0,0,,{\pos(298.182,388.8)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.38,0:01:49.42,Haruhi00SignSmall2,,0,0,0,,{\pos(299.636,375.6)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.42,0:01:49.46,Haruhi00SignSmall2,,0,0,0,,{\pos(288,362.4)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.46,0:01:49.50,Haruhi00SignSmall2,,0,0,0,,{\pos(289.455,354)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.50,0:01:49.54,Haruhi00SignSmall2,,0,0,0,,{\pos(286.545,343.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.54,0:01:49.58,Haruhi00SignSmall2,,0,0,0,,{\pos(283.636,332.4)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.58,0:01:49.63,Haruhi00SignSmall2,,0,0,0,,{\pos(277.818,325.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.63,0:01:49.67,Haruhi00SignSmall2,,0,0,0,,{\pos(273.455,314.4)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.67,0:01:49.71,Haruhi00SignSmall2,,0,0,0,,{\pos(270.545,306)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.71,0:01:49.75,Haruhi00SignSmall2,,0,0,0,,{\pos(269.091,296.4)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.75,0:01:49.79,Haruhi00SignSmall2,,0,0,0,,{\pos(273.455,285.6)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.79,0:01:49.83,Haruhi00SignSmall2,,0,0,0,,{\pos(269.091,274.8)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.83,0:01:49.88,Haruhi00SignSmall2,,0,0,0,,{\pos(269.091,270)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.88,0:01:49.92,Haruhi00SignSmall2,,0,0,0,,{\pos(266.182,259.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.92,0:01:49.96,Haruhi00SignSmall2,,0,0,0,,{\pos(264.727,246)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:49.96,0:01:50.00,Haruhi00SignSmall2,,0,0,0,,{\pos(258.909,237.6)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.00,0:01:50.04,Haruhi00SignSmall2,,0,0,0,,{\pos(257.455,232.8)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.04,0:01:50.08,Haruhi00SignSmall2,,0,0,0,,{\pos(258.909,223.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.08,0:01:50.13,Haruhi00SignSmall2,,0,0,0,,{\pos(257.455,213.6)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.13,0:01:50.17,Haruhi00SignSmall2,,0,0,0,,{\pos(251.636,205.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.17,0:01:50.21,Haruhi00SignSmall2,,0,0,0,,{\pos(250.182,193.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.21,0:01:50.25,Haruhi00SignSmall2,,0,0,0,,{\pos(253.091,186)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.25,0:01:50.29,Haruhi00SignSmall2,,0,0,0,,{\pos(248.727,176.4)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.29,0:01:50.33,Haruhi00SignSmall2,,0,0,0,,{\pos(244.364,166.8)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.33,0:01:50.38,Haruhi00SignSmall2,,0,0,0,,{\pos(245.818,156)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.38,0:01:50.42,Haruhi00SignSmall2,,0,0,0,,{\pos(244.364,145.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.42,0:01:50.46,Haruhi00SignSmall2,,0,0,0,,{\pos(238.545,139.2)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.46,0:01:50.50,Haruhi00SignSmall2,,0,0,0,,{\pos(240,129.6)\an5\be1\frz12}Limited offer
+Dialogue: 0,0:01:50.50,0:01:50.54,Haruhi00SignSmall2,,0,0,0,,{\pos(235.636,117.6)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.54,0:01:50.58,Haruhi00SignSmall2,,0,0,0,,{\pos(237.091,112.8)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.58,0:01:50.63,Haruhi00SignSmall2,,0,0,0,,{\pos(234.182,99.6)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.63,0:01:50.67,Haruhi00SignSmall2,,0,0,0,,{\pos(234.182,93.6)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.67,0:01:50.71,Haruhi00SignSmall2,,0,0,0,,{\pos(231.273,84)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.71,0:01:50.75,Haruhi00SignSmall2,,0,0,0,,{\pos(229.818,73.2)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.75,0:01:50.79,Haruhi00SignSmall2,,0,0,0,,{\pos(226.909,61.2)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.79,0:01:50.83,Haruhi00SignSmall2,,0,0,0,,{\pos(229.818,55.2)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.83,0:01:50.88,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(226.909,43.2)\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.88,0:01:50.92,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(225.455,36)\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.92,0:01:50.96,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(224,25.2)\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:50.96,0:01:51.00,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(222.545,19.2)\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:51.00,0:01:51.04,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(219.636,10.8)\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:51.04,0:01:51.09,Haruhi00SignSmall2,,0,0,0,,{\an5\be1\frz12\pos(218.182,2.4)\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:51.09,0:01:51.13,Haruhi00SignSmall2,,0,0,0,,{\pos(219.636,-7.2)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:01:51.13,0:01:51.17,Haruhi00SignSmall2,,0,0,0,,{\pos(218.182,-18)\an5\be1\frz12\clip(161,0,1024,576)}Limited offer
+Dialogue: 0,0:07:23.08,0:07:54.87,Haruhi00SignSmall2,,0,0,0,,{\1c&H555555&\bord0.12\be1\fsp0.36\fs16.8\frz3\pos(305.455,168)}Ohmori Electronics
+Dialogue: 0,0:15:25.23,0:16:20.50,Haruhi00SignSmall2,,0,0,0,,{\3c&HDDDDDD&\bord0.84\b1\fscy120\be1\fsp0.36\fs21.6\frz5\pos(286.4,37.6)}Yamatsuchi Model Shop
+Dialogue: 0,0:22:43.09,0:22:44.55,HaruhiCaption,,0,0,0,,{\be1\fs26.4\fad(200,200)}[Ultra Director]
+Dialogue: 0,0:18:14.82,0:18:19.79,HaruhiNote,,0,0,0,,{\bord0.012\3c&H333333&\be1\fscx76.705\frz-19\fs21.6\pos(455.273,370.8)}Let's settle this.
+Dialogue: 0,0:22:28.46,0:22:30.87,HaruhiNote,,0,0,0,,{\1c&H330000&\3c&H444444&\bord0.12\be1\frz26\fs18\pos(356.364,261.6)}Previewing!
+Dialogue: 0,0:22:28.46,0:22:30.87,HaruhiNote,,0,0,0,,{\1c&H330000&\3c&H444444&\bord0.12\be1\frz13\fs31.2\pos(418.909,434.4)}No entry!
+Dialogue: 0,0:22:28.46,0:22:30.87,HaruhiNote,,0,0,0,,{\1c&H330000&\3c&H444444&\bord0.12\be1\frz10\fs15.6\pos(599.273,415.2)}SOS Brigade
+Dialogue: 0,0:22:24.98,0:22:28.45,HaruhiSignSerif,,0,0,0,,{\1c&H2E2716&\fax0.1\bord0\fs21.6\fscx92.045\fscy90\be1\pos(311.273,444)\frz5.443}Viewing Room
+Dialogue: 0,0:23:10.95,0:23:10.99,HaruhiEDTL,chptr,0,0,0,,{Credits}
+Dialogue: 0,0:23:18.71,0:23:24.24,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}If we can solve all the mysteries on this planet...
+Dialogue: 0,0:23:24.33,0:23:27.78,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...we can all go anywhere we want!
+Dialogue: 0,0:23:27.99,0:23:29.46,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Even to the end of time!
+Dialogue: 0,0:23:30.45,0:23:34.83,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}These looping feelings...
+Dialogue: 0,0:23:34.83,0:23:40.62,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...warp everyone in to play with imagination!
+Dialogue: 0,0:23:40.70,0:23:43.37,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}One clear, sunshiny day...
+Dialogue: 0,0:23:43.47,0:23:45.95,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...happiness greater than magic...
+Dialogue: 0,0:23:45.95,0:23:50.88,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...will pour down with no end in sight. It could happen!
+Dialogue: 0,0:23:51.88,0:23:57.13,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}When we meet again tomorrow we'll be smiling and humming!
+Dialogue: 0,0:23:57.13,0:24:00.23,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Let's bring together happiness!
+Dialogue: 0,0:24:00.25,0:24:02.64,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}It's an easy thing to do!
+Dialogue: 0,0:24:02.68,0:24:07.42,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Keep on chasing! Try to catch it!
+Dialogue: 0,0:24:07.56,0:24:11.27,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}We love big dreams, right?
+Dialogue: 0,0:22:28.45,0:22:28.46,HaruhiSignSerif,,0,0,0,,

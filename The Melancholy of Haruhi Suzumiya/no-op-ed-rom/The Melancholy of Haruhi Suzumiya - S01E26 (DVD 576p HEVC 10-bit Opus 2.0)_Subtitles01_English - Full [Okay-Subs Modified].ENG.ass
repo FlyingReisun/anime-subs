@@ -1,0 +1,625 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1024
+PlayResY: 576
+LayoutResX: 1024
+LayoutResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,35,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.82,0.8,2,150,150,32,1
+Style: Default-Alt,Gandhi Sans,35,&H00FFFFFF,&H000000FF,&H00031561,&HA0000000,-1,0,0,0,100,100,0,0,1,1.82,0.8,2,150,150,32,1
+Style: Haruhi00MikuruTitle,GosmickSans,38,&H00D14EE9,&H004080FF,&H140B3814,&H3C000000,-1,0,0,0,100,140,0,0,1,3.6,0,5,0,0,0,1
+Style: Haruhi00OPTL,GosmickSans,31,&H00E8E7FC,&H008D8C99,&H00474655,&H00000000,0,-1,0,0,100,118,0,0,1,1.2,2.4,2,14,14,6,1
+Style: HaruhiNote,Marker SD,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,92.0455,118,0,0,1,0.12,0,2,15,15,12,0
+Style: HaruhiTitleOverlay,Myriad Pro,58,&H00FFFFFF,&H0000FFFF,&H5A3522F4,&H64000000,-1,0,0,0,102.273,118,0,0,1,0,2.4,1,15,15,12,0
+Style: HaruhiCaption,Verdana,23,&H00FFFFFF,&H004080FF,&H64000000,&H32000000,0,0,0,0,102.273,135,0,0,1,1.2,1.8,8,15,15,9,0
+Style: HaruhiNoteMikuru,Angelina,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,102.273,118,0,0,1,0,0,2,15,15,12,0
+Style: HaruhiMarkerNote,Edo,24,&H00000000,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,92.0455,118,0,0,1,0.12,0,2,15,15,12,0
+Style: HaruhiConcertTL,Chaparral Pro,42,&H002E255E,&H004080FF,&H4BFFFFFF,&H96410F0B,-1,-1,0,0,102.273,135,0,0,1,1.68,1.2,3,15,15,9,0
+Style: HaruhiEDTL,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.1591,118,0.743802,0,1,2.4,0,3,15,15,9,1
+Style: HaruhiOPTL,Century Schoolbook,38,&H00FFFFFF,&H8C667C8B,&H00061830,&H96000000,0,0,0,0,97.1591,118,0.743802,0,1,1.6,0,2,15,15,9,0
+Style: HaruhiConcertTL2,Chaparral Pro,42,&H00333847,&H004080FF,&H4BFFFFFF,&H963F1B49,-1,-1,0,0,102.273,135,0,0,1,1.68,1.2,3,15,15,9,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:09:24.43,0:09:26.58,Haruhi00OPTL,,0,0,0,,{\fad(800,0)\an3\be1\b1\fs33.6\frx10\fry-25\frz17\1a&HBB\3a&HCC\bord1.8\shad0\i0\1c&H16064D&\3c&H4A8590&\pos(724.364,147.6)}North High Festival
+Comment: 0,0:15:20.41,0:15:28.82,Haruhi00OPTL,,0,0,0,,{\an3\be1\b1\fs33.6\frx10\fry-25\frz17\1a&HBB\3a&HCC\bord1.8\shad0\i0\1c&H16064D&\3c&H4A8590&\pos(724.364,147.6)}North High Festival
+Comment: 0,0:02:49.99,0:02:52.41,HaruhiCaption,,0,0,0,,{\fs28.8\be1\bord0.12\shad0\pos(158.545,109.2)\1c&H356844&\3c&H356844&}R\No\Ns\Ne\Nn\Nc\Nr\Na\Nn\Nt\Nz\N\N&
+Comment: 0,0:02:49.99,0:02:52.41,HaruhiCaption,,0,0,0,,{\fs28.8\be1\bord0.12\shad0\1c&H356844&\3c&H356844&\pos(59.636,273.6)}G\Nu\Ni\Nl\Nd\Ne\Nn\Ns
+Comment: 0,0:10:12.08,0:10:17.58,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}kawaita kokoro de kakenukeru
+Comment: 0,0:10:18.54,0:10:20.55,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}gomen ne
+Comment: 0,0:10:20.73,0:10:24.06,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}nani mo dekinakute
+Comment: 0,0:10:24.93,0:10:30.09,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}itami wo wakachiau koto sae
+Comment: 0,0:10:31.32,0:10:37.27,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}anata wa yurushite kurenai
+Comment: 0,0:10:37.59,0:10:44.12,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}muku ni ikiru tame furimukazu
+Comment: 0,0:10:43.82,0:10:47.13,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}senaka mukete satte shimau
+Comment: 0,0:10:46.83,0:10:49.60,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}On the lonely rail
+Comment: 0,0:10:49.30,0:10:52.38,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}watashi tsuiteiku yo
+Comment: 0,0:10:52.08,0:10:53.78,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}donna tsurai
+Comment: 0,0:10:53.48,0:10:57.43,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}sekai no yami no naka de sae
+Comment: 0,0:10:57.13,0:11:02.53,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}kitto anata wa kagayaite
+Comment: 0,0:11:02.23,0:11:04.88,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}koeru mirai no hate
+Comment: 0,0:11:04.69,0:11:06.75,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}yowasa yue ni
+Comment: 0,0:11:06.45,0:11:10.09,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}tamashii kowasarenu you ni
+Comment: 0,0:11:09.76,0:11:11.57,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}My way
+Comment: 0,0:11:11.27,0:11:15.23,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}kasanaru yo ima
+Comment: 0,0:11:14.93,0:11:19.57,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}futari ni God bless...
+Comment: 0,0:11:19.27,0:11:22.30,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}anata ga ite
+Comment: 0,0:11:22.38,0:11:27.29,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}watashi ga ite hoka no hito wa
+Comment: 0,0:11:26.99,0:11:30.82,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}kiete shimatta
+Comment: 0,0:11:31.87,0:11:40.73,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}awai yume no utsukushisa wo egaki nagara
+Comment: 0,0:11:40.43,0:11:45.50,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}kizuato nazoru
+Comment: 0,0:11:45.20,0:11:47.17,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}dakara
+Comment: 0,0:11:46.87,0:11:48.33,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}watashi
+Comment: 0,0:11:48.03,0:11:49.97,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}tsuiteiku yo
+Comment: 0,0:11:49.67,0:11:51.44,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}donna tsurai
+Comment: 0,0:11:51.14,0:11:55.01,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}sekai no yami no naka de sae
+Comment: 0,0:11:54.71,0:11:59.98,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}kitto anata wa kagayaite
+Comment: 0,0:11:59.68,0:12:02.75,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}koeru mirai no hate
+Comment: 0,0:12:02.45,0:12:04.32,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}yowasa yue ni
+Comment: 0,0:12:04.12,0:12:07.62,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}tamashii kowasarenu you ni
+Comment: 0,0:12:07.32,0:12:09.11,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}My way
+Comment: 0,0:12:08.92,0:12:12.80,HaruhiConcertRo,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}kasanaru yo ima
+Comment: 0,0:12:12.50,0:12:16.88,HaruhiConcertRo,,0,0,0,,{\fad(300,1000)\be1\pos(14.545,8.4)}futari ni God bless...
+Comment: 0,0:14:52.24,0:15:00.70,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}hoshizora miage watashi dake no hikari oshiete
+Comment: 0,0:15:01.90,0:15:05.88,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}anata wa ima doko de
+Comment: 0,0:15:05.58,0:15:10.40,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}dare to iru no deshou?
+Comment: 0,0:15:11.47,0:15:20.03,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}tanoshiku shiteru koto omou to samishiku natte
+Comment: 0,0:15:21.10,0:15:25.08,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}issho ni mita shinema
+Comment: 0,0:15:24.78,0:15:29.71,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}hitorikiri de nagasu
+Comment: 0,0:15:29.41,0:15:34.67,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}daisuki na hito ga tooi
+Comment: 0,0:15:34.37,0:15:39.42,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}toosugite nakitaku naru no
+Comment: 0,0:15:39.20,0:15:43.37,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}ashita me ga sametara
+Comment: 0,0:15:43.07,0:15:44.30,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}hora
+Comment: 0,0:15:44.00,0:15:47.25,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}kibou ga umareru ka mo
+Comment: 0,0:15:46.95,0:15:48.92,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}Good night!
+Comment: 0,0:15:49.25,0:15:51.76,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}I still I still I love you!
+Comment: 0,0:15:51.46,0:15:54.21,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}I'm waiting waiting forever
+Comment: 0,0:15:53.91,0:15:56.50,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}I still I still I love you!
+Comment: 0,0:15:56.20,0:15:58.55,HaruhiConcertRo2,,0,0,0,,{\fad(300,300)\be1\pos(14.545,8.4)}tomaranai no yo
+Comment: 0,0:00:15.41,0:00:18.16,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(394.182,330)}The Adventures of Asahina Mikuru
+Comment: 0,0:00:18.16,0:00:18.29,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(394.182,330)}The Adventures of Asahina Mikuru
+Comment: 0,0:00:18.29,0:00:18.41,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(394.182,330)}The Adventures of Asahina Mikuru
+Comment: 0,0:00:18.41,0:00:18.54,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(394.182,330)}The Adventures of Asahina Mikuru
+Comment: 0,0:00:18.54,0:00:18.67,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(394.182,330)}The Adventures of Asahina Mikuru
+Comment: 0,0:00:18.67,0:00:18.79,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(394.182,330)}The Adventures of Asahina Mikuru
+Comment: 0,0:00:18.79,0:00:18.83,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(394.182,330)}The Adventures of Asahina Mikuru
+Comment: 0,0:00:15.41,0:00:19.42,HaruhiNote,,0,0,0,,{\frz2\fs12\be1\bord0.012\3a&H77&\pos(429.091,362.4)}Debt Heaven
+Comment: 0,0:00:15.41,0:00:18.03,HaruhiNote,,0,0,0,,{\an1\frz2\fs12\be1\bord0.012\3a&H77&\pos(394.182,398.4)}The Adventures of Asahina Mikuru
+Comment: 0,0:00:15.41,0:00:18.41,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(398.545,435.6)}Jisaburou Yoshihata
+Comment: 0,0:00:15.41,0:00:18.03,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(389.818,474)}The Adventures of Asahina Mikuru
+Comment: 0,0:00:18.41,0:00:18.53,HaruhiNote,,0,0,0,,{\an1\frz1\fs12\be1\bord0.012\3a&H77&\pos(398.545,435.6)}Jisaburou Yoshihat
+Comment: 1,0:00:26.46,0:00:26.46,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,121.2)}North High Festival
+Comment: 0,0:00:26.46,0:00:26.46,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\pos(430.545,121.2)\clip(330,0,1024,115)\3c&HD97647&}North High Festival
+Comment: 1,0:00:26.46,0:00:26.46,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,110.4)}North High Festival
+Comment: 0,0:00:26.46,0:00:26.46,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,102)\3c&HD97647&\pos(430.545,110.4)}North High Festival
+Comment: 1,0:00:26.46,0:00:26.46,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,99.6)}North High Festival
+Comment: 0,0:00:26.46,0:00:26.46,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,91)\3c&HD97647&\pos(430.545,99.6)}North High Festival
+Comment: 1,0:00:26.46,0:00:26.58,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,88.8)}North High Festival
+Comment: 0,0:00:26.46,0:00:26.58,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,81)\3c&HD97647&\pos(430.545,88.8)}North High Festival
+Comment: 1,0:00:26.58,0:00:26.63,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,78)}North High Festival
+Comment: 0,0:00:26.58,0:00:26.63,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,70)\3c&HD97647&\pos(430.545,78)}North High Festival
+Comment: 1,0:00:26.63,0:00:26.67,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,66)}North High Festival
+Comment: 0,0:00:26.63,0:00:26.67,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,58)\3c&HD97647&\pos(430.545,66)}North High Festival
+Comment: 1,0:00:26.67,0:00:26.71,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,55.2)}North High Festival
+Comment: 0,0:00:26.67,0:00:26.71,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,47)\3c&HD97647&\pos(430.545,55.2)}North High Festival
+Comment: 1,0:00:26.71,0:00:26.75,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,44.4)}North High Festival
+Comment: 0,0:00:26.71,0:00:26.75,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,36)\3c&HD97647&\pos(430.545,44.4)}North High Festival
+Comment: 1,0:00:26.75,0:00:26.79,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,33.6)}North High Festival
+Comment: 0,0:00:26.75,0:00:26.79,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,26)\3c&HD97647&\pos(430.545,33.6)}North High Festival
+Comment: 1,0:00:26.79,0:00:26.83,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,22.8)}North High Festival
+Comment: 0,0:00:26.79,0:00:26.83,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,14)\3c&HD97647&\pos(430.545,22.8)}North High Festival
+Comment: 1,0:00:26.83,0:00:26.88,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord1.2\3a&H00&\shad0\c&H1F236F&\3c&HA6A89C&\pos(430.545,12)}North High Festival
+Comment: 0,0:00:26.83,0:00:26.88,HaruhiNote,,0,0,0,,{\be1\frx-10\frz0.7\b1\bord10.8\1a&HFF&\3a&H44&\shad0\c&H1F236F&\clip(330,0,1024,4)\3c&HD97647&\pos(430.545,12)}North High Festival
+
+Dialogue: 10,0:00:13.04,0:00:17.09,Default,,0,0,0,,{\i1}Thanks to the director/producer, always out of whack with the rest of the world,
+Dialogue: 10,0:00:17.09,0:00:22.40,Default,,0,0,0,,{\i1}that idiotic surrealist movie was thrown together during an all-nighter and to some extent completed.
+Dialogue: 10,0:00:22.40,0:00:26.42,Default,,0,0,0,,{\i1}And so each member of the SOS Brigade prepared for a peaceful day at the cultural festival.
+Dialogue: 10,0:00:27.47,0:00:28.62,Default,,0,0,0,,{\i1}Fortunately,
+Dialogue: 10,0:00:28.62,0:00:33.51,Default,,0,0,0,,{\i1}Haruhi had taken the initiative in doing the actual negotiating and promoting.
+Dialogue: 10,0:00:33.51,0:00:37.80,Default,,0,0,0,,{\i1}I just handed the DVD to the Film Society people running the screening.
+Dialogue: 10,0:00:37.80,0:00:40.72,Default,,0,0,0,,{\an8}Hey, you look bored. Come watch this movie!
+Dialogue: 10,0:00:37.80,0:00:40.72,Default,,0,0,0,,{\i1}I strolled around the school grounds, feeling at peace with the world,
+Dialogue: 10,0:00:41.08,0:00:44.16,Default,,0,0,0,,{\i1}and enjoyed the festive atmosphere in my sleep-deprived state.
+Dialogue: 10,0:00:45.79,0:00:46.91,Default,,0,0,0,,{\i1}But then,
+Dialogue: 10,0:00:46.91,0:00:50.18,Default,,0,0,0,,{\i1}there was one important duty I could not ignore.
+Dialogue: 10,0:02:21.66,0:02:25.88,Default,,0,0,0,,{\i1}Unlike our listless class who just copped out and went with a school-wide survey,
+Dialogue: 10,0:02:25.88,0:02:30.66,Default,,0,0,0,,{\i1}Nagato, Koizumi, and Asahina-san were engaged in their own class activities.
+Dialogue: 10,0:02:31.88,0:02:35.54,Default,,0,0,0,,In five minutes and fifteen seconds, you will buy soft-serve ice cream.
+Dialogue: 10,0:02:35.54,0:02:38.24,Default,,0,0,0,,In five minutes and twenty-eight seconds,\N you will drop it on your leg.
+Dialogue: 10,0:02:38.24,0:02:40.72,Default,,0,0,0,,In seven minutes and six seconds, you will hit your head on a sign.
+Dialogue: 10,0:02:41.04,0:02:43.41,Default,,0,0,0,,You will then bump into your girlfriend.
+Dialogue: 10,0:02:43.41,0:02:45.69,Default,,0,0,0,,Your girlfriend's things will fall out of her purse,
+Dialogue: 10,0:02:45.69,0:02:48.44,Default,,0,0,0,,leading to an argument in seven minutes and fifty-one seconds.
+Dialogue: 10,0:02:45.89,0:02:47.02,Default,,0,0,0,,{\an8\i1}Nagato...
+Dialogue: 10,0:02:47.02,0:02:49.99,Default,,0,0,0,,{\an8\i1}Go easy on them. Fortune telling doesn't mean to predict the future.
+Dialogue: 10,0:02:48.44,0:02:49.98,Default,,0,0,0,,In ten minutes...
+Dialogue: 10,0:02:52.77,0:02:54.28,Default,,0,0,0,,Consider this world...
+Dialogue: 10,0:02:54.28,0:02:57.88,Default,,0,0,0,,One, probability is a factor which operates within natural forces.
+Dialogue: 10,0:02:57.88,0:02:59.06,Default,,0,0,0,,Two...
+Dialogue: 10,0:02:59.06,0:03:02.64,Default,,0,0,0,,Probability is not operating as a factor.
+Dialogue: 10,0:03:02.64,0:03:05.77,Default,,0,0,0,,Which brings us to three.
+Dialogue: 10,0:03:05.77,0:03:11.16,Default,,0,0,0,,We are now held within un-, sub-, or supernatural forces.
+Dialogue: 10,0:03:11.16,0:03:13.90,Default,,0,0,0,,For instance, imagine six mice.
+Dialogue: 10,0:03:13.24,0:03:14.52,Default,,0,0,0,,{\i1\an8}What is this?
+Dialogue: 10,0:03:13.90,0:03:16.01,Default,,0,0,0,,If these were to be thrown up high enough in the air,
+Dialogue: 10,0:03:14.52,0:03:17.43,Default,,0,0,0,,{\i1\an8}Give us a sign that tells us when to laugh.
+Dialogue: 10,0:03:16.01,0:03:17.43,Default,,0,0,0,,then according to the natural laws of probability...
+Dialogue: 10,0:03:20.61,0:03:21.32,Default,,0,0,0,,Yo!
+Dialogue: 10,0:03:21.69,0:03:23.59,Default,,0,0,0,,See anything good?
+Dialogue: 10,0:03:23.59,0:03:25.36,Default,,0,0,0,,Nothing like what I expected.
+Dialogue: 10,0:03:25.36,0:03:27.57,Default,,0,0,0,,The table tennis club's ping-pong ice cream wasn't bad, I guess.
+Dialogue: 10,0:03:27.95,0:03:29.94,Default,,0,0,0,,Class 3-3's hodgepodge was also good.
+Dialogue: 10,0:03:29.94,0:03:31.55,Default,,0,0,0,,Class 2-5's chocolate bananas.
+Dialogue: 10,0:03:31.55,0:03:33.80,Default,,0,0,0,,They really skimped on the chocolate.
+Dialogue: 10,0:03:33.80,0:03:35.78,Default,,0,0,0,,What? You've only been eating.
+Dialogue: 10,0:03:35.78,0:03:37.34,Default,,0,0,0,,We're just eating around today.
+Dialogue: 10,0:03:37.34,0:03:38.38,Default,,0,0,0,,Now then.
+Dialogue: 10,0:03:38.38,0:03:40.74,Default,,0,0,0,,Let's get to the real stuff: the costume café.
+Dialogue: 10,0:03:41.23,0:03:43.74,Default,,0,0,0,,The bunny girls I saw back whenever were quite a surprise.
+Dialogue: 10,0:03:43.74,0:03:45.88,Default,,0,0,0,,I wonder what they'll wear this time.
+Dialogue: 10,0:03:46.25,0:03:47.56,Default,,0,0,0,,In any case,
+Dialogue: 10,0:03:47.56,0:03:50.94,Default,,0,0,0,,I acted in your film without getting paid and even took a dive into the water,
+Dialogue: 10,0:03:50.94,0:03:54.06,Default,,0,0,0,,and my compensation for getting soaked is thirty percent off fried soba.
+Dialogue: 10,0:03:54.06,0:03:55.36,Default,,0,0,0,,Doesn't seem quite fair.
+Dialogue: 10,0:03:55.36,0:03:56.59,Default,,0,0,0,,Don't come if you don't like it.
+Dialogue: 10,0:03:56.59,0:03:57.14,Default,,0,0,0,,Get lost.
+Dialogue: 10,0:03:57.57,0:03:58.72,Default,,0,0,0,,But man...
+Dialogue: 10,0:03:58.72,0:04:02.11,Default,,0,0,0,,You've gotta go worship Asahina-san in her costume at least once.
+Dialogue: 10,0:04:02.11,0:04:05.97,Default,,0,0,0,,I wonder if she'll be in a hot waitress outfit with a miniskirt like in the movie.
+Dialogue: 10,0:04:05.97,0:04:08.76,Default,,0,0,0,,{\i1}Don't expect them to have the same depraved taste as Haruhi.
+Dialogue: 10,0:04:08.76,0:04:12.36,Default,,0,0,0,,{\i1}A waitress outfit hand-made by her classmates, huh? Looking forward to it.
+Dialogue: 10,0:04:12.83,0:04:14.14,Default,,0,0,0,,O-kay.
+Dialogue: 10,0:04:14.73,0:04:15.77,Default,,0,0,0,,Hey!
+Dialogue: 10,0:04:15.77,0:04:18.73,Default,,0,0,0,,Kyon-kun and buddies, over here!
+Dialogue: 10,0:04:18.73,0:04:19.83,Default,,0,0,0,,Welcome.
+Dialogue: 10,0:04:19.83,0:04:21.49,Default,,0,0,0,,Party of three! Thanks for your business!
+Dialogue: 10,0:04:22.05,0:04:23.53,Default,,0,0,0,,How do you like the outfit?
+Dialogue: 10,0:04:23.53,0:04:25.58,Default,,0,0,0,,Don't you think it looks megas good on me?
+Dialogue: 10,0:04:26.09,0:04:27.33,Default,,0,0,0,,Well, nyoro?
+Dialogue: 10,0:04:27.33,0:04:28.72,Default,,0,0,0,,But of course.
+Dialogue: 10,0:04:28.72,0:04:29.50,Default,,0,0,0,,Business is good, huh?
+Dialogue: 10,0:04:30.64,0:04:31.92,Default,,0,0,0,,They're really biting today!
+Dialogue: 10,0:04:31.92,0:04:36.14,Default,,0,0,0,,All these people lined up for some bad fried soba made from cheap stuff.
+Dialogue: 10,0:04:36.14,0:04:37.68,Default,,0,0,0,,We're raking it in!
+Dialogue: 10,0:04:37.68,0:04:39.02,Default,,0,0,0,,I can't stop laughing!
+Dialogue: 10,0:04:39.43,0:04:43.02,Default,,0,0,0,,{\i1}It's obviously no coincidence this long line consists of guys exclusively.
+Dialogue: 10,0:04:43.57,0:04:45.12,Default,,0,0,0,,That's the end of the line.
+Dialogue: 10,0:04:45.12,0:04:47.17,Default,,0,0,0,,Line up, line up.
+Dialogue: 10,0:04:47.17,0:04:49.28,Default,,0,0,0,,Pay up first, 'kay?
+Dialogue: 10,0:04:49.28,0:04:52.41,Default,,0,0,0,,And there's just fried soba and water on the menu.
+Dialogue: 10,0:04:52.41,0:04:54.07,Default,,0,0,0,,One order of fried soba is three hundred yen!
+Dialogue: 10,0:04:54.07,0:04:56.03,Default,,0,0,0,,You get all the tap water you can down for free!
+Dialogue: 10,0:04:56.62,0:04:57.84,Default,,0,0,0,,And with this?
+Dialogue: 10,0:04:57.84,0:05:00.04,Default,,0,0,0,,Um... Three, right?
+Dialogue: 10,0:05:00.04,0:05:02.42,Default,,0,0,0,,Then five hundred for the lot of you!
+Dialogue: 10,0:05:02.42,0:05:03.04,Default,,0,0,0,,Huge discount!
+Dialogue: 10,0:05:06.89,0:05:09.17,Default,,0,0,0,,Then hold on for a teensy bit.
+Dialogue: 10,0:05:09.17,0:05:10.76,Default,,0,0,0,,It'll be your turn in no times!
+Dialogue: 10,0:05:12.30,0:05:13.88,Default,,0,0,0,,She's really hyper.
+Dialogue: 10,0:05:14.31,0:05:16.87,Default,,0,0,0,,Is she in league with you and Suzumiya?
+Dialogue: 10,0:05:16.87,0:05:17.84,Default,,0,0,0,,Nope.
+Dialogue: 10,0:05:18.30,0:05:19.24,Default,,0,0,0,,By the way,
+Dialogue: 10,0:05:19.24,0:05:20.48,Default,,0,0,0,,split the change.
+Dialogue: 10,0:05:20.48,0:05:21.14,Default,,0,0,0,,{\i1}Sharp guy.
+Dialogue: 10,0:05:21.99,0:05:26.42,Default,,0,0,0,,{\i1}Tsuruya-san's "teensy bit" was about thirty minutes.
+Dialogue: 10,0:05:23.56,0:05:24.85,Default,,0,0,0,,{\an8}Come, come, come.
+Dialogue: 10,0:05:26.14,0:05:26.97,Default,,0,0,0,,{\an8}Here!
+Dialogue: 10,0:05:26.42,0:05:29.65,Default,,0,0,0,,{\i1}After the long wait, we finally made it inside.
+Dialogue: 10,0:05:26.97,0:05:27.69,Default,,0,0,0,,{\an8}And hey!
+Dialogue: 10,0:05:27.69,0:05:29.27,Default,,0,0,0,,{\an8}Three waters!
+Dialogue: 10,0:05:29.65,0:05:30.63,Default,,0,0,0,,Coming!
+Dialogue: 10,0:05:32.60,0:05:33.89,Default,,0,0,0,,Welcome!
+Dialogue: 10,0:05:34.21,0:05:36.42,Default,,0,0,0,,{\an8}This is it!
+Dialogue: 10,0:05:34.60,0:05:39.01,Default,,0,0,0,,{\i1}The first-rate waitress who shines as brilliantly as a million dollar night view is here.
+Dialogue: 10,0:05:39.01,0:05:41.37,Default,,0,0,0,,{\i1}She has a different radiance from when she's in the clubroom.
+Dialogue: 10,0:05:42.00,0:05:43.02,Default,,0,0,0,,Welcome.
+Dialogue: 10,0:05:43.02,0:05:45.01,Default,,0,0,0,,Thank you for visiting us.
+Dialogue: 10,0:05:47.79,0:05:48.38,Default,,0,0,0,,Um...
+Dialogue: 10,0:05:48.38,0:05:49.09,Default,,0,0,0,,Taniguchi!
+Dialogue: 10,0:05:48.36,0:05:49.09,Default-Alt,,0,0,0,,Kunikida!
+Dialogue: 10,0:05:50.61,0:05:52.34,Default,,0,0,0,,Thank you for your help with the movie.
+Dialogue: 10,0:05:52.34,0:05:53.79,Default,,0,0,0,,{\i1}I see.
+Dialogue: 10,0:05:53.79,0:05:56.34,Default,,0,0,0,,{\i1}There'd be a huge mess if you let people take pictures.
+Dialogue: 10,0:05:56.81,0:06:00.06,Default,,0,0,0,,{\i1}These outfits warrant a best costume design award.
+Dialogue: 10,0:06:00.06,0:06:04.06,Default,,0,0,0,,{\i1}And then you have these two beauties who could easily make the cover of some teen fashion magazine.
+Dialogue: 10,0:06:03.16,0:06:05.00,Default,,0,0,0,,{\an8}Please wait one moment.
+Dialogue: 10,0:06:04.06,0:06:06.06,Default,,0,0,0,,{\i1}I doubt I'll ever see a finer sight.
+Dialogue: 10,0:06:07.05,0:06:09.56,Default,,0,0,0,,Mikuru is handling the ticket collectings.
+Dialogue: 10,0:06:09.56,0:06:12.25,Default,,0,0,0,,And clearing dishes and refilling water.
+Dialogue: 10,0:06:12.25,0:06:15.79,Default,,0,0,0,,If we let her carry fried soba,\N she might trip and drop it all.
+Dialogue: 10,0:06:15.79,0:06:17.95,Default,,0,0,0,,{\i1}I see that you understand very well.
+Dialogue: 10,0:06:18.37,0:06:21.69,Default,,0,0,0,,{\i1}In the end, we were quickly chased out by new customers,
+Dialogue: 10,0:06:21.69,0:06:24.48,Default,,0,0,0,,{\i1}and after finishing the fried soba within five minutes,
+Dialogue: 10,0:06:23.98,0:06:24.84,Default,,0,0,0,,{\an8}Excuse us.
+Dialogue: 10,0:06:24.48,0:06:27.06,Default,,0,0,0,,{\i1}we left the store unsatiated.
+Dialogue: 10,0:06:27.06,0:06:28.35,Default,,0,0,0,,What do we do now?
+Dialogue: 10,0:06:28.35,0:06:30.82,Default,,0,0,0,,I want to see the movie you guys made.
+Dialogue: 10,0:06:30.82,0:06:33.32,Default,,0,0,0,,Plus, I want to see how I look in it.
+Dialogue: 10,0:06:33.32,0:06:35.23,Default,,0,0,0,,I don't really want to watch that stupid thing.
+Dialogue: 10,0:06:35.23,0:06:36.68,Default,,0,0,0,,{\i1}I would have to agree,
+Dialogue: 10,0:06:36.68,0:06:38.90,Default,,0,0,0,,{\i1}but coming from you, it really pisses me off.
+Dialogue: 10,0:06:38.90,0:06:40.87,Default,,0,0,0,,The fried soba wasn't very filling.
+Dialogue: 10,0:06:41.28,0:06:43.60,Default,,0,0,0,,Guess we can do the science club's BBQ party next.
+Dialogue: 10,0:06:44.02,0:06:45.18,Default,,0,0,0,,You still want to eat?
+Dialogue: 10,0:06:45.78,0:06:47.39,Default,,0,0,0,,But first...
+Dialogue: 10,0:06:48.47,0:06:49.96,Default,,0,0,0,,Let's go pick up girls! Girls!
+Dialogue: 10,0:06:49.96,0:06:50.92,Default,,0,0,0,,Girls?
+Dialogue: 10,0:06:50.92,0:06:53.01,Default,,0,0,0,,We're targeting girls in casual clothes.
+Dialogue: 10,0:06:53.01,0:06:55.70,Default,,0,0,0,,If we start talking to a group of three,
+Dialogue: 10,0:06:55.70,0:06:58.37,Default,,0,0,0,,they'll come along surprisingly easily.
+Dialogue: 10,0:06:58.37,0:07:00.64,Default,,0,0,0,,This is something I've learned from previous experience.
+Dialogue: 10,0:07:00.97,0:07:04.25,Default,,0,0,0,,{\i1}How could your practically zero percent success rate experiences tell us anything?
+Dialogue: 10,0:07:04.67,0:07:05.77,Default,,0,0,0,,I'll pass.
+Dialogue: 10,0:07:05.77,0:07:07.62,Default,,0,0,0,,The two of you can go by yourselves.
+Dialogue: 10,0:07:07.62,0:07:08.97,Default,,0,0,0,,Count me out, too.
+Dialogue: 10,0:07:08.97,0:07:10.12,Default,,0,0,0,,Just go by yourself.
+Dialogue: 10,0:07:10.12,0:07:12.77,Default,,0,0,0,,If you have any luck, introduce her friend to me or something.
+Dialogue: 10,0:07:12.77,0:07:14.71,Default,,0,0,0,,Th-The hell is wrong with you spineless wimps!
+Dialogue: 10,0:07:15.19,0:07:16.94,Default,,0,0,0,,{\i1}That isn't the issue.
+Dialogue: 10,0:07:16.94,0:07:21.50,Default,,0,0,0,,{\i1}If a certain someone sees me hitting on girls, things might become problematic,
+Dialogue: 10,0:07:21.50,0:07:23.17,Default,,0,0,0,,{\i1}if you know what I mean.
+Dialogue: 10,0:07:23.17,0:07:25.66,Default,,0,0,0,,Anyway, enjoy the cultural festival.
+Dialogue: 10,0:07:26.15,0:07:27.48,Default,,0,0,0,,In a normal fashion.
+Dialogue: 10,0:07:31.80,0:07:34.63,Default,,0,0,0,,{\an8}Gimme! Gimme!
+Dialogue: 10,0:07:32.53,0:07:33.84,Default,,0,0,0,,{\i1}Well then...
+Dialogue: 10,0:07:34.55,0:07:36.19,Default,,0,0,0,,{\i1}Where to now?
+Dialogue: 10,0:07:34.63,0:07:36.19,Default,,0,0,0,,{\an8}Gimme!
+Dialogue: 10,0:07:48.62,0:07:50.13,Default,,0,0,0,,Did you see that?!
+Dialogue: 10,0:07:50.13,0:07:50.87,Default,,0,0,0,,Yep, yep!
+Dialogue: 10,0:07:50.87,0:07:52.16,Default,,0,0,0,,It was so funny!
+Dialogue: 10,0:07:55.64,0:07:58.15,Default,,0,0,0,,{\i1}The wind ensemble has a concert in the auditorium.
+Dialogue: 10,0:07:58.15,0:08:00.87,Default,,0,0,0,,{\i1}Then the popular music club and amateur bands will perform.
+Dialogue: 10,0:08:01.66,0:08:03.90,Default,,0,0,0,,{\i1}At least I'll be able to sit down for a while.
+Dialogue: 10,0:08:03.90,0:08:07.01,Default,,0,0,0,,{\i1}Not a bad way to get over an all-nighter.
+Dialogue: 10,0:08:50.64,0:08:51.58,Default,,0,0,0,,That is all.
+Dialogue: 10,0:08:51.58,0:08:52.81,Default,,0,0,0,,That was Rendezvous.
+Dialogue: 10,0:08:52.81,0:08:53.74,Default,,0,0,0,,Thank you!
+Dialogue: 10,0:08:59.15,0:09:02.95,Default,,0,0,0,,Next up is ENOZ, of the popular music club.
+Dialogue: 10,0:09:13.95,0:09:15.01,Default,,0,0,0,,What is this?
+Dialogue: 10,0:09:15.77,0:09:17.77,Default,,0,0,0,,Hey, why are they on stage?
+Dialogue: 10,0:09:21.77,0:09:23.58,Default,,0,0,0,,{\i1}Wh-What's going on here?!
+Dialogue: 10,0:09:31.95,0:09:33.56,Default,,0,0,0,,{\i1}What is that fool doing?!
+Dialogue: 10,0:12:54.71,0:12:56.66,Default,,0,0,0,,Suzumiya-san is quite good.
+Dialogue: 10,0:12:57.23,0:12:58.65,Default,,0,0,0,,So is Nagato-san.
+Dialogue: 10,0:12:58.65,0:13:00.26,Default,,0,0,0,,What's with the outfit?
+Dialogue: 10,0:13:00.26,0:13:02.44,Default,,0,0,0,,I rushed here in a hurry.
+Dialogue: 10,0:13:02.44,0:13:04.58,Default,,0,0,0,,I heard the student council talking about this.
+Dialogue: 10,0:13:04.94,0:13:08.00,Default,,0,0,0,,That Suzumiya-san was apparently perpetrating something.
+Dialogue: 10,0:13:08.82,0:13:10.40,Default,,0,0,0,,And that would be this.
+Dialogue: 10,0:13:10.94,0:13:11.70,Default,,0,0,0,,Um, every—
+Dialogue: 10,0:13:12.73,0:13:14.41,Default,,0,0,0,,Everybody. ENOZ here.
+Dialogue: 10,0:13:14.85,0:13:19.00,Default,,0,0,0,,The name ENOZ comes from Enomoto, Nakanishi, Okajima, and Zaizen,
+Dialogue: 10,0:13:19.00,0:13:22.17,Default,,0,0,0,,the first letters of the members' last names.
+Dialogue: 10,0:13:22.17,0:13:23.98,Default,,0,0,0,,But due to unfortunate circumstances,
+Dialogue: 10,0:13:23.98,0:13:27.13,Default,,0,0,0,,Enomoto-san and Nakanishi-san aren't on stage today.
+Dialogue: 10,0:13:27.70,0:13:29.59,Default,,0,0,0,,Yuki over there and I are just stand-ins,
+Dialogue: 10,0:13:29.59,0:13:31.30,Default,,0,0,0,,and not actual members.
+Dialogue: 10,0:13:31.30,0:13:32.26,Default,,0,0,0,,Sorry about that!
+Dialogue: 10,0:13:33.15,0:13:36.15,Default,,0,0,0,,Then I'll introduce the real members first.
+Dialogue: 10,0:13:36.15,0:13:37.78,Default,,0,0,0,,We have Mizuki on drums!
+Dialogue: 10,0:13:41.70,0:13:43.62,Default,,0,0,0,,And then we have Mai on bass!
+Dialogue: 10,0:13:48.60,0:13:50.55,Default,,0,0,0,,And as a temporary member,
+Dialogue: 10,0:13:50.55,0:13:51.85,Default,,0,0,0,,Yuki on guitar!
+Dialogue: 10,0:13:52.88,0:13:55.41,Default,,0,0,0,,And I'm the temporary singer.
+Dialogue: 10,0:13:55.41,0:13:57.86,Default,,0,0,0,,I'm following along okay on guitar,
+Dialogue: 10,0:13:57.86,0:14:01.04,Default,,0,0,0,,but I'm also standing in for the singer, so I'm not very confident.
+Dialogue: 10,0:14:01.04,0:14:04.65,Default,,0,0,0,,I actually just got the music an hour ago.
+Dialogue: 10,0:14:04.65,0:14:05.70,Default,,0,0,0,,We're kind of winging this.
+Dialogue: 10,0:14:08.36,0:14:09.32,Default,,0,0,0,,That's right.
+Dialogue: 10,0:14:09.32,0:14:14.45,Default,,0,0,0,,If anyone wants to hear the songs with the real singer and guitarist instead of stand-ins,
+Dialogue: 10,0:14:14.45,0:14:15.38,Default,,0,0,0,,drop by afterwards.
+Dialogue: 10,0:14:15.96,0:14:18.59,Default,,0,0,0,,Oh, how about if you bring an MD or something,
+Dialogue: 10,0:14:18.59,0:14:21.13,Default,,0,0,0,,we dub a copy for you, free of charge?
+Dialogue: 10,0:14:21.13,0:14:22.22,Default,,0,0,0,,Is that okay?
+Dialogue: 10,0:14:23.93,0:14:25.07,Default,,0,0,0,,It's decided.
+Dialogue: 10,0:14:26.98,0:14:28.53,Default,,0,0,0,,Then one more song.
+Dialogue: 10,0:14:28.53,0:14:31.29,Default,,0,0,0,,We were short on time, so we only practiced two.
+Dialogue: 10,0:14:31.29,0:14:32.95,Default,,0,0,0,,So this is the last one.
+Dialogue: 10,0:14:32.95,0:14:34.80,Default,,0,0,0,,It might not feel like enough,
+Dialogue: 10,0:14:34.80,0:14:37.29,Default,,0,0,0,,but we'll play our hearts out, so please listen.
+Dialogue: 10,0:14:37.29,0:14:38.07,Default,,0,0,0,,Then here we go.
+Dialogue: 10,0:14:38.43,0:14:40.05,Default,,0,0,0,,"Lost my music."
+Dialogue: 10,0:16:01.48,0:16:03.27,Default,,0,0,0,,{\i1}I heard the story later.
+Dialogue: 10,0:16:03.90,0:16:05.86,Default,,0,0,0,,I was passing out movie flyers by the front gate.
+Dialogue: 10,0:16:05.86,0:16:08.37,Default,,0,0,0,,After I ran out, I went back to the clubroom.
+Dialogue: 10,0:16:08.37,0:16:12.65,Default,,0,0,0,,And I made it to the shoe lockers when I saw a North High Festival executive committee member
+Dialogue: 10,0:16:12.65,0:16:15.59,Default,,0,0,0,,arguing with that band about going on stage.
+Dialogue: 10,0:16:16.36,0:16:20.36,Default,,0,0,0,,The singer, Enomoto-san, was hospitalized with tonsillitis a few days before the festival.
+Dialogue: 10,0:16:20.36,0:16:24.35,Default,,0,0,0,,The guitarist, Nakanishi-san, took a fall at school the day of the festival and sprained her wrist.
+Dialogue: 10,0:16:24.35,0:16:26.93,Default,,0,0,0,,So the two of them couldn't perform.
+Dialogue: 10,0:16:26.93,0:16:28.73,Default,,0,0,0,,Nakanishi-san is a third year,
+Dialogue: 10,0:16:28.73,0:16:31.63,Default,,0,0,0,,so she wanted to perform in her last cultural festival if it killed her.
+Dialogue: 10,0:16:31.63,0:16:33.42,Default,,0,0,0,,Plus, they were playing original songs.
+Dialogue: 10,0:16:33.42,0:16:38.12,Default,,0,0,0,,But in the end, Nakanishi-san was taken away to have her wrist examined.
+Dialogue: 10,0:16:38.12,0:16:40.61,Default,,0,0,0,,So you rolled up your sleeves and stepped in, huh?
+Dialogue: 10,0:16:40.61,0:16:42.81,Default,,0,0,0,,Didn't have any sleeves to roll up though.
+Dialogue: 10,0:16:43.16,0:16:46.62,Default,,0,0,0,,Well, I wouldn't let throat or wrist problems stop me.
+Dialogue: 10,0:16:46.62,0:16:48.46,Default,,0,0,0,,I'd use my willpower to perform.
+Dialogue: 10,0:16:48.46,0:16:49.12,Default,,0,0,0,,Probably.
+Dialogue: 10,0:16:49.57,0:16:54.11,Default,,0,0,0,,But when I saw Nakanishi-san, it didn't look like anything could be done.
+Dialogue: 10,0:16:54.11,0:16:58.05,Default,,0,0,0,,It was just, wouldn't you feel bad for the remaining members?
+Dialogue: 10,0:16:58.05,0:17:00.88,Default,,0,0,0,,They've been frantically practicing for this day.
+Dialogue: 10,0:17:01.46,0:17:03.42,Default,,0,0,0,,So then I said this.
+Dialogue: 10,0:17:04.01,0:17:06.42,Default,,0,0,0,,"How about I stand in for you?"
+Dialogue: 10,0:17:06.42,0:17:09.18,Default,,0,0,0,,I'm amazed they agreed to it. Even the healthy ones.
+Dialogue: 10,0:17:09.53,0:17:11.40,Default,,0,0,0,,I said I could handle the singing part.
+Dialogue: 10,0:17:11.40,0:17:13.47,Default,,0,0,0,,Then Okajima-san and Zaizen-san said...
+Dialogue: 10,0:17:13.47,0:17:15.57,Default,,0,0,0,,"You might be able to pull it off."
+Dialogue: 10,0:17:15.57,0:17:18.65,Default,,0,0,0,,I joined the popular music club for a short time.
+Dialogue: 10,0:17:18.65,0:17:20.60,Default,,0,0,0,,Maybe they remembered.
+Dialogue: 10,0:17:20.60,0:17:23.45,Default,,0,0,0,,{\i1}Haruhi's legendary eccentricity was famous,
+Dialogue: 10,0:17:23.45,0:17:27.95,Default,,0,0,0,,{\i1}but she's also well-known around school for being a super utility player who can do anything.
+Dialogue: 10,0:17:28.47,0:17:31.21,Default,,0,0,0,,I wanted to play the actual guitar part, too,
+Dialogue: 10,0:17:31.21,0:17:32.76,Default,,0,0,0,,but there wasn't enough time.
+Dialogue: 10,0:17:33.34,0:17:35.35,Default,,0,0,0,,I didn't want to take a risk.
+Dialogue: 10,0:17:35.35,0:17:37.60,Default,,0,0,0,,Learning the chords was all I could handle.
+Dialogue: 10,0:17:37.60,0:17:38.67,Default,,0,0,0,,So that's where Nagato came in?
+Dialogue: 10,0:17:38.67,0:17:39.88,Default,,0,0,0,,Yep.
+Dialogue: 10,0:17:39.88,0:17:41.81,Default,,0,0,0,,I went to her fortune telling booth.
+Dialogue: 10,0:17:41.81,0:17:44.53,Default,,0,0,0,,Once I explained the situation, she came right away.
+Dialogue: 10,0:17:44.53,0:17:45.48,Default,,0,0,0,,Did you know?
+Dialogue: 10,0:17:45.48,0:17:47.38,Default,,0,0,0,,Yuki's surprisingly skilled.
+Dialogue: 10,0:17:47.38,0:17:49.10,Default,,0,0,0,,After one look at the music,
+Dialogue: 10,0:17:49.10,0:17:50.90,Default,,0,0,0,,she could play it perfectly.
+Dialogue: 10,0:17:50.90,0:17:53.29,Default,,0,0,0,,I wonder where she picked up guitar from.
+Dialogue: 10,0:17:54.09,0:17:56.89,Default,,0,0,0,,{\i1}Probably happened the second you asked her.
+Dialogue: 10,0:17:56.89,0:17:57.34,Default,,0,0,0,,Hey.
+Dialogue: 10,0:17:57.34,0:17:58.45,Default,,0,0,0,,{\an8\3c&H000000&}Really?
+Dialogue: 10,0:17:57.77,0:17:59.33,Default,,0,0,0,,You've got visitors.
+Dialogue: 10,0:17:59.90,0:18:00.84,Default,,0,0,0,,For Suzumiya-san.
+Dialogue: 10,0:18:08.12,0:18:09.25,Default,,0,0,0,,Go on.
+Dialogue: 10,0:18:13.65,0:18:15.09,Default,,0,0,0,,Come with me for a sec!
+Dialogue: 10,0:18:17.67,0:18:19.48,Default,,0,0,0,,Is your tonsillitis cured?
+Dialogue: 10,0:18:19.48,0:18:20.08,Default,,0,0,0,,Yes.
+Dialogue: 10,0:18:20.08,0:18:20.91,Default,,0,0,0,,For the most part.
+Dialogue: 10,0:18:20.91,0:18:22.17,Default,,0,0,0,,And your wrist?
+Dialogue: 10,0:18:22.17,0:18:23.80,Default,,0,0,0,,Looks like it'll take a while.
+Dialogue: 10,0:18:23.80,0:18:25.49,Default,,0,0,0,,Studying for exams will be a pain.
+Dialogue: 10,0:18:26.10,0:18:28.01,Default,,0,0,0,,Thank you, Suzumiya-san.
+Dialogue: 10,0:18:31.16,0:18:32.30,Default,,0,0,0,,It's incredible!
+Dialogue: 10,0:18:32.30,0:18:35.50,Default,,0,0,0,,We've had a flood of requests for the original recordings!
+Dialogue: 10,0:18:35.50,0:18:38.12,Default,,0,0,0,,We can't keep up with the MD dubbing!
+Dialogue: 10,0:18:38.12,0:18:40.21,Default,,0,0,0,,It's amazing how many people want them.
+Dialogue: 10,0:18:41.04,0:18:42.87,Default,,0,0,0,,It's all thanks to you.
+Dialogue: 10,0:18:43.25,0:18:46.26,Default,,0,0,0,,Our songs didn't have to go to waste.
+Dialogue: 10,0:18:46.72,0:18:48.12,Default,,0,0,0,,We're truly grateful.
+Dialogue: 10,0:18:49.13,0:18:51.06,Default,,0,0,0,,You really are something, Suzumiya-san.
+Dialogue: 10,0:18:51.06,0:18:54.08,Default,,0,0,0,,This will be our last memory of the North High Festival with the popular music club,
+Dialogue: 10,0:18:54.08,0:18:55.70,Default,,0,0,0,,so I would rather have done it myself.
+Dialogue: 10,0:18:55.70,0:18:58.18,Default,,0,0,0,,But this was infinitely better than backing out.
+Dialogue: 10,0:18:58.54,0:18:59.38,Default,,0,0,0,,I see.
+Dialogue: 10,0:18:59.98,0:19:02.09,Default,,0,0,0,,We'd like to show our appreciation in some way.
+Dialogue: 10,0:19:02.59,0:19:04.03,Default,,0,0,0,,It's okay, it's okay.
+Dialogue: 10,0:19:04.03,0:19:05.85,Default,,0,0,0,,I enjoyed singing.
+Dialogue: 10,0:19:05.85,0:19:07.11,Default,,0,0,0,,And they were good songs.
+Dialogue: 10,0:19:07.11,0:19:09.35,Default,,0,0,0,,I'd feel guilty if you gave me anything.
+Dialogue: 10,0:19:09.88,0:19:11.82,Default,,0,0,0,,Anyway, you should go thank Yuki!
+Dialogue: 10,0:19:11.82,0:19:14.27,Default,,0,0,0,,Since I forced her into it.
+Dialogue: 10,0:19:14.27,0:19:15.84,Default,,0,0,0,,We already went.
+Dialogue: 10,0:19:15.84,0:19:17.00,Default,,0,0,0,,She just nodded once,
+Dialogue: 10,0:19:17.00,0:19:19.36,Default,,0,0,0,,and pointed her finger towards this classroom.
+Dialogue: 10,0:19:19.77,0:19:20.23,Default,,0,0,0,,I see...
+Dialogue: 10,0:19:20.97,0:19:23.73,Default,,0,0,0,,We're planning on putting on a concert sometime before we graduate,
+Dialogue: 10,0:19:23.73,0:19:26.23,Default,,0,0,0,,so come watch if you'd like, with your...
+Dialogue: 10,0:19:27.05,0:19:28.49,Default,,0,0,0,,friend.
+Dialogue: 10,0:19:29.36,0:19:32.12,Default,,0,0,0,,{\i1}Haruhi spent the next period of time with a moody look on her face.
+Dialogue: 10,0:19:32.59,0:19:36.21,Default,,0,0,0,,{\i1}Once it came time for lunch, she immediately disappeared from the classroom.
+Dialogue: 10,0:19:36.21,0:19:37.25,Default,,0,0,0,,Man...
+Dialogue: 10,0:19:37.25,0:19:40.44,Default,,0,0,0,,There seriously weren't any decent chicks at the cultural festival.
+Dialogue: 10,0:19:40.44,0:19:41.71,Default,,0,0,0,,Know what I think?
+Dialogue: 10,0:19:41.71,0:19:43.94,Default,,0,0,0,,This school's in a horrible location.
+Dialogue: 10,0:19:43.94,0:19:46.05,Default,,0,0,0,,Needs to be on flat ground if you want people to come.
+Dialogue: 10,0:19:52.81,0:19:57.16,Default,,0,0,0,,{\i1}After eating, I decided for no particular reason to take a walk to help digest.
+Dialogue: 10,0:19:57.16,0:19:58.89,Default,,0,0,0,,{\i1}No. Don't read too much into it.
+Dialogue: 10,0:20:06.60,0:20:07.13,Default,,0,0,0,,Yo.
+Dialogue: 10,0:20:17.32,0:20:18.28,Default,,0,0,0,,What?
+Dialogue: 10,0:20:27.05,0:20:28.39,Default,,0,0,0,,There wasn't enough time,
+Dialogue: 10,0:20:28.39,0:20:30.92,Default,,0,0,0,,so we had to rearrange it into something simpler.
+Dialogue: 10,0:20:30.92,0:20:33.33,Default,,0,0,0,,It's only natural for people to want to hear the real thing, right?
+Dialogue: 10,0:20:34.49,0:20:36.56,Default,,0,0,0,,You're talking about the people who wanted MDs?
+Dialogue: 10,0:20:36.56,0:20:37.47,Default,,0,0,0,,Yeah.
+Dialogue: 10,0:20:38.46,0:20:42.08,Default,,0,0,0,,But that was a pretty good performance for winging it.
+Dialogue: 10,0:20:42.08,0:20:44.10,Default,,0,0,0,,Wasn't it good publicity?
+Dialogue: 10,0:20:45.08,0:20:46.78,Default,,0,0,0,,If there had been one more day,
+Dialogue: 10,0:20:46.78,0:20:48.97,Default,,0,0,0,,I could have been better prepared.
+Dialogue: 10,0:20:51.90,0:20:55.42,Default,,0,0,0,,I kind of wonder if that was really good enough.
+Dialogue: 10,0:20:56.41,0:20:57.67,Default,,0,0,0,,How should I put it...
+Dialogue: 10,0:20:58.68,0:21:02.02,Default,,0,0,0,,I started questioning what I'm doing with my life.
+Dialogue: 10,0:21:09.25,0:21:11.42,Default,,0,0,0,,I can't seem to calm down.
+Dialogue: 10,0:21:11.42,0:21:12.74,Default,,0,0,0,,I wonder why...
+Dialogue: 10,0:21:12.74,0:21:14.30,Default,,0,0,0,,How would I know?
+Dialogue: 10,0:21:15.87,0:21:20.90,Default,,0,0,0,,{\i1}It's because you're not used to being appreciated by other people.
+Dialogue: 10,0:21:21.45,0:21:25.13,Default,,0,0,0,,{\i1}You're always doing things that wouldn't warrant a thank you.
+Dialogue: 10,0:21:26.10,0:21:26.77,Default,,0,0,0,,What?
+Dialogue: 10,0:21:27.49,0:21:29.18,Default,,0,0,0,,You want to say something?
+Dialogue: 10,0:21:29.18,0:21:30.72,Default,,0,0,0,,Then spit it out.
+Dialogue: 10,0:21:30.72,0:21:32.87,Default,,0,0,0,,It's probably not worth hearing,
+Dialogue: 10,0:21:32.87,0:21:35.36,Default,,0,0,0,,but keeping something to yourself is bad for your health.
+Dialogue: 10,0:21:36.12,0:21:37.17,Default,,0,0,0,,Nope.
+Dialogue: 10,0:21:37.17,0:21:37.91,Default,,0,0,0,,Nothing really.
+Dialogue: 10,0:21:41.82,0:21:43.00,Default,,0,0,0,,Geez!
+Dialogue: 10,0:21:48.10,0:21:48.80,Default,,0,0,0,,Say.
+Dialogue: 10,0:21:48.80,0:21:50.28,Default,,0,0,0,,Can you play an instrument?
+Dialogue: 10,0:21:50.28,0:21:51.06,Default,,0,0,0,,No.
+Dialogue: 10,0:21:51.06,0:21:53.25,Default,,0,0,0,,Some practice will fix that.
+Dialogue: 10,0:21:53.25,0:21:56.15,Default,,0,0,0,,After all, we still have a whole year!
+Dialogue: 10,0:21:56.15,0:21:57.11,Default,,0,0,0,,{\i1}Hey, hey.
+Dialogue: 10,0:21:57.11,0:22:00.93,Default,,0,0,0,,Let's make a band and play in next year's cultural festival.
+Dialogue: 10,0:22:00.93,0:22:02.21,Default,,0,0,0,,I'll sing.
+Dialogue: 10,0:22:02.21,0:22:03.68,Default,,0,0,0,,Yuki can play guitar.
+Dialogue: 10,0:22:03.68,0:22:06.02,Default,,0,0,0,,We can give Mikuru-chan a tambourine,
+Dialogue: 10,0:22:06.02,0:22:07.86,Default,,0,0,0,,and let her be a stage decoration!
+Dialogue: 10,0:22:08.26,0:22:09.11,Default,,0,0,0,,{\i1}No, no, no.
+Dialogue: 10,0:22:09.11,0:22:11.63,Default,,0,0,0,,And of course, we have to film the sequel to the movie.
+Dialogue: 10,0:22:12.07,0:22:14.15,Default,,0,0,0,,We'll be busy next year!
+Dialogue: 10,0:22:14.15,0:22:18.28,Default,,0,0,0,,We should progressively increase our number of goals each year!
+Dialogue: 10,0:22:18.28,0:22:18.87,Default,,0,0,0,,{\i1}Wait, wait.
+Dialogue: 10,0:22:19.31,0:22:19.77,Default,,0,0,0,,Come on!
+Dialogue: 10,0:22:19.77,0:22:20.56,Default,,0,0,0,,Let's go, Kyon!
+Dialogue: 10,0:22:21.08,0:22:21.86,Default,,0,0,0,,Go where?
+Dialogue: 10,0:22:21.86,0:22:23.07,Default,,0,0,0,,To get a guitar!
+Dialogue: 10,0:22:24.49,0:22:26.49,Default,,0,0,0,,To the popular music club clubroom.
+Dialogue: 10,0:22:26.49,0:22:28.53,Default,,0,0,0,,We might find something lying around there.
+Dialogue: 10,0:22:28.53,0:22:31.60,Default,,0,0,0,,Besides, I need to ask Nakanishi-san and the others about composing music!
+Dialogue: 10,0:22:31.60,0:22:32.54,Default,,0,0,0,,Don't worry.
+Dialogue: 10,0:22:32.54,0:22:35.07,Default,,0,0,0,,I'll do the lyric writing, songwriting, and producing!
+Dialogue: 10,0:22:35.07,0:22:36.44,Default,,0,0,0,,And the choreography, naturally!
+Dialogue: 10,0:22:36.44,0:22:37.83,Default,,0,0,0,,We don't need to start now!
+Dialogue: 10,0:22:37.83,0:22:38.76,Default,,0,0,0,,What are you saying?
+Dialogue: 10,0:22:38.76,0:22:40.40,Default,,0,0,0,,A year passes in a flash!
+Dialogue: 10,0:22:40.40,0:22:41.84,Default,,0,0,0,,And why choreography?
+Dialogue: 10,0:22:41.84,0:22:42.94,Default,,0,0,0,,Aren't we making a band?
+Dialogue: 10,0:22:42.94,0:22:43.69,Default,,0,0,0,,We need it!
+Dialogue: 10,0:22:43.69,0:22:46.23,Default,,0,0,0,,We're making a new kind of band!
+Dialogue: 10,0:22:46.23,0:22:48.65,Default,,0,0,0,,Aren't you just combining bands and idols?!
+Dialogue: 0,0:00:04.31,0:00:04.35,Haruhi00MikuruTitle,,0,0,0,,{\blur0.6\pos(801.455,198)\frz-64\fscy105\fs66\be1\clip(0,0,873,576)\c&H0B3814&}The Adventures of Asahina Mikuru
+Dialogue: 1,0:00:04.31,0:00:04.35,Haruhi00MikuruTitle,,0,0,0,,{\bord0\blur0.6\pos(801.455,198)\frz-64\fscy105\fs66\be1\clip(0,0,873,576)\4a&HFF&}The Adventures of Asahina Mikuru
+Dialogue: 0,0:00:04.35,0:00:04.40,Haruhi00MikuruTitle,,0,0,0,,{\blur0.6\pos(656,111.6)\fscy125\frz-34\fs48\be1\clip(0,0,873,576)\c&H0B3814&}The Adventures of Asahina Mikuru
+Dialogue: 1,0:00:04.35,0:00:04.40,Haruhi00MikuruTitle,,0,0,0,,{\bord0\blur0.6\pos(656,111.6)\fscy125\frz-34\fs48\be1\clip(0,0,873,576)\4a&HFF&}The Adventures of Asahina Mikuru
+Dialogue: 0,0:00:04.40,0:00:09.94,Haruhi00MikuruTitle,,0,0,0,,{\blur0.6\pos(510.545,94.8)\be1\c&H0B3814&}The Adventures of Asahina Mikuru
+Dialogue: 1,0:00:04.40,0:00:09.94,Haruhi00MikuruTitle,,0,0,0,,{\bord0\blur0.6\pos(510.545,94.8)\be1\4a&HFF&}The Adventures of Asahina Mikuru
+Dialogue: 0,0:00:02.23,0:00:04.40,Haruhi00OPTL,,0,0,0,,{\be1}M-Mi! Mi! Miracle Mikurun-run!
+Dialogue: 0,0:00:04.40,0:00:07.48,Haruhi00OPTL,,0,0,0,,{\be1}Mi! Mi! Miracle Mikurun-run!
+Dialogue: 0,0:00:32.93,0:00:35.31,Haruhi00OPTL,,0,0,0,,{\frx5\fry-10\frz-20\i0\shad0\c&H1992F1&\3c&H045559&\pos(16,270)}North\NHigh
+Dialogue: 0,0:00:40.72,0:00:44.44,Haruhi00OPTL,,0,0,0,,{\an5\fscy140\fax-0.35\frz15\blur0.5\b1\i0\shad0\bord0\c&H2E75B2&\pos(522,296)}North
+Dialogue: 0,0:00:40.72,0:00:44.44,Haruhi00OPTL,,0,0,0,,{\an5\fscy140\fax-0.35\frz15\blur0.5\b1\i0\shad0\bord0\c&H68228B&\pos(787,232)}High
+Dialogue: 0,0:06:26.25,0:06:38.34,Haruhi00OPTL,,0,0,0,,{\be1\frz-2\fs13.2\shad0\bord1.8\b1\i0\1c&H4242A8&\3c&H5AA2D9&\pos(363.636,460.8)}Fried Octopus
+Dialogue: 0,0:06:26.25,0:06:38.34,Haruhi00OPTL,,0,0,0,,{\be1\frz2\fs13.2\shad0\bord1.8\b1\i0\1c&H4242A8&\3c&H5AA2D9&\pos(443.636,462)}Dumplings
+Dialogue: 0,0:07:27.47,0:07:31.34,Haruhi00OPTL,,0,0,0,,{\an1\fs36\frx-20\fry40\frz24\be1\i0\bord1.2\3a&H55&\shad0\c&HABD2D8&\3c&H000000&\pos(397.091,192)}North
+Dialogue: 0,0:07:27.47,0:07:31.34,Haruhi00OPTL,,0,0,0,,{\an1\fs36\frx-20\fry50\frz30\be1\i0\bord1.2\3a&H55&\shad0\c&HABD2D8&\3c&H000000&\pos(497.455,147.6)}High
+Dialogue: 0,0:07:27.47,0:07:31.34,Haruhi00OPTL,,0,0,0,,{\an1\fs38.4\frx-20\fry60\frz34\be1\i0\bord1.2\3a&H55&\shad0\c&HABD2D8&\3c&H000000&\pos(567.273,106.8)}Festival
+Dialogue: 0,0:07:40.45,0:07:44.28,Haruhi00OPTL,,0,0,0,,{\i0\frz-1\fs27.6\be1\bord4.8\shad0\b1\1c&HF7FBE8&\3c&H72C56A&\1a&H11&\3a&H55&\pos(413.091,67.2)}Who Wants to Be a Billionaire
+Dialogue: 0,0:07:40.45,0:07:44.28,Haruhi00OPTL,,0,0,0,,{\be1\bord0.012\b1\fs14.4\shad0\i0\1c&H000000&\3c&H000000&\pos(378.182,430.8)}Iron Man
+Dialogue: 0,0:08:00.87,0:08:07.73,Haruhi00OPTL,,0,0,0,,{\frz-2\be1\fs19.2\b1\bord0.6\shad0\i0\1c&H2D00A9&\3c&H000000&\3a&H00&\pos(61.091,448.8)}For Bottles
+Dialogue: 0,0:08:07.73,0:08:07.81,Haruhi00OPTL,,0,0,0,,{\frz0\be1\fs19.2\b1\bord0.6\shad0\i0\1c&H2D00A9&\3c&H000000&\3a&H00&\pos(59.636,446.4)}For Bottles
+Dialogue: 0,0:08:07.81,0:08:07.89,Haruhi00OPTL,,0,0,0,,{\frz-3\be1\fs19.2\b1\bord0.6\shad0\i0\1c&H2D00A9&\3c&H000000&\3a&H00&\pos(62.545,445.2)}For Bottles
+Dialogue: 0,0:08:07.89,0:08:08.68,Haruhi00OPTL,,0,0,0,,{\an2\frz-2\be1\fs19.2\b1\bord0.6\shad0\i0\1c&H2D00A9&\3c&H000000&\3a&H00&\pos(61.091,448.8)}For Bottles
+Dialogue: 0,0:08:08.68,0:08:08.80,Haruhi00OPTL,,0,0,0,,{\an2\frz-2\be1\fs19.2\b1\bord0.6\shad0\i0\1c&H2D00A9&\3c&H000000&\3a&H00&\pos(61.091,448.8)\clip(m 103.53 419.76 l 104.47 435.76 105.41 447.53 106.35 451.76 112 459.76 111.06 468.71 3.76 474.82 -6.59 328 120 349.18)}For Bottles
+Dialogue: 0,0:08:08.81,0:08:08.89,Haruhi00OPTL,,0,0,0,,{\an2\frz-2\be1\fs19.2\b1\bord0.6\shad0\i0\1c&H2D00A9&\3c&H000000&\3a&H00&\pos(61.091,448.8)\clip(m 80.42 418.95 l 79.16 448 77.89 451.37 77.89 456.84 b 59.47 456 22.63 454.32 4.21 453.47 5.58 427.89 8.32 376.74 9.68 351.16)}For Bottles
+Dialogue: 1,0:00:26.46,0:00:29.21,HaruhiCaption,,0,0,0,,{\an1\fs19.2\be1\frx10\fry40\frz61\b0\bord0.12\3a&H77&\shad0\3c&HCBC1BE&\c&HCBC1BE&\move(77.091,714,77.091,-30)}North Prefectural High PTA
+Dialogue: 0,0:02:49.99,0:02:52.41,HaruhiCaption,,0,0,0,,{\be1\an7\bord0.12\shad0\3c&H316467&\1c&H316467&\pos(39.2,17.6)}Class 1-9
+Dialogue: 0,0:02:49.99,0:02:52.41,HaruhiCaption,,0,0,0,,{\be1\an7\bord0.12\shad0\3c&H448F63&\1c&H448F63&\pos(38.4,47.2)}Rosencrantz\N and\N Guildenstern
+Dialogue: 0,0:09:42.57,0:09:47.67,HaruhiCaption,,0,0,0,,{\fscy100\an1\fax0.3\be1\fs28.8\1a&H0&\shad0\bord0.012\1c&H3D636D&\frz327.9\pos(251.56,89.56)}North High Festival
+Dialogue: 0,0:10:12.08,0:10:17.58,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I run through with a thirsting heart.
+Dialogue: 0,0:10:18.54,0:10:20.73,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I'm sorry.
+Dialogue: 0,0:10:20.73,0:10:24.06,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I couldn't do anything at all.
+Dialogue: 0,0:10:24.93,0:10:30.09,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Couldn't even share your pain.
+Dialogue: 0,0:10:31.32,0:10:37.59,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}You wouldn't let me.
+Dialogue: 0,0:10:37.59,0:10:44.12,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}To live innocently, I never look back.
+Dialogue: 0,0:10:43.82,0:10:47.13,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I turn my back and depart.
+Dialogue: 0,0:10:46.83,0:10:49.60,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}On the lonely rail.
+Dialogue: 0,0:10:49.30,0:10:52.38,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I'm gonna follow you through.
+Dialogue: 0,0:10:52.08,0:10:53.78,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}No matter the pain.
+Dialogue: 0,0:10:53.48,0:10:57.43,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Through the darkness of this world if I must.
+Dialogue: 0,0:10:57.13,0:11:02.53,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}'Cause you'll be there to shine the way.
+Dialogue: 0,0:11:02.23,0:11:04.88,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Past the end of the future.
+Dialogue: 0,0:11:04.69,0:11:06.75,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Won't let weakness...
+Dialogue: 0,0:11:06.45,0:11:10.09,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}...break down my soul.
+Dialogue: 0,0:11:09.76,0:11:11.57,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}My way.
+Dialogue: 0,0:11:11.27,0:11:15.23,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I'll bring it all together now.
+Dialogue: 0,0:11:14.93,0:11:19.57,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}God bless the two of us...
+Dialogue: 0,0:11:19.27,0:11:22.30,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}You were there...
+Dialogue: 0,0:11:22.38,0:11:27.29,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I was there, and everyone else...
+Dialogue: 0,0:11:26.99,0:11:30.82,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}...had vanished.
+Dialogue: 0,0:11:31.87,0:11:40.73,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I picture the beauty of this fading dream...
+Dialogue: 0,0:11:40.43,0:11:45.50,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}...while tracing over my scars!
+Dialogue: 0,0:11:45.20,0:11:47.17,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}And so...
+Dialogue: 0,0:11:46.87,0:11:48.33,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I'm gonna...
+Dialogue: 0,0:11:48.03,0:11:49.97,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}...follow you through.
+Dialogue: 0,0:11:49.67,0:11:51.44,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}No matter the pain.
+Dialogue: 0,0:11:51.14,0:11:55.01,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Through the darkness of this world if I must.
+Dialogue: 0,0:11:54.71,0:11:59.98,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}'Cause you'll be there to shine the way.
+Dialogue: 0,0:11:59.68,0:12:02.75,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Past the end of the future.
+Dialogue: 0,0:12:02.45,0:12:04.32,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Won't let weakness...
+Dialogue: 0,0:12:04.12,0:12:07.62,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}...break down my soul.
+Dialogue: 0,0:12:07.32,0:12:09.11,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}My way.
+Dialogue: 0,0:12:08.92,0:12:12.80,HaruhiConcertTL,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I'll bring it all together now.
+Dialogue: 0,0:12:12.50,0:12:16.88,HaruhiConcertTL,,0,0,0,,{\fad(300,1000)\be1\pos(1009.455,567.6)}God bless the two of us...
+Dialogue: 0,0:14:52.24,0:15:00.70,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I look up at the stars and ask my own little light to tell me.
+Dialogue: 0,0:15:01.90,0:15:05.88,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Where are you right now?
+Dialogue: 0,0:15:05.58,0:15:10.40,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Who's with you right now?
+Dialogue: 0,0:15:11.47,0:15:20.03,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Thinking of all the fun we used to have only makes me lonely.
+Dialogue: 0,0:15:21.10,0:15:25.08,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I watch that movie we saw together...
+Dialogue: 0,0:15:24.78,0:15:29.71,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}...on my own.
+Dialogue: 0,0:15:29.41,0:15:34.67,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}The one I love is far away...
+Dialogue: 0,0:15:34.37,0:15:39.42,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}So far away I wanna cry.
+Dialogue: 0,0:15:39.20,0:15:43.37,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}When I wake up tomorrow...
+Dialogue: 0,0:15:43.07,0:15:44.30,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Just look.
+Dialogue: 0,0:15:44.00,0:15:47.25,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Hope may be born anew.
+Dialogue: 0,0:15:46.95,0:15:48.92,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}Good night!
+Dialogue: 0,0:15:49.25,0:15:51.76,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I still I still I love you!
+Dialogue: 0,0:15:51.46,0:15:54.21,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I'm waiting waiting forever.
+Dialogue: 0,0:15:53.91,0:15:56.50,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I still I still I love you!
+Dialogue: 0,0:15:56.20,0:15:58.55,HaruhiConcertTL2,,0,0,0,,{\fad(300,300)\be1\pos(1009.455,567.6)}I can't stop it!
+Dialogue: 0,0:02:28.21,0:02:30.66,HaruhiMarkerNote,,0,0,0,,{\be1\c&H2784C5&\pos(638.545,26.4)}Flesh
+Dialogue: 0,0:00:15.41,0:00:19.42,HaruhiNote,,0,0,0,,{\bord0.24\3a&H44&\4a&H66&\shad0.84\4c&H724FDE&\c&HDA4549&\pos(494.545,85.2)}Screening Timetable
+Dialogue: 0,0:00:15.41,0:00:19.42,HaruhiNote,,0,0,0,,{\frz1\fs12\be1\bord0.012\3a&H77&\pos(477.091,152.4)}The Adventures of Asahina Mikuru
+Dialogue: 0,0:00:15.41,0:00:19.42,HaruhiNote,,0,0,0,,{\frz1\fs12\be1\bord0.012\3a&H77&\pos(453.818,190.8)}Forgotten in This World
+Dialogue: 0,0:00:15.41,0:00:19.42,HaruhiNote,,0,0,0,,{\frz1\fs12\be1\bord0.012\3a&H77&\pos(475.636,228)}The Adventures of Asahina Mikuru
+Dialogue: 0,0:00:15.41,0:00:19.42,HaruhiNote,,0,0,0,,{\frz1\fs12\be1\bord0.012\3a&H77&\pos(445.091,267.6)}Magic of Happiness
+Dialogue: 0,0:00:15.41,0:00:19.42,HaruhiNote,,0,0,0,,{\frz1\fs12\be1\bord0.012\3a&H77&\pos(458.182,301.2)}Intermission
+Dialogue: 0,0:00:47.82,0:00:51.03,HaruhiNote,,0,0,0,,{\fs21.6\frz16\be1\bord1.2\c&HCD8692&\pos(509.091,151.2)}Fried Soba Cafe
+Dialogue: 0,0:00:47.81,0:00:51.03,HaruhiNote,,0,0,0,,{\fscx90\fs28.8\b1\frz-6\be1\bord1.8\c&HD4C1F9&\pos(728.727,213.6)}The Acorn
+Dialogue: 0,0:02:28.21,0:02:30.66,HaruhiNote,,0,0,0,,{\b1\be1\c&H81A674&\pos(475.636,31.2)}DEMONS
+Dialogue: 0,0:02:28.21,0:02:30.66,HaruhiNote,,0,0,0,,{\be1\b1\c&H9A6B4E&\pos(564.364,32.4)}of the
+Dialogue: 0,0:02:30.66,0:02:31.88,HaruhiNote,,0,0,0,,{\be1\fs20.4\frz3\c&H50B0D8&\3c&H3F3B3A&\pos(343.273,104.4)}House of Fortune Telling
+Dialogue: 0,0:02:30.66,0:02:31.88,HaruhiNote,,0,0,0,,{\b1\frz4\be1\c&HF8F1E2&\shad1.2\4c&H2C2231&\3c&H91758C&\pos(410.182,298.8)}We hold
+Dialogue: 0,0:02:30.66,0:02:31.88,HaruhiNote,,0,0,0,,{\b1\fs26.4\frz8\be1\c&H322B85&\pos(517.818,294)\shad1.2\4c&H1C1221&\3c&H907589&}NOTHING
+Dialogue: 0,0:02:30.66,0:02:31.88,HaruhiNote,,0,0,0,,{\be1\fs28.8\frz2\c&H50B0D8&\4c&H56546E&\shad2.4\3c&HA7899E&\pos(615.273,288)}back!!
+Dialogue: 0,0:03:17.43,0:03:20.18,HaruhiNote,,0,0,0,,{\fscy70\fs21.6\frx10\fry30\frz-10\1c&HFCFDF8&\bord4.8\3c&HFCFDF8&\pos(605.091,375.6)\clip(0,0,631,377)}\\\\\
+Dialogue: 1,0:03:17.43,0:03:20.18,HaruhiNote,,0,0,0,,{\an1\fscy100\frx10\fry30\frz-9\be1\c&H544CDC&\bord0.72\pos(578.909,376.8)}Quoits
+Dialogue: 0,0:05:29.65,0:05:33.90,HaruhiNote,,0,0,0,,{\be1\frz-2\fs21.6\bord0\1a&H44&\pos(69.818,391.2)}Fried\N\h\h\h\h\h\h\h\h\h\h\hSoba
+Dialogue: 0,0:05:29.65,0:05:33.90,HaruhiNote,,0,0,0,,{\be1\frz13\fs16.8\bord0\1a&H33&\pos(144,246)}Regular
+Dialogue: 0,0:05:29.65,0:05:33.90,HaruhiNote,,0,0,0,,{\frz8\fs16.8\bord0\be1\1a&H33&\pos(206.545,264)}Large
+Dialogue: 0,0:05:29.65,0:05:33.90,HaruhiNote,,0,0,0,,{\frz9\fs14.4\bord0\be1\1a&H44&\pos(258.909,314.4)}Super\Nsize
+Dialogue: 0,0:05:52.34,0:05:56.34,HaruhiNote,,0,0,0,,{\be1\frz0\fs19.2\bord0\1a&H00&\1c&H48412E&\pos(274.909,69.6)}Please refrain from
+Dialogue: 0,0:05:52.34,0:05:56.34,HaruhiNote,,0,0,0,,{\be1\frz0\fs19.2\bord0\1a&H00&\1c&H48412E&\pos(257.455,87.6)}taking pictures
+Dialogue: 0,0:06:26.25,0:06:38.34,HaruhiNote,,0,0,0,,{\frz4\fs26.4\shad2.4\b1\be1\bord0.12\i0\c&H454043&\3c&HC3C7B5&\4c&H4398A7&\pos(405.818,499.2)}Let
+Dialogue: 0,0:06:26.25,0:06:38.34,HaruhiNote,,0,0,0,,{\fs26.4\shad2.4\b1\be1\bord0.12\i0\c&H454043&\3c&HC3C7B5&\4c&H4398A7&\pos(459.636,498)}your
+Dialogue: 0,0:06:26.25,0:06:38.34,HaruhiNote,,0,0,0,,{\frz-3\fs26.4\shad2.4\b1\be1\bord0.12\i0\c&H454043&\3c&HC3C7B5&\4c&H4398A7&\pos(541.091,498)}worldly
+Dialogue: 0,0:06:26.25,0:06:38.34,HaruhiNote,,0,0,0,,{\frz2\fs26.4\shad2.4\b1\be1\bord0.12\i0\c&H454043&\3c&HC3C7B5&\4c&H4398A7&\pos(635.636,496.8)}desires
+Dialogue: 0,0:06:26.25,0:06:38.34,HaruhiNote,,0,0,0,,{\frz-2\fs26.4\shad2.4\b1\be1\bord0.12\i0\c&H454043&\3c&HC3C7B5&\4c&H4398A7&\pos(714.182,496.8)}run
+Dialogue: 0,0:06:26.25,0:06:38.34,HaruhiNote,,0,0,0,,{\frz-5\fs33.6\shad2.4\b1\be1\bord0.12\i0\c&H454043&\3c&HC3C7B5&\4c&H3C42AE&\pos(779.636,504)}wild !
+Dialogue: 0,0:07:36.19,0:07:38.57,HaruhiNote,,0,0,0,,{\fad(0,200)\fs16.8\bord0.6\b1\be1\3c&HF3F6F3&\1c&HA2A4DB&\pos(205.091,74.4)}Throw a ring or
+Dialogue: 0,0:07:36.19,0:07:38.57,HaruhiNote,,0,0,0,,{\fad(0,200)\fs16.8\bord0.6\b1\be1\3c&HF3F6F3&\1c&HA2A4DB&\pos(208,90)}throw away your life
+Dialogue: 0,0:00:47.81,0:00:51.03,HaruhiNoteMikuru,,0,0,0,,{\1a&H44&\frz15\b0\bord0\pos(395.636,435.6)}Coupon
+Dialogue: 0,0:02:23.05,0:02:28.01,HaruhiTitleOverlay,,0,0,0,,{\fs43.2\fad(460,500)\pos(759.273,87.6)}Live Alive
+Dialogue: 0,0:00:51.03,0:00:51.07,HaruhiOPTL,chptr,0,0,0,,{OP}
+Dialogue: 0,0:00:55.14,0:01:00.00,HaruhiOPTL,,0,0,0,,{\fad(300,900)\be1}The answer is always in my heart
+Dialogue: 0,0:01:10.26,0:01:16.30,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}I wonder why... I'm the one who chose you
+Dialogue: 0,0:01:16.63,0:01:22.67,HaruhiOPTL,,0,0,0,,{\fad(100,100)\be1}It can no longer be stopped. Destiny was determined long ago
+Dialogue: 0,0:01:22.67,0:01:24.77,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe!
+Dialogue: 0,0:01:25.54,0:01:29.01,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Doing what everyone else does is no fun
+Dialogue: 0,0:01:29.01,0:01:30.94,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}You'll be right!
+Dialogue: 0,0:01:31.61,0:01:38.15,HaruhiOPTL,,0,0,0,,{\fad(200,1200)\be1}Only do the things you can truly experience
+Dialogue: 1,0:01:37.55,0:01:40.15,HaruhiOPTL,,0,0,0,,{\fad(720,0)\be1}It's an adventure, right? Right?
+Dialogue: 0,0:01:40.15,0:01:44.44,HaruhiOPTL,,0,0,0,,{\be1}We live in a world where truth becomes fiction
+Dialogue: 0,0:01:44.44,0:01:48.53,HaruhiOPTL,,0,0,0,,{\be1}Dreams are what make you strong
+Dialogue: 0,0:01:48.53,0:01:51.49,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}They aren't for anyone else
+Dialogue: 0,0:01:51.83,0:01:54.84,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Please come with me
+Dialogue: 0,0:01:55.04,0:02:00.47,HaruhiOPTL,,0,0,0,,{\fad(200,0)\be1}Watch me be free as a bird
+Dialogue: 0,0:02:00.47,0:02:06.15,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}The moment tomorrow when today turns from present to past is a miracle
+Dialogue: 0,0:02:06.16,0:02:12.24,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}Let's take hold of our future
+Dialogue: 0,0:02:12.60,0:02:17.49,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe you
+Dialogue: 0,0:02:21.00,0:02:21.04,HaruhiOPTL,chptr,0,0,0,,{Episode}
+Dialogue: 0,0:22:49.02,0:22:49.06,HaruhiEDTL,chptr,0,0,0,,{ED}
+Dialogue: 0,0:22:51.52,0:22:51.57,HaruhiEDTL,,0,0,0,,{haruhi red ghost}
+Dialogue: 0,0:22:56.79,0:23:02.32,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}If we can solve all the mysteries on this planet...
+Dialogue: 0,0:23:02.41,0:23:05.86,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...we can all go anywhere we want!
+Dialogue: 0,0:23:06.07,0:23:07.54,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}Even to the end of time!
+Dialogue: 0,0:23:08.53,0:23:12.91,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}These looping feelings...
+Dialogue: 0,0:23:12.91,0:23:18.70,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}...warp everyone in to play with imagination!
+Dialogue: 0,0:23:18.78,0:23:21.45,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}One clear, sunshiny day...
+Dialogue: 0,0:23:21.55,0:23:24.03,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...happiness greater than magic...
+Dialogue: 0,0:23:24.03,0:23:28.96,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...will pour down with no end in sight. It could happen!
+Dialogue: 0,0:23:29.96,0:23:35.21,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}When we meet again tomorrow we'll be smiling and humming!
+Dialogue: 0,0:23:35.21,0:23:38.31,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Let's bring together happiness!
+Dialogue: 0,0:23:38.33,0:23:40.72,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}It's an easy thing to do!
+Dialogue: 0,0:23:40.76,0:23:45.50,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Keep on chasing! Try to catch it!
+Dialogue: 0,0:23:45.64,0:23:49.35,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}We love big dreams, right?
+Dialogue: 0,0:02:28.01,0:02:28.21,HaruhiTitleOverlay,,0,0,0,,

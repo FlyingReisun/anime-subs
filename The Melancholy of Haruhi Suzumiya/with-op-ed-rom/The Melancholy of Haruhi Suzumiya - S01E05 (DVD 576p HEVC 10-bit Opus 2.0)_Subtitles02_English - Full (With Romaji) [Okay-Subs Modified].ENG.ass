@@ -1,0 +1,501 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1024
+PlayResY: 576
+LayoutResX: 1024
+LayoutResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,35,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.82,0.8,2,150,150,32,1
+Style: HaruhiTitleOverlay,Myriad Pro,58,&H00FFFFFF,&H0000FFFF,&H5A3522F4,&H64000000,-1,0,0,0,102.273,118,0,0,1,0,2.4,1,15,15,12,0
+Style: HaruhiEDTL,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.1591,118,0.743802,0,1,2.4,0,3,15,15,9,1
+Style: HaruhiOPTL,Century Schoolbook,38,&H00FFFFFF,&H8C667C8B,&H00061830,&H96000000,0,0,0,0,97.1591,118,0.743802,0,1,1.6,0,2,15,15,9,0
+Style: HaruhiOPRo,Century Schoolbook,36,&H00FFFFFF,&H8C667C8B,&H00441111,&H96000000,0,0,0,0,97.16,118,0.744,0,1,1.6,0,8,15,15,9,0
+Style: HaruhiEDRo,Jambono-Regular,38,&H00FFFFFF,&H64FFFFFF,&H0000002A,&H96000000,-1,0,0,0,97.16,118,0.744,0,1,2.4,0,7,15,15,9,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 0,0:00:00.31,0:00:01.27,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\fad(700,0)\be1\pos(394.182,224.4)}FIRE HYDRANT
+Comment: 0,0:00:01.27,0:00:01.31,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,222)}FIRE HYDRANT
+Comment: 0,0:00:01.31,0:00:01.35,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,218.4)}FIRE HYDRANT
+Comment: 0,0:00:01.35,0:00:01.39,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,212.4)}FIRE HYDRANT
+Comment: 0,0:00:01.39,0:00:01.43,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,204)}FIRE HYDRANT
+Comment: 0,0:00:01.43,0:00:01.48,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,195.6)}FIRE HYDRANT
+Comment: 0,0:00:01.48,0:00:01.52,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,186)}FIRE HYDRANT
+Comment: 0,0:00:01.52,0:00:01.56,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,175.2)}FIRE HYDRANT
+Comment: 0,0:00:01.56,0:00:01.60,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,163.2)}FIRE HYDRANT
+Comment: 0,0:00:01.60,0:00:01.64,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,151.2)}FIRE HYDRANT
+Comment: 0,0:00:01.64,0:00:01.68,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,138)}FIRE HYDRANT
+Comment: 0,0:00:01.68,0:00:01.73,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,126)}FIRE HYDRANT
+Comment: 0,0:00:01.73,0:00:01.77,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,112.8)}FIRE HYDRANT
+Comment: 0,0:00:01.77,0:00:01.81,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,98.4)}FIRE HYDRANT
+Comment: 0,0:00:01.81,0:00:01.85,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,84)}FIRE HYDRANT
+Comment: 0,0:00:01.85,0:00:01.89,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,69.6)}FIRE HYDRANT
+Comment: 0,0:00:01.89,0:00:01.93,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,55.2)}FIRE HYDRANT
+Comment: 0,0:00:01.93,0:00:01.98,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,39.6)}FIRE HYDRANT
+Comment: 0,0:00:01.98,0:00:02.02,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,24)}FIRE HYDRANT
+Comment: 0,0:00:02.02,0:00:02.06,HaruhiCaption,,0,0,0,,{\an2\shad0\bord0\fs12\frz3\1a&H44&\be1\pos(394.182,8.4)}FIRE HYDRANT
+
+Dialogue: 0,0:00:01.58,0:00:07.60,Default,,0,0,0,,{\i1}Going home from school with a girl is quite common in school life dramas.
+Dialogue: 0,0:00:07.60,0:00:11.15,Default,,0,0,0,,{\i1}I'd be lying if I said I'd never dreamed about such an experience.
+Dialogue: 0,0:00:12.26,0:00:15.99,Default,,0,0,0,,{\i1}And now I am presently living out my dream.
+Dialogue: 0,0:00:15.99,0:00:19.28,Default,,0,0,0,,{\i1}Why, then, am I not the least bit happy about it?
+Dialogue: 0,0:00:19.28,0:00:20.67,Default,,0,0,0,,That way, okay?
+Dialogue: 0,0:00:20.67,0:00:22.10,Default,,0,0,0,,Did you say something?
+Dialogue: 0,0:00:22.10,0:00:23.65,Default,,0,0,0,,Nope, nothing.
+Dialogue: 0,0:00:29.66,0:00:32.17,Default,,0,0,0,,{\i1}We're getting close to Nagato's apartment.
+Dialogue: 0,0:02:03.80,0:02:06.79,Default,,0,0,0,,Looks like Asakura lived in room 505 in this building.
+Dialogue: 0,0:02:07.22,0:02:08.35,Default,,0,0,0,,I see.
+Dialogue: 0,0:02:08.35,0:02:09.90,Default,,0,0,0,,See what?
+Dialogue: 0,0:02:09.90,0:02:11.21,Default,,0,0,0,,No, nothing.
+Dialogue: 0,0:02:11.60,0:02:13.79,Default,,0,0,0,,Anyway, how are you planning on getting inside?
+Dialogue: 0,0:02:14.41,0:02:16.50,Default,,0,0,0,,Do you know the code for that?
+Dialogue: 0,0:02:16.50,0:02:17.46,Default,,0,0,0,,No.
+Dialogue: 0,0:02:17.46,0:02:19.32,Default,,0,0,0,,It'll be a battle of attrition.
+Dialogue: 0,0:02:28.30,0:02:28.80,Default,,0,0,0,,{\i1}What's this?!
+Dialogue: 0,0:02:30.93,0:02:33.07,Default,,0,0,0,,Get in here already!
+Dialogue: 0,0:02:33.07,0:02:35.33,Default,,0,0,0,,Anyway, it's definitely strange.
+Dialogue: 0,0:02:35.33,0:02:39.56,Default,,0,0,0,,She suddenly transferred to Canada,\N and no one knows her new address.
+Dialogue: 0,0:02:39.56,0:02:41.08,Default,,0,0,0,,You already told me that.
+Dialogue: 0,0:02:41.08,0:02:43.36,Default,,0,0,0,,And that isn't the only thing that's fishy.
+Dialogue: 0,0:02:43.36,0:02:47.46,Default,,0,0,0,,She didn't seem to have attended any of the local middle schools either.
+Dialogue: 0,0:02:47.46,0:02:49.11,Default,,0,0,0,,{\i1}Well, I guess.
+Dialogue: 0,0:02:49.11,0:02:53.48,Default,,0,0,0,,I did some snooping and found out she came from a school in the suburbs.
+Dialogue: 0,0:02:53.48,0:02:54.95,Default,,0,0,0,,Isn't that suspicious?
+Dialogue: 0,0:02:54.95,0:02:57.78,Default,,0,0,0,,North High isn't famous or anything.
+Dialogue: 0,0:02:57.78,0:02:59.78,Default,,0,0,0,,Just your typical prefectural high school.
+Dialogue: 0,0:02:59.78,0:03:01.96,Default,,0,0,0,,Why would she go out of her way to attend here?
+Dialogue: 0,0:03:01.96,0:03:02.74,Default,,0,0,0,,Dunno.
+Dialogue: 0,0:03:02.74,0:03:05.54,Default,,0,0,0,,Yet her residence is this close to school.
+Dialogue: 0,0:03:05.54,0:03:06.94,Default,,0,0,0,,And it's a condo at that!
+Dialogue: 0,0:03:06.94,0:03:09.18,Default,,0,0,0,,It's not a rental apartment.
+Dialogue: 0,0:03:09.18,0:03:11.49,Default,,0,0,0,,A nice location like this must be insanely expensive!
+Dialogue: 0,0:03:11.49,0:03:13.78,Default,,0,0,0,,Was she commuting to her middle school from here?
+Dialogue: 0,0:03:13.78,0:03:14.75,Default,,0,0,0,,Like I said, I dunno.
+Dialogue: 0,0:03:14.98,0:03:18.69,Default,,0,0,0,,Looks like we'll need to find out when Asakura began living here.
+Dialogue: 0,0:03:18.69,0:03:20.38,Default,,0,0,0,,It's empty now.
+Dialogue: 0,0:03:20.38,0:03:21.58,Default,,0,0,0,,The door won't open.
+Dialogue: 0,0:03:22.36,0:03:25.44,Default,,0,0,0,,{\i1}I'm thinking this is a waste of time, even for me.
+Dialogue: 0,0:03:26.13,0:03:27.88,Default,,0,0,0,,Let's go to the manager's office.
+Dialogue: 0,0:03:27.88,0:03:30.40,Default,,0,0,0,,I doubt he'll let you borrow a key.
+Dialogue: 0,0:03:30.40,0:03:31.60,Default,,0,0,0,,Not that.
+Dialogue: 0,0:03:31.60,0:03:34.16,Default,,0,0,0,,I'm going to ask him when Asakura began living here.
+Dialogue: 0,0:03:34.16,0:03:35.85,Default,,0,0,0,,Let's just give up and go home.
+Dialogue: 0,0:03:35.85,0:03:38.01,Default,,0,0,0,,What can you possibly accomplish with that information?
+Dialogue: 0,0:03:38.01,0:03:38.66,Default,,0,0,0,,No!
+Dialogue: 0,0:03:39.14,0:03:43.14,Default,,0,0,0,,We're friends of a former resident, Asakura Ryoko-san.
+Dialogue: 0,0:03:43.65,0:03:48.10,Default,,0,0,0,,She suddenly moved, and we don't know how to contact her.
+Dialogue: 0,0:03:48.10,0:03:50.71,Default,,0,0,0,,Did you happen to hear where she moved to?
+Dialogue: 0,0:03:50.71,0:03:54.73,Default,,0,0,0,,And I was wondering if you could tell me when Asakura-san came to this place.
+Dialogue: 0,0:03:54.73,0:03:57.39,Default,,0,0,0,,{\i1}So she can phrase questions like a normal human being.
+Dialogue: 0,0:04:00.40,0:04:05.48,Default,,0,0,0,,I was wondering if you could tell me where Asakura Ryoko-san moved or when she began living here!
+Dialogue: 0,0:04:07.28,0:04:10.05,Default,,0,0,0,,Asakura-san in unit 505, right?
+Dialogue: 0,0:04:10.05,0:04:15.88,Default,,0,0,0,,I was shocked when I found the place empty\N when I hadn't seen any movers come by.
+Dialogue: 0,0:04:15.88,0:04:17.20,Default,,0,0,0,,Must have slipped past me.
+Dialogue: 0,0:04:17.57,0:04:19.54,Default,,0,0,0,,No movers came?
+Dialogue: 0,0:04:19.54,0:04:21.96,Default,,0,0,0,,Didn't hear where she moved either.
+Dialogue: 0,0:04:21.96,0:04:25.50,Default,,0,0,0,,If she gets a package later on,\N I won't know where to send it.
+Dialogue: 0,0:04:25.50,0:04:27.06,Default,,0,0,0,,It's quite troubling.
+Dialogue: 0,0:04:27.43,0:04:29.59,Default,,0,0,0,,When did she begin living here?
+Dialogue: 0,0:04:29.96,0:04:32.43,Default,,0,0,0,,Three years ago, I suppose.
+Dialogue: 0,0:04:32.88,0:04:38.31,Default,,0,0,0,,I remember since the lovely young lady brought me a box of confections.
+Dialogue: 0,0:04:38.31,0:04:39.73,Default,,0,0,0,,What about her parents?
+Dialogue: 0,0:04:39.73,0:04:43.51,Default,,0,0,0,,Do you know what line of work her father and mother were in?
+Dialogue: 0,0:04:43.51,0:04:44.88,Default,,0,0,0,,Let's see...
+Dialogue: 0,0:04:44.88,0:04:48.48,Default,,0,0,0,,That's right. I saw the young lady a number of times,
+Dialogue: 0,0:04:48.48,0:04:51.45,Default,,0,0,0,,but I don't recall ever meeting her parents.
+Dialogue: 0,0:04:51.84,0:04:54.21,Default,,0,0,0,,But this is an expensive apartment, isn't it?
+Dialogue: 0,0:04:54.21,0:04:58.70,Default,,0,0,0,,I can't see them taking out a loan on a place just for their child.
+Dialogue: 0,0:04:59.05,0:05:00.34,Default,,0,0,0,,No, no.
+Dialogue: 0,0:05:00.34,0:05:01.54,Default,,0,0,0,,No loan.
+Dialogue: 0,0:05:01.54,0:05:04.12,Default,,0,0,0,,She paid a lump sum up front in cash.
+Dialogue: 0,0:05:04.12,0:05:06.53,Default,,0,0,0,,I suppose she was filthy rich.
+Dialogue: 0,0:05:05.56,0:05:07.20,Default,,0,0,0,,{\i1\an8}Impressive interrogating.
+Dialogue: 0,0:05:07.20,0:05:08.50,Default,,0,0,0,,{\i1\an8}You should become a detective.
+Dialogue: 0,0:05:08.89,0:05:11.99,Default,,0,0,0,,She could have at least said goodbye.
+Dialogue: 0,0:05:11.99,0:05:13.74,Default,,0,0,0,,What a pity.
+Dialogue: 0,0:05:13.74,0:05:15.04,Default,,0,0,0,,By the way,
+Dialogue: 0,0:05:15.04,0:05:18.46,Default,,0,0,0,,you're a fine-looking girl yourself.
+Dialogue: 0,0:05:19.08,0:05:21.85,Default,,0,0,0,,Thank you very much for your help.
+Dialogue: 0,0:05:24.87,0:05:26.36,Default,,0,0,0,,Lad.
+Dialogue: 0,0:05:27.46,0:05:30.63,Default,,0,0,0,,That young lady will definitely grow up to be a beauty.
+Dialogue: 0,0:05:30.63,0:05:32.45,Default,,0,0,0,,Don't let her get away.
+Dialogue: 0,0:05:37.71,0:05:38.57,Default,,0,0,0,,Oh?
+Dialogue: 0,0:05:41.60,0:05:43.58,Default,,0,0,0,,{\i1}Guess she actually eats food.
+Dialogue: 0,0:05:43.58,0:05:46.81,Default,,0,0,0,,Do you live here too? What a coincidence.
+Dialogue: 0,0:05:47.20,0:05:49.00,Default,,0,0,0,,{\i1}It's obviously not a coincidence.
+Dialogue: 0,0:05:49.00,0:05:52.11,Default,,0,0,0,,Then did you hear anything about Asakura?
+Dialogue: 0,0:05:52.11,0:05:53.82,Default,,0,0,0,,You know that she transferred, right?
+Dialogue: 0,0:05:55.11,0:05:55.91,Default,,0,0,0,,I see.
+Dialogue: 0,0:05:55.91,0:05:58.10,Default,,0,0,0,,If you learn anything about Asakura, let me know.
+Dialogue: 0,0:05:58.10,0:05:58.92,Default,,0,0,0,,Understood?
+Dialogue: 0,0:05:59.89,0:06:01.24,Default,,0,0,0,,What happened to your glasses?
+Dialogue: 0,0:06:03.14,0:06:05.12,Default,,0,0,0,,{\i1}You're making me uncomfortable.
+Dialogue: 0,0:06:11.53,0:06:12.28,Default,,0,0,0,,Be careful.
+Dialogue: 0,0:06:15.40,0:06:17.91,Default,,0,0,0,,{\i1}Be careful of what this time?
+Dialogue: 0,0:06:18.56,0:06:19.64,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:06:28.98,0:06:30.88,Default,,0,0,0,,Where are we going now?
+Dialogue: 0,0:06:31.38,0:06:32.09,Default,,0,0,0,,Doesn't matter.
+Dialogue: 0,0:06:32.55,0:06:33.55,Default,,0,0,0,,{\i1}No plan.
+Dialogue: 0,0:06:39.35,0:06:41.82,Default,,0,0,0,,Can I go home now?
+Dialogue: 0,0:06:48.91,0:06:50.12,Default,,0,0,0,,Say...
+Dialogue: 0,0:06:50.12,0:06:54.79,Default,,0,0,0,,Have you ever realized how insignificant your existence is on this planet?
+Dialogue: 0,0:06:54.79,0:06:56.04,Default,,0,0,0,,{\i1}What are you talking about?
+Dialogue: 0,0:06:57.19,0:06:58.24,Default,,0,0,0,,I have.
+Dialogue: 0,0:06:58.71,0:07:00.45,Default,,0,0,0,,It's something I'll never forget.
+Dialogue: 0,0:07:00.45,0:07:01.86,Default,,0,0,0,,During elementary school...
+Dialogue: 0,0:07:01.86,0:07:07.05,Default,,0,0,0,,When I was in sixth grade, the whole family went to watch a baseball game at the stadium.
+Dialogue: 0,0:07:07.51,0:07:11.39,Default,,0,0,0,,I wasn't particularly interested in baseball,\N but I was shocked once we got there.
+Dialogue: 0,0:07:12.07,0:07:14.55,Default,,0,0,0,,There were people everywhere I looked.
+Dialogue: 0,0:07:14.55,0:07:18.80,Default,,0,0,0,,The ones on the other side of the stadium looked like squirming grains of rice all packed together.
+Dialogue: 0,0:07:19.21,0:07:23.46,Default,,0,0,0,,I wondered if every last person in Japan had gathered in this place.
+Dialogue: 0,0:07:23.46,0:07:24.23,Default,,0,0,0,,And so,
+Dialogue: 0,0:07:24.23,0:07:26.11,Default,,0,0,0,,I asked my dad.
+Dialogue: 0,0:07:26.11,0:07:28.96,Default,,0,0,0,,Exactly how many people were in the stadium?
+Dialogue: 0,0:07:29.34,0:07:32.76,Default,,0,0,0,,His answer was that a sold-out game meant around fifty thousand people.
+Dialogue: 0,0:07:32.76,0:07:36.28,Default,,0,0,0,,After the game, the path to the station was flooded with people.
+Dialogue: 0,0:07:36.28,0:07:38.88,Default,,0,0,0,,The sight stunned me.
+Dialogue: 0,0:07:38.88,0:07:41.31,Default,,0,0,0,,So many people around me,
+Dialogue: 0,0:07:41.31,0:07:45.89,Default,,0,0,0,,yet they only made up a fraction of the people in Japan.
+Dialogue: 0,0:07:45.89,0:07:48.52,Default,,0,0,0,,Once I got home, I got a calculator and did the math.
+Dialogue: 0,0:07:48.52,0:07:52.84,Default,,0,0,0,,We learned that the Japanese population was a hundred million and some in social studies.
+Dialogue: 0,0:07:52.84,0:07:54.97,Default,,0,0,0,,Divide fifty thousand into that,
+Dialogue: 0,0:07:55.77,0:07:57.92,Default,,0,0,0,,and you only get one two-thousandth.
+Dialogue: 0,0:07:57.92,0:08:00.11,Default,,0,0,0,,I was stunned again.
+Dialogue: 0,0:08:00.11,0:08:04.64,Default,,0,0,0,,Not only was I just one little person in that sea of people in that stadium,
+Dialogue: 0,0:08:04.64,0:08:09.81,Default,,0,0,0,,but that sea of people was merely a drop in the ocean.
+Dialogue: 0,0:08:10.61,0:08:15.53,Default,,0,0,0,,I had thought myself to be a special person up until that point.
+Dialogue: 0,0:08:15.53,0:08:17.75,Default,,0,0,0,,I enjoyed being with my family,
+Dialogue: 0,0:08:17.75,0:08:24.58,Default,,0,0,0,,and most of all, I thought that my class in my school had the most interesting people in the world.
+Dialogue: 0,0:08:25.04,0:08:25.90,Default,,0,0,0,,But...
+Dialogue: 0,0:08:25.90,0:08:28.32,Default,,0,0,0,,That was when I realized it wasn't like that.
+Dialogue: 0,0:08:29.04,0:08:32.94,Default,,0,0,0,,The things that happened in what I believed to be the most enjoyable class in the world
+Dialogue: 0,0:08:32.94,0:08:36.80,Default,,0,0,0,,could be found happening in any school in Japan.
+Dialogue: 0,0:08:37.52,0:08:41.71,Default,,0,0,0,,Everyone in Japan would find them to be ordinary occurrences.
+Dialogue: 0,0:08:42.21,0:08:43.98,Default,,0,0,0,,Once I realized this,
+Dialogue: 0,0:08:43.98,0:08:49.03,Default,,0,0,0,,I suddenly found that my surroundings were beginning to lose their color.
+Dialogue: 0,0:08:50.29,0:08:52.37,Default,,0,0,0,,Brush my teeth and go to sleep at night.
+Dialogue: 0,0:08:52.37,0:08:54.74,Default,,0,0,0,,Wake up and eat breakfast in the morning.
+Dialogue: 0,0:08:54.74,0:08:56.11,Default,,0,0,0,,People do those everywhere.
+Dialogue: 0,0:08:56.11,0:08:59.41,Default,,0,0,0,,When I realized that everyone did all these things on a daily basis,
+Dialogue: 0,0:08:59.41,0:09:01.74,Default,,0,0,0,,everything started to feel so boring.
+Dialogue: 0,0:09:02.31,0:09:05.43,Default,,0,0,0,,And if there were so many people in the world,
+Dialogue: 0,0:09:05.43,0:09:09.44,Default,,0,0,0,,there had to be someone living an interesting life that wasn't ordinary.
+Dialogue: 0,0:09:09.44,0:09:11.56,Default,,0,0,0,,I was sure of it.
+Dialogue: 0,0:09:12.28,0:09:14.35,Default,,0,0,0,,Why wasn't that person me?
+Dialogue: 0,0:09:15.22,0:09:19.76,Default,,0,0,0,,That's all I could think about until I graduated from elementary school.
+Dialogue: 0,0:09:20.25,0:09:22.45,Default,,0,0,0,,And in the process, I realized something.
+Dialogue: 0,0:09:22.45,0:09:25.60,Default,,0,0,0,,Nothing fun will happen if you sit around waiting.
+Dialogue: 0,0:09:25.99,0:09:29.53,Default,,0,0,0,,So I figured I would change myself in middle school.
+Dialogue: 0,0:09:29.53,0:09:33.16,Default,,0,0,0,,Let the world know that I wasn't a girl content with sitting around and waiting.
+Dialogue: 0,0:09:33.16,0:09:35.19,Default,,0,0,0,,And I conducted myself accordingly.
+Dialogue: 0,0:09:35.65,0:09:37.95,Default,,0,0,0,,But in the end, nothing ever happened.
+Dialogue: 0,0:09:37.95,0:09:41.07,Default,,0,0,0,,Before I knew it, I was in high school.
+Dialogue: 0,0:09:41.73,0:09:44.04,Default,,0,0,0,,I thought something would have changed.
+Dialogue: 0,0:09:54.62,0:09:56.45,Default,,1,1,0,,{\i1}The train gave me time to decide
+Dialogue: 0,0:09:56.45,0:10:02.81,Default,,0,0,0,,{\i1}if I should make a witty comment or quote some philosophical anecdote to fill up the silence.
+Dialogue: 0,0:10:04.09,0:10:04.68,Default,,0,0,0,,I see.
+Dialogue: 0,0:10:05.25,0:10:07.46,Default,,0,0,0,,{\i1}My inability to say anything else
+Dialogue: 0,0:10:07.46,0:10:08.95,Default,,0,0,0,,{\i1}made me a bit melancholic.
+Dialogue: 0,0:10:08.95,0:10:09.77,Default,,0,0,0,,I'm going home.
+Dialogue: 0,0:10:14.53,0:10:19.71,Default,,0,0,0,,{\i1}As for me, it would be faster to go home that way,
+Dialogue: 0,0:10:19.71,0:10:25.23,Default,,0,0,0,,{\i1}but I got the feeling that Haruhi's back was silently yelling, "Don't follow me!"
+Dialogue: 0,0:10:25.23,0:10:29.00,Default,,0,0,0,,{\i1}So until Haruhi was out of sight,
+Dialogue: 0,0:10:29.00,0:10:30.88,Default,,0,0,0,,{\i1}I just stood there.
+Dialogue: 0,0:10:31.46,0:10:33.39,Default,,0,0,0,,{\i1}What am I doing?
+Dialogue: 0,0:10:38.78,0:10:39.86,Default,,0,0,0,,Hello.
+Dialogue: 0,0:10:41.34,0:10:44.52,Default,,0,0,0,,I wanted to fulfill my prior promise.
+Dialogue: 0,0:10:45.04,0:10:47.21,Default,,0,0,0,,I've been waiting for your return.
+Dialogue: 0,0:10:47.21,0:10:51.19,Default,,0,0,0,,You sound like you know where I went.
+Dialogue: 0,0:10:51.62,0:10:54.86,Default,,0,0,0,,Could I have a bit of your time?
+Dialogue: 0,0:10:56.84,0:10:58.06,Default,,0,0,0,,Suzumiya-related?
+Dialogue: 0,0:10:58.55,0:10:59.99,Default,,0,0,0,,Suzumiya-san-related.
+Dialogue: 0,0:11:03.22,0:11:06.24,Default,,0,0,0,,This taxi sure passed by at a perfect time.
+Dialogue: 0,0:11:06.76,0:11:11.59,Default,,0,0,0,,The other day, you wanted proof that I was an esper, correct?
+Dialogue: 0,0:11:12.36,0:11:14.71,Default,,0,0,0,,An opportunity has arrived,
+Dialogue: 0,0:11:14.71,0:11:16.65,Default,,0,0,0,,so I thought you might want to come along.
+Dialogue: 0,0:11:17.06,0:11:19.17,Default,,0,0,0,,Is there a point in traveling so far?
+Dialogue: 0,0:11:19.66,0:11:24.81,Default,,0,0,0,,I can only demonstrate my powers as an esper in a certain location,
+Dialogue: 0,0:11:24.81,0:11:26.75,Default,,0,0,0,,under certain conditions.
+Dialogue: 0,0:11:27.19,0:11:32.14,Default,,0,0,0,,Our current destination happens to fulfill those conditions.
+Dialogue: 0,0:11:32.55,0:11:34.97,Default,,0,0,0,,Do you still think Haruhi is God or whatever?
+Dialogue: 0,0:11:35.45,0:11:38.63,Default,,0,0,0,,Are you aware of the anthropic principle?
+Dialogue: 0,0:11:38.63,0:11:40.43,Default,,0,0,0,,Never heard of it.
+Dialogue: 0,0:11:40.43,0:11:42.29,Default,,0,0,0,,The condensed version is as follows.
+Dialogue: 0,0:11:42.29,0:11:47.00,Default,,0,0,0,,''If something must be true for us, as humans, to exist,
+Dialogue: 0,0:11:47.00,0:11:49.80,Default,,0,0,0,,then it is true because we exist."
+Dialogue: 0,0:11:49.80,0:11:50.70,Default,,0,0,0,,That's the theory.
+Dialogue: 0,0:11:50.70,0:11:52.05,Default,,0,0,0,,No idea what you're talking about.
+Dialogue: 0,0:11:52.82,0:11:56.24,Default,,0,0,0,,"I observe, therefore the universe exists"
+Dialogue: 0,0:11:56.24,0:11:57.71,Default,,0,0,0,,would be another way to put it.
+Dialogue: 0,0:11:58.08,0:11:59.23,Default,,0,0,0,,Basically,
+Dialogue: 0,0:11:59.23,0:12:02.32,Default,,0,0,0,,humans, the intelligent life forms of this planet
+Dialogue: 0,0:12:02.32,0:12:05.05,Default,,0,0,0,,discovered the laws of physics and other physical constants,
+Dialogue: 0,0:12:05.05,0:12:11.76,Default,,1,1,0,,and through those discoveries, became aware for the first time\N of the existence of a universe bound by those observations.
+Dialogue: 0,0:12:12.18,0:12:18.22,Default,,0,0,0,,Therefore, if the humans on Earth who observed this universe had not evolved to our current level,
+Dialogue: 0,0:12:18.22,0:12:20.23,Default,,0,0,0,,there would be no one to make those observations,
+Dialogue: 0,0:12:20.23,0:12:23.23,Default,,0,0,0,,and consequently, the existence of the universe would remain unknown.
+Dialogue: 0,0:12:23.23,0:12:26.46,Default,,0,0,0,,In other words, it wouldn't matter if the universe existed or not.
+Dialogue: 0,0:12:26.46,0:12:30.52,Default,,0,0,0,,The existence of humans permits the existence of the universe.
+Dialogue: 0,0:12:30.52,0:12:32.20,Default,,0,0,0,,This would be the reasoning from a human basis.
+Dialogue: 0,0:12:32.20,0:12:34.43,Default,,0,0,0,,That's just ridiculous.
+Dialogue: 0,0:12:34.43,0:12:37.17,Default,,0,0,0,,Doesn't matter if humans are around or not. The universe is the universe.
+Dialogue: 0,0:12:37.17,0:12:38.29,Default,,0,0,0,,Precisely.
+Dialogue: 0,0:12:38.29,0:12:42.25,Default,,0,0,0,,Which is why the anthropic principle is merely speculative theory.
+Dialogue: 0,0:12:42.25,0:12:45.25,Default,,0,0,0,,However, it brings some interesting facts to our attention.
+Dialogue: 0,0:12:46.39,0:12:51.31,Default,,0,0,0,,Why did the universe happen to be created to accommodate human life?
+Dialogue: 0,0:12:51.31,0:12:55.88,Default,,0,0,0,,If there was a slight increase or decrease in the gravitational constant or particle-mass ratios,
+Dialogue: 0,0:12:55.88,0:12:58.89,Default,,0,0,0,,the universe would most likely not have facilitated the development of such a planet.
+Dialogue: 0,0:12:58.89,0:13:00.61,Default,,0,0,0,,You sound like one of those brochures
+Dialogue: 0,0:13:00.61,0:13:03.48,Default,,0,0,0,,for one of those new pseudoscience religions.
+Dialogue: 0,0:13:03.89,0:13:05.21,Default,,0,0,0,,Quite frankly,
+Dialogue: 0,0:13:05.21,0:13:11.56,Default,,0,0,0,,I do not believe that an omniscient, omnipotent God created humans.
+Dialogue: 0,0:13:11.56,0:13:13.33,Default,,0,0,0,,However, we have our suspicions.
+Dialogue: 0,0:13:13.33,0:13:14.55,Default,,0,0,0,,About what?
+Dialogue: 0,0:13:14.55,0:13:17.74,Default,,0,0,0,,Perhaps we are just clowns standing on tiptoe
+Dialogue: 0,0:13:17.74,0:13:20.30,Default,,0,0,0,,at the edge of a cliff?
+Dialogue: 0,0:13:21.95,0:13:23.23,Default,,0,0,0,,I kid.
+Dialogue: 0,0:13:23.23,0:13:26.56,Default,,0,0,0,,I don't understand a thing you're saying.
+Dialogue: 0,0:13:26.56,0:13:30.42,Default,,0,0,0,,I brought up the anthropic principle to draw a comparison.
+Dialogue: 0,0:13:30.42,0:13:32.30,Default,,0,0,0,,I haven't gotten to Suzumiya-san yet.
+Dialogue: 0,0:13:32.30,0:13:33.67,Default,,0,0,0,,So tell me already.
+Dialogue: 0,0:13:33.67,0:13:37.05,Default,,0,0,0,,Why do you, Nagato, and Asahina-san all like Haruhi so much?
+Dialogue: 0,0:13:37.71,0:13:40.61,Default,,0,0,0,,I believe her to be a charming person.
+Dialogue: 0,0:13:40.61,0:13:42.21,Default,,0,0,0,,But let's set that aside.
+Dialogue: 0,0:13:42.62,0:13:43.71,Default,,0,0,0,,Do you remember?
+Dialogue: 0,0:13:44.10,0:13:48.52,Default,,0,0,0,,I once said that the world may have been created by Suzumiya-san.
+Dialogue: 0,0:13:48.52,0:13:50.04,Default,,0,0,0,,Annoys the hell out of me,
+Dialogue: 0,0:13:50.04,0:13:51.49,Default,,0,0,0,,but I guess I still remember.
+Dialogue: 0,0:13:51.97,0:13:55.06,Default,,0,0,0,,She has the ability to realize wishes.
+Dialogue: 0,0:13:55.06,0:13:57.49,Default,,0,0,0,,Don't make that kind of an assertion with a straight face.
+Dialogue: 0,0:13:57.84,0:14:00.93,Default,,0,0,0,,Suzumiya-san is positive that aliens exist.
+Dialogue: 0,0:14:00.93,0:14:03.17,Default,,0,0,0,,She wished it to be so.
+Dialogue: 0,0:14:03.17,0:14:04.99,Default,,0,0,0,,That is why Nagato Yuki is here.
+Dialogue: 0,0:14:04.99,0:14:07.89,Default,,0,0,0,,Similarly, she wished for time travelers to exist.
+Dialogue: 0,0:14:07.89,0:14:10.65,Default,,0,0,0,,That is why Asahina Mikuru is here.
+Dialogue: 0,0:14:10.65,0:14:11.97,Default,,0,0,0,,And I
+Dialogue: 0,0:14:11.97,0:14:16.07,Default,,0,0,0,,am also here for the sole reason that Suzumiya-san wished it so.
+Dialogue: 0,0:14:16.07,0:14:17.67,Default,,0,0,0,,Like. I. Said.
+Dialogue: 0,0:14:17.67,0:14:19.30,Default,,0,0,0,,How do you know that?
+Dialogue: 0,0:14:19.87,0:14:20.90,Default,,0,0,0,,It was three years ago.
+Dialogue: 0,0:14:20.90,0:14:22.63,Default,,0,0,0,,Screw three years ago.
+Dialogue: 0,0:14:22.63,0:14:23.41,Default,,0,0,0,,I'm sick of it.
+Dialogue: 0,0:14:24.14,0:14:29.40,Default,,1,1,0,,One day, I suddenly and inexplicably became aware of certain\N powers within myself, as well as how to use those powers.
+Dialogue: 0,0:14:29.95,0:14:34.36,Default,,0,0,0,,Other people with the same powers experienced similar awakenings.
+Dialogue: 0,0:14:34.80,0:14:35.68,Default,,0,0,0,,Furthermore,
+Dialogue: 0,0:14:35.68,0:14:38.86,Default,,0,0,0,,we also knew that Suzumiya Haruhi was the cause.
+Dialogue: 0,0:14:38.86,0:14:40.45,Default,,0,0,0,,I cannot explain why.
+Dialogue: 0,0:14:40.45,0:14:42.66,Default,,0,0,0,,We just ended up with that knowledge.
+Dialogue: 0,0:14:42.66,0:14:45.17,Default,,0,0,0,,Let's just say I give you the benefit of the doubt.
+Dialogue: 0,0:14:45.17,0:14:47.29,Default,,0,0,0,,I still don't see how Haruhi can do all that.
+Dialogue: 0,0:14:47.61,0:14:50.06,Default,,0,0,0,,We found it hard to believe ourselves.
+Dialogue: 0,0:14:50.06,0:14:52.44,Default,,0,0,0,,How could a single girl have transformed the world...
+Dialogue: 0,0:14:52.44,0:14:53.19,Default,,0,0,0,,no...
+Dialogue: 0,0:14:53.19,0:14:56.13,Default,,0,0,0,,perhaps even created the world?
+Dialogue: 0,0:14:56.52,0:15:02.03,Default,,0,0,0,,And that girl finds this world to be a boring place.
+Dialogue: 0,0:15:02.03,0:15:03.70,Default,,0,0,0,,This is a terrifying situation to behold.
+Dialogue: 0,0:15:03.70,0:15:04.68,Default,,0,0,0,,Why?
+Dialogue: 0,0:15:04.68,0:15:06.01,Default,,0,0,0,,Didn't I tell you?
+Dialogue: 0,0:15:06.01,0:15:08.28,Default,,0,0,0,,If she's capable of creating this world at will,
+Dialogue: 0,0:15:08.28,0:15:12.82,Default,,0,0,0,,she could undo the world we know and create her desired world from scratch.
+Dialogue: 0,0:15:13.18,0:15:16.72,Default,,0,0,0,,That would be the end of the world, quite literally.
+Dialogue: 0,0:15:16.72,0:15:20.26,Default,,0,0,0,,Of course, we would have no way of knowing if it happened.
+Dialogue: 0,0:15:20.26,0:15:21.15,Default,,0,0,0,,In fact...
+Dialogue: 0,0:15:21.15,0:15:27.41,Default,,0,0,0,,The world we believe to be unique may actually be the latest in a string of reincarnations.
+Dialogue: 0,0:15:27.41,0:15:30.53,Default,,0,0,0,,Then reveal your true identity to Haruhi.
+Dialogue: 0,0:15:30.53,0:15:33.86,Default,,0,0,0,,Once she knows that espers really exist, she'll be ecstatic.
+Dialogue: 0,0:15:33.86,0:15:36.69,Default,,0,0,0,,She might stop thinking about changing the world.
+Dialogue: 0,0:15:36.69,0:15:38.60,Default,,0,0,0,,That would pose another problem.
+Dialogue: 0,0:15:38.60,0:15:43.81,Default,,0,0,0,,If Suzumiya-san believes the existence of espers to be a common occurrence,
+Dialogue: 0,0:15:43.81,0:15:46.62,Default,,0,0,0,,the world will really end up that way.
+Dialogue: 0,0:15:46.62,0:15:49.33,Default,,0,0,0,,The laws of physics will be bent.
+Dialogue: 0,0:15:49.33,0:15:51.73,Default,,0,0,0,,The entire universe will erupt into chaos.
+Dialogue: 0,0:15:51.73,0:15:53.93,Default,,0,0,0,,If Haruhi wished for you people to exist,
+Dialogue: 0,0:15:53.93,0:15:56.44,Default,,0,0,0,,why hasn't she noticed yet?
+Dialogue: 0,0:15:56.44,0:15:57.73,Default,,0,0,0,,Isn't that odd?
+Dialogue: 0,0:15:57.73,0:16:04.98,Default,,1,1,0,,Her desire for aliens, time travelers, and espers to exist\N clashes with her common sense,
+Dialogue: 0,0:16:04.98,0:16:07.75,Default,,0,0,0,,which says they cannot exist.
+Dialogue: 0,0:16:07.75,0:16:10.50,Default,,0,0,0,,She is indeed eccentric in her speech and conduct,
+Dialogue: 0,0:16:10.50,0:16:15.50,Default,,0,0,0,,but she is a normal person with rational reasoning.
+Dialogue: 0,0:16:17.16,0:16:19.98,Default,,0,0,0,,Her sandstorm-level of energy during middle school
+Dialogue: 0,0:16:19.98,0:16:22.22,Default,,0,0,0,,has alleviated substantially the past few months.
+Dialogue: 0,0:16:22.22,0:16:25.44,Default,,0,0,0,,I would have preferred that she continue to calm down,
+Dialogue: 0,0:16:25.44,0:16:28.69,Default,,0,0,0,,but once she came here, a tornado touched down.
+Dialogue: 0,0:16:29.05,0:16:30.02,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:16:30.53,0:16:32.01,Default,,0,0,0,,It's your fault.
+Dialogue: 0,0:16:32.01,0:16:33.84,Default,,0,0,0,,What did I do?
+Dialogue: 0,0:16:33.84,0:16:37.67,Default,,0,0,0,,You were the one who gave her the idea to form this questionable club.
+Dialogue: 0,0:16:37.67,0:16:43.64,Default,,0,0,0,,Your conversation gave her the inspiration to make a club made up of strange individuals.
+Dialogue: 0,0:16:43.64,0:16:45.49,Default,,0,0,0,,The responsibility is yours.
+Dialogue: 0,0:16:45.79,0:16:47.00,Default,,0,0,0,,As a result,
+Dialogue: 0,0:16:47.00,0:16:52.96,Default,,0,0,0,,low-ranked members from the three forces interested \Nin Suzumiya-san have gathered together in one group.
+Dialogue: 0,0:16:53.66,0:16:54.82,Default,,0,0,0,,That's a false charge.
+Dialogue: 0,0:16:57.07,0:16:58.01,Default,,0,0,0,,Well...
+Dialogue: 0,0:16:58.01,0:17:00.40,Default,,0,0,0,,That isn't the only reason.
+Dialogue: 0,0:17:15.39,0:17:20.03,Default,,0,0,0,,It may be a bit late to say this after coming this far, but you can still back out now.
+Dialogue: 0,0:17:20.03,0:17:21.36,Default,,0,0,0,,Just a bit late, yeah.
+Dialogue: 0,0:17:22.40,0:17:25.16,Default,,0,0,0,,Could you close your eyes for a bit?
+Dialogue: 0,0:17:25.16,0:17:26.50,Default,,0,0,0,,It'll only take a few seconds.
+Dialogue: 0,0:17:33.01,0:17:34.25,Default,,0,0,0,,{\i1}What are you doing?
+Dialogue: 0,0:17:34.25,0:17:35.23,Default,,0,0,0,,{\i1}You're freaking me out.
+Dialogue: 0,0:17:37.66,0:17:39.01,Default,,0,0,0,,That's enough.
+Dialogue: 0,0:17:43.47,0:17:44.80,Default,,0,0,0,,The void within a dimensional fault.
+Dialogue: 0,0:17:45.51,0:17:47.46,Default,,0,0,0,,A place separated from our world.
+Dialogue: 0,0:17:48.11,0:17:49.15,Default,,0,0,0,,Closed space.
+Dialogue: 0,0:17:50.36,0:17:53.99,Default,,0,0,0,,The middle of this crosswalk happened to be the "wall" of this closed space.
+Dialogue: 0,0:17:54.66,0:17:56.85,Default,,0,0,0,,Its radius is approximately five kilometers.
+Dialogue: 0,0:17:56.85,0:17:59.57,Default,,0,0,0,,You cannot gain entry through ordinary, physical measures.
+Dialogue: 0,0:18:00.39,0:18:04.57,Default,,0,0,0,,One of the powers I possess is the ability to enter this space.
+Dialogue: 0,0:18:05.11,0:18:08.34,Default,,0,0,0,,Picture a dome-shaped space rising from the ground.
+Dialogue: 0,0:18:08.34,0:18:09.74,Default,,0,0,0,,We would be on the inside.
+Dialogue: 0,0:18:10.60,0:18:12.01,Default,,0,0,0,,Right now,
+Dialogue: 0,0:18:12.01,0:18:14.93,Default,,0,0,0,,everything's happening as normal on the outside.
+Dialogue: 0,0:18:15.42,0:18:19.38,Default,,0,0,0,,An average person will be unable to stumble into this place—most of the time, at least.
+Dialogue: 0,0:18:20.65,0:18:23.66,Default,,0,0,0,,Closed space occurs completely arbitrarily.
+Dialogue: 0,0:18:24.04,0:18:26.34,Default,,0,0,0,,There have been instances where they occurred every other day.
+Dialogue: 0,0:18:26.34,0:18:28.91,Default,,0,0,0,,There were also times when months went by without incident.
+Dialogue: 0,0:18:28.91,0:18:30.58,Default,,0,0,0,,Only one thing is certain.
+Dialogue: 0,0:18:30.58,0:18:35.30,Default,,0,0,0,,This space is created whenever Suzumiya-san becomes mentally unstable.
+Dialogue: 0,0:18:35.76,0:18:38.71,Default,,0,0,0,,I am able to detect the emergence of closed space.
+Dialogue: 0,0:18:38.71,0:18:40.36,Default,,0,0,0,,As well as gain entry.
+Dialogue: 0,0:18:40.36,0:18:43.46,Default,,0,0,0,,Furthermore, my powers are not limited to those.
+Dialogue: 0,0:18:44.54,0:18:49.74,Default,,0,0,0,,You could say that I've been granted powers which reflect Suzumiya-san's rationality.
+Dialogue: 0,0:18:50.15,0:18:53.72,Default,,0,0,0,,If this world is like a pimple resulting from her unstable state,
+Dialogue: 0,0:18:53.72,0:18:55.99,Default,,0,0,0,,I would be the medicine that treats it.
+Dialogue: 0,0:18:55.99,0:18:58.13,Default,,0,0,0,,Your metaphors are hard to understand.
+Dialogue: 0,0:18:58.13,0:18:59.90,Default,,0,0,0,,People often tell me that.
+Dialogue: 0,0:18:59.90,0:19:02.31,Default,,0,0,0,,In any case, you are quite impressive.
+Dialogue: 0,0:19:02.31,0:19:04.95,Default,,0,0,0,,Not a hint of surprise after witnessing this situation.
+Dialogue: 0,0:19:04.95,0:19:06.59,Default,,0,0,0,,I've already been through a lot.
+Dialogue: 0,0:19:07.29,0:19:08.70,Default,,0,0,0,,I see that it has begun.
+Dialogue: 0,0:19:08.70,0:19:10.19,Default,,0,0,0,,Please look behind you.
+Dialogue: 0,0:19:20.81,0:19:25.61,Default,,0,0,0,,When Suzumiya-san's irritation passes a certain point, these giants appear.
+Dialogue: 0,0:19:25.61,0:19:30.05,Default,,0,0,0,,They wreck their surroundings—to relieve her stress, I would assume.
+Dialogue: 0,0:19:31.11,0:19:33.74,Default,,0,0,0,,We can't allow them to run loose in the real world.
+Dialogue: 0,0:19:33.74,0:19:35.54,Default,,0,0,0,,That is why closed space is created
+Dialogue: 0,0:19:35.54,0:19:38.00,Default,,0,0,0,,and the destruction only transpires within.
+Dialogue: 0,0:19:38.61,0:19:40.77,Default,,0,0,0,,Quite a rational method, don't you think?
+Dialogue: 0,0:19:40.77,0:19:44.79,Default,,0,0,0,,The laws of physics would dictate that its legs be unable to support its own weight.
+Dialogue: 0,0:19:44.79,0:19:47.76,Default,,0,0,0,,It would appear that it is not bound by logic.
+Dialogue: 0,0:19:48.12,0:19:52.33,Default,,0,0,0,,Mobilizing an army wouldn't be enough to stop it.
+Dialogue: 0,0:19:52.33,0:19:54.48,Default,,0,0,0,,So you just let it rampage around?
+Dialogue: 0,0:19:55.23,0:19:56.45,Default,,0,0,0,,Please watch.
+Dialogue: 0,0:19:57.45,0:19:59.12,Default,,0,0,0,,My colleagues.
+Dialogue: 0,0:19:59.51,0:20:00.71,Default,,0,0,0,,Like myself,
+Dialogue: 0,0:20:00.71,0:20:02.97,Default,,0,0,0,,they were granted power by Suzumiya-san.
+Dialogue: 0,0:20:02.97,0:20:04.40,Default,,0,0,0,,Giant hunters.
+Dialogue: 0,0:20:04.79,0:20:05.61,Default,,0,0,0,,Well...
+Dialogue: 0,0:20:05.61,0:20:06.96,Default,,0,0,0,,I must join them.
+Dialogue: 0,0:20:18.60,0:20:20.42,Default,,0,0,0,,{\i1}This is just ridiculous, man.
+Dialogue: 0,0:20:39.42,0:20:41.08,Default,,0,0,0,,Sorry to keep you waiting.
+Dialogue: 0,0:20:41.08,0:20:43.93,Default,,0,0,0,,There is one last sight for you to see.
+Dialogue: 0,0:20:44.81,0:20:46.66,Default,,0,0,0,,What else could there possibly be?
+Dialogue: 0,0:20:47.39,0:20:51.61,Default,,0,0,0,,Once the blue monster is defeated, closed space is destroyed.
+Dialogue: 0,0:20:51.92,0:20:53.46,Default,,0,0,0,,It's quite the spectacle.
+Dialogue: 0,0:21:07.06,0:21:08.72,Default,,0,0,0,,Do you understand now?
+Dialogue: 0,0:21:08.72,0:21:09.59,Default,,0,0,0,,Nope.
+Dialogue: 0,0:21:09.93,0:21:11.49,Default,,0,0,0,,Those blue monsters...
+Dialogue: 0,0:21:11.49,0:21:13.16,Default,,0,0,0,,We call them divine ones.
+Dialogue: 0,0:21:13.16,0:21:14.87,Default,,0,0,0,,"Celestials."
+Dialogue: 0,0:21:14.87,0:21:18.40,Default,,0,0,0,,"Celestials" are linked to Suzumiya-san's mental state.
+Dialogue: 0,0:21:18.40,0:21:20.74,Default,,0,0,0,,As are we.
+Dialogue: 0,0:21:20.74,0:21:24.72,Default,,0,0,0,,Only when closed space is created—\N when Celestials are created—
+Dialogue: 0,0:21:24.72,0:21:27.08,Default,,0,0,0,,am I able to use abnormal powers.
+Dialogue: 0,0:21:27.43,0:21:30.77,Default,,0,0,0,,And those powers can only be used within closed space.
+Dialogue: 0,0:21:30.77,0:21:33.57,Default,,0,0,0,,As an example, I currently have no power.
+Dialogue: 0,0:21:34.39,0:21:39.66,Default,,0,0,0,,As for why we are the only ones with such powers,\N I would assume that any person would have sufficed.
+Dialogue: 0,0:21:39.66,0:21:41.57,Default,,0,0,0,,We just happened to be chosen.
+Dialogue: 0,0:21:43.02,0:21:46.62,Default,,0,0,0,,We cannot leave the actions of the Celestials unchecked.
+Dialogue: 0,0:21:46.62,0:21:49.44,Default,,0,0,0,,For the greater the extent of destruction the Celestials wreak,
+Dialogue: 0,0:21:49.44,0:21:51.82,Default,,0,0,0,,the more closed space will expand.
+Dialogue: 0,0:21:51.82,0:21:55.59,Default,,0,0,0,,The space you just saw was one of the smaller ones.
+Dialogue: 0,0:21:55.59,0:21:57.81,Default,,0,0,0,,If we leave it alone, it will continue to expand,
+Dialogue: 0,0:21:57.81,0:22:00.43,Default,,0,0,0,,eventually covering the entire world.
+Dialogue: 0,0:22:01.17,0:22:02.56,Default,,0,0,0,,And in the end,
+Dialogue: 0,0:22:02.56,0:22:07.20,Default,,0,0,0,,that gray space will take the place of our world.
+Dialogue: 0,0:22:07.20,0:22:08.75,Default,,0,0,0,,Why do you know this?
+Dialogue: 0,0:22:09.37,0:22:12.33,Default,,0,0,0,,I just ended up with the knowledge.
+Dialogue: 0,0:22:12.33,0:22:15.43,Default,,0,0,0,,The same goes for everyone in the Agency.
+Dialogue: 0,0:22:15.79,0:22:17.51,Default,,0,0,0,,If we did not act,
+Dialogue: 0,0:22:17.51,0:22:19.76,Default,,0,0,0,,the world would surely be destroyed.
+Dialogue: 0,0:22:20.68,0:22:22.20,Default,,0,0,0,,Quite a quandary.
+Dialogue: 0,0:22:23.01,0:22:26.10,Default,,0,0,0,,Please take note of any trends in Suzumiya-san's behavior.
+Dialogue: 0,0:22:26.10,0:22:28.69,Default,,0,0,0,,Her mental state has been stable for a while now,
+Dialogue: 0,0:22:28.69,0:22:30.82,Default,,0,0,0,,but recently, there have been signs of activation.
+Dialogue: 0,0:22:30.82,0:22:33.01,Default,,0,0,0,,Today's duties were the first in a long time.
+Dialogue: 0,0:22:33.01,0:22:36.51,Default,,0,0,0,,Even if I do take note, what is that going to accomplish?
+Dialogue: 0,0:22:36.51,0:22:37.46,Default,,0,0,0,,Well...
+Dialogue: 0,0:22:37.46,0:22:39.14,Default,,0,0,0,,You never know.
+Dialogue: 0,0:22:39.14,0:22:43.98,Default,,0,0,0,,I would prefer to leave everything to you, myself.
+Dialogue: 0,0:22:43.98,0:22:47.98,Default,,0,0,0,,There are those among us with complicated intentions.
+Dialogue: 0,0:22:48.31,0:22:51.53,Default,,0,0,0,,{\i1}Koizumi told me to note trends in Haruhi's behavior.
+Dialogue: 0,0:22:51.88,0:22:55.42,Default,,0,0,0,,{\i1}Nagato told me to be careful for some unknown reason.
+Dialogue: 0,0:22:55.42,0:23:00.03,Default,,0,0,0,,{\i1}Regardless, I didn't expect anything to happen soon.
+Dialogue: 0,0:23:00.03,0:23:02.19,Default,,0,0,0,,{\i1}If I had the power of foresight,
+Dialogue: 0,0:23:02.19,0:23:06.12,Default,,0,0,0,,{\i1}and had known that an extraordinary ordeal would occur the very next day,
+Dialogue: 0,0:23:06.68,0:23:09.32,Default,,0,0,0,,{\i1}I wouldn't have been so laid-back.
+Dialogue: 0,0:02:04.58,0:02:09.58,HaruhiTitleOverlay,,0,0,0,,{\an3\fs33.6\fad(490,460)\pos(910.545,52.8)}The Melancholy of Haruhi Suzumiya V
+Dialogue: 0,0:00:33.01,0:00:33.05,HaruhiOPTL,chptr,0,0,0,,{OP}
+Dialogue: 0,0:00:37.12,0:00:41.98,HaruhiOPTL,,0,0,0,,{\fad(300,900)\be1}The answer is always in my heart
+Dialogue: 0,0:00:52.24,0:00:58.28,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}I wonder why... I'm the one who chose you
+Dialogue: 0,0:00:58.61,0:01:04.65,HaruhiOPTL,,0,0,0,,{\fad(100,100)\be1}It can no longer be stopped. Destiny was determined long ago
+Dialogue: 0,0:01:04.65,0:01:06.75,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe!
+Dialogue: 0,0:01:07.52,0:01:10.99,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Doing what everyone else does is no fun
+Dialogue: 0,0:01:10.99,0:01:12.92,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}You'll be right!
+Dialogue: 0,0:01:13.59,0:01:20.13,HaruhiOPTL,,0,0,0,,{\fad(200,1200)\be1}Only do the things you can truly experience
+Dialogue: 1,0:01:19.53,0:01:22.13,HaruhiOPTL,,0,0,0,,{\fad(720,0)\be1}It's an adventure, right? Right?
+Dialogue: 0,0:01:22.13,0:01:26.42,HaruhiOPTL,,0,0,0,,{\be1}We live in a world where truth becomes fiction
+Dialogue: 0,0:01:26.42,0:01:30.51,HaruhiOPTL,,0,0,0,,{\be1}Dreams are what make you strong
+Dialogue: 0,0:01:30.51,0:01:33.47,HaruhiOPTL,,0,0,0,,{\fad(0,200)\be1}They aren't for anyone else
+Dialogue: 0,0:01:33.81,0:01:36.82,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}Please come with me
+Dialogue: 0,0:01:37.02,0:01:42.45,HaruhiOPTL,,0,0,0,,{\fad(200,0)\be1}Watch me be free as a bird
+Dialogue: 0,0:01:42.45,0:01:48.13,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}The moment tomorrow when today turns from present to past is a miracle
+Dialogue: 0,0:01:48.14,0:01:54.22,HaruhiOPTL,,0,0,0,,{\fad(0,400)\be1}Let's take hold of our future
+Dialogue: 0,0:01:54.58,0:01:59.47,HaruhiOPTL,,0,0,0,,{\fad(200,200)\be1}I believe you
+Dialogue: 0,0:02:02.98,0:02:03.02,HaruhiOPTL,chptr,0,0,0,,{Episode}
+Dialogue: 0,0:23:10.96,0:23:11.00,HaruhiEDTL,chptr,0,0,0,,{ED}
+Dialogue: 0,0:23:13.46,0:23:13.51,HaruhiEDTL,,0,0,0,,{haruhi red ghost}
+Dialogue: 0,0:23:18.73,0:23:24.26,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}If we can solve all the mysteries on this planet...
+Dialogue: 0,0:23:24.35,0:23:27.80,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...we can all go anywhere we want!
+Dialogue: 0,0:23:28.01,0:23:29.48,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}Even to the end of time!
+Dialogue: 0,0:23:30.47,0:23:34.85,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}These looping feelings...
+Dialogue: 0,0:23:34.85,0:23:40.64,HaruhiEDTL,,0,0,0,,{\be1\fad(100,0)}...warp everyone in to play with imagination!
+Dialogue: 0,0:23:40.72,0:23:43.39,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}One clear, sunshiny day...
+Dialogue: 0,0:23:43.49,0:23:45.97,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...happiness greater than magic...
+Dialogue: 0,0:23:45.97,0:23:50.90,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}...will pour down with no end in sight. It could happen!
+Dialogue: 0,0:23:51.90,0:23:57.15,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}When we meet again tomorrow we'll be smiling and humming!
+Dialogue: 0,0:23:57.15,0:24:00.25,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Let's bring together happiness!
+Dialogue: 0,0:24:00.27,0:24:02.66,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}It's an easy thing to do!
+Dialogue: 0,0:24:02.70,0:24:07.44,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}Keep on chasing! Try to catch it!
+Dialogue: 0,0:24:07.58,0:24:11.29,HaruhiEDTL,,0,0,0,,{\be1\fad(100,100)}We love big dreams, right?
+Dialogue: 0,0:02:09.58,0:02:09.90,HaruhiTitleOverlay,,0,0,0,,
+Dialogue: 0,0:00:37.10,0:00:41.98,HaruhiOPRo,,0,0,0,,{\fad(300,900)\be1}kotae wa itsumo watashi no mune ni
+Dialogue: 0,0:00:52.24,0:00:58.29,HaruhiOPRo,,0,0,0,,{\fad(0,200)\be1}nande daro anata wo eranda watashi desu
+Dialogue: 0,0:00:58.62,0:01:04.67,HaruhiOPRo,,0,0,0,,{\fad(100,100)\be1}mou tomaranai unmeisama kara kimerareta kedo
+Dialogue: 0,0:01:07.51,0:01:11.01,HaruhiOPRo,,0,0,0,,{\fad(200,200)\be1}mane dake ja tsumaranai no
+Dialogue: 0,0:01:13.59,0:01:20.14,HaruhiOPRo,,0,0,0,,{\fad(200,1200)\be1}kanjiru mama kanjiru koto dake wo suru yo
+Dialogue: 1,0:01:19.52,0:01:22.14,HaruhiOPRo,,0,0,0,,{\fad(720,0)\be1}bouken desho desho?
+Dialogue: 0,0:01:22.14,0:01:26.40,HaruhiOPRo,,0,0,0,,{\be1}honto ga uso ni kawaru sekai de
+Dialogue: 0,0:01:26.40,0:01:30.53,HaruhiOPRo,,0,0,0,,{\be1}yume ga aru kara tsuyoku naru no yo
+Dialogue: 0,0:01:30.53,0:01:33.49,HaruhiOPRo,,0,0,0,,{\fad(0,200)\be1}dare no tame ja nai
+Dialogue: 0,0:01:33.82,0:01:36.83,HaruhiOPRo,,0,0,0,,{\fad(200,200)\be1}issho ni kite kudasai
+Dialogue: 0,0:01:37.03,0:01:42.46,HaruhiOPRo,,0,0,0,,{\fad(200,0)\be1}doko made mo jiyuu na watashi wo mite yo ne
+Dialogue: 0,0:01:42.46,0:01:48.13,HaruhiOPRo,,0,0,0,,{\fad(0,400)\be1}ashita kako ni natta kyou no ima ga kiseki
+Dialogue: 0,0:01:48.13,0:01:54.22,HaruhiOPRo,,0,0,0,,{\fad(0,400)\be1}tsukamou mirai wo
+Dialogue: 0,0:23:18.71,0:23:24.26,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}nazo nazo mitai ni chikyuugi wo tokiakashitara
+Dialogue: 0,0:23:24.34,0:23:27.80,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}minna de dokomade mo ikeru ne
+Dialogue: 0,0:23:28.01,0:23:29.47,HaruhiEDRo,,0,0,0,,{\be1\fad(100,0)}jikan no hate made
+Dialogue: 0,0:23:30.47,0:23:34.85,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}wapu de rupu na kono omoi wa
+Dialogue: 0,0:23:34.85,0:23:40.65,HaruhiEDRo,,0,0,0,,{\be1\fad(100,0)}nani mo ka mo wo makikonda souzou de asobou
+Dialogue: 0,0:23:40.69,0:23:43.36,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}aru hareta hi no koto
+Dialogue: 0,0:23:43.48,0:23:45.95,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}mahou ijou no yukai ga
+Dialogue: 0,0:23:45.95,0:23:50.91,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}kagirinaku furisosogu fukanou ja nai wa
+Dialogue: 0,0:23:51.91,0:23:57.12,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}ashita mata au toki warai nagara hamingu
+Dialogue: 0,0:23:57.12,0:24:00.25,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}ureshisa wo atsume you
+Dialogue: 0,0:24:00.25,0:24:02.67,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}kantan nanda yo konnano
+Dialogue: 0,0:24:02.67,0:24:07.43,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}oikakete ne tsukamaetemite
+Dialogue: 0,0:24:07.55,0:24:11.26,HaruhiEDRo,,0,0,0,,{\be1\fad(100,100)}ooki na yume yume suki deshou?
