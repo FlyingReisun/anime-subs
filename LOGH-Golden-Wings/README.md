@@ -6,7 +6,7 @@ My modified version of HIDIVE's subs.
 
 **Editing, timing, typesetting, QC**: Reisun
 
-Changes:
+Changes to dialogue:
 - capitalised stutters
 - capitalised most instances of "kaiser"
 - changed the rank in the last line of the film from "marshal" to "fleet admiral"
