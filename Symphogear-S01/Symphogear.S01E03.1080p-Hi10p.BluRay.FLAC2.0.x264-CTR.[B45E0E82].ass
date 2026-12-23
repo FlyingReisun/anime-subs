@@ -1,0 +1,390 @@
+﻿[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+Video Aspect Ratio: c1.77778
+Video Zoom: 8
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,LTFinnegan Medium,78,&H00F1F4F9,&H000019FF,&H000F1115,&HBE000000,0,0,0,0,100,100,0.3,0,1,3.15,1.2,2,120,120,53,1
+Style: ED,Complete in Him,75,&H00474D50,&H000019FF,&H00ADA5FF,&H78C94E55,0,0,0,0,100,100,0,0,1,4.5,0,9,60,60,23,1
+Style: OP,Euphorigenic,78,&H00FBF7F3,&H000019FF,&H0057404D,&H5A000000,-1,0,0,0,100,100,1.5,0,1,4.5,1.5,1,45,45,23,1
+Style: endTitle,Swis721 Md BT,120,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,5,15,15,15,1
+Style: hibiki,BlackChancery,63,&H00FBF7F3,&H000019FF,&H00368EFE,&H5A000000,0,0,0,0,100,100,0,0,1,2.25,0,9,48,48,23,1
+Style: sign1,Chinacat,45,&H00000000,&H000019FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,15,15,15,1
+Style: sign2,HZHandwrite,40,&H00000000,&H000019FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,15,15,15,1
+Style: title,PaintyPaint,105,&H00FFFFFF,&H000019FF,&H00000000,&H00000000,0,0,0,0,120,100,1.5,0,1,0,0,2,15,15,15,1
+Style: sign3,Mentone,39,&H004F4E4F,&H000019FF,&H00000000,&H00000000,0,0,0,0,100,108,0,0,1,0,0,2,15,15,15,1
+Style: tsubasa,BlackChancery,63,&H00FBF7F3,&H000019FF,&H007F1F1A,&H5A000000,0,0,0,0,100,100,0,0,1,2.25,0,9,48,48,23,1
+Style: school,Monotype Corsiva,63,&H00FBF7F3,&H000019FF,&H00006CE6,&H5A000000,-1,0,0,0,100,100,0,0,1,3,0,9,48,48,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:35.76,0:00:39.01,Default,,0,0,0,,It's been a month, and they still can't work together...
+Dialogue: 0,0:00:39.01,0:00:39.05,OP,,0,0,0,,{First frame of OP}
+Dialogue: 6,0:00:46.65,0:00:50.48,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}L{\3c&H632EB0&}i{\3c&H6033B4&}s{\3c&H5B3BBB&}t{\3c&H5841C1&}e{\3c&H5249C9&}n{\3c&H4D52D1&} {\3c&H4957D6&}t{\3c&H455EDC&}o{\3c&H4065E2&} {\3c&H3F6CE7&}m{\3c&H3D73EC&}y{\3c&H3B77EF&} {\3c&H3A7BF2&}s{\3c&H3981F6&}o{\3c&H3887FA&}n{\3c&H368EFE&}g
+Dialogue: 6,0:01:03.20,0:01:06.42,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}C{\3c&H642DAE&}a{\3c&H5E36B7&}n{\3c&H593FBF&} {\3c&H5445C5&}y{\3c&H4F4DCD&}o{\3c&H4956D5&}u{\3c&H455EDC&} {\3c&H4065E2&}h{\3c&H3F6AE6&}e{\3c&H3E70EA&}a{\3c&H3C76EE&}r{\3c&H3B79F1&} {\3c&H3982F7&}m{\3c&H3888FB&}e{\3c&H368EFE&}?
+Dialogue: 6,0:01:06.42,0:01:09.04,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}P{\3c&H6230B1&}l{\3c&H5E36B7&}e{\3c&H5742C2&}a{\3c&H4F4DCD&}s{\3c&H4857D6&}e{\3c&H4361DF&} {\3c&H4067E4&}t{\3c&H3E6DE8&}e{\3c&H3D72EC&}l{\3c&H3C76EE&}l{\3c&H3B7AF1&} {\3c&H3886F9&}m{\3c&H368EFE&}e
+Dialogue: 6,0:01:09.17,0:01:12.38,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}I{\3c&H6A25A7&} {\3c&H6927A8&}l{\3c&H6729AA&}o{\3c&H652BAC&}o{\3c&H642DAE&}k{\3c&H6230B1&} {\3c&H6132B3&}a{\3c&H6034B5&}t{\3c&H5E36B7&} {\3c&H5D38B8&}t{\3c&H5C3ABA&}h{\3c&H5A3CBD&}e{\3c&H593FBF&} {\3c&H5841C1&}s{\3c&H5643C3&}k{\3c&H5445C5&}y{\3c&H5248C8&},{\3c&H524AC9&} {\3c&H504CCB&}d{\3c&H4F4ECD&}e{\3c&H4D51D0&}v{\3c&H4B54D2&}o{\3c&H4A56D4&}i{\3c&H4957D6&}d{\3c&H475AD8&} {\3c&H465CDA&}o{\3c&H455EDC&}f{\3c&H445FDE&} {\3c&H4162E0&}a{\3c&H4065E2&}n{\3c&H4066E3&}s{\3c&H3F68E5&}w{\3c&H3F6AE6&}e{\3c&H3F6CE7&}r{\3c&H3E6EE8&}s{\3c&H3E6FE9&} {\3c&H3E70EA&}a{\3c&H3D72EC&}n{\3c&H3D74ED&}d{\3c&H3C75EE&} {\3c&H3B77EF&}m{\3c&H3B7AF1&}a{\3c&H3A7CF2&}d{\3c&H3A7DF3&}e{\3c&H3A7FF4&} {\3c&H3980F5&}t{\3c&H3981F6&}o{\3c&H3982F7&} {\3c&H3984F8&}d{\3c&H3886F9&}e{\3c&H3888F9&}c{\3c&H3689FA&}e{\3c&H368AFB&}i{\3c&H368CFC&}v{\3c&H368EFE&}e
+Dialogue: 6,0:01:12.38,0:01:14.72,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}f{\3c&H642DAE&}l{\3c&H6034B5&}y{\3c&H5840C0&} {\3c&H5248C8&}f{\3c&H4B53D2&}a{\3c&H4460DE&}r{\3c&H4067E4&} {\3c&H3E70EA&}a{\3c&H3A7BF2&}w{\3c&H3885F9&}a{\3c&H368EFE&}y
+Dialogue: 6,0:01:14.72,0:01:17.93,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}W{\3c&H6231B2&}o{\3c&H5D37B8&}r{\3c&H5A3DBE&}d{\3c&H5545C4&}s{\3c&H524AC9&} {\3c&H4F4ECE&}a{\3c&H4A56D5&}r{\3c&H465CDA&}e{\3c&H4261E0&} {\3c&H4067E3&}n{\3c&H3F6BE7&}o{\3c&H3E6FE9&}t{\3c&H3E71EB&} {\3c&H3C75EE&}e{\3c&H3B7AF1&}n{\3c&H3A7FF4&}o{\3c&H3983F7&}u{\3c&H3889FA&}g{\3c&H368EFE&}h
+Dialogue: 6,0:01:17.93,0:01:20.85,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}s{\3c&H652BAC&}o{\3c&H6133B4&} {\3c&H5C39B9&}a{\3c&H5743C2&}c{\3c&H514BCA&}c{\3c&H4B53D2&}e{\3c&H465CDA&}p{\3c&H4064E2&}t{\3c&H4067E4&} {\3c&H3F6DE8&}a{\3c&H3E70EB&}l{\3c&H3D74ED&}l{\3c&H3B77EF&} {\3c&H3B7AF1&}I{\3c&H3A7EF4&} {\3c&H3983F8&}a{\3c&H368EFE&}m
+Dialogue: 6,0:01:20.85,0:01:24.02,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}I{\3c&H6926A8&} {\3c&H6729AA&}c{\3c&H652CAD&}a{\3c&H6230B1&}n{\3c&H6034B5&}'{\3c&H5E35B6&}t{\3c&H5D38B9&} {\3c&H5B3BBB&}c{\3c&H593EBE&}o{\3c&H5742C2&}n{\3c&H5445C5&}t{\3c&H5248C8&}r{\3c&H504CCB&}o{\3c&H4E4ECE&}l{\3c&H4D51D0&} {\3c&H4A55D4&}m{\3c&H475AD9&}y{\3c&H455EDC&}s{\3c&H4361DF&}e{\3c&H4064E2&}l{\3c&H4066E3&}f{\3c&H4067E4&}.{\3c&H3F68E5&}.{\3c&H3F69E6&}.{\3c&H3F6BE7&} {\3c&H3E6EE8&}n{\3c&H3E70EA&}o{\3c&H3D72EC&}r{\3c&H3D74ED&} {\3c&H3B76EE&}d{\3c&H3B78F0&}o{\3c&H3B7AF1&} {\3c&H3A7CF2&}I{\3c&H3A7DF3&} {\3c&H3981F6&}w{\3c&H3983F8&}a{\3c&H3886FA&}n{\3c&H3888FB&}t{\3c&H3689FC&} {\3c&H368BFC&}t{\3c&H368EFE&}o
+Dialogue: 6,0:01:24.02,0:01:29.98,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}I{\3c&H6728A9&}'{\3c&H662BAC&}v{\3c&H6231B2&}e{\3c&H5D37B8&} {\3c&H5B3CBC&}a{\3c&H5742C2&}l{\3c&H5347C7&}w{\3c&H4E50D0&}a{\3c&H4857D6&}y{\3c&H455EDC&}s{\3c&H4162E1&} {\3c&H4067E4&}k{\3c&H3F6BE7&}n{\3c&H3E70EA&}o{\3c&H3C76EE&}w{\3c&H3A7BF2&}n{\3c&H3A7EF4&} {\3c&H3981F6&}t{\3c&H3886F9&}h{\3c&H368AFB&}a{\3c&H368EFE&}t
+Dialogue: 6,0:01:29.98,0:01:32.36,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}W{\3c&H642CAE&}i{\3c&H632FB0&}t{\3c&H6133B3&}h{\3c&H5D38B8&} {\3c&H5B3CBC&}m{\3c&H5643C3&}y{\3c&H5347C7&} {\3c&H514BCA&}s{\3c&H4F4ECE&}o{\3c&H4B53D2&}n{\3c&H4858D7&}g{\3c&H455DDB&} {\3c&H445FDE&}I{\3c&H4162E0&} {\3c&H4067E3&}w{\3c&H3F69E5&}i{\3c&H3F6BE7&}l{\3c&H3F6CE8&}l{\3c&H3E6EE9&} {\3c&H3E71EB&}b{\3c&H3D74ED&}r{\3c&H3C76EE&}i{\3c&H3B79F0&}n{\3c&H3A7CF3&}g{\3c&H3A7FF4&} {\3c&H3981F6&}a{\3c&H3885F9&}b{\3c&H3888FB&}o{\3c&H368BFC&}u{\3c&H368EFE&}t
+Dialogue: 6,0:01:32.86,0:01:35.90,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}t{\3c&H6927A8&}h{\3c&H652CAD&}e{\3c&H6231B1&} {\3c&H6033B4&}b{\3c&H5D38B9&}e{\3c&H5A3CBD&}g{\3c&H5741C1&}i{\3c&H5545C4&}n{\3c&H5249C9&}n{\3c&H4F4DCD&}i{\3c&H4D51D0&}n{\3c&H4956D5&}g{\3c&H475AD9&} {\3c&H455EDC&}o{\3c&H4162E0&}f{\3c&H4065E2&} {\3c&H4067E4&}e{\3c&H3F69E6&}t{\3c&H3F6CE7&}e{\3c&H3E6FE9&}r{\3c&H3D72EB&}n{\3c&H3D74ED&}i{\3c&H3C76EE&}t{\3c&H3B78F0&}y{\3c&H3B7BF2&} {\3c&H3A7DF3&}f{\3c&H3980F5&}o{\3c&H3982F7&}r{\3c&H3884F8&} {\3c&H3888F9&}y{\3c&H368AFB&}o{\3c&H368EFE&}u
+Dialogue: 6,0:01:36.78,0:01:37.74,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}S{\3c&H5D37B8&}o{\3c&H5249C8&} {\3c&H4956D5&}s{\3c&H3E70EA&}m{\3c&H3B7AF1&}i{\3c&H3981F6&}l{\3c&H368EFE&}e
+Dialogue: 6,0:01:37.74,0:01:39.24,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}I{\3c&H6926A7&} {\3c&H6728A9&}w{\3c&H642DAE&}i{\3c&H632FB0&}l{\3c&H6231B1&}l{\3c&H6133B3&} {\3c&H6034B5&}e{\3c&H5D38B9&}m{\3c&H593DBE&}b{\3c&H5741C1&}r{\3c&H5545C4&}a{\3c&H5248C8&}c{\3c&H514BCB&}e{\3c&H4F4ECD&} {\3c&H4D51D0&}y{\3c&H4A54D3&}o{\3c&H4857D6&}u{\3c&H475BD9&} {\3c&H455DDB&}t{\3c&H445FDD&}i{\3c&H4261E0&}g{\3c&H4065E2&}h{\3c&H4067E4&}t{\3c&H3F68E5&}e{\3c&H3F6BE6&}r{\3c&H3F6CE8&} {\3c&H3E6EE9&}t{\3c&H3E70EA&}h{\3c&H3D72EC&}a{\3c&H3C75EE&}n{\3c&H3B77EF&} {\3c&H3B78F0&}a{\3c&H3A7BF2&}n{\3c&H3A7EF4&}y{\3c&H3980F5&}o{\3c&H3982F7&}n{\3c&H3885F8&}e{\3c&H3886F9&} {\3c&H3889FA&}e{\3c&H3689FC&}l{\3c&H368BFC&}s{\3c&H368EFE&}e
+Dialogue: 6,0:01:39.24,0:01:40.62,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}I{\3c&H6728A9&} {\3c&H642CAE&}w{\3c&H5E36B7&}i{\3c&H5B3BBB&}l{\3c&H593EBE&}l{\3c&H5742C2&} {\3c&H5346C6&}n{\3c&H4F4ECE&}e{\3c&H4A56D4&}v{\3c&H465DDB&}e{\3c&H4163E1&}r{\3c&H4067E4&} {\3c&H3F69E5&}l{\3c&H3E6DE8&}e{\3c&H3E70EB&}t{\3c&H3D73ED&} {\3c&H3B77EF&}y{\3c&H3A7CF3&}o{\3c&H3981F6&}u{\3c&H3884F8&} {\3c&H3688FB&}g{\3c&H368EFE&}o
+Dialogue: 6,0:01:40.62,0:01:43.37,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}Y{\3c&H5D38B9&}e{\3c&H5346C6&}s{\3c&H4D52D1&},{\3c&H475AD9&} {\3c&H4067E4&}n{\3c&H3E71EB&}e{\3c&H3A7BF2&}v{\3c&H3885F8&}e{\3c&H368EFE&}r
+Dialogue: 6,0:01:43.37,0:01:44.87,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}I{\3c&H6926A8&} {\3c&H6629AA&}h{\3c&H642EAF&}o{\3c&H6132B3&}p{\3c&H5E36B7&}e{\3c&H5B3BBB&} {\3c&H5A3DBD&}t{\3c&H5840C0&}h{\3c&H5445C5&}a{\3c&H524AC9&}t{\3c&H504DCC&} {\3c&H4E4FCF&}y{\3c&H4B54D3&}o{\3c&H4858D7&}u{\3c&H465CDA&}'{\3c&H455FDD&}r{\3c&H4162E0&}e{\3c&H4065E3&} {\3c&H4067E4&}t{\3c&H3F69E6&}h{\3c&H3F6DE8&}e{\3c&H3E6FE9&} {\3c&H3E71EB&}o{\3c&H3D74ED&}n{\3c&H3B77EF&}e{\3c&H3B78F0&} {\3c&H3B7AF2&}t{\3c&H3A7DF3&}o{\3c&H3A7FF5&} {\3c&H3981F6&}s{\3c&H3885F8&}h{\3c&H3888FB&}a{\3c&H368AFD&}k{\3c&H368EFE&}e
+Dialogue: 6,0:01:44.87,0:01:46.58,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}m{\3c&H6133B3&}y{\3c&H5B3BBB&} {\3c&H5841C1&}h{\3c&H514ACA&}e{\3c&H4B53D2&}a{\3c&H465CDA&}r{\3c&H4162E0&}t{\3c&H4067E4&} {\3c&H3F69E6&}i{\3c&H3E6FE9&}n{\3c&H3D73EC&} {\3c&H3B78F0&}d{\3c&H3A7EF4&}o{\3c&H3984F8&}u{\3c&H3689FC&}b{\3c&H368EFE&}t
+Dialogue: 6,0:01:46.58,0:01:50.88,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}T{\3c&H6729AA&}h{\3c&H642DAF&}a{\3c&H6132B3&}t{\3c&H6034B5&} {\3c&H5D38B8&}w{\3c&H5A3DBE&}o{\3c&H5742C2&}u{\3c&H5445C5&}l{\3c&H5248C8&}d{\3c&H504DCC&} {\3c&H4E4FCE&}s{\3c&H4D52D1&}t{\3c&H4A56D4&}a{\3c&H475AD9&}r{\3c&H455EDC&}t{\3c&H4460DE&} {\3c&H4163E1&}s{\3c&H4066E3&}o{\3c&H3F69E6&}m{\3c&H3E6DE8&}e{\3c&H3E6FEA&}t{\3c&H3D72EB&}h{\3c&H3D74ED&}i{\3c&H3B77EF&}n{\3c&H3B79F1&}g{\3c&H3A7BF2&} {\3c&H3A7EF4&}g{\3c&H3981F6&}r{\3c&H3983F8&}e{\3c&H3887FA&}a{\3c&H3889FA&}t{\3c&H368BFC&}e{\3c&H368EFE&}r
+Dialogue: 6,0:01:50.88,0:01:56.97,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}E{\3c&H6727A9&}v{\3c&H662AAB&}e{\3c&H642DAE&}r{\3c&H632FB0&} {\3c&H6231B2&}s{\3c&H6133B4&}i{\3c&H5E35B6&}n{\3c&H5D38B9&}c{\3c&H5B3BBB&}e{\3c&H5A3DBE&} {\3c&H5840C0&}w{\3c&H5644C3&}e{\3c&H5446C6&} {\3c&H5248C8&}w{\3c&H504DCC&}e{\3c&H4E4FCE&}r{\3c&H4D52D1&}e{\3c&H4B54D3&} {\3c&H4956D5&}b{\3c&H4859D8&}o{\3c&H465CDA&}r{\3c&H445FDD&}n{\3c&H4361DF&},{\3c&H4162E1&} {\3c&H4065E2&}w{\3c&H4067E4&}e{\3c&H3F68E5&} {\3c&H3F69E6&}l{\3c&H3F6BE7&}o{\3c&H3E6DE8&}o{\3c&H3E6FE9&}k{\3c&H3E70EB&}e{\3c&H3D72EC&}d{\3c&H3D74ED&} {\3c&H3C75EE&}f{\3c&H3B77EF&}o{\3c&H3B78F0&}r{\3c&H3B7AF1&} {\3c&H3A7BF2&}o{\3c&H3A7EF3&}u{\3c&H3A80F5&}r{\3c&H3980F5&} {\3c&H3983F7&}m{\3c&H3885F9&}e{\3c&H3887FA&}e{\3c&H3889FA&}t{\3c&H3689FC&}i{\3c&H368BFC&}n{\3c&H368EFE&}g
+Dialogue: 6,0:01:56.97,0:01:59.84,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}I{\3c&H6A25A7&} {\3c&H6927A8&}t{\3c&H6729AA&}h{\3c&H652BAD&}i{\3c&H642DAF&}n{\3c&H6230B1&}k{\3c&H6133B4&} {\3c&H6034B5&}o{\3c&H5D37B8&}f{\3c&H5C39BA&} {\3c&H5B3BBB&}y{\3c&H593DBE&}o{\3c&H5840C0&}u{\3c&H5643C3&} {\3c&H5445C5&}w{\3c&H5249C9&}h{\3c&H504CCB&}e{\3c&H4F4ECE&}n{\3c&H4D51D0&} {\3c&H4B53D2&}t{\3c&H4A56D4&}h{\3c&H4858D7&}e{\3c&H475AD9&} {\3c&H455DDB&}w{\3c&H445FDE&}i{\3c&H4162E0&}n{\3c&H4065E2&}d{\3c&H4066E3&} {\3c&H4067E4&}h{\3c&H3F69E6&}o{\3c&H3F6CE7&}w{\3c&H3E6DE8&}l{\3c&H3E6FE9&}s{\3c&H3E70EA&} {\3c&H3E71EB&}a{\3c&H3D73EC&}r{\3c&H3C75ED&}o{\3c&H3B77EF&}u{\3c&H3B78F0&}n{\3c&H3B7AF1&}d{\3c&H3A7BF2&} {\3c&H3A7EF4&}m{\3c&H3980F5&}e{\3c&H3981F6&} {\3c&H3983F7&}a{\3c&H3884F8&}t{\3c&H3886F9&} {\3c&H3888F9&}n{\3c&H3889FA&}i{\3c&H368AFB&}g{\3c&H368CFD&}h{\3c&H368EFE&}t
+Dialogue: 6,0:01:59.84,0:02:07.94,OP,,0,0,0,,{\3c&H6B24A6&\blur6\fad(150,150)}a{\3c&H6926A8&}n{\3c&H6729AA&}d{\3c&H652BAC&} {\3c&H652CAD&}t{\3c&H642DAF&}h{\3c&H6230B1&}e{\3c&H6132B3&} {\3c&H6033B4&}s{\3c&H5E35B6&}o{\3c&H5D37B8&}n{\3c&H5C3ABA&}g{\3c&H5B3CBC&} {\3c&H5A3DBD&}o{\3c&H593FBF&}f{\3c&H5841C1&} {\3c&H5742C2&}t{\3c&H5644C4&}h{\3c&H5446C6&}e{\3c&H5248C8&} {\3c&H5249C9&}l{\3c&H514ACA&}i{\3c&H504CCB&}f{\3c&H4F4DCD&}e{\3c&H4E4FCE&} {\3c&H4D51D0&}w{\3c&H4A54D3&}e{\3c&H4956D5&} {\3c&H4957D6&}l{\3c&H4858D7&}i{\3c&H475AD8&}v{\3c&H465CDA&}e{\3c&H455EDC&}d{\3c&H445FDE&} {\3c&H4361DF&}t{\3c&H4163E1&}o{\3c&H4065E2&}g{\3c&H4066E3&}e{\3c&H4067E4&}t{\3c&H3F68E5&}h{\3c&H3F6AE6&}e{\3c&H3F6BE7&}r{\3c&H3F6CE8&} {\3c&H3E6EE8&}b{\3c&H3E6FE9&}l{\3c&H3E70EA&}a{\3c&H3E71EB&}s{\3c&H3D72EC&}t{\3c&H3D73EC&}s{\3c&H3D74ED&} {\3c&H3C75EE&}t{\3c&H3B77EF&}h{\3c&H3B78F0&}r{\3c&H3B79F0&}o{\3c&H3B7AF1&}u{\3c&H3A7CF2&}g{\3c&H3A7EF4&}h{\3c&H3A7FF4&} {\3c&H3980F5&}t{\3c&H3981F6&}h{\3c&H3982F7&}e{\3c&H3983F8&} {\3c&H3885F9&}h{\3c&H3887FA&}e{\3c&H3888FB&}a{\3c&H3689FC&}v{\3c&H368AFD&}e{\3c&H368CFD&}n{\3c&H368EFE&}s
+Dialogue: 0,0:02:11.52,0:02:16.44,endTitle,,0,0,0,,{\fad(900,900)\bord3.75\blur4.5\fs67.5\3c&H16100A&\fscx100\pos(1516.5,1027.5)}{TS, 01:54}Passing in the Night
+Dialogue: 0,0:02:17.99,0:02:19.49,sign2,,0,0,0,,{\fs48\fscx90\fax-0.28\frx12\fry0\org(899,227)\frz352.971\blur1.5\c&H212E2C&\pos(944.5,491.5)}On the widely accepted {\fax-0.3}menace posed by the {\fax-0.34}Noise:
+Dialogue: 0,0:02:17.99,0:02:19.49,sign2,,0,0,0,,{\fs44\fax-0.18\fscx90\org(1034,267)\blur1.5\c&H212E2C&\frx18\fry0\frz353.265\pos(964.5,543.5)}The Noise are a {\fax-0.24}new kind of natural {\fax-0.41}threat. Though
+Dialogue: 0,0:02:17.99,0:02:19.49,sign2,,0,0,0,,{\fs44\fscx90\fax-0.2\blur1.5\c&H212E2C&\org(1031,257)\frx18\fry0\frz354.3\pos(955.5,575.929)}they appear all {\fax-0.24}around the world, {\fax-0.4}the circumstances
+Dialogue: 0,0:02:17.99,0:02:19.49,sign2,,0,0,0,,{\fs44\fscx90\fax-0.2\blur1.5\c&H222F2C&\org(1070,269)\frx16\fry2\frz351.797\iclip(m 393 766.5 b 426 714 466.5 742.5 438 784.5)\pos(994.5,630.5)}and conditions of their {\fax-0.24}materialization are {\fax-0.27}unknown.
+Dialogue: 0,0:02:17.99,0:02:19.49,sign2,,0,0,0,,{\fs44\fscx90\blur1.5\c&H212E2C&\fax-0.2\org(1055,261)\frx14\fry0\iclip(m 358.5 793.5 l 337.5 823.5 352.5 847.5 426 865.5 435 802.5 388.5 798 358.5 847.5)\frz354.6\pos(944.5,684.071)}No parts of the {\fax-0.24}globe were left untouched, {\fax-0.28}but
+Dialogue: 0,0:02:17.99,0:02:19.49,sign2,,0,0,0,,{\fs44\fscx90\blur1.5\c&H212E2C&\org(1046,266)\fax-0.2\frx14\fry0\frz354.9\pos(969.571,722.714)}focusing on the {\fax-0.28}number of occurrence{\fax-0.28}sssssss{quit drinking, vale}
+Dialogue: 0,0:02:24.85,0:02:27.54,Default,,0,0,0,,Hibiki, if you doze off you won't meet the deadline.
+Dialogue: 0,0:02:29.86,0:02:33.83,Default,,0,0,0,,If you can get that report in, you won't have to retake the exam.
+Dialogue: 0,0:02:35.76,0:02:38.17,Default,,0,0,0,,I'm telling you, don't fall asleep!
+Dialogue: 0,0:02:38.57,0:02:41.22,Default,,0,0,0,,I'm not sleeping. I'm wide awake.
+Dialogue: 0,0:02:41.22,0:02:44.32,Default,,0,0,0,,I'm just resting my eyes...
+Dialogue: 0,0:02:44.32,0:02:47.25,Default,,0,0,0,,You've been tired a lot lately.
+Dialogue: 0,0:02:47.25,0:02:49.31,Default,,0,0,0,,I'm fine... No big deal.
+Dialogue: 0,0:02:49.56,0:02:51.44,Default,,0,0,0,,You don't seem fine to me...
+Dialogue: 0,0:02:54.95,0:03:07.11,tsubasa,,0,0,0,,{\blur3\fad(150,150)}The moment echoes towards perfection
+Dialogue: 0,0:02:55.23,0:02:57.49,Default,,0,0,0,,Please let me fight with you!
+Dialogue: 0,0:02:58.54,0:02:59.20,Default,,0,0,0,,You're right.
+Dialogue: 0,0:03:01.20,0:03:02.62,Default,,0,0,0,,You and I...
+Dialogue: 0,0:03:03.40,0:03:04.62,Default,,0,0,0,,should fight.
+Dialogue: 0,0:03:07.11,0:03:13.84,tsubasa,,0,0,0,,{\blur3\fad(150,150)}Strength won't wane
+Dialogue: 0,0:03:09.08,0:03:10.92,Default,,0,0,0,,What are they doing?!
+Dialogue: 0,0:03:13.06,0:03:15.21,Default,,0,0,0,,Oh, the fire of youth!
+Dialogue: 0,0:03:13.84,0:03:23.81,tsubasa,,0,0,0,,{\blur3\fad(150,150)}Heavenrend
+Dialogue: 0,0:03:15.62,0:03:16.67,Default,,0,0,0,,Where are you going, Commander?
+Dialogue: 0,0:03:17.24,0:03:20.17,Default,,0,0,0,,Someone's got to stop the morons.
+Dialogue: 0,0:03:22.85,0:03:25.72,Default,,0,0,0,,He fits right in.
+Dialogue: 0,0:03:25.72,0:03:28.78,Default,,0,0,0,,In other news, she really caught my interest.
+Dialogue: 0,0:03:29.86,0:03:32.27,Default,,0,0,0,,Can't just watch, I guess.
+Dialogue: 0,0:03:32.59,0:03:34.60,Default,,0,0,0,,You misunderstood me!
+Dialogue: 0,0:03:34.60,0:03:36.87,Default,,0,0,0,,I'd like to fight alongside-
+Dialogue: 0,0:03:36.87,0:03:38.72,Default,,0,0,0,,I know full well.
+Dialogue: 0,0:03:38.72,0:03:40.36,Default,,0,0,0,,So what are you doing?
+Dialogue: 0,0:03:40.98,0:03:43.36,Default,,0,0,0,,I just want to fight you.
+Dialogue: 0,0:03:44.99,0:03:47.31,Default,,0,0,0,,I cannot accept you.
+Dialogue: 0,0:03:48.16,0:03:51.87,Default,,0,0,0,,Join forces with you? Fight alongside you?
+Dialogue: 0,0:03:52.24,0:03:54.38,Default,,0,0,0,,Hell will freeze over before\N Kazanari Tsubasa can accept that.
+Dialogue: 0,0:03:56.02,0:03:58.17,Default,,0,0,0,,Prepare your armed gear.
+Dialogue: 0,0:03:58.89,0:04:01.92,Default,,0,0,0,,It embodies your will to fight on the battlefield.
+Dialogue: 0,0:04:02.56,0:04:06.93,Default,,0,0,0,,If you wish to claim Gungnir,
+Dialogue: 0,0:04:06.93,0:04:09.89,Default,,0,0,0,,the mighty spear that can pierce anything, as your Symphogear,
+Dialogue: 0,0:04:10.35,0:04:12.64,Default,,0,0,0,,you should come to terms with whatever that may entail.
+Dialogue: 0,0:04:13.14,0:04:16.23,Default,,0,0,0,,What do you mean, "come to terms"?
+Dialogue: 0,0:04:16.23,0:04:19.81,Default,,0,0,0,,I don't even know what "armed gear" you're talking about.
+Dialogue: 0,0:04:20.39,0:04:24.66,Default,,0,0,0,,How can I come to terms with\N something I know nothing about?
+Dialogue: 0,0:04:31.99,0:04:36.63,Default,,0,0,0,,You have no determination. You treat this like a funny little game.
+Dialogue: 0,0:04:37.18,0:04:38.26,Default,,0,0,0,,Kanade...
+Dialogue: 0,0:04:40.62,0:04:42.63,Default,,0,0,0,,How dare you try to take Kanade's place?
+Dialogue: 0,0:04:45.38,0:04:50.39,tsubasa,,0,0,0,,{\blur3\fad(150,150)}Go forth, you raging and unthinking fire
+Dialogue: 0,0:04:50.39,0:04:53.18,tsubasa,,0,0,0,,{\blur3\fad(150,150)}Dance to the tunes of God and die a death of glory
+Dialogue: 0,0:04:53.18,0:05:00.69,tsubasa,,0,0,0,,{\blur3\fad(150,150)}Yes, my glittering blade, who risks all she has for those she loves
+Dialogue: 0,0:04:55.44,0:04:55.53,title,,0,0,0,,{\fs90\fscx92\fscy92\c&H000000&\blur2.25\frz359.059\org(164,-26)\frx12\fry2\pos(319.5,238.5)}Heaven's\NWrath{wrath of the heavens was too big to fit. problem? that's cool, but i don't care}
+Dialogue: 0,0:04:55.44,0:04:55.53,title,,0,0,0,,{\fs90\fscx92\fscy92\c&H000000&\blur1.5\frz359.059\org(164,-26)\frx12\fry2\pos(319.5,238.5)}Heaven's\NWrath{wrath of the heavens was too big to fit. problem? that's cool, but i don't care}
+Dialogue: 0,0:04:55.53,0:04:55.60,title,,0,0,0,,{\fs90\fscx140\fscy115\frz7.308\org(252,101)\c&H030101&\blur2.25\frx2\fry2\pos(570,898.5)}Heaven's\NWrath
+Dialogue: 0,0:04:55.53,0:04:55.60,title,,0,0,0,,{\fs90\fscx140\fscy115\c&H1E2935&\frz7.308\org(252,101)\c&H030101&\blur1.5\frx2\fry2\pos(570,898.5)}Heaven's\NWrath
+Dialogue: 0,0:04:55.65,0:04:56.61,title,,0,0,0,,{\fs90\fscx120\c&H1E2935&\frz20.695\c&H010100&\blur2.25\frx0\fry4\pos(337.5,169.5)}Heaven's{LOL NO CONSISTENCY}
+Dialogue: 0,0:04:55.65,0:04:56.61,title,,0,0,0,,{\fs90\fscx120\c&H1E2935&\frz20.695\c&H010100&\blur1.5\frx0\fry4\pos(337.5,169.5)}Heaven's
+Dialogue: 0,0:04:55.65,0:04:56.61,title,,0,0,0,,{\fs90\fscx140\fscy110\frz20.695\c&H010100&\blur2.25\pos(727.5,1042.5)}Wrath
+Dialogue: 0,0:04:55.65,0:04:56.61,title,,0,0,0,,{\fs90\fscx140\fscy110\frz20.695\c&H010100&\blur1.5\pos(727.5,1042.5)}Wrath
+Dialogue: 0,0:05:05.26,0:05:06.28,Default,,0,0,0,,Uncle?
+Dialogue: 0,0:05:17.94,0:05:19.60,Default,,0,0,0,,Look at this mess now.
+Dialogue: 0,0:05:20.45,0:05:22.80,Default,,0,0,0,,What were you thinking?
+Dialogue: 0,0:05:23.56,0:05:26.59,Default,,0,0,0,,I paid a lot for these shoes.
+Dialogue: 0,0:05:27.22,0:05:28.43,Default,,0,0,0,,Sorry...
+Dialogue: 0,0:05:28.71,0:05:32.10,Default,,0,0,0,,Do you know how many movies I could've rented with that money?
+Dialogue: 0,0:05:33.60,0:05:35.54,Default,,0,0,0,,This isn't like you, Tsubasa.
+Dialogue: 0,0:05:36.20,0:05:39.05,Default,,0,0,0,,Did you even try to hit her for real?
+Dialogue: 0,0:05:39.69,0:05:40.48,Default,,0,0,0,,Maybe...
+Dialogue: 0,0:05:42.17,0:05:42.98,Default,,0,0,0,,Are you crying?
+Dialogue: 0,0:05:43.16,0:05:44.24,Default,,0,0,0,,I am not crying!{I've just been chopping some onions for a curry!}
+Dialogue: 0,0:05:45.52,0:05:47.74,Default,,0,0,0,,I never shed tears.
+Dialogue: 0,0:05:48.72,0:05:52.74,Default,,0,0,0,,I am a warrior, and thus I am nothing but a sword.
+Dialogue: 0,0:05:53.46,0:05:54.25,Default,,0,0,0,,I'm...
+Dialogue: 0,0:05:57.36,0:05:58.75,Default,,0,0,0,,Tsubasa...
+Dialogue: 0,0:06:04.53,0:06:10.51,Default,,0,0,0,,I know I'm useless right now, but I'll do my best!
+Dialogue: 0,0:06:10.90,0:06:12.72,Default,,0,0,0,,I'll try to replace Kanade!
+Dialogue: 0,0:06:29.21,0:06:32.53,Default,,0,0,0,,{\i1}Tsubasa was crying...
+Dialogue: 0,0:06:50.18,0:06:52.39,Default,,0,0,0,,Kanade!
+Dialogue: 0,0:06:58.40,0:06:59.60,Default,,0,0,0,,Kanade!
+Dialogue: 0,0:07:00.27,0:07:02.86,Default,,0,0,0,,Where are you, Tsubasa?
+Dialogue: 0,0:07:03.53,0:07:04.90,Default,,0,0,0,,It's so dark.
+Dialogue: 0,0:07:04.90,0:07:07.07,Default,,0,0,0,,I can't see your face.
+Dialogue: 0,0:07:07.07,0:07:07.99,Default,,0,0,0,,Kanade...
+Dialogue: 0,0:07:09.24,0:07:13.59,Default,,0,0,0,,I'm sorry... Seems this is our last gig.{We're going on hiatus}
+Dialogue: 0,0:07:15.09,0:07:18.38,Default,,0,0,0,,Why... Why are you telling me that?
+Dialogue: 0,0:07:18.99,0:07:20.37,Default,,0,0,0,,Don't be mean to me, Kanade.
+Dialogue: 0,0:07:21.19,0:07:25.84,Default,,0,0,0,,You've always been weak and a little crybaby.
+Dialogue: 0,0:07:25.84,0:07:27.77,Default,,0,0,0,,I don't care!
+Dialogue: 0,0:07:27.77,0:07:30.09,Default,,0,0,0,,I want to sing with you forever!
+Dialogue: 0,0:07:30.97,0:07:35.35,Default,,0,0,0,,Did you know, Tsubasa, that if you sing a lot,
+Dialogue: 0,0:07:36.02,0:07:39.23,Default,,0,0,0,,you get really hungry?{Did you also know that if you time a show with a lot of singing, you also get hungry? Mind blown}
+Dialogue: 0,0:07:43.48,0:07:47.27,Default,,0,0,0,,{\fad(0,1500)}Kanade!{why am i laughing}
+Dialogue: 0,0:07:56.62,0:08:01.00,Default,,0,0,0,,Only my own weakness let that happen.
+Dialogue: 0,0:08:07.59,0:08:08.84,sign1,,0,0,0,,{\an7\pos(0,0)\blur1.5\p1\c&HFEFFFF&}m 726 705 l 942 135 l 1635 397.5 l 1429.5 961.5{\p0}{IS THIS SIGN NOT MAGNIFICENT?}
+Dialogue: 0,0:08:07.59,0:08:08.84,sign1,,0,0,0,,{\fs90\fscx95\c&HC7B473&\blur1.5\org(1284,236)\frx3\fry358\frz340.926\pos(1281,390)}Scheduled Meeting{I THINK THE GIANT LETTERS IN A DEFAULT-ISH FONT}
+Dialogue: 0,0:08:07.59,0:08:08.84,sign1,,0,0,0,,{\fs90\c&HC7B473&\blur1.5\org(1284,236)\frx2\fry358\frz341.141\pos(1269,495)}at Second Branch{REALLY WORK, YOU KNOW?}
+Dialogue: 0,0:08:07.59,0:08:08.84,sign1,,0,0,0,,{\fs90\c&HC7B473&\blur1.5\org(1284,236)\frx4\fry0\frz340.294\pos(1258.5,591)}at 5:30PM{I HOPE YOU AGREE}
+Dialogue: 0,0:08:10.11,0:08:11.17,Default,,0,0,0,,What is it now?
+Dialogue: 0,0:08:11.47,0:08:15.05,Default,,0,0,0,,Don't tell me you set your alarm to PM instead of AM.
+Dialogue: 0,0:08:15.61,0:08:17.45,Default,,0,0,0,,Uh, no...
+Dialogue: 0,0:08:17.45,0:08:19.34,Default,,0,0,0,,What would you need to do this late?
+Dialogue: 0,0:08:21.88,0:08:26.35,Default,,0,0,0,,I guess I can cover for your night-time trips during curfew hours...
+Dialogue: 0,0:08:27.03,0:08:28.02,Default,,0,0,0,,Thanks...
+Dialogue: 0,0:08:28.50,0:08:30.94,Default,,0,0,0,,Do me a favor in return, though.
+Dialogue: 0,0:08:33.10,0:08:36.49,Default,,0,0,0,,Remember how we promised each other we'd go and watch the shooting stars one day?
+Dialogue: 0,0:08:37.11,0:08:40.49,Default,,0,0,0,,That's out the window if you're swamped with reports.
+Dialogue: 0,0:08:40.86,0:08:44.58,Default,,0,0,0,,I'll take care of it! But now I really...
+Dialogue: 0,0:08:49.00,0:08:49.66,Default,,0,0,0,,Come on...
+Dialogue: 0,0:08:49.66,0:08:50.85,Default,,0,0,0,,Raise your arms.
+Dialogue: 0,0:08:52.76,0:08:55.01,Default,,0,0,0,,I'm just hopeless, right?
+Dialogue: 0,0:08:56.66,0:08:59.46,Default,,0,0,0,,If you don't put in effort, of course you crash and burn.
+Dialogue: 0,0:08:59.46,0:09:03.27,Default,,0,0,0,,I've got to pull myself together.
+Dialogue: 0,0:09:13.49,0:09:14.57,Default,,0,0,0,,Sorry I'm late!
+Dialogue: 0,0:09:16.83,0:09:18.44,Default,,0,0,0,,Sorry again.
+Dialogue: 0,0:09:18.44,0:09:23.36,Default,,0,0,0,,Now that we're all here, let's all be friends and talk.
+Dialogue: 0,0:09:28.67,0:09:29.83,Default,,0,0,0,,Any opinions?
+Dialogue: 0,0:09:30.98,0:09:32.09,Default,,0,0,0,,Lots of blips.
+Dialogue: 0,0:09:33.47,0:09:35.42,Default,,0,0,0,,You got that right.
+Dialogue: 0,0:09:36.18,0:09:40.22,Default,,0,0,0,,These spots are all places where Noise outbreaks have occurred over the past month.
+Dialogue: 0,0:09:40.22,0:09:42.68,Default,,0,0,0,,How much do you know about the Noise, Hibiki?
+Dialogue: 0,0:09:43.28,0:09:47.59,Default,,0,0,0,,Just what they tell us on TV or in school.
+Dialogue: 0,0:09:47.59,0:09:51.65,Default,,0,0,0,,They are emotionless, mechanical, and only go after humans.
+Dialogue: 0,0:09:52.02,0:09:55.28,Default,,0,0,0,,The people they attack turn into carbon dust.
+Dialogue: 0,0:09:55.28,0:09:59.45,Default,,0,0,0,,There is no pattern to the time and place of their appearances, and they attack indiscriminately.
+Dialogue: 0,0:09:59.45,0:10:02.62,Default,,0,0,0,,They are widely seen as a serious threat to mankind.
+Dialogue: 0,0:10:02.78,0:10:04.54,Default,,0,0,0,,You did your homework.
+Dialogue: 0,0:10:04.91,0:10:07.87,Default,,0,0,0,,Yeah, literally! I'm writing a report on it.
+Dialogue: 0,0:10:08.15,0:10:09.42,Default,,0,0,0,,You're right.
+Dialogue: 0,0:10:09.42,0:10:14.47,Default,,0,0,0,,The Noise were first recognized by the UN about 13 years ago,{Noise being code for Palestine. Oh snap geopolitical references}
+Dialogue: 0,0:10:14.47,0:10:17.26,Default,,0,0,0,,but they've been observed since long before that.
+Dialogue: 0,0:10:17.26,0:10:21.01,Default,,0,0,0,,There are countless records dating back to ancient times from all over the world.
+Dialogue: 0,0:10:21.01,0:10:26.33,Default,,0,0,0,,We suspect that many of the demons that appear in ancient legends and fables
+Dialogue: 0,0:10:26.33,0:10:28.83,Default,,0,0,0,,are in fact based on the Noise.
+Dialogue: 0,0:10:29.60,0:10:32.89,Default,,0,0,0,,In actuality, Noise outbreaks are very rare.
+Dialogue: 0,0:10:32.89,0:10:37.78,Default,,0,0,0,,The recent string of outbreaks is extraordinary,\N no matter how you look at it.
+Dialogue: 0,0:10:37.78,0:10:43.45,Default,,0,0,0,,This should prompt us to ask if there is some sentient will behind it.{Yeah, you. AHAHAHA SPOLIERS FOR PEOPLE USING AEGIS}
+Dialogue: 0,0:10:43.81,0:10:48.46,Default,,0,0,0,,Will? Is someone responsible for this?
+Dialogue: 0,0:10:48.97,0:10:53.19,Default,,0,0,0,,Lydian Private Music Academy's High School lies between all the outbreaks.
+Dialogue: 0,0:10:53.90,0:10:55.63,Default,,0,0,0,,The center is right above us.
+Dialogue: 0,0:10:55.63,0:11:01.89,Default,,0,0,0,,Someone or something is targeting this area for what lies in Sacristy D: Durandal.
+Dialogue: 0,0:11:02.33,0:11:05.06,Default,,0,0,0,,Uh... What is Durandal?
+Dialogue: 0,0:11:05.67,0:11:07.62,Default,,0,0,0,,It's an almost complete relic
+Dialogue: 0,0:11:07.62,0:11:10.23,Default,,0,0,0,,which we keep below us on a level called the Abyss.
+Dialogue: 0,0:11:10.23,0:11:16.01,Default,,0,0,0,,We've been researching it under the supervision of the Japanese government.
+Dialogue: 0,0:11:16.01,0:11:17.40,Default,,0,0,0,,That's Durandal.
+Dialogue: 0,0:11:18.14,0:11:23.15,Default,,0,0,0,,Fragmented relics such as Tsubasa's Heavenrend or the shards of Gungnir in your chest
+Dialogue: 0,0:11:23.15,0:11:26.80,Default,,0,0,0,,need to be amplified and materialized as Symphogear by the song of the bearer
+Dialogue: 0,0:11:26.80,0:11:28.85,Default,,0,0,0,,if their power is to be of any use.
+Dialogue: 0,0:11:28.85,0:11:30.58,Default,,0,0,0,,Our research indicates that undamaged relics,
+Dialogue: 0,0:11:30.58,0:11:34.08,Default,,0,0,0,,once activated, can maintain 100% of their power,
+Dialogue: 0,0:11:34.08,0:11:38.92,Default,,0,0,0,,and that others can wield them too, not just the singer.
+Dialogue: 0,0:11:38.92,0:11:43.27,Default,,0,0,0,,That is the Sakurai Theory I devised.
+Dialogue: 0,0:11:43.27,0:11:48.92,Default,,0,0,0,,But to activate a complete relic, you need a significant amount of phonic gain.
+Dialogue: 0,0:11:50.94,0:11:52.38,Default,,0,0,0,,Two years have passed since then.
+Dialogue: 0,0:11:52.89,0:11:55.61,Default,,0,0,0,,Maybe now Tsubasa's voice will...
+Dialogue: 0,0:11:57.15,0:12:01.86,Default,,0,0,0,,But will the government permit us to activate it?
+Dialogue: 0,0:12:01.86,0:12:04.37,Default,,0,0,0,,There's a more basic problem.
+Dialogue: 0,0:12:04.37,0:12:05.69,Default,,0,0,0,,Based on our peace treaty,
+Dialogue: 0,0:12:05.69,0:12:10.37,Default,,0,0,0,,the United States are demanding that we hand over the treasure that is Durandal.
+Dialogue: 0,0:12:10.37,0:12:11.98,Default,,0,0,0,,We can't even consider activating it right now.
+Dialogue: 0,0:12:11.98,0:12:15.12,Default,,0,0,0,,We must take utmost care simply handling it,
+Dialogue: 0,0:12:15.12,0:12:17.27,Default,,0,0,0,,or this may turn into a diplomatic affair.
+Dialogue: 0,0:12:17.27,0:12:20.88,Default,,0,0,0,,The Americans have a hand in this as well?
+Dialogue: 0,0:12:21.50,0:12:24.00,Default,,0,0,0,,According to reports from Security,
+Dialogue: 0,0:12:24.00,0:12:25.34,Default,,0,0,0,,we have evidence that there have been
+Dialogue: 0,0:12:25.34,0:12:31.71,Default,,0,0,0,,tens of thousands of attempts to hack our systems over the last few months.{must be matt}
+Dialogue: 0,0:12:32.51,0:12:35.61,Default,,0,0,0,,Of course, we're not certain where these attacks are coming from,
+Dialogue: 0,0:12:35.61,0:12:39.82,Default,,0,0,0,,and we can't just accuse the Americans without hard evidence.
+Dialogue: 0,0:12:40.79,0:12:43.01,Default,,0,0,0,,However, we are investigating further.
+Dialogue: 0,0:12:43.01,0:12:46.43,Default,,0,0,0,,This is supposed to be our specialty, after all.
+Dialogue: 0,0:12:47.33,0:12:48.37,Default,,0,0,0,,Commander Kazanari.
+Dialogue: 0,0:12:49.13,0:12:50.02,Default,,0,0,0,,I see.
+Dialogue: 0,0:12:50.02,0:12:51.24,Default,,0,0,0,,Is it already time?
+Dialogue: 0,0:12:51.24,0:12:55.08,Default,,0,0,0,,Tonight we need to sort out the finer details of your album.
+Dialogue: 0,0:12:57.23,0:13:01.84,Default,,0,0,0,,To the public, I'm the manager\N of the singer Kazanari Tsubasa.
+Dialogue: 0,0:13:01.84,0:13:01.89,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(-37.5,-87)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:01.89,0:13:01.93,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(3.63,-45.195)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:01.93,0:13:01.97,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(44.61,-3.315)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:01.97,0:13:02.01,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(85.86,38.22)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.01,0:13:02.05,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(126.495,79.515)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.05,0:13:02.09,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(167.1,120.045)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.09,0:13:02.14,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(206.955,160.395)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.14,0:13:02.18,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(246.18,200.28)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.18,0:13:02.22,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(285.015,239.25)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.22,0:13:02.26,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(322.935,277.89)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.26,0:13:02.30,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(360.54,315.705)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.30,0:13:02.35,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(397.425,352.8)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.35,0:13:02.39,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(433.725,389.13)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.39,0:13:02.43,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(468.99,424.695)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.43,0:13:02.47,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(503.79,459.435)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.47,0:13:02.51,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(537.375,493.47)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.51,0:13:02.55,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(570.24,526.725)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.55,0:13:02.60,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(602.925,558.615)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.60,0:13:02.64,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(633.93,589.965)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.64,0:13:02.68,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(664.125,620.235)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.68,0:13:02.72,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(693.6,649.215)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.72,0:13:02.76,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(721.605,677.04)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.76,0:13:02.80,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(748.32,704.01)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.80,0:13:02.85,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(773.73,729.525)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.85,0:13:02.89,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(797.91,753.645)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.89,0:13:02.93,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(820.5,776.325)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.93,0:13:02.97,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(841.74,797.295)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:02.97,0:13:03.01,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(860.94,816.825)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:03.01,0:13:03.05,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(878.46,834.255)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:03.05,0:13:03.10,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(893.67,849.99)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:03.10,0:13:03.14,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(906.81,863.325)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:03.14,0:13:03.18,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(917.76,874.11)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:03.18,0:13:03.22,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(925.815,882.36)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:03.22,0:13:03.26,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(930.525,888)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:03.26,0:13:03.30,sign3,,0,0,0,,{\an5\blur1.5\b1\frz34.08\fax0.15\pos(932.385,889.77)}Kotaki Entertainment Ltd.\NPerformance Division,\NManagement Department\NManager
+Dialogue: 0,0:13:04.26,0:13:07.01,Default,,0,0,0,,This is the first time I've been given a business card!
+Dialogue: 0,0:13:07.01,0:13:09.76,Default,,0,0,0,,I have to keep it. Thank you!
+Dialogue: 0,0:13:13.74,0:13:17.69,Default,,0,0,0,,So something is stirring up the Noise to attack us?{Loud rap music}
+Dialogue: 0,0:13:20.18,0:13:25.60,Default,,0,0,0,,I'd hate to think someone is sending them against us intentionally.
+Dialogue: 0,0:13:25.60,0:13:27.06,Default,,0,0,0,,Never fear!
+Dialogue: 0,0:13:27.80,0:13:31.51,Default,,0,0,0,,After all, this place is a stronghold of mankind,
+Dialogue: 0,0:13:31.51,0:13:37.16,Default,,0,0,0,,designed by the genius scientist Sakurai Ryoko, who you'd normally only see on TV or in magazines.
+Dialogue: 0,0:13:37.16,0:13:39.79,Default,,0,0,0,,This whole structure mixes pagan and cutting-edge technology,
+Dialogue: 0,0:13:39.79,0:13:42.13,Default,,0,0,0,,so the enemy can't even get close.
+Dialogue: 0,0:13:42.65,0:13:44.80,Default,,0,0,0,,That puts me at ease.
+Dialogue: 0,0:13:46.82,0:13:50.12,Default,,0,0,0,,Now, regarding your concert scheduled for the end of the month.
+Dialogue: 0,0:13:50.12,0:13:52.04,Default,,0,0,0,,We are running out of time.
+Dialogue: 0,0:13:52.04,0:13:55.23,Default,,0,0,0,,Please try to make room for some rehearsals.
+Dialogue: 0,0:13:55.87,0:14:00.08,Default,,0,0,0,,Next, the offer from that English record company...
+Dialogue: 0,0:14:00.08,0:14:03.19,Default,,0,0,0,,I believe I told you to refuse them.
+Dialogue: 0,0:14:03.76,0:14:05.09,Default,,0,0,0,,I am but a sword.
+Dialogue: 0,0:14:05.59,0:14:08.56,Default,,0,0,0,,I only sing to fight.
+Dialogue: 0,0:14:09.29,0:14:11.45,Default,,0,0,0,,Are you upset, Tsubasa?{lol u mad}
+Dialogue: 0,0:14:11.90,0:14:13.66,Default,,0,0,0,,I'm not!
+Dialogue: 0,0:14:14.39,0:14:17.41,Default,,0,0,0,,Swords have no such emotions.
+Dialogue: 0,0:14:19.47,0:14:23.61,Default,,0,0,0,,I don't think you can sing without emotions.
+Dialogue: 0,0:14:27.17,0:14:29.25,Default,,0,0,0,,Why do we...
+Dialogue: 0,0:14:29.75,0:14:33.89,Default,,0,0,0,,Why do we fight not only the Noise, but each other as well?
+Dialogue: 0,0:14:34.27,0:14:38.69,Default,,0,0,0,,Why don't we stop waging war?
+Dialogue: 0,0:14:38.69,0:14:44.07,Default,,0,0,0,,I'm pretty sure mankind is cursed.
+Dialogue: 0,0:14:46.48,0:14:48.57,Default,,0,0,0,,Virgins are all the same, huh.
+Dialogue: 0,0:14:48.57,0:14:52.20,Default,,0,0,0,,I want to pop your cherry before someone else does.{@ qc: not a troll line}
+Dialogue: 0,0:14:55.26,0:14:59.33,school,,0,0,0,,{\fad(150,150)\blur3}Let us raise our eyes towards the Sun
+Dialogue: 0,0:14:59.33,0:15:04.21,school,,0,0,0,,{\fad(150,150)\blur3}Sing of its infinite, warm love
+Dialogue: 0,0:15:04.21,0:15:08.72,school,,0,0,0,,{\fad(150,150)\blur3}Day in, day out, raise your voice
+Dialogue: 0,0:15:09.47,0:15:11.29,Default,,0,0,0,,Tachibana!
+Dialogue: 0,0:15:14.73,0:15:16.47,Default,,0,0,0,,Mankind is cursed!
+Dialogue: 0,0:15:18.19,0:15:20.51,Default,,0,0,0,,At least I am for sure!
+Dialogue: 0,0:15:23.63,0:15:26.38,Default,,0,0,0,,You don't have time to mess around.
+Dialogue: 0,0:15:26.38,0:15:28.74,Default,,0,0,0,,Your report's due this afternoon.
+Dialogue: 0,0:15:29.21,0:15:31.70,Default,,0,0,0,,That's why I'm working on it till the very last minute!
+Dialogue: 0,0:15:32.14,0:15:36.87,Default,,0,0,0,,Well, it's not like you're actually going to get much done now.
+Dialogue: 0,0:15:37.50,0:15:39.20,Default,,0,0,0,,I thought you guys were going to help!
+Dialogue: 0,0:15:39.85,0:15:42.61,Default,,0,0,0,,We shouldn't distract you any longer.
+Dialogue: 0,0:15:42.61,0:15:45.53,Default,,0,0,0,,What would you say to playing badminton on the rooftop?
+Dialogue: 0,0:15:45.53,0:15:47.46,Default,,0,0,0,,That sounds good.
+Dialogue: 0,0:15:47.46,0:15:48.55,Default,,0,0,0,,What about you, Hina?
+Dialogue: 0,0:15:50.05,0:15:55.64,Default,,0,0,0,,I'll stay with Hibiki. I promised I'd help her with her report.
+Dialogue: 0,0:15:57.46,0:15:59.97,Default,,0,0,0,,You're so lucky to have her!
+Dialogue: 0,0:15:59.97,0:16:01.64,Default,,0,0,0,,Anyway, we've got to run!
+Dialogue: 0,0:16:05.24,0:16:07.27,Default,,0,0,0,,Thanks, Miku.
+Dialogue: 0,0:16:08.70,0:16:10.57,Default,,0,0,0,,We're gonna see the shooting stars together!
+Dialogue: 0,0:16:16.70,0:16:18.24,Default,,0,0,0,,What did the teacher say?
+Dialogue: 0,0:16:18.78,0:16:21.61,Default,,0,0,0,,"What is this chicken scratch?"
+Dialogue: 0,0:16:21.61,0:16:24.79,Default,,0,0,0,,"They look like hiero-somethings."
+Dialogue: 0,0:16:24.79,0:16:26.51,Default,,0,0,0,,That wasn't my question.
+Dialogue: 0,0:16:26.51,0:16:29.51,Default,,0,0,0,,You were late, so did she accept your report?
+Dialogue: 0,0:16:30.86,0:16:32.47,Default,,0,0,0,,She's making a special exception!
+Dialogue: 0,0:16:32.65,0:16:35.05,Default,,0,0,0,,Hooray! I'm so tired!
+Dialogue: 0,0:16:35.05,0:16:37.89,Default,,0,0,0,,Tachibana! Quiet down!
+Dialogue: 0,0:16:39.09,0:16:40.64,Default,,0,0,0,,We can see the shooting stars after all!
+Dialogue: 0,0:16:41.14,0:16:45.06,Default,,0,0,0,,Wait here, Hibiki. I'll go get our bags from the classroom.
+Dialogue: 0,0:16:45.84,0:16:47.68,Default,,0,0,0,,You really don't have to!
+Dialogue: 0,0:16:48.29,0:16:51.71,Default,,0,0,0,,You earned yourself a break!
+Dialogue: 0,0:16:52.98,0:16:58.01,Default,,0,0,0,,Miku's so fast! She was on the track team, after all.
+Dialogue: 0,0:17:08.49,0:17:09.50,Default,,0,0,0,,Hello?
+Dialogue: 0,0:17:21.38,0:17:22.77,Default,,0,0,0,,Hibiki?
+Dialogue: 0,0:17:36.36,0:17:38.15,Default,,0,0,0,,Hibiki! What do you thi—
+Dialogue: 0,0:17:38.15,0:17:41.74,Default,,0,0,0,,Sorry, something came up.
+Dialogue: 0,0:17:41.74,0:17:45.08,Default,,0,0,0,,I might not be able to make it for the shooting stars tonight.
+Dialogue: 0,0:17:50.23,0:17:52.81,Default,,0,0,0,,Is it something important again?
+Dialogue: 0,0:17:53.34,0:17:55.35,sign1,,0,0,0,,{\fs37.5\org(1461,414)\fscx85\fscy120\frz0.542\c&H564E61&\blur1.5\frx0\fry353\pos(748.5,166)}Tsuka{hurr durr}
+Dialogue: 0,0:17:53.34,0:17:55.35,sign1,,0,0,0,,{\fs37.5\org(1461,414)\fscx85\fscy120\frz0.542\c&H564E61&\blur1.5\frx0\fry353\pos(748.5,166)}Tsuka
+Dialogue: 0,0:17:53.34,0:17:55.35,sign1,,0,0,0,,{\org(1461,414)\fscx85\fscy85\frz0.542\c&H564E61&\blur1.5\frx0\fry351\pos(907,131.5)}no
+Dialogue: 0,0:17:53.34,0:17:55.35,sign1,,0,0,0,,{\org(1461,414)\fscx85\fscy85\frz0.542\c&H564E61&\blur1.5\frx0\fry351\pos(907,131.5)}no
+Dialogue: 0,0:17:53.34,0:17:55.35,sign1,,0,0,0,,{\fs37.5\org(1461,414)\fscy120\c&H564E61&\blur0.75\frx2\fry353\frz1.329\blur1.5\pos(1113,162)}Mori
+Dialogue: 0,0:17:53.34,0:17:55.35,sign1,,0,0,0,,{\fs37.5\org(1461,414)\fscy120\c&H564E61&\blur0.75\frx2\fry353\frz1.329\blur1.5\pos(1113,162)}Mori
+Dialogue: 0,0:17:53.70,0:17:54.45,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:17:55.62,0:17:58.68,Default,,0,0,0,,Okay. I get it. These things happen.
+Dialogue: 0,0:17:58.68,0:18:01.85,Default,,0,0,0,,I'll leave the door unlocked, so don't be too late.
+Dialogue: 0,0:18:02.40,0:18:05.24,Default,,0,0,0,,Thank you... and I'm sorry.
+Dialogue: 0,0:18:38.32,0:18:43.50,hibiki,,0,0,0,,{\fad(150,150)\blur3}I'll never let go of the hands that bind us together
+Dialogue: 0,0:18:43.50,0:18:49.31,hibiki,,0,0,0,,{\fad(150,150)\blur3}Feel this warmth? It's the proof that you and I are alive
+Dialogue: 0,0:18:49.44,0:18:54.22,hibiki,,0,0,0,,{\fad(150,150)\blur3}We don't need complicated words to connect us
+Dialogue: 0,0:18:54.22,0:19:00.91,hibiki,,0,0,0,,{\fad(150,150)\blur3}Now I understand, and we scream out in unison as brave minds
+Dialogue: 0,0:18:57.91,0:19:00.91,Default,,0,0,0,,We've detected something big inside there.
+Dialogue: 0,0:19:01.46,0:19:04.91,Default,,0,0,0,,Tsubasa will get there soon. Just hold out until then.
+Dialogue: 0,0:19:05.49,0:19:06.91,Default,,0,0,0,,Don't be reckless.
+Dialogue: 0,0:19:08.29,0:19:09.67,Default,,0,0,0,,Got it!
+Dialogue: 0,0:19:11.03,0:19:14.50,Default,,0,0,0,,I'll do what I can.
+Dialogue: 0,0:19:36.14,0:19:37.48,Default,,0,0,0,,I wanted to...
+Dialogue: 0,0:19:39.66,0:19:41.99,Default,,0,0,0,,I wanted to watch the shooting stars!
+Dialogue: 0,0:19:43.20,0:19:49.12,Default,,0,0,0,,I wanted to watch the shooting stars with Miku!
+Dialogue: 0,0:20:01.20,0:20:03.01,Default,,0,0,0,,How dare you...
+Dialogue: 0,0:20:04.72,0:20:06.51,Default,,0,0,0,,How dare you make me break my promise?!
+Dialogue: 0,0:20:08.40,0:20:09.73,Default,,0,0,0,,My heartfelt words,
+Dialogue: 0,0:20:10.80,0:20:12.76,Default,,0,0,0,,my world full of peace,
+Dialogue: 0,0:20:13.20,0:20:14.60,Default,,0,0,0,,and my dreamy everyday life...
+Dialogue: 0,0:20:16.26,0:20:18.94,Default,,0,0,0,,How dare you take them all from me?
+Dialogue: 0,0:20:39.67,0:20:41.13,Default,,0,0,0,,Hold it right there!
+Dialogue: 0,0:20:57.81,0:20:59.86,Default,,0,0,0,,A shooting... star?
+Dialogue: 0,0:21:00.15,0:21:03.36,tsubasa,,0,0,0,,{\blur3\fad(150,150)}Heavenrend
+Dialogue: 0,0:21:03.36,0:21:08.03,tsubasa,,0,0,0,,{\blur3\fad(150,150)}Go forth, you raging and unthinking fire
+Dialogue: 0,0:21:08.03,0:21:11.13,tsubasa,,0,0,0,,{\blur3\fad(150,150)}Dance to the tunes of God and die a death of glory
+Dialogue: 0,0:21:11.13,0:21:20.16,tsubasa,,0,0,0,,{\blur3\fad(150,150)}Yes, my glittering blade, who risks all she has for those she loves
+Dialogue: 0,0:21:28.30,0:21:31.22,Default,,0,0,0,,I have things I want to protect, too!
+Dialogue: 0,0:21:34.06,0:21:35.39,Default,,0,0,0,,So...
+Dialogue: 0,0:21:45.69,0:21:48.61,Default,,0,0,0,,So? So what?
+Dialogue: 0,0:22:00.66,0:22:02.80,Default,,0,0,0,,{\i1}The Nehushtan armor?!
+Dialogue: 0,0:22:07.26,0:22:11.01,title,,0,0,0,,{\blur0.75\c&HF9F9F9&\blur1.2\pos(475.5,127.5)}The Swan{sup ladies. someone with style reporting in}
+Dialogue: 0,0:22:07.26,0:22:11.01,title,,0,0,0,,{\blur0.75\c&HF9F9F9&\blur1.2\pos(705,231)}Songs
+Dialogue: 0,0:22:07.26,0:22:11.01,title,,0,0,0,,{\blur0.75\c&HF9F9F9&\blur1.2\pos(381,445.5)}of the
+Dialogue: 0,0:22:07.26,0:22:11.01,title,,0,0,0,,{\blur0.75\c&HF9F9F9&\blur1.2\pos(676.5,520.5)}Valkyries
+Dialogue: 0,0:22:07.26,0:22:11.01,title,,0,0,0,,{\blur0.75\c&HF9F9F9&\blur0.9\pos(1263,676.5)}To be
+Dialogue: 0,0:22:07.26,0:22:11.01,title,,0,0,0,,{\blur0.75\c&HF9F9F9&\blur0.9\pos(1291.5,732)}continued
+Dialogue: 0,0:22:28.36,0:22:28.40,ED,,0,0,0,,{First frame where 'tunnel' is no longer visible in ED}
+Dialogue: 0,0:22:28.90,0:22:32.20,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}H{\3c&HAAF09A&}e{\3c&HB1F1A3&}r{\3c&HBBF3AF&}e{\3c&HC1F4B7&} {\3c&HC9F5C0&}w{\3c&HD2F6CB&}e{\3c&HD9F7D3&} {\3c&HE0F8DB&}a{\3c&HE7FAE4&}r{\3c&HF1FBEF&}e{\3c&HF8FCF8&},{\3c&HFDFDFE&} {\3c&HFDF2F5&}w{\3c&HFEE5EB&}h{\3c&HFEDAE2&}e{\3c&HFFCED8&}r{\3c&HFFC2CF&}e{\3c&HFFB8C7&} {\3c&HFFB2C2&}I{\3c&HFFABBC&} {\3c&HFFA0B3&}u{\3c&HFF96AB&}s{\3c&HFF8DA3&}e{\3c&HFF829A&}d{\3c&HFF7B92&} {\3c&HFC828E&}t{\3c&HF6898A&}o{\3c&HF09085&} {\3c&HE99A80&}b{\3c&HE2A27B&}e{\3c&HDEA877&}l{\3c&HD8AF74&}o{\3c&HD2B76F&}n{\3c&HCBC169&}g{\3c&HC5C866&},{\3c&HBFCF62&} {\3c&HB8D95B&}b{\3c&HB0E356&}u{\3c&HABEB52&}t
+Dialogue: 0,0:22:32.20,0:22:36.03,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}w{\3c&HAAF09B&}h{\3c&HB1F2A4&}e{\3c&HB8F3AB&}n{\3c&HBEF4B3&} {\3c&HC5F5B9&}I{\3c&HC8F5BE&} {\3c&HCDF6C5&}t{\3c&HD3F6CC&}u{\3c&HDBF8D5&}r{\3c&HE3F9E0&}n{\3c&HEBFAE8&} {\3c&HF1FBEF&}a{\3c&HF8FCF8&}r{\3c&HFDFAFC&}o{\3c&HFEF0F5&}u{\3c&HFEE6EC&}n{\3c&HFEDCE4&}d{\3c&HFFD3DC&},{\3c&HFFCBD6&} {\3c&HFFC2CF&}o{\3c&HFFBAC8&}n{\3c&HFFB3C2&}l{\3c&HFFABBC&}y{\3c&HFFA3B5&} {\3c&HFF9BAF&}t{\3c&HFF92A7&}h{\3c&HFF899F&}e{\3c&HFF7F98&} {\3c&HFE7E90&}w{\3c&HF9858C&}i{\3c&HF38C88&}n{\3c&HED9583&}d{\3c&HE69D7F&} {\3c&HE2A27B&}i{\3c&HDEA877&}s{\3c&HD7B073&} {\3c&HD0BA6D&}w{\3c&HCBC169&}i{\3c&HC6C767&}t{\3c&HBFCF62&}h{\3c&HBAD65D&} {\3c&HB0E256&}m{\3c&HABEB52&}e
+Dialogue: 0,0:22:36.03,0:22:38.87,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}D{\3c&HAAF09B&}o{\3c&HB0F1A2&}n{\3c&HB7F2AA&}'{\3c&HBBF3AF&}t{\3c&HC0F4B6&} {\3c&HC7F5BE&}l{\3c&HCCF6C3&}e{\3c&HD2F6CB&}t{\3c&HD8F7D2&} {\3c&HDFF8DB&}m{\3c&HEAFAE6&}e{\3c&HF0FBEE&} {\3c&HF7FCF7&}d{\3c&HFDFBFD&}o{\3c&HFDF1F5&}w{\3c&HFEE4EA&}n{\3c&HFEDBE2&},{\3c&HFFD2DB&} {\3c&HFFC8D4&}d{\3c&HFFBECB&}o{\3c&HFFB5C3&}n{\3c&HFFADBD&}'{\3c&HFFA6B8&}t{\3c&HFF9EB0&} {\3c&HFF91A6&}m{\3c&HFF859C&}a{\3c&HFF7A93&}k{\3c&HFC828E&}e{\3c&HF68989&} {\3c&HEC9583&}m{\3c&HE59F7E&}e{\3c&HDFA779&} {\3c&HD9AE75&}c{\3c&HD4B571&}o{\3c&HCDBD6C&}n{\3c&HC6C667&}f{\3c&HBED060&}u{\3c&HB9D85D&}s{\3c&HB2E158&}e{\3c&HABEB52&}d
+Dialogue: 0,0:22:38.87,0:22:43.58,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}D{\3c&HB4F2A6&}e{\3c&HC1F4B7&}s{\3c&HCEF6C6&}p{\3c&HDDF8D7&}a{\3c&HE9FAE8&}i{\3c&HF6FCF5&}r{\3c&HFEEEF2&} {\3c&HFEDAE2&}f{\3c&HFFC9D3&}i{\3c&HFFBDCA&}l{\3c&HFFB1C1&}l{\3c&HFFA2B5&}s{\3c&HFF90A5&} {\3c&HFF7D91&}m{\3c&HF19086&}y{\3c&HE4A07C&} {\3c&HD1B86E&}m{\3c&HC7C467&}i{\3c&HBAD65E&}n{\3c&HABEB52&}d
+Dialogue: 0,0:22:44.00,0:22:47.50,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}I{\3c&HA4EF94&} {\3c&HABF09B&}h{\3c&HB2F2A4&}a{\3c&HB8F3AC&}v{\3c&HBEF4B4&}e{\3c&HC6F5BB&} {\3c&HCCF6C3&}t{\3c&HD2F6CB&}o{\3c&HD7F7D1&} {\3c&HDEF8D8&}e{\3c&HE4F9E1&}s{\3c&HEBFAE8&}c{\3c&HF0FBEE&}a{\3c&HF7FCF7&}p{\3c&HFDFBFE&}e{\3c&HFDF2F6&} {\3c&HFEE9EE&}f{\3c&HFEDDE4&}r{\3c&HFFD2DB&}o{\3c&HFFC7D3&}m{\3c&HFFBAC8&} {\3c&HFFB0C0&}h{\3c&HFFA6B8&}e{\3c&HFF9AAE&}r{\3c&HFF8FA4&}e{\3c&HFF869D&},{\3c&HFF7D96&} {\3c&HFF7D91&}t{\3c&HF9858C&}h{\3c&HF38C88&}i{\3c&HEE9384&}s{\3c&HE99A80&} {\3c&HE2A37B&}n{\3c&HDDA877&}i{\3c&HD7B172&}g{\3c&HD0B96D&}h{\3c&HCAC169&}t{\3c&HC0CD63&}m{\3c&HBAD65E&}a{\3c&HB1E256&}r{\3c&HABEA52&}e
+Dialogue: 0,0:22:47.50,0:22:50.17,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}T{\3c&HB1F2A4&}h{\3c&HBDF3B2&}e{\3c&HC9F5BF&}y{\3c&HD3F6CC&} {\3c&HDDF8D7&}a{\3c&HEAFAE6&}r{\3c&HF8FCF9&}e{\3c&HFDF5F8&} {\3c&HFEE7EC&}c{\3c&HFFD8E1&}h{\3c&HFFC8D4&}a{\3c&HFFB8C7&}s{\3c&HFFADBD&}i{\3c&HFF9FB2&}n{\3c&HFF8FA5&}g{\3c&HFF7F98&} {\3c&HFC828E&}a{\3c&HF19086&}f{\3c&HE79B7F&}t{\3c&HDEA877&}e{\3c&HCFBB6D&}r{\3c&HC5C865&} {\3c&HB5DD5A&}m{\3c&HABEB52&}e
+Dialogue: 0,0:22:50.17,0:22:53.97,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}D{\3c&HABF09C&}r{\3c&HB6F2A9&}e{\3c&HBDF3B2&}a{\3c&HC6F5BD&}m{\3c&HD1F6C9&}s{\3c&HD8F7D1&} {\3c&HDFF8DA&}a{\3c&HE6F9E3&}n{\3c&HEFFBED&}d{\3c&HF8FCF8&} {\3c&HFDFAFC&}r{\3c&HFEECF0&}e{\3c&HFEE1E7&}a{\3c&HFFD6DE&}s{\3c&HFFCDD8&}o{\3c&HFFC2CF&}n{\3c&HFFB7C6&} {\3c&HFFADBD&}a{\3c&HFFA2B4&}n{\3c&HFF95AA&}d{\3c&HFF8AA1&} {\3c&HFF7F98&}a{\3c&HFF7B92&}l{\3c&HFD808F&}l{\3c&HF7888A&} {\3c&HED9483&}m{\3c&HE59E7E&}y{\3c&HDFA779&} {\3c&HD7B172&}f{\3c&HD0BA6D&}e{\3c&HC8C468&}e{\3c&HC4C964&}l{\3c&HBFCF62&}i{\3c&HB8D95D&}n{\3c&HB0E256&}g{\3c&HABEB52&}s
+Dialogue: 0,0:22:53.97,0:22:57.51,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}a{\3c&HAFF1A1&}r{\3c&HC2F4B8&}e{\3c&HD0F6C8&} {\3c&HDDF8D7&}o{\3c&HE8FAE6&}n{\3c&HF6FCF5&}c{\3c&HFDF7F9&}e{\3c&HFEE4EA&} {\3c&HFFCDD8&}m{\3c&HFFB5C4&}o{\3c&HFF9DB0&}r{\3c&HFF879D&}e{\3c&HFE7E8F&} {\3c&HF18F87&}e{\3c&HE0A57A&}r{\3c&HD2B76F&}a{\3c&HC6C667&}s{\3c&HB9D65D&}e{\3c&HABEB52&}d
+Dialogue: 0,0:22:57.51,0:23:04.06,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}W{\3c&HADF19E&}i{\3c&HB1F2A4&}l{\3c&HB5F2A8&}l{\3c&HB9F3AD&} {\3c&HC0F4B5&}a{\3c&HC8F5BE&}n{\3c&HCEF6C6&} {\3c&HD5F6CE&}e{\3c&HDCF8D6&}n{\3c&HE3F9DF&}d{\3c&HEBFAE9&} {\3c&HF1FBF0&}t{\3c&HF7FCF7&}o{\3c&HFDFDFE&} {\3c&HFDF5F8&}t{\3c&HFEECF0&}h{\3c&HFEE2E8&}e{\3c&HFFD8E0&}s{\3c&HFFCFDA&}e{\3c&HFFC5D2&} {\3c&HFFBDCA&}s{\3c&HFFB4C3&}a{\3c&HFFA9BA&}d{\3c&HFF9FB1&} {\3c&HFF94A8&}d{\3c&HFF89A0&}a{\3c&HFF7F98&}y{\3c&HFF7B92&}s{\3c&HFB838D&} {\3c&HF58A89&}c{\3c&HF09185&}o{\3c&HE69C7F&}m{\3c&HE0A579&}e{\3c&HD9AE75&} {\3c&HD3B670&}a{\3c&HCDBD6C&}t{\3c&HC7C567&} {\3c&HC3CB64&}l{\3c&HBCD25F&}a{\3c&HB7DA5B&}s{\3c&HB1E157&}t{\3c&HABEB52&}?
+Dialogue: 0,0:23:04.06,0:23:07.02,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}L{\3c&HAEF19F&}o{\3c&HB7F3AB&}s{\3c&HC1F4B7&}t{\3c&HCCF6C3&} {\3c&HD6F7D0&}a{\3c&HE2F9DE&}n{\3c&HEFFBED&}d{\3c&HFCFDFD&} {\3c&HFEEFF3&}d{\3c&HFEDCE3&}e{\3c&HFFCCD7&}e{\3c&HFFBAC8&}p{\3c&HFFAABA&} {\3c&HFF9DB0&}i{\3c&HFF8EA4&}n{\3c&HFF7E96&} {\3c&HF7898A&}m{\3c&HEB9881&}y{\3c&HE0A57A&} {\3c&HD5B371&}a{\3c&HC9C269&}g{\3c&HBFCF62&}o{\3c&HB5DD59&}n{\3c&HABEA52&}y
+Dialogue: 0,0:23:07.02,0:23:12.74,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}I{\3c&HA6F096&} {\3c&HB2F2A4&}s{\3c&HBCF3B1&}t{\3c&HC7F5BC&}i{\3c&HCEF6C6&}l{\3c&HD5F7CF&}l{\3c&HDDF8D8&} {\3c&HEBFAE8&}w{\3c&HFAFDFA&}i{\3c&HFDF6F9&}s{\3c&HFEE5EB&}h{\3c&HFFD3DC&} {\3c&HFFC3D0&}t{\3c&HFFB4C3&}o{\3c&HFFA4B6&} {\3c&HFF94A9&}t{\3c&HFF7E97&}r{\3c&HF9858C&}y{\3c&HEE9384&} {\3c&HE3A17C&}t{\3c&HD9AD75&}o{\3c&HCFBB6D&} {\3c&HBED060&}w{\3c&HB7DA5B&}i{\3c&HABEB52&}n
+Dialogue: 0,0:23:13.11,0:23:16.41,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}A{\3c&HAAF09B&}l{\3c&HAEF19F&}t{\3c&HB4F2A7&}h{\3c&HBCF3B0&}o{\3c&HC3F4B7&}u{\3c&HCBF6C2&}g{\3c&HD2F6CB&}h{\3c&HDAF7D3&} {\3c&HE1F9DD&}m{\3c&HEBFAE9&}y{\3c&HF2FBF0&} {\3c&HF9FCF9&}h{\3c&HFDF9FB&}a{\3c&HFEEFF3&}n{\3c&HFEE4EA&}d{\3c&HFED9E1&}s{\3c&HFFD0D9&} {\3c&HFFC6D2&}a{\3c&HFFB9C8&}r{\3c&HFFADBD&}e{\3c&HFFA3B5&} {\3c&HFF9BAE&}c{\3c&HFF93A7&}o{\3c&HFF89A0&}v{\3c&HFF8098&}e{\3c&HFE7F8F&}r{\3c&HF6898A&}e{\3c&HEE9384&}d{\3c&HE79B7F&} {\3c&HE3A17C&}i{\3c&HDDA977&}n{\3c&HD6B272&} {\3c&HCDBD6C&}w{\3c&HC7C567&}o{\3c&HBFCF62&}u{\3c&HB8D95B&}n{\3c&HB0E356&}d{\3c&HABEA52&}s
+Dialogue: 0,0:23:16.41,0:23:19.83,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}t{\3c&HA7F097&}h{\3c&HAFF1A1&}e{\3c&HB6F2A9&}y{\3c&HBCF3B1&} {\3c&HC4F4B9&}h{\3c&HCBF6C2&}o{\3c&HD1F6C8&}l{\3c&HD5F7CF&}d{\3c&HDDF8D8&} {\3c&HE4F9E0&}a{\3c&HECFAE9&} {\3c&HF2FBF0&}l{\3c&HF6FCF5&}i{\3c&HFBFDFB&}t{\3c&HFDF9FB&}t{\3c&HFDF1F5&}l{\3c&HFEEAEF&}e{\3c&HFEE0E7&} {\3c&HFFD7DF&}s{\3c&HFFCED8&}t{\3c&HFFC5D1&}a{\3c&HFFB8C6&}r{\3c&HFFACBD&} {\3c&HFFA3B5&}t{\3c&HFF99AD&}h{\3c&HFF8FA4&}a{\3c&HFF869D&}t{\3c&HFF7D95&} {\3c&HFB818E&}w{\3c&HF68989&}i{\3c&HF18F87&}l{\3c&HEE9384&}l{\3c&HE79B7F&} {\3c&HE1A47A&}n{\3c&HDAAC75&}e{\3c&HD4B471&}v{\3c&HCDBD6C&}e{\3c&HC4C964&}r{\3c&HBDD260&} {\3c&HB6DC5A&}d{\3c&HB1E156&}i{\3c&HABEB52&}e
+Dialogue: 0,0:23:19.83,0:23:23.21,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}T{\3c&HADF19E&}h{\3c&HB5F2A8&}i{\3c&HBAF3AF&}s{\3c&HC1F4B7&} {\3c&HC9F5C0&}l{\3c&HCEF6C5&}i{\3c&HD3F6CC&}g{\3c&HDBF8D6&}h{\3c&HE3F9E0&}t{\3c&HEBFAE8&} {\3c&HF2FBF1&}t{\3c&HF9FCFA&}h{\3c&HFDF7F9&}a{\3c&HFEECF0&}t{\3c&HFEE2E8&} {\3c&HFFD7DF&}f{\3c&HFFCBD6&}e{\3c&HFFC2CF&}l{\3c&HFFBBC9&}l{\3c&HFFB3C2&} {\3c&HFFA7B8&}f{\3c&HFF98AC&}r{\3c&HFF8CA2&}o{\3c&HFF7D96&}m{\3c&HFC818E&} {\3c&HF68989&}t{\3c&HEE9384&}h{\3c&HE69E7E&}e{\3c&HDFA779&} {\3c&HD7B172&}h{\3c&HCFBB6D&}e{\3c&HC7C567&}a{\3c&HC0CE62&}v{\3c&HB9D85D&}e{\3c&HB1E256&}n{\3c&HABEB52&}s
+Dialogue: 0,0:23:23.21,0:23:26.96,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}s{\3c&HAAF09A&}h{\3c&HB4F2A7&}i{\3c&HBAF3AF&}n{\3c&HC5F5BA&}e{\3c&HCEF6C6&}s{\3c&HD7F7D0&} {\3c&HE0F8DC&}f{\3c&HEAFAE6&}o{\3c&HF4FCF2&}r{\3c&HFDF9FB&} {\3c&HFEE9EE&}m{\3c&HFFD7DF&}e{\3c&HFFC9D5&} {\3c&HFFBBC9&}f{\3c&HFFACBD&}a{\3c&HFFA1B4&}i{\3c&HFF95AA&}n{\3c&HFF899F&}t{\3c&HFF7F98&}l{\3c&HFE7E91&}y{\3c&HF6898A&} {\3c&HED9483&}e{\3c&HE49F7C&}v{\3c&HDCAB76&}e{\3c&HD2B76F&}n{\3c&HC9C368&} {\3c&HBFCF62&}n{\3c&HB8D95B&}o{\3c&HABEB52&}w
+Dialogue: 0,0:23:26.96,0:23:30.38,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}I{\3c&HA4EF93&} {\3c&HA8F099&}w{\3c&HB0F1A2&}i{\3c&HB3F2A5&}l{\3c&HB6F2A9&}l{\3c&HB9F3AC&} {\3c&HBEF4B3&}r{\3c&HC6F5BB&}e{\3c&HCBF6C2&}a{\3c&HD0F6C8&}c{\3c&HD5F6CE&}h{\3c&HDAF7D4&} {\3c&HDFF8DB&}o{\3c&HE4F9E0&}u{\3c&HEAFAE6&}t{\3c&HEFFBEC&} {\3c&HF3FBF2&}t{\3c&HF8FCF8&}o{\3c&HFCFDFD&} {\3c&HFDF8FB&}o{\3c&HFDF2F5&}t{\3c&HFEEBF0&}h{\3c&HFEE3E9&}e{\3c&HFEDAE2&}r{\3c&HFFD1DA&}s{\3c&HFFCBD6&} {\3c&HFFC3D0&}n{\3c&HFFBCCA&}o{\3c&HFFB5C4&} {\3c&HFFABBC&}m{\3c&HFFA2B5&}a{\3c&HFF9CAF&}t{\3c&HFF95AA&}t{\3c&HFF8FA4&}e{\3c&HFF859C&}r{\3c&HFF7D95&} {\3c&HFF7E91&}h{\3c&HFA838D&}o{\3c&HF48C88&}w{\3c&HEF9384&} {\3c&HEB9881&}o{\3c&HE59E7E&}f{\3c&HE1A47A&}t{\3c&HDDAA76&}e{\3c&HD7B172&}n{\3c&HD2B770&} {\3c&HD0BA6D&}I{\3c&HCBC06B&} {\3c&HC6C767&}h{\3c&HC0CD63&}a{\3c&HBCD35F&}v{\3c&HB8D95B&}e{\3c&HB2E058&} {\3c&HAEE555&}t{\3c&HABEB52&}o
+Dialogue: 0,0:23:30.38,0:23:33.51,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}a{\3c&HAEF19F&}l{\3c&HB6F2A9&}t{\3c&HC1F4B6&}h{\3c&HCFF6C7&}o{\3c&HDBF8D5&}u{\3c&HEBFAE8&}g{\3c&HF8FCF9&}h{\3c&HFEF0F4&} {\3c&HFEE3E9&}I{\3c&HFFD7DF&} {\3c&HFFC7D3&}c{\3c&HFFB5C4&}a{\3c&HFFA2B4&}n{\3c&HFF94A9&}'{\3c&HFF889E&}t{\3c&HFF7C91&} {\3c&HF7878A&}i{\3c&HE69C7F&}m{\3c&HD9AF75&}a{\3c&HCBBF6B&}g{\3c&HC4CA64&}i{\3c&HB7DA5B&}n{\3c&HABEA52&}e
+Dialogue: 0,0:23:33.51,0:23:36.55,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}h{\3c&HA9F099&}o{\3c&HAFF1A1&}w{\3c&HB9F3AC&} {\3c&HC0F4B5&}m{\3c&HCBF6C2&}e{\3c&HD2F6CB&}r{\3c&HDCF8D6&}e{\3c&HE3F9DF&} {\3c&HEBFAE8&}f{\3c&HF2FBF0&}a{\3c&HF8FCF8&}i{\3c&HFDFDFE&}t{\3c&HFDF4F8&}h{\3c&HFEEAEF&} {\3c&HFEE1E7&}c{\3c&HFFD8E1&}o{\3c&HFFCED8&}u{\3c&HFFC5D2&}l{\3c&HFFBDCA&}d{\3c&HFFB2C1&} {\3c&HFFA8B9&}e{\3c&HFF9FB1&}v{\3c&HFF94A9&}e{\3c&HFF889E&}r{\3c&HFF7C95&} {\3c&HFC818E&}b{\3c&HF68989&}e{\3c&HEF9284&} {\3c&HE79A7F&}a{\3c&HE1A37B&} {\3c&HDCAB76&}s{\3c&HD6B272&}t{\3c&HCCBE6C&}r{\3c&HC6C766&}e{\3c&HBED060&}n{\3c&HB8D95B&}g{\3c&HB1E058&}t{\3c&HABEB52&}h
+Dialogue: 0,0:23:36.55,0:23:39.47,ED,,0,0,0,,{\3c&HA2F090&\fad(150,150)\blur4.5}S{\3c&HAEF19F&}h{\3c&HB9F3AC&}i{\3c&HC0F4B5&}n{\3c&HCBF6C2&}e{\3c&HD6F7CF&} {\3c&HDFF8DB&}f{\3c&HEBFAE8&}o{\3c&HF5FCF4&}r{\3c&HFDF6F9&} {\3c&HFEE4EB&}m{\3c&HFFD1DA&}e{\3c&HFFC3D0&},{\3c&HFFB5C4&} {\3c&HFFA8B9&}s{\3c&HFF99AD&}h{\3c&HFF8BA1&}o{\3c&HFF7E97&}o{\3c&HFD808F&}t{\3c&HF7898A&}i{\3c&HED9483&}n{\3c&HE2A27B&}g{\3c&HD9AE75&} {\3c&HD1BA6E&}s{\3c&HC8C568&}t{\3c&HBED160&}a{\3c&HAFE456&}r{\3c&HABEB52&}!
