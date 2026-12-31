@@ -1,0 +1,377 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Default-Alt,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H0062291F,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Signs,Quadraat-Bold,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0.1,2,10,10,10,1
+Style: Ending-Lyrics,Corbel,42,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,20,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 10,0:02:25.32,0:02:27.69,Default,,0,0,0,,Skull injury—deceased.
+Dialogue: 10,0:02:28.59,0:02:31.09,Default,,0,0,0,,Go! Gain control of the bridge!
+Dialogue: 10,0:02:37.03,0:02:39.36,Default,,0,0,0,,The enemy unit has broken through the fifth defensive line!
+Dialogue: 10,0:02:39.36,0:02:40.85,Default,,0,0,0,,They've arrived on the upper levels! {difficult to read if snapped to keyframe before it}
+Dialogue: 10,0:02:41.47,0:02:44.25,Default,,0,0,0,,Bridge crew, prepare for hand-to-hand combat as well!
+Dialogue: 10,0:02:44.25,0:02:45.69,Default,,0,0,0,,Don't let them in!
+Dialogue: 10,0:02:45.69,0:02:46.81,Default,,0,0,0,,This way!
+Dialogue: 10,0:02:47.61,0:02:48.36,Default,,0,0,0,,Hurry!
+Dialogue: 10,0:02:48.36,0:02:50.39,Default,,0,0,0,,Shake a leg!
+Dialogue: 10,0:02:50.39,0:02:51.36,Default,,0,0,0,,Let's go!
+Dialogue: 10,0:02:52.15,0:02:53.28,Default,,0,0,0,,Go! Go!
+Dialogue: 10,0:02:53.28,0:02:54.61,Default,,0,0,0,,Over here, hurry!
+Dialogue: 10,0:02:54.61,0:02:55.78,Default,,0,0,0,,Move it!
+Dialogue: 10,0:02:55.78,0:02:57.57,Default,,0,0,0,,What are you doing?!
+Dialogue: 10,0:02:56.75,0:02:57.57,Default-Alt,,0,0,0,,Come on!
+Dialogue: 10,0:02:57.57,0:03:00.08,Default,,0,0,0,,XO, take command of the intercept!
+Dialogue: 10,0:03:00.08,0:03:00.91,Default,,0,0,0,,Aye!
+Dialogue: 10,0:03:02.49,0:03:05.44,Default,,0,0,0,,Chief Navigator, continue to give\N your full attention to handling the ship!
+Dialogue: 10,0:03:05.44,0:03:08.19,Default,,0,0,0,,Gunnery Chief, Torpedo Chief,\N don your armor too!
+Dialogue: 10,0:03:09.04,0:03:11.17,Default,,0,0,0,,And please do the same, Captain!
+Dialogue: 10,0:03:24.65,0:03:26.82,Default,,0,0,0,,Neck severed—deceased.
+Dialogue: 10,0:03:32.03,0:03:35.45,Default,,0,0,0,,Upper right arm severed—disabled.
+Dialogue: 10,0:03:54.34,0:03:56.86,Default,,0,0,0,,Spine severed—deceased.
+Dialogue: 10,0:03:56.86,0:03:59.68,Default,,0,0,0,,Thoracic laceration—disabled.
+Dialogue: 10,0:03:59.68,0:04:03.06,Default,,0,0,0,,Death in thirty minutes.
+Dialogue: 10,0:04:03.06,0:04:06.32,Default,,0,0,0,,Left leg fractured—disabled.
+Dialogue: 10,0:04:13.86,0:04:15.86,Default,,0,0,0,,The final defensive line has been broken!
+Dialogue: 10,0:04:15.86,0:04:17.36,Default,,0,0,0,,The enemy will be here shortly!
+Dialogue: 10,0:04:17.36,0:04:18.69,Default,,0,0,0,,How disappointing.
+Dialogue: 10,0:04:18.69,0:04:19.99,Default,,0,0,0,,We'll protect this place!
+Dialogue: 10,0:04:19.99,0:04:21.16,Default,,0,0,0,,Secure the entrance!
+Dialogue: 10,0:04:24.44,0:04:26.11,Default,,0,0,0,,Seffle particle density rising!
+Dialogue: 10,0:04:26.11,0:04:27.61,Default,,0,0,0,,We can't use firearms!
+Dialogue: 10,0:04:47.44,0:04:48.78,Default,,0,0,0,,Not bad, Sublieutenant!
+Dialogue: 10,0:04:48.78,0:04:50.02,Default,,0,0,0,,You too, XO!
+Dialogue: 10,0:05:00.78,0:05:01.78,Default,,0,0,0,,Take that!
+Dialogue: 10,0:05:01.78,0:05:06.11,Default,,0,0,0,,Essentially, we lose just by allowing them onto the bridge.
+Dialogue: 10,0:05:21.40,0:05:24.07,Default,,0,0,0,,Pardon us, Captain.
+Dialogue: 10,0:05:30.78,0:05:34.94,Default,,0,0,0,,Verdict: damage to the trachea and medulla oblongata—deceased.
+Dialogue: 10,0:05:38.36,0:05:40.15,Default,,0,0,0,,I won't go easy on those\N who lose their focus!
+Dialogue: 10,0:05:40.90,0:05:43.07,Default,,0,0,0,,Come at me as if you intend to kill me!
+Dialogue: 10,0:05:45.11,0:05:46.78,Default,,0,0,0,,Bastard!
+Dialogue: 10,0:05:54.36,0:05:55.79,Default,,0,0,0,,{\i1}Lord Reinhard...
+Dialogue: 10,0:05:55.79,0:05:56.81,Default,,0,0,0,,You're open!
+Dialogue: 10,0:05:56.81,0:05:57.98,Default,,0,0,0,,Damn!
+Dialogue: 10,0:06:00.90,0:06:05.01,Default,,0,0,0,,Verdict: damage to right forearm—\Nfighting strength decreased.
+Dialogue: 10,0:06:06.78,0:06:07.51,Default,,0,0,0,,Captain!
+Dialogue: 10,0:06:17.74,0:06:21.57,Default,,0,0,0,,{\i1}It's not just Sublieutenant Kircheis, the captain is quite capable as well.
+Dialogue: 10,0:06:21.57,0:06:22.90,Default,,0,0,0,,{\i1}However...
+Dialogue: 10,0:06:22.90,0:06:25.07,Default,,0,0,0,,{\i1}He's a merciless man.
+Dialogue: 10,0:06:25.84,0:06:27.83,Default,,0,0,0,,Invading unit has been wiped out.
+Dialogue: 10,0:06:27.83,0:06:29.54,Default,,0,0,0,,Training concluded.
+Dialogue: 10,0:06:32.54,0:06:34.04,Default,,0,0,0,,Well done, XO.
+Dialogue: 10,0:06:34.33,0:06:35.33,Default,,0,0,0,,Right!
+Dialogue: 10,0:06:35.33,0:06:39.05,Default,,0,0,0,,We'll place priority on treating the injured, and then we shall evaluate the exercise.
+Dialogue: 10,0:06:39.05,0:06:40.28,Default,,0,0,0,,Aye, aye, sir!
+Dialogue: 10,0:06:43.05,0:06:46.64,Default,,0,0,0,,Medical unit: Confirm injuries and treat wounded at once.
+Dialogue: 10,0:06:46.64,0:06:48.89,Default,,0,0,0,,Send a few people to the bridge, as well.
+Dialogue: 10,0:06:48.89,0:06:53.81,Default,,0,0,0,,All stations: Submit damage reports, and get things cleaned up, ASAP.
+Dialogue: 10,0:06:56.40,0:06:57.57,Default,,0,0,0,,We were completely defeated.
+Dialogue: 10,0:06:57.57,0:07:01.15,Default,,0,0,0,,No, you tired yourself out getting here,
+Dialogue: 10,0:07:01.15,0:07:04.11,Default,,0,0,0,,and more than anything else, your mind was on the captain.
+Dialogue: 10,0:07:04.90,0:07:06.82,Default,,0,0,0,,I just barely managed to strike at that gap.
+Dialogue: 10,0:07:06.82,0:07:09.33,Default,,0,0,0,,I would've been no match for you\N if it were a serious fight.
+Dialogue: 10,0:07:09.33,0:07:10.66,Default,,0,0,0,,Oh, not at all.
+Dialogue: 10,0:07:10.66,0:07:12.57,Default,,0,0,0,,But thanks to you, I was able to work up a good sweat.
+Dialogue: 10,0:07:18.57,0:07:19.90,Default,,0,0,0,,The exercise is over!
+Dialogue: 10,0:07:19.90,0:07:21.89,Default,,0,0,0,,All injured: Report to the medical unit.
+Dialogue: 10,0:07:21.89,0:07:24.47,Default,,0,0,0,,Check for equipment damage\N throughout the ship.
+Dialogue: 10,0:07:25.49,0:07:27.80,Default,,0,0,0,,Sublieutenant Kircheis sure is strong.
+Dialogue: 10,0:07:28.36,0:07:31.18,Default,,0,0,0,,He wasn't put in charge\N of security just for show.
+Dialogue: 10,0:07:31.69,0:07:33.60,Default,,0,0,0,,So, he's not just some rich boy, huh?
+Dialogue: 10,0:07:34.24,0:07:39.31,Default,,0,0,0,,{\i1}On December 5th, Reich Calendar 483,
+Dialogue: 10,0:07:39.31,0:07:42.74,Default,,0,0,0,,{\i1}during the Fifth Battle of Iserlohn Fortress,
+Dialogue: 10,0:07:42.74,0:07:46.82,Default,,0,0,0,,{\i1}Reinhard crushed an enemy cruiser with a destroyer.
+Dialogue: 10,0:07:46.82,0:07:49.07,Default,,0,0,0,,{\i1}He was subsequently promoted\N to commander
+Dialogue: 10,0:07:49.07,0:07:51.82,Default,,0,0,0,,{\i1}and given command of\N the cruiser Häßliche Entlein.
+Dialogue: 10,0:07:54.83,0:07:57.90,Default,,0,0,0,,{\i1}But much to Reinhard's displeasure,
+Dialogue: 10,0:07:57.90,0:07:59.90,Default,,0,0,0,,{\i1}he was unable to appoint Kircheis,
+Dialogue: 10,0:07:59.90,0:08:02.83,Default,,0,0,0,,{\i1}who had been held at the rank of sublieutenant, as his executive officer.
+Dialogue: 10,0:08:03.37,0:08:07.50,Default,,0,0,0,,{\i1}In the end, Reinhard needed to accept this placement from the High Command,
+Dialogue: 10,0:08:07.87,0:08:11.51,Default,,0,0,0,,{\i1}and the former XO, Lt. Commander Wahlen,\N stayed on in that post,
+Dialogue: 10,0:08:11.51,0:08:13.98,Default,,0,0,0,,{\i1}while Kircheis was put in charge of security.
+Dialogue: 10,0:08:14.68,0:08:17.55,Default,,0,0,0,,{\i1}By holding that post\N and also escorting the captain,
+Dialogue: 10,0:08:17.55,0:08:19.24,Default,,0,0,0,,{\i1}he was always by Reinhard's side.
+Dialogue: 10,0:08:19.24,0:08:21.65,Default,,0,0,0,,{\i1}And as such, he found this acceptable.
+Dialogue: 10,0:08:22.02,0:08:23.82,Default,,0,0,0,,{\i1}In the several months\N since he took up this new post,
+Dialogue: 10,0:08:23.82,0:08:25.86,Default,,0,0,0,,{\i1}there had been no offensives\N by the Alliance forces,
+Dialogue: 10,0:08:25.86,0:08:30.77,Default,,0,0,0,,{\i1}and time passed with Reinhard gaining no chance\N to build up achievements as he wished.
+Dialogue: 10,0:08:32.61,0:08:38.16,Default,,0,0,0,,Commander Müsel, how long has it been since you became a cruiser captain?
+Dialogue: 10,0:08:39.36,0:08:41.67,Default,,0,0,0,,It will soon be half a year.
+Dialogue: 10,0:08:42.57,0:08:45.25,Default,,0,0,0,,During that time, there have been no chances to sortie,
+Dialogue: 10,0:08:45.25,0:08:47.24,Default,,0,0,0,,and you've been eager for the fray.
+Dialogue: 10,0:08:47.24,0:08:50.51,Default,,0,0,0,,I hear you've been training your men hard.
+Dialogue: 10,0:08:50.94,0:08:52.11,Default,,0,0,0,,My apologies.
+Dialogue: 10,0:08:52.11,0:08:54.01,Default,,0,0,0,,No, it's a good thing.
+Dialogue: 10,0:08:57.86,0:09:00.56,Default,,0,0,0,,Allow me to explain the reason I've called you here today.
+Dialogue: 10,0:09:00.56,0:09:04.02,Default,,0,0,0,,Based on what I've seen of you,\N there's a mission that I'd like you to take on.
+Dialogue: 10,0:09:05.11,0:09:07.03,Default,,0,0,0,,What sort of mission?
+Dialogue: 10,0:09:07.03,0:09:09.90,Default,,0,0,0,,If you wish to know the objective,
+Dialogue: 10,0:09:09.90,0:09:13.03,Default,,0,0,0,,I'll need you to sign this written oath first.
+Dialogue: 10,0:09:13.61,0:09:15.54,Default,,0,0,0,,This is a top secret mission.
+Dialogue: 10,0:09:17.83,0:09:20.71,Default,,0,0,0,,You'll have the right to refuse after learning the objective.
+Dialogue: 10,0:09:21.08,0:09:25.74,Default,,0,0,0,,The oath is so that you won't leak\N the information elsewhere in that case.
+Dialogue: 10,0:09:30.65,0:09:31.99,Default,,0,0,0,,I understand.
+Dialogue: 10,0:09:41.53,0:09:43.35,Default,,0,0,0,,He's signed it. Come in.
+Dialogue: 10,0:09:53.36,0:09:57.38,Default,,0,0,0,,This is RADM Abendroth of the 3rd Strategic Operations Division of Supreme Command HQ.
+Dialogue: 10,0:09:57.38,0:09:59.75,Default,,0,0,0,,I'll have the rear admiral explain.
+Dialogue: 10,0:10:10.71,0:10:12.82,Default,,0,0,0,,So, you're Commander Müsel, then?
+Dialogue: 10,0:10:13.36,0:10:15.26,Default,,0,0,0,,I've heard quite a few rumors about you.
+Dialogue: 10,0:10:17.35,0:10:18.26,Default,,0,0,0,,I'm much obliged.
+Dialogue: 10,0:10:19.44,0:10:20.78,Default,,0,0,0,,The truth is...
+Dialogue: 10,0:10:22.60,0:10:25.10,Default,,0,0,0,,Do you know Count Herxheimer?
+Dialogue: 10,0:10:26.27,0:10:29.86,Default,,0,0,0,,{\i1}Count Herxheimer had lost his standing and taking his household with him,
+Dialogue: 10,0:10:29.86,0:10:33.24,Default,,0,0,0,,{\i1}had fled to the self-governing\N dominion of Fezzan.
+Dialogue: 10,0:10:33.24,0:10:36.28,Default,,0,0,0,,{\i1}It was said that he had taken military secrets with him,
+Dialogue: 10,0:10:36.28,0:10:39.79,Default,,0,0,0,,{\i1}which he would use as a present to facilitate his defection to the Alliance.
+Dialogue: 10,0:10:39.79,0:10:41.66,Default,,0,0,0,,{\i1}If they wished to stop that,
+Dialogue: 10,0:10:41.66,0:10:44.74,Default,,0,0,0,,{\i1}a warship needed to be deployed to the Fezzan Corridor.
+Dialogue: 10,0:10:45.37,0:10:52.01,Default,,0,0,0,,{\i1}Thus, the Häßliche Entlein was to independently invade Alliance space via the Iserlohn Corridor,
+Dialogue: 10,0:10:52.01,0:10:56.09,Default,,0,0,0,,{\i1}and attempt the long march to\N the Alliance exit of the Fezzan Corridor,
+Dialogue: 10,0:10:56.09,0:10:58.61,Default,,0,0,0,,{\i1}where they would sink his ship.
+Dialogue: 10,0:11:00.47,0:11:02.94,Default,,0,0,0,,An independent voyage\N into enemy territory?
+Dialogue: 10,0:11:03.69,0:11:08.03,Default,,0,0,0,,{\i1}And if it's a secret mission,\N I can't expect any open support.
+Dialogue: 10,0:11:08.03,0:11:10.73,Default,,0,0,0,,{\i1}This won't be an easy assignment.
+Dialogue: 10,0:11:10.73,0:11:13.03,Default,,0,0,0,,{\i1}Still, even so...
+Dialogue: 10,0:11:19.57,0:11:21.49,Default,,0,0,0,,May I ask a question?
+Dialogue: 10,0:11:23.53,0:11:24.37,Default,,0,0,0,,What is it?
+Dialogue: 10,0:11:24.97,0:11:29.37,Default,,0,0,0,,Can you not order Fezzan to obstruct the defection?
+Dialogue: 10,0:11:29.37,0:11:31.07,Default,,0,0,0,,While they may be\N a self-governing dominion,
+Dialogue: 10,0:11:31.07,0:11:34.40,Default,,0,0,0,,{\q2}they're still obliged to carry out their duty toward\N the Empire based on their loyalty, are they not?
+Dialogue: 10,0:11:35.40,0:11:42.42,Default,,0,0,0,,That man who took office as the fifth landesherr\N just last year, Adrian Rubinsky,
+Dialogue: 10,0:11:42.42,0:11:44.99,Default,,0,0,0,,is not a straightforward man who can be dealt with easily.
+Dialogue: 10,0:11:44.99,0:11:46.92,Default,,0,0,0,,If we try to pressure them clumsily,
+Dialogue: 10,0:11:46.92,0:11:49.23,Default,,0,0,0,,and it becomes a matter of us\N forcing them as policy,
+Dialogue: 10,0:11:49.23,0:11:53.36,Default,,0,0,0,,it would draw the rebels into the Fezzan Corridor, and we would lose the shield for our homeland.
+Dialogue: 10,0:11:53.66,0:11:56.19,Default,,0,0,0,,{\i1}Oh? There's a man like that there?
+Dialogue: 10,0:11:56.19,0:11:58.53,Default,,0,0,0,,{\i1}Is this also a sign of the changing times?
+Dialogue: 10,0:11:59.66,0:12:04.04,Default,,0,0,0,,Still, we've just barely managed to have Herxheimer delayed.
+Dialogue: 10,0:12:04.04,0:12:06.58,Default,,0,0,0,,For now, he's remaining compliant.
+Dialogue: 10,0:12:07.29,0:12:09.54,Default,,0,0,0,,What of the officers stationed in the high commissioner's office?
+Dialogue: 10,0:12:10.08,0:12:14.51,Default,,0,0,0,,There may be officers on station, but it's not as though they possess armed might.
+Dialogue: 10,0:12:14.51,0:12:16.55,Default,,0,0,0,,It's all they can do\N to just gather intelligence.
+Dialogue: 10,0:12:16.99,0:12:20.34,Default,,0,0,0,,And Herxheimer has hired a private army.
+Dialogue: 10,0:12:20.34,0:12:22.65,Default,,0,0,0,,Obstructing him by force would be impossible.
+Dialogue: 10,0:12:23.36,0:12:24.56,Default,,0,0,0,,I see.
+Dialogue: 10,0:12:28.77,0:12:32.82,Default,,0,0,0,,But of course, they aren't simply standing there and watching.
+Dialogue: 10,0:12:32.82,0:12:35.19,Default,,0,0,0,,They'll spare nothing in terms of offering intelligence support.
+Dialogue: 10,0:12:35.69,0:12:36.86,Default,,0,0,0,,{\i1}I wonder about that.
+Dialogue: 10,0:12:36.86,0:12:39.19,Default,,0,0,0,,{\i1}I can't imagine they'd be worth relying on.
+Dialogue: 10,0:12:40.24,0:12:42.11,Default,,0,0,0,,Allow me to ask one more question.
+Dialogue: 10,0:12:42.11,0:12:44.95,Default,,0,0,0,,What is the military secret in question?
+Dialogue: 10,0:12:44.95,0:12:47.20,Default,,0,0,0,,I cannot retrieve it\N if I don't know what it is, can I?
+Dialogue: 10,0:12:50.04,0:12:51.58,Default,,0,0,0,,That's reasonable.
+Dialogue: 10,0:12:53.07,0:12:59.68,Default,,0,0,0,,What we want you to retrieve is a prototype generator for directional Seffle particles.
+Dialogue: 10,0:13:00.59,0:13:02.80,Default,,0,0,0,,Directional Seffle particles?
+Dialogue: 10,0:13:02.80,0:13:06.02,Default,,0,0,0,,I'd read they were a theoretical possibility,
+Dialogue: 10,0:13:06.02,0:13:08.56,Default,,0,0,0,,but I didn't know they'd been successfully developed.
+Dialogue: 10,0:13:10.24,0:13:13.77,Default,,0,0,0,,Of course, since it's\N an important military secret.
+Dialogue: 10,0:13:13.77,0:13:16.55,Default,,0,0,0,,However, though it was still just a half-completed prototype
+Dialogue: 10,0:13:16.55,0:13:21.02,Default,,0,0,0,,{\q2}built under the orders of Engineering Chief Schaft,\N who had just been appointed by the commissioner,
+Dialogue: 10,0:13:21.02,0:13:24.55,Default,,0,0,0,,the S&T Department put the whole of their effort to developing it.
+Dialogue: 10,0:13:24.55,0:13:26.74,Default,,0,0,0,,It's only a matter of time before it can be made practical.
+Dialogue: 10,0:13:27.29,0:13:31.00,Default,,0,0,0,,But if this technology is leaked\N to the rebel army,
+Dialogue: 10,0:13:31.00,0:13:33.29,Default,,0,0,0,,we'll lose the dominance\N we've fought so hard for.
+Dialogue: 10,0:13:33.74,0:13:37.17,Default,,0,0,0,,That's just how significant this mission is.
+Dialogue: 10,0:13:37.17,0:13:38.24,Default,,0,0,0,,I see.
+Dialogue: 10,0:13:40.19,0:13:46.06,Default,,0,0,0,,{\i1}Still, it's hard to say that I've earned the loyalty of my crew at this point.
+Dialogue: 10,0:13:46.06,0:13:48.19,Default,,0,0,0,,{\i1}I can't imagine how difficult it will be.
+Dialogue: 10,0:13:53.44,0:13:57.49,Default,,0,0,0,,{\i1\t(3855,4030,\c&HFFFFFF&\3c&HFFFFFF&\4c&HFFFFFF&)}But even so, this is a big chance.
+Dialogue: 10,0:14:09.86,0:14:12.19,Default,,0,0,0,,Understood, I accept this mission.
+Dialogue: 10,0:14:12.69,0:14:14.71,Default,,0,0,0,,This may put a damper on things, but since it's a secret mission,
+Dialogue: 10,0:14:14.71,0:14:18.53,Default,,0,0,0,,it will not appear in either the official records\N nor those of your military service.
+Dialogue: 10,0:14:18.53,0:14:20.53,Default,,0,0,0,,Nor can we issue proof\N that you participated in this.
+Dialogue: 10,0:14:20.53,0:14:23.01,Default,,0,0,0,,However, it will influence\N the decisions of Personnel Affairs.
+Dialogue: 10,0:14:23.55,0:14:24.97,Default,,0,0,0,,Are you still all right with this?
+Dialogue: 10,0:14:24.97,0:14:26.39,Default,,0,0,0,,I understand.
+Dialogue: 10,0:14:29.40,0:14:30.89,Default,,0,0,0,,Very well.
+Dialogue: 10,0:14:30.89,0:14:34.07,Default,,0,0,0,,My subordinate, Lt. Commander Wendring, is waiting outside.
+Dialogue: 10,0:14:34.82,0:14:39.66,Default,,0,0,0,,He'll tell you the particulars and help with preparations.
+Dialogue: 10,0:14:40.13,0:14:42.61,Default,,0,0,0,,He'll also accompany you on this operation.
+Dialogue: 10,0:14:42.61,0:14:44.11,Default,,0,0,0,,{\i1}To keep an eye on me, right?
+Dialogue: 10,0:14:46.24,0:14:49.33,Default,,0,0,0,,Well, if you'll excuse me, I'd like to begin preparations at once.
+Dialogue: 10,0:14:49.87,0:14:52.24,Default,,0,0,0,,There doesn't seem to be any time to lose, after all.
+Dialogue: 10,0:15:04.94,0:15:07.26,Default,,0,0,0,,Still, will we be all right,\N with such a youngster?
+Dialogue: 10,0:15:08.07,0:15:09.90,Default,,0,0,0,,How odd!
+Dialogue: 10,0:15:10.68,0:15:13.73,Default,,0,0,0,,Weren't you the one who recommended Commander Müsel?
+Dialogue: 10,0:15:14.02,0:15:16.28,Default,,0,0,0,,I simply followed orders.
+Dialogue: 10,0:15:16.69,0:15:18.77,Default,,0,0,0,,Ah, please don't ask where they came from.
+Dialogue: 10,0:15:26.44,0:15:28.12,Default,,0,0,0,,You're Captain Müsel, yes?
+Dialogue: 10,0:15:28.57,0:15:32.29,Default,,0,0,0,,I'm Lt. Commander von Wendring\N from Supreme Command Headquarters.
+Dialogue: 10,0:15:32.29,0:15:36.17,Default,,0,0,0,,I'll be joining you as an inspector\N on this operation.
+Dialogue: 10,0:15:36.17,0:15:38.13,Default,,0,0,0,,An inspector?
+Dialogue: 10,0:15:38.61,0:15:41.59,Default,,0,0,0,,Ah, no, it's only in name,
+Dialogue: 10,0:15:41.59,0:15:45.26,Default,,0,0,0,,but perhaps you should call me an advisor, or an assistant...
+Dialogue: 10,0:15:45.88,0:15:48.19,Default,,0,0,0,,Or an overseer, perhaps?
+Dialogue: 10,0:15:48.19,0:15:49.76,Default,,0,0,0,,I appreciate the trouble.
+Dialogue: 10,0:15:51.63,0:15:54.24,Default,,0,0,0,,I only seek one thing from you.
+Dialogue: 10,0:15:54.24,0:15:58.58,Default,,0,0,0,,Accurately relay all the information you have, without omitting anything.
+Dialogue: 10,0:15:58.58,0:15:59.48,Default,,0,0,0,,That's all.
+Dialogue: 10,0:16:00.14,0:16:02.58,Default,,0,0,0,,Any further advice or assistance is unneeded.
+Dialogue: 10,0:16:02.58,0:16:06.48,Default,,0,0,0,,Furthermore, any interference in\N the plan from now on is unnecessary.
+Dialogue: 10,0:16:07.05,0:16:09.62,Default,,0,0,0,,If you cannot accept that, I will not allow you to accompany me.
+Dialogue: 10,0:16:09.62,0:16:11.95,Default,,0,0,0,,You may await news\N of our success in the fortress.
+Dialogue: 10,0:16:11.95,0:16:12.99,Default,,0,0,0,,Your decision, then?
+Dialogue: 10,0:16:12.99,0:16:15.50,Default,,0,0,0,,Un-Understood.
+Dialogue: 10,0:16:15.91,0:16:18.36,Default,,0,0,0,,Very well, then follow me.
+Dialogue: 10,0:16:26.84,0:16:30.47,Default,,0,0,0,,{\i1}The next day, the cruiser Häßliche Entlein\N hurriedly departed Iserlohn
+Dialogue: 10,0:16:30.47,0:16:34.48,Default,,0,0,0,,{\i1}under the false premise\N of a training voyage.
+Dialogue: 10,0:16:34.48,0:16:40.44,Default,,0,0,0,,{\i1}At this time, Reinhard had not revealed the true purpose of this journey to anyone but Kircheis.
+Dialogue: 10,0:16:48.24,0:16:53.57,Default,,0,0,0,,{\i1}Reinhard informed the crew of the purpose behind their journey
+Dialogue: 10,0:16:53.57,0:16:57.44,Default,,0,0,0,,{\i1}as they drew near the Alliance exit\N to the Iserlohn Corridor.
+Dialogue: 10,0:16:58.53,0:17:00.79,Default,,0,0,0,,If it's an order, then I've no objection,
+Dialogue: 10,0:17:01.50,0:17:03.79,Default,,0,0,0,,but is this not an overly reckless operation?
+Dialogue: 10,0:17:04.28,0:17:06.88,Default,,0,0,0,,Your doubts are reasonable, XO.
+Dialogue: 10,0:17:06.88,0:17:12.22,Default,,0,0,0,,Plotting to invade with one cruiser\N is reckless, just as you say,
+Dialogue: 10,0:17:12.22,0:17:14.68,Default,,0,0,0,,and anyone would think as such.
+Dialogue: 10,0:17:14.68,0:17:18.85,Default,,0,0,0,,But that's precisely why the enemy will not be able to predict such a situation.
+Dialogue: 10,0:17:18.85,0:17:20.81,Default,,0,0,0,,That's what will give us a chance to strike.
+Dialogue: 10,0:17:24.49,0:17:27.65,Default,,0,0,0,,But first, we need to face the difficulty\N of breaking through
+Dialogue: 10,0:17:27.65,0:17:30.65,Default,,0,0,0,,the enemy's patrol net around the exit to the Iserlohn Corridor.
+Dialogue: 10,0:17:30.65,0:17:32.69,Default,,0,0,0,,What do you intend to do, Captain?
+Dialogue: 10,0:17:33.94,0:17:36.94,Default,,0,0,0,,Though it's called the corridor exit,\N it's a vast space.
+Dialogue: 10,0:17:37.49,0:17:40.37,Default,,0,0,0,,It's not as though there aren't even gaps for ants to sneak through.
+Dialogue: 10,0:17:40.91,0:17:45.54,Default,,0,0,0,,There should be plenty of gaps big enough\N for a single cruiser to slip through.
+Dialogue: 10,0:17:52.44,0:17:54.28,Default,,0,0,0,,And if not, then we can create one.
+Dialogue: 10,0:18:00.32,0:18:05.44,Default,,0,0,0,,{\i1}While the crew did not actually consent, they had no choice but to obey orders.
+Dialogue: 10,0:18:05.44,0:18:08.74,Default,,0,0,0,,{\i1}And Reinhard did not bother to give a detailed explanation.
+Dialogue: 10,0:18:08.74,0:18:13.82,Default,,0,0,0,,{\i1}This was because he realized he could only make them follow by showing them results.
+Dialogue: 10,0:18:14.82,0:18:16.74,Default,,0,0,0,,Approaching enemy patrol net!
+Dialogue: 10,0:18:17.24,0:18:19.62,Default,,0,0,0,,All hands: Prepare for battle.
+Dialogue: 10,0:18:19.62,0:18:21.24,Default,,0,0,0,,Steady as she goes!
+Dialogue: 10,0:18:22.58,0:18:26.04,Default,,0,0,0,,Surely you don't intend to force your way through, right, Captain?
+Dialogue: 10,0:18:26.04,0:18:28.25,Default,,0,0,0,,Carry out my orders, XO.
+Dialogue: 10,0:18:33.34,0:18:35.18,Default,,0,0,0,,All hands: Prepare for battle.
+Dialogue: 10,0:18:35.18,0:18:36.18,Default,,0,0,0,,Steady as she goes.
+Dialogue: 10,0:18:39.77,0:18:41.74,Default,,0,0,0,,Entering enemy patrol region!
+Dialogue: 10,0:18:42.64,0:18:44.74,Default,,0,0,0,,Raise the output of our beacon.
+Dialogue: 10,0:18:44.74,0:18:47.44,Default,,0,0,0,,Set our radar to wide-range\N and maximum output.
+Dialogue: 10,0:18:47.90,0:18:49.19,Default,,0,0,0,,Captain!
+Dialogue: 10,0:18:49.19,0:18:52.74,Default,,0,0,0,,Won't that be practically begging\N for the enemy to find us?
+Dialogue: 10,0:18:52.74,0:18:54.24,Default,,0,0,0,,That's right.
+Dialogue: 10,0:18:54.24,0:18:55.28,Default,,0,0,0,,Let them find us.
+Dialogue: 10,0:19:07.32,0:19:08.79,Default,,0,0,0,,Enemy ships approaching!
+Dialogue: 10,0:19:09.17,0:19:10.99,Default,,0,0,0,,What kind? How many?
+Dialogue: 10,0:19:10.99,0:19:13.49,Default,,0,0,0,,Three cruisers and about fifteen destroyers.
+Dialogue: 10,0:19:14.22,0:19:15.63,Default,,0,0,0,,I believe it's the patrol unit!
+Dialogue: 10,0:19:16.36,0:19:17.53,Default,,0,0,0,,Captain!
+Dialogue: 10,0:19:18.60,0:19:19.89,Default,,0,0,0,,That's perfect.
+Dialogue: 10,0:19:19.89,0:19:24.52,Default,,0,0,0,,Close to just outside their effective firing range, and then launch a volley from our main gun.
+Dialogue: 10,0:19:24.52,0:19:27.90,Default,,0,0,0,,Then immediately come about to four o'clock and withdraw!
+Dialogue: 10,0:19:27.90,0:19:29.07,Default,,0,0,0,,Captain?!
+Dialogue: 10,0:19:29.07,0:19:30.24,Default,,0,0,0,,XO!
+Dialogue: 10,0:19:31.03,0:19:33.19,Default,,0,0,0,,Prepare to fire the main gun.
+Dialogue: 10,0:19:33.19,0:19:36.78,Default,,0,0,0,,Radar, give me a ten second countdown before we enter the effective firing range.
+Dialogue: 10,0:19:36.78,0:19:40.74,Default,,0,0,0,,Navigator, calculate a new course bearing to four o'clock.
+Dialogue: 10,0:19:41.03,0:19:44.79,Default,,0,0,0,,Engine room, be prepared to give us flank speed at any moment.
+Dialogue: 10,0:19:46.03,0:19:47.75,Default,,0,0,0,,{\an8}We will reach effective firing range in...
+Dialogue: 10,0:19:47.75,0:19:49.29,Default,,0,0,0,,{\an8}Zehn...
+Dialogue: 10,0:19:49.29,0:19:50.67,Default,,0,0,0,,{\an8}Neun...
+Dialogue: 10,0:19:50.67,0:19:52.25,Default,,0,0,0,,{\an8}Acht...
+Dialogue: 10,0:19:52.25,0:19:53.43,Default,,0,0,0,,{\an8}Sieben...
+Dialogue: 10,0:19:52.75,0:19:54.88,Default,,0,0,0,,Fire the main gun on my signal.
+Dialogue: 10,0:19:53.43,0:19:54.88,Default,,0,0,0,,{\an8}Sechs...
+Dialogue: 10,0:19:54.88,0:19:56.38,Default,,0,0,0,,After firing, come about at once.
+Dialogue: 10,0:19:54.88,0:19:56.26,Default,,0,0,0,,{\an8}Fünf...
+Dialogue: 10,0:19:56.25,0:19:57.26,Default,,0,0,0,,{\an8}Vier...
+Dialogue: 10,0:19:57.26,0:19:58.26,Default,,0,0,0,,{\an8}Drei...
+Dialogue: 10,0:19:57.82,0:19:58.26,Default,,0,0,0,,Feuer!
+Dialogue: 10,0:20:05.19,0:20:06.53,Default,,0,0,0,,Hits confirmed!
+Dialogue: 10,0:20:06.53,0:20:08.52,Default,,0,0,0,,Deflected by their shields!
+Dialogue: 10,0:20:08.52,0:20:09.73,Default,,0,0,0,,Enemy is in pursuit!
+Dialogue: 10,0:20:10.31,0:20:11.77,Default,,0,0,0,,That's fine.
+Dialogue: 10,0:20:13.78,0:20:14.89,Default,,0,0,0,,The enemy ships are firing!
+Dialogue: 10,0:20:14.89,0:20:15.78,Default,,0,0,0,,Beams, incoming!
+Dialogue: 10,0:20:20.36,0:20:21.83,Default,,0,0,0,,Don't falter!
+Dialogue: 10,0:20:21.83,0:20:23.54,Default,,0,0,0,,The enemy is out of firing range as well.
+Dialogue: 10,0:20:23.54,0:20:26.08,Default,,0,0,0,,Keep going and maintain a fixed distance\N between us and the enemy,
+Dialogue: 10,0:20:26.08,0:20:28.67,Default,,0,0,0,,and draw them in front of our allied defensive fleet!
+Dialogue: 10,0:20:38.25,0:20:41.07,Default,,0,0,0,,{\i1}Did Sublieutenant Kircheis know?
+Dialogue: 10,0:20:43.28,0:20:48.64,Default,,0,0,0,,{\i1}The Häßliche Entlein drew the enemy patrol unit\N back with them into the corridor,
+Dialogue: 10,0:20:48.64,0:20:51.70,Default,,0,0,0,,{\i1}where they intentionally encountered their allied defensive fleet.
+Dialogue: 10,0:20:52.61,0:20:55.07,Default,,0,0,0,,Allied defensive fleet ahead.
+Dialogue: 10,0:20:55.07,0:20:57.15,Default,,0,0,0,,Right! Run us straight into them!
+Dialogue: 10,0:21:09.28,0:21:11.75,Default,,0,0,0,,Come about to four o'clock once again!
+Dialogue: 10,0:21:35.48,0:21:39.44,Default,,0,0,0,,Broadcast a mayday on the enemy's frequency, maximum output.
+Dialogue: 10,0:21:40.40,0:21:43.53,Default,,0,0,0,,You're drawing the enemy patrol\N into this sector?
+Dialogue: 10,0:21:46.16,0:21:47.58,Default,,0,0,0,,That's correct.
+Dialogue: 10,0:21:47.58,0:21:51.04,Default,,0,0,0,,We'll slip through where their defense surveillance has been weakened.
+Dialogue: 10,0:21:53.49,0:21:57.00,Default,,0,0,0,,Captain, are we done\N with the beacon and radar?
+Dialogue: 10,0:21:57.00,0:21:58.05,Default,,0,0,0,,Ah, that's right.
+Dialogue: 10,0:21:58.96,0:22:02.24,Default,,0,0,0,,Cut them, and switch to passive sensors only to track the enemy.
+Dialogue: 10,0:22:02.24,0:22:04.07,Default,,0,0,0,,Cutting the beacon and radar.
+Dialogue: 10,0:22:05.07,0:22:07.81,Default,,0,0,0,,Captain, using our own\N defensive fleet as a decoy,
+Dialogue: 10,0:22:07.81,0:22:11.07,Default,,0,0,0,,isn't that a bit...
+Dialogue: 10,0:22:12.22,0:22:15.45,Default,,0,0,0,,We've taken on a difficult mission,
+Dialogue: 10,0:22:15.45,0:22:18.02,Default,,0,0,0,,and since its secrecy prevents us\N from getting any support,
+Dialogue: 10,0:22:18.02,0:22:21.36,Default,,0,0,0,,I acted to make them give it to us.
+Dialogue: 10,0:22:21.36,0:22:25.96,Default,,0,0,0,,And for front line defensive units, such encounters are an everyday occurrence.
+Dialogue: 10,0:22:25.96,0:22:29.36,Default,,0,0,0,,I simply pointed things in a direction\N where we could use that.
+Dialogue: 10,0:22:32.94,0:22:36.96,Default,,0,0,0,,{\i1}This captain may be young, but he's not to be trifled with!
+Dialogue: 10,0:22:38.07,0:22:43.63,Default,,0,0,0,,{\i1}Just as Reinhard expected, the Alliance forces gathered around their allied patrol unit,
+Dialogue: 10,0:22:43.63,0:22:47.57,Default,,0,0,0,,{\i1}and in response, the Imperial defensive fleet\N called in reinforcements,
+Dialogue: 10,0:22:47.57,0:22:50.07,Default,,0,0,0,,{\i1}gradually enlarging the battle.
+Dialogue: 10,0:22:50.89,0:22:55.63,Default,,0,0,0,,{\q2\i1}And with that, the defense around the other sectors\N in the corridor exit became shorthanded,
+Dialogue: 10,0:22:55.63,0:23:00.78,Default,,0,0,0,,{\i1}and thus the Häßliche Entlein successfully infiltrated Alliance space.
+Dialogue: 10,0:25:07.24,0:25:10.11,Default,,0,0,0,,Having independently\N invaded Alliance space,
+Dialogue: 10,0:25:10.11,0:25:14.41,Default,,0,0,0,,the cruiser Häßliche Entlein advances to the vicinity of the Fezzan Corridor.
+Dialogue: 10,0:25:14.41,0:25:16.15,Default,,0,0,0,,However, they are just barely too late.
+Dialogue: 10,0:25:16.15,0:25:20.62,Default,,0,0,0,,Herxheimer's ship has already entered Alliance space.
+Dialogue: 10,0:25:20.62,0:25:24.84,Default,,0,0,0,,They pursue and manage to capture the ship, but...
+Dialogue: 10,0:25:24.84,0:25:27.26,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes Gaiden:
+Dialogue: 10,0:25:27.26,0:25:30.11,Default,,0,0,0,,The Retriever, Kapitel II.
+Dialogue: 10,0:25:30.11,0:25:34.11,Default,,0,0,0,,The path toward ambition\N is opened by your own hand.
+Dialogue: 0,0:00:23.04,0:00:29.47,Signs,,0,0,0,,{\pos(670,660)\fad(1000,1460)\blur0.5\fs36\bord2.2\c&H000000&\1a&HFF&\t(955,1000,\1a&H00&)\t(4970,5015,\1a&HFF&)}Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:00:23.04,0:00:29.47,Signs,,0,0,0,,{\pos(670,660)\fad(1000,1460)\blur0.5\fs36\bord0\shad0.1\4a&HFF&}Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:01:53.13,0:02:03.07,Signs,,0,0,0,,{\pos(478,505)\fad(2000,1430)\fnTheano Didot\bord0\fsp1.5\fs55\blur0.5\shad1}The Retriever
+Dialogue: 0,0:23:00.86,0:23:04.87,Signs,,0,0,0,,{\pos(544,586)\fad(1100,1000)\blur0.7\fnArial\fscy170\bord2.5\b0\c&H000000&\1a&HFF&\t(1055,1100,\1a&H00&)\t(3010,3055,\1a&HFF&)}To be continued next time.
+Dialogue: 1,0:23:00.86,0:23:04.87,Signs,,0,0,0,,{\pos(544,586)\fad(1100,1000)\blur0.7\fnArial\fscy170\bord0\b0\shad0.1\4a&HFF&}To be continued next time.
+Dialogue: 0,0:25:05.98,0:25:10.99,Signs,,0,0,0,,{\pos(483,320)\bord4\blur0.6\fnAlexandria\fs76\b1\c&H000000&}NEXT EPISODE
+Dialogue: 1,0:25:05.98,0:25:10.99,Signs,,0,0,0,,{\pos(483,320)\bord0\c&HEFEFF0&\blur0.6\fnAlexandria\fs76\b1\shad0.1\4a&HFF&}NEXT EPISODE
+Dialogue: 0,0:25:26.00,0:25:36.01,Signs,,0,0,0,,{\pos(490,240)\blur0.7\bord3\c&H000000&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:25:26.00,0:25:36.01,Signs,,0,0,0,,{\pos(490,240)\blur0.7\bord0\c&HDFDFE0&\shad0.1\4a&HFF&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:25:26.00,0:25:36.01,Signs,,0,0,0,,{\blur0.7\pos(470,530)\bord3\fs42\c&H000000&}The Retriever, Kapitel II
+Dialogue: 1,0:25:26.00,0:25:36.01,Signs,,0,0,0,,{\blur0.7\pos(470,530)\bord0\c&HE2E1E3&\fs42\shad0.1\4a&HFF&}The Retriever, Kapitel II
+Dialogue: 0,0:23:20.38,0:23:24.35,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3500,3545,\1a&HFF&)}Are the stars somewhere
+Dialogue: 1,0:23:20.38,0:23:24.35,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}Are the stars somewhere
+Dialogue: 0,0:23:24.55,0:23:29.36,Ending-Lyrics,,160,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4340,4385,\1a&HFF&)}Gazing at
+Dialogue: 1,0:23:24.55,0:23:29.36,Ending-Lyrics,,160,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}Gazing at
+Dialogue: 0,0:23:29.89,0:23:33.86,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3500,3545,\1a&HFF&)}The future promised to us?
+Dialogue: 1,0:23:29.89,0:23:33.86,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}The future promised to us?
+Dialogue: 0,0:23:34.10,0:23:38.57,Ending-Lyrics,,65,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4000,4045,\1a&HFF&)}I will not count on
+Dialogue: 1,0:23:34.10,0:23:38.57,Ending-Lyrics,,65,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}I will not count on
+Dialogue: 0,0:23:38.69,0:23:43.84,Ending-Lyrics,,118,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4680,4725,\1a&HFF&)}Good fortune
+Dialogue: 1,0:23:38.69,0:23:43.84,Ending-Lyrics,,118,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}Good fortune
+Dialogue: 0,0:23:44.03,0:23:48.51,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4010,4055,\1a&HFF&)}I am prepared to shoulder
+Dialogue: 1,0:23:44.03,0:23:48.51,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}I am prepared to shoulder
+Dialogue: 0,0:23:48.54,0:23:52.58,Ending-Lyrics,,103,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3570,3615,\1a&HFF&)}The glorious burden
+Dialogue: 1,0:23:48.54,0:23:52.58,Ending-Lyrics,,103,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}The glorious burden
+Dialogue: 0,0:23:52.62,0:23:56.09,Ending-Lyrics,,80,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3000,3045,\1a&HFF&)}in my heart
+Dialogue: 1,0:23:52.62,0:23:56.09,Ending-Lyrics,,80,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}in my heart
+Dialogue: 0,0:23:58.42,0:24:00.86,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(1970,2015,\1a&HFF&)}I'll close off all escape paths
+Dialogue: 1,0:23:58.42,0:24:00.86,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}I'll close off all escape paths
+Dialogue: 0,0:24:00.86,0:24:03.06,Ending-Lyrics,,100,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(1730,1775,\1a&HFF&)}from being myself
+Dialogue: 1,0:24:00.86,0:24:03.06,Ending-Lyrics,,100,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}from being myself
+Dialogue: 0,0:24:03.09,0:24:06.83,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3270,3315,\1a&HFF&)}And go forth, shading my eyes
+Dialogue: 1,0:24:03.09,0:24:06.83,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}And go forth, shading my eyes
+Dialogue: 0,0:24:06.86,0:24:10.50,Ending-Lyrics,,65,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3170,3215,\1a&HFF&)}from ambition
+Dialogue: 1,0:24:06.86,0:24:10.50,Ending-Lyrics,,65,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}from ambition
+Dialogue: 0,0:24:12.77,0:24:17.24,Ending-Lyrics,,75,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4000,4045,\1a&HFF&)}The future promised to us
+Dialogue: 1,0:24:12.77,0:24:17.24,Ending-Lyrics,,75,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}The future promised to us
+Dialogue: 0,0:24:17.27,0:24:21.74,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4000,4045,\1a&HFF&)}Is the tomorrow we will make
+Dialogue: 1,0:24:17.27,0:24:21.74,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}Is the tomorrow we will make
+Dialogue: 0,0:24:22.11,0:24:26.58,Ending-Lyrics,,75,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4000,4045,\1a&HFF&)}The future promised to us
+Dialogue: 1,0:24:22.11,0:24:26.58,Ending-Lyrics,,75,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}The future promised to us
+Dialogue: 0,0:24:26.62,0:24:32.69,Ending-Lyrics,,50,0,18,,{\an1\fad(470,940)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(5130,5175,\1a&HFF&)}Is the tomorrow we will make
+Dialogue: 1,0:24:26.62,0:24:32.69,Ending-Lyrics,,50,0,18,,{\an1\fad(470,940)\bord0\blur0.3\fs40\shad2\4a&HFF&}Is the tomorrow we will make

@@ -1,0 +1,383 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Default-Alt,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H0062291F,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Signs,Quadraat-Bold,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0.1,2,10,10,10,1
+Style: Ending-Lyrics,Corbel,42,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,20,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 10,0:02:03.98,0:02:07.11,Default,,0,0,0,,{\i1}Reich Calendar 483, December:
+Dialogue: 10,0:02:07.11,0:02:11.40,Default,,0,0,0,,{\i1}The cruiser Häßliche Entlein, under the command\N of Commander Reinhard von Müsel,
+Dialogue: 10,0:02:11.40,0:02:15.45,Default,,0,0,0,,{\i1}had accepted a top secret mission\N and invaded Alliance space on its own.
+Dialogue: 10,0:02:15.92,0:02:20.46,Default,,0,0,0,,We have almost no idea which routes\N are in the rebel army's area of influence.
+Dialogue: 10,0:02:20.46,0:02:23.43,Default,,0,0,0,,We only just barely managed
+Dialogue: 10,0:02:23.43,0:02:27.67,Default,,0,0,0,,to gain course data for the vicinity of the Iserlohn and Fezzan corridors.
+Dialogue: 10,0:02:28.29,0:02:31.05,Default,,0,0,0,,There are no ships\N that commonly come and go
+Dialogue: 10,0:02:31.05,0:02:33.26,Default,,0,0,0,,along the courses connecting\N Iserlohn and Fezzan,
+Dialogue: 10,0:02:33.26,0:02:35.67,Default,,0,0,0,,and no inhabitable planets\N in the immediate area.
+Dialogue: 10,0:02:36.26,0:02:39.72,Default,,0,0,0,,There seem to be frontier defense vessels deployed here,
+Dialogue: 10,0:02:39.72,0:02:43.39,Default,,0,0,0,,but their numbers are limited\N in comparison to the vastness of space,
+Dialogue: 10,0:02:43.39,0:02:47.75,Default,,0,0,0,,so the probability of a single cruiser being discovered is quite low.
+Dialogue: 10,0:02:48.46,0:02:51.82,Default,,0,0,0,,The problem is when we approach the Fezzan Corridor.
+Dialogue: 10,0:02:51.82,0:02:54.24,Default,,0,0,0,,Of course, it's not as large\N as the one at Iserlohn,
+Dialogue: 10,0:02:54.24,0:02:57.29,Default,,0,0,0,,but the rebels have a boundary defense force stationed there.
+Dialogue: 10,0:02:57.29,0:02:59.79,Default,,0,0,0,,Is that information from Fezzan?
+Dialogue: 10,0:03:00.91,0:03:02.83,Default,,0,0,0,,It's from the officers stationed on-site.
+Dialogue: 10,0:03:03.41,0:03:06.71,Default,,0,0,0,,The merchants of Fezzan would sell their own parents,
+Dialogue: 10,0:03:06.71,0:03:09.50,Default,,0,0,0,,but navigational data is\N the one thing they'd never sell.
+Dialogue: 10,0:03:15.17,0:03:19.64,Default,,0,0,0,,At any rate, this is information gathered by the on-site officers over the course of years.
+Dialogue: 10,0:03:19.64,0:03:22.01,Default,,0,0,0,,Its credibility should be seen as quite high.
+Dialogue: 10,0:03:25.09,0:03:26.56,Default,,0,0,0,,Even in this operation,
+Dialogue: 10,0:03:26.56,0:03:30.61,Default,,0,0,0,,we're receiving support in the form of information from the on-site officers.
+Dialogue: 10,0:03:31.07,0:03:34.65,Default,,0,0,0,,We'll never get anywhere unless we trust our intelligence.
+Dialogue: 10,0:03:34.65,0:03:38.61,Default,,0,0,0,,We can't trust it blindly, but we need to treat this as a given.
+Dialogue: 10,0:03:39.08,0:03:40.29,Default,,0,0,0,,That's reasonable.
+Dialogue: 10,0:03:40.29,0:03:43.41,Default,,0,0,0,,Remain vigilant while setting the shortest course to Fezzan.
+Dialogue: 10,0:03:43.41,0:03:44.66,Default,,0,0,0,,Maintain this speed.
+Dialogue: 10,0:03:44.66,0:03:45.71,Default,,0,0,0,,Aye, sir!
+Dialogue: 10,0:03:45.71,0:03:47.13,Default,,0,0,0,,Well then, dismissed.
+Dialogue: 10,0:03:50.79,0:03:56.19,Default,,0,0,0,,{\i1}At this point, the Alliance did not realize that the Häßliche Entlein had infiltrated,
+Dialogue: 10,0:03:56.19,0:03:58.71,Default,,0,0,0,,{\i1}so in that way, things were not so difficult.
+Dialogue: 10,0:03:59.49,0:04:01.67,Default,,0,0,0,,{\i1}They encountered a defensive unit once,
+Dialogue: 10,0:04:01.67,0:04:04.43,Default,,0,0,0,,{\i1}but camouflaged themselves with\N a natural body and were overlooked,
+Dialogue: 10,0:04:04.43,0:04:06.90,Default,,0,0,0,,{\i1}and so, a day later than first expected,
+Dialogue: 10,0:04:06.90,0:04:10.83,Default,,0,0,0,,{\i1}advanced into the vicinity\N of the Fezzan Corridor.
+Dialogue: 10,0:04:14.57,0:04:16.71,Default,,0,0,0,,We've arrived at the prescribed coordinates!
+Dialogue: 10,0:04:16.71,0:04:17.88,Default,,0,0,0,,All stop.
+Dialogue: 10,0:04:17.88,0:04:18.99,Default,,0,0,0,,All stop!
+Dialogue: 10,0:04:23.91,0:04:28.62,Default,,0,0,0,,We'll hold here, and wait for communication from the officers stationed on Fezzan.
+Dialogue: 10,0:04:28.62,0:04:31.71,Default,,0,0,0,,They've been observing Herxheimer's movements,
+Dialogue: 10,0:04:31.71,0:04:35.75,Default,,0,0,0,,and will contact us if he departs Fezzan.
+Dialogue: 10,0:04:36.54,0:04:38.42,Default,,0,0,0,,Incoming coded communication!
+Dialogue: 10,0:04:38.42,0:04:40.75,Default,,0,0,0,,Isn't that timing {\i1}too{\i0} convenient?
+Dialogue: 10,0:04:47.79,0:04:49.19,Default,,0,0,0,,This is bad.
+Dialogue: 10,0:04:52.13,0:04:56.15,Default,,0,0,0,,It seems Herxheimer's ship has already departed Fezzan,
+Dialogue: 10,0:04:56.15,0:04:58.19,Default,,0,0,0,,at 0900 hours yesterday.
+Dialogue: 10,0:04:58.90,0:05:00.95,Default,,0,0,0,,They've sent data on the ship.
+Dialogue: 10,0:05:00.95,0:05:03.07,Default,,0,0,0,,There's also a single escort ship.
+Dialogue: 10,0:05:03.07,0:05:06.83,Default,,0,0,0,,Chief Navigator, calculate their current estimated position.
+Dialogue: 10,0:05:06.83,0:05:07.58,Default,,0,0,0,,Sir!
+Dialogue: 10,0:05:11.00,0:05:14.42,Default,,0,0,0,,The calculation will most likely place them as having exited the corridor
+Dialogue: 10,0:05:14.42,0:05:16.83,Default,,0,0,0,,at least three to four hours ago.
+Dialogue: 10,0:05:21.13,0:05:22.79,Default,,0,0,0,,We have an estimated position!
+Dialogue: 10,0:05:25.81,0:05:30.38,Default,,0,0,0,,The loss of a day in order to be overlooked by the enemy certainly hurt.
+Dialogue: 10,0:05:31.50,0:05:32.83,Default,,0,0,0,,What shall we do?
+Dialogue: 10,0:05:34.73,0:05:36.32,Default,,0,0,0,,Pursue them at once.
+Dialogue: 10,0:05:36.32,0:05:40.00,Default,,0,0,0,,We weren't able to pin them down,\N but we can still make it.
+Dialogue: 10,0:05:40.00,0:05:41.67,Default,,0,0,0,,No, we {\i1}will{\i0} make it!
+Dialogue: 10,0:05:41.67,0:05:42.74,Default,,0,0,0,,Aye, sir!
+Dialogue: 10,0:05:51.50,0:05:55.59,Default,,0,0,0,,Still, that communication certainly did come in with good timing.
+Dialogue: 10,0:05:55.59,0:05:58.42,Default,,0,0,0,,They didn't know the time of our arrival,
+Dialogue: 10,0:05:58.42,0:06:02.72,Default,,0,0,0,,so they probably sent a continuous coded message to fixed coordinates.
+Dialogue: 10,0:06:03.22,0:06:06.39,Default,,0,0,0,,FTL communication is highly directional,
+Dialogue: 10,0:06:06.39,0:06:11.06,Default,,0,0,0,,and since it's encoded, they likely judged the risk of its being intercepted to be slight.
+Dialogue: 10,0:06:11.06,0:06:13.50,Default,,0,0,0,,Even so, what shall we do?
+Dialogue: 10,0:06:14.06,0:06:19.98,Default,,0,0,0,,One of the on-site officers should be moving to the vicinity of the corridor exit in a repair ship.
+Dialogue: 10,0:06:19.98,0:06:24.41,Default,,0,0,0,,From there, they'll send transmissions to lend us aid,
+Dialogue: 10,0:06:24.41,0:06:31.20,Default,,0,0,0,,while working out a scheme to prevent other vessels from exiting the corridor.
+Dialogue: 10,0:06:31.20,0:06:34.00,Default,,0,0,0,,That's helpful, but this is quite a dangerous mission.
+Dialogue: 10,0:06:34.92,0:06:38.38,Default,,0,0,0,,No, more than a danger to ourselves,\N it's a political danger.
+Dialogue: 10,0:06:38.38,0:06:42.84,Default,,0,0,0,,On the off chance that Fezzan or\N the rebel forces discover our movements...
+Dialogue: 10,0:06:42.84,0:06:47.58,Default,,0,0,0,,That just goes to show how significant this recovery mission is,
+Dialogue: 10,0:06:47.58,0:06:48.97,Default,,0,0,0,,to risk that sort of danger.
+Dialogue: 10,0:06:57.08,0:06:59.00,Default,,0,0,0,,Can we follow them from their wake?
+Dialogue: 10,0:06:59.40,0:07:02.51,Default,,0,0,0,,I've done a density analysis with the five-dimensional radar,
+Dialogue: 10,0:07:02.51,0:07:07.41,Default,,0,0,0,,but it's estimated that eighteen ships exited the corridor in the specified time period.
+Dialogue: 10,0:07:07.91,0:07:10.99,Default,,0,0,0,,Eliminate any ships that were sailing independently.
+Dialogue: 10,0:07:13.87,0:07:16.23,Default,,0,0,0,,That leaves six groups, and thirteen ships.
+Dialogue: 10,0:07:16.54,0:07:18.54,Default,,0,0,0,,Which of those were moving as three ships?
+Dialogue: 10,0:07:18.54,0:07:20.04,Default,,0,0,0,,That's this one.
+Dialogue: 10,0:07:20.04,0:07:21.84,Default,,0,0,0,,All right, eliminate that one as well.
+Dialogue: 10,0:07:23.05,0:07:25.26,Default,,0,0,0,,That leaves five groups, and ten ships.
+Dialogue: 10,0:07:28.14,0:07:30.26,Default,,0,0,0,,XO, which do you think it is?
+Dialogue: 10,0:07:30.93,0:07:34.18,Default,,0,0,0,,Wouldn't it be the slowest moving ship?
+Dialogue: 10,0:07:34.52,0:07:35.52,Default,,0,0,0,,Your reasoning?
+Dialogue: 10,0:07:35.85,0:07:40.02,Default,,0,0,0,,The ships other than our target\N should be assumed to be merchant ships.
+Dialogue: 10,0:07:40.02,0:07:43.03,Default,,0,0,0,,They'd be carrying goods,
+Dialogue: 10,0:07:43.03,0:07:46.24,Default,,0,0,0,,so they would sail the shortest distance\N with maximum efficiency.
+Dialogue: 10,0:07:46.24,0:07:50.57,Default,,0,0,0,,Meanwhile, Herxheimer should have no need to hurry.
+Dialogue: 10,0:07:50.57,0:07:52.71,Default,,0,0,0,,No, that's not so!
+Dialogue: 10,0:07:52.71,0:07:54.95,Default,,0,0,0,,They're defectors!
+Dialogue: 10,0:07:54.95,0:07:57.38,Default,,0,0,0,,They'd want to reach\N the Alliance government—
+Dialogue: 10,0:07:57.92,0:07:59.75,Default,,0,0,0,,Sorry, I mean...
+Dialogue: 10,0:08:00.92,0:08:04.34,Default,,0,0,0,,the rebel ringleaders for safety as soon as they could, right?
+Dialogue: 10,0:08:04.34,0:08:07.34,Default,,0,0,0,,We should suspect the fastest ship.
+Dialogue: 10,0:08:07.34,0:08:09.34,Default,,0,0,0,,What do you think, Sublieutenant Kircheis?
+Dialogue: 10,0:08:09.89,0:08:11.85,Default,,0,0,0,,I'm of the same opinion\N as the executive officer.
+Dialogue: 10,0:08:11.85,0:08:16.77,Default,,0,0,0,,They likely decided that their safety was assured\N once they slipped out of the corridor.
+Dialogue: 10,0:08:16.77,0:08:21.27,Default,,0,0,0,,In which case, in reaction to their having hurried to get to Fezzan,
+Dialogue: 10,0:08:21.27,0:08:23.98,Default,,0,0,0,,they'd probably decide to travel slowly.
+Dialogue: 10,0:08:24.94,0:08:26.49,Default,,0,0,0,,I'm in agreement, as well.
+Dialogue: 10,0:08:26.49,0:08:27.95,Default,,0,0,0,,Captain!
+Dialogue: 10,0:08:28.28,0:08:30.91,Default,,0,0,0,,Herxheimer is a pompous man.
+Dialogue: 10,0:08:30.91,0:08:35.75,Default,,0,0,0,,If that man fled into\N the Fezzan Corridor in a panic,
+Dialogue: 10,0:08:35.75,0:08:38.96,Default,,0,0,0,,he'd surely try to mend his appearance when he exited.
+Dialogue: 10,0:08:39.50,0:08:41.47,Default,,0,0,0,,He'd put on as many airs as possible
+Dialogue: 10,0:08:41.47,0:08:46.11,Default,,0,0,0,,to elevate the value of his present to the so-called "Alliance government,"
+Dialogue: 10,0:08:46.11,0:08:48.39,Default,,0,0,0,,so that he could sell himself\N highly as a defector.
+Dialogue: 10,0:08:49.67,0:08:52.47,Default,,0,0,0,,Our target is the slowest of these ships!
+Dialogue: 10,0:08:52.92,0:08:54.58,Default,,0,0,0,,Follow this ship at full speed!
+Dialogue: 10,0:08:54.58,0:08:55.43,Default,,0,0,0,,Aye!
+Dialogue: 10,0:09:01.23,0:09:02.94,Default,,0,0,0,,Ship detected ahead!
+Dialogue: 10,0:09:03.44,0:09:05.27,Default,,0,0,0,,It isn't our target ship.
+Dialogue: 10,0:09:05.27,0:09:09.78,Default,,0,0,0,,It seems to be a tanker-type merchant ship sailing in the direction of Fezzan.
+Dialogue: 10,0:09:10.15,0:09:11.70,Default,,0,0,0,,This is bad.
+Dialogue: 10,0:09:11.70,0:09:14.99,Default,,0,0,0,,If they realize we're here and issue a report...
+Dialogue: 10,0:09:14.99,0:09:16.04,Default,,0,0,0,,We'll bypass them.
+Dialogue: 10,0:09:16.04,0:09:18.37,Default,,0,0,0,,Use our radar cloaking device,
+Dialogue: 10,0:09:18.37,0:09:22.38,Default,,0,0,0,,and change course to skirt around their radar range, just to be safe.
+Dialogue: 10,0:09:22.88,0:09:26.38,Default,,0,0,0,,But that will delay us in overtaking our target,
+Dialogue: 10,0:09:26.38,0:09:30.30,Default,,0,0,0,,and in exchange drag us farther into rebel territory!
+Dialogue: 10,0:09:30.30,0:09:31.42,Default,,0,0,0,,There's no helping it.
+Dialogue: 10,0:09:31.42,0:09:34.93,Default,,0,0,0,,But we don't have a corridor map\N for what lies ahead.
+Dialogue: 10,0:09:34.93,0:09:36.22,Default,,0,0,0,,If we go too deep—
+Dialogue: 10,0:09:36.22,0:09:37.14,Default,,0,0,0,,Be quiet!
+Dialogue: 10,0:09:38.81,0:09:44.92,Default,,0,0,0,,Were you not just saying how vital a mission this was despite the risk?
+Dialogue: 10,0:09:44.92,0:09:48.32,Default,,0,0,0,,And you were not supposed to open your mouth in regards to this operation.
+Dialogue: 10,0:09:48.32,0:09:49.28,Default,,0,0,0,,Did you forget?!
+Dialogue: 10,0:09:58.29,0:10:01.21,Default,,0,0,0,,Captain, we've been\N intercepting communications,
+Dialogue: 10,0:10:01.21,0:10:04.50,Default,,0,0,0,,and it seems there's an inhabited planet\N further ahead on this course.
+Dialogue: 10,0:10:04.50,0:10:05.96,Default,,0,0,0,,How far is it?
+Dialogue: 10,0:10:05.96,0:10:07.88,Default,,0,0,0,,I don't know precisely, but...
+Dialogue: 10,0:10:07.88,0:10:10.13,Default,,0,0,0,,From the time lag\N of the standard radio waves,
+Dialogue: 10,0:10:10.13,0:10:13.29,Default,,0,0,0,,it's certainly within a day's travel\N at cruising speed.
+Dialogue: 10,0:10:13.88,0:10:15.58,Default,,0,0,0,,Time to our target?
+Dialogue: 10,0:10:16.26,0:10:17.18,Default,,0,0,0,,Around three hours!
+Dialogue: 10,0:10:19.68,0:10:24.31,Default,,0,0,0,,If it's an inhabited planet, there should be a defense fleet stationed there.
+Dialogue: 10,0:10:24.31,0:10:26.56,Default,,0,0,0,,If we capture them\N right outside of the patrol nets,
+Dialogue: 10,0:10:26.56,0:10:29.36,Default,,0,0,0,,we'd be cutting things\N awfully close, wouldn't we?
+Dialogue: 10,0:10:31.28,0:10:35.24,Default,,0,0,0,,And if we come in contact with our target,\N they'll send out a mayday signal.
+Dialogue: 10,0:10:35.24,0:10:41.50,Default,,0,0,0,,If we don't prevent that, the enemy will learn of our presence at that moment.
+Dialogue: 10,0:10:41.50,0:10:46.42,Default,,0,0,0,,That will be troublesome, if an enemy defense fleet is located nearby.
+Dialogue: 10,0:10:51.96,0:10:54.17,Default,,0,0,0,,XO, prepare our fighters.
+Dialogue: 10,0:10:54.17,0:10:55.30,Default,,0,0,0,,Understood!
+Dialogue: 10,0:10:55.30,0:10:56.09,Default,,0,0,0,,But...
+Dialogue: 10,0:10:56.58,0:10:57.80,Default,,0,0,0,,We'll launch a surprise attack.
+Dialogue: 10,0:10:59.92,0:11:01.75,Default,,0,0,0,,While jamming them with our fighters,
+Dialogue: 10,0:11:01.75,0:11:05.73,Default,,0,0,0,,we'll first pinpoint and destroy the comms equipment and gun-ports on the enemy ship.
+Dialogue: 10,0:11:05.73,0:11:09.02,Default,,0,0,0,,At the same time we will sink the armed escort ship with our vessel,
+Dialogue: 10,0:11:09.02,0:11:12.19,Default,,0,0,0,,and then pull up alongside the target and send in our troops,
+Dialogue: 10,0:11:12.19,0:11:16.11,Default,,0,0,0,,where they will seize control of the ship via hand-to-hand combat.
+Dialogue: 10,0:11:16.11,0:11:21.24,Default,,0,0,0,,Following that, we will withdraw from this sector\N before the enemy defensive fleet arrives.
+Dialogue: 10,0:11:21.92,0:11:23.42,Default,,0,0,0,,Aye, sir!
+Dialogue: 10,0:11:25.12,0:11:26.92,Default,,0,0,0,,Sublieutenant Kircheis.
+Dialogue: 10,0:11:26.92,0:11:29.05,Default,,0,0,0,,Take command of the boarding party.
+Dialogue: 10,0:11:29.05,0:11:30.96,Default,,0,0,0,,Seize control of the ship,
+Dialogue: 10,0:11:30.96,0:11:35.55,Default,,0,0,0,,take custody of Herxheimer, and secure the target item.
+Dialogue: 10,0:11:35.55,0:11:36.34,Default,,0,0,0,,Sir!
+Dialogue: 10,0:11:36.34,0:11:38.64,Default,,0,0,0,,This match will be decided\N in the time allotted.
+Dialogue: 10,0:11:38.64,0:11:40.68,Default,,0,0,0,,Everyone, make certain of your instructions!
+Dialogue: 10,0:11:40.68,0:11:41.60,Default,,0,0,0,,Sir!
+Dialogue: 10,0:11:48.33,0:11:51.19,Default,,0,0,0,,Ship sighted! It's definitely our target!
+Dialogue: 10,0:11:51.52,0:11:52.94,Default,,0,0,0,,Maximum speed!
+Dialogue: 10,0:11:52.94,0:11:54.36,Default,,0,0,0,,Maximum output on our jamming!
+Dialogue: 10,0:11:54.74,0:11:56.00,Default,,0,0,0,,Launch the Walküren!
+Dialogue: 10,0:11:56.00,0:11:58.57,Default,,0,0,0,,Each fighter is to start jamming as soon as they leave the ship!
+Dialogue: 10,0:12:25.31,0:12:27.85,Default,,0,0,0,,Primary attack targets, destroyed!
+Dialogue: 10,0:12:27.85,0:12:28.69,Default,,0,0,0,,Excellent!
+Dialogue: 10,0:12:28.69,0:12:29.99,Default,,0,0,0,,The escort vessel is coming about!
+Dialogue: 10,0:12:33.65,0:12:35.07,Default,,0,0,0,,Main guns: Open fire!
+Dialogue: 10,0:12:40.18,0:12:41.46,Default,,0,0,0,,Escort vessel sunk!
+Dialogue: 10,0:12:41.46,0:12:43.83,Default,,0,0,0,,Good, steady as she goes.
+Dialogue: 10,0:13:07.46,0:13:08.27,Default,,0,0,0,,Breach!
+Dialogue: 10,0:13:13.65,0:13:14.88,Default,,0,0,0,,They've broken in.
+Dialogue: 10,0:13:16.33,0:13:18.00,Default,,0,0,0,,Keep an eye on our perimeter.
+Dialogue: 10,0:13:18.00,0:13:20.24,Default,,0,0,0,,Even with jamming and blocking their communications,
+Dialogue: 10,0:13:20.24,0:13:23.78,Default,,0,0,0,,the enemy may have seen the explosion\N of that escort ship just now.
+Dialogue: 10,0:13:24.41,0:13:26.83,Default,,0,0,0,,We can't use our own radar though.
+Dialogue: 10,0:13:27.46,0:13:30.16,Default,,0,0,0,,Deploy our Walküren and have them search for the enemy.
+Dialogue: 10,0:13:30.16,0:13:31.13,Default,,0,0,0,,Sir!
+Dialogue: 10,0:13:31.13,0:13:32.67,Default,,0,0,0,,Ready a flash signal!
+Dialogue: 10,0:13:53.54,0:13:54.98,Default,,0,0,0,,Where is the count?!
+Dialogue: 10,0:13:55.31,0:13:57.57,Default,,0,0,0,,In the suite on the top deck.
+Dialogue: 10,0:13:59.26,0:14:01.70,Default,,0,0,0,,2nd Squad: Head to the engine room!
+Dialogue: 10,0:14:01.70,0:14:03.36,Default,,0,0,0,,3rd Squad: Check the ship's hold!
+Dialogue: 10,0:14:04.03,0:14:05.82,Default,,0,0,0,,Everyone else, continue on!
+Dialogue: 10,0:14:12.50,0:14:14.00,Default,,0,0,0,,4th Squad: To the bridge!
+Dialogue: 10,0:14:14.58,0:14:16.77,Default,,0,0,0,,Everyone else, look for Herxheimer!
+Dialogue: 10,0:14:43.90,0:14:45.17,Default,,0,0,0,,Don't move!
+Dialogue: 10,0:14:48.16,0:14:50.92,Default,,0,0,0,,Hands behind your heads,\N get up nice and slow!
+Dialogue: 10,0:14:53.96,0:14:56.71,Default,,0,0,0,,We've successfully taken the bridge and engine room,
+Dialogue: 10,0:14:56.71,0:14:58.50,Default,,0,0,0,,and seized control of the ship.
+Dialogue: 10,0:14:59.67,0:15:03.17,Default,,0,0,0,,We've also discovered cargo that seems to be the target item in the ship's hold,
+Dialogue: 10,0:15:03.17,0:15:05.05,Default,,0,0,0,,and are hurrying to confirm that.
+Dialogue: 10,0:15:05.05,0:15:06.39,Default,,0,0,0,,What of Herxheimer?
+Dialogue: 10,0:15:06.88,0:15:08.47,Default,,0,0,0,,We're still searching for him.
+Dialogue: 10,0:15:10.17,0:15:11.52,Default,,0,0,0,,Captain.
+Dialogue: 10,0:15:11.85,0:15:16.40,Default,,0,0,0,,I wish to transfer to the other ship\N so I can confirm the cargo.
+Dialogue: 10,0:15:19.44,0:15:20.27,Default,,0,0,0,,Very well.
+Dialogue: 10,0:15:20.80,0:15:21.69,Default,,0,0,0,,Sir!
+Dialogue: 10,0:15:38.79,0:15:39.59,Default,,0,0,0,,Search it.
+Dialogue: 10,0:15:46.71,0:15:48.80,Default,,0,0,0,,Use the infrared detector.
+Dialogue: 10,0:15:48.80,0:15:51.31,Default,,0,0,0,,There may be a hidden door, or something of the sort.
+Dialogue: 10,0:15:51.31,0:15:53.64,Default,,0,0,0,,Investigate the walls thoroughly, as well.
+Dialogue: 10,0:15:52.58,0:15:53.63,Default-Alt,,0,0,0,,Sir!
+Dialogue: 10,0:15:58.56,0:16:01.11,Default,,0,0,0,,According to the flash signal from Walküre 6,
+Dialogue: 10,0:16:01.11,0:16:04.32,Default,,0,0,0,,there's an enemy defense unit approaching from eleven o'clock!
+Dialogue: 10,0:16:04.67,0:16:06.00,Default,,0,0,0,,So, they've come?
+Dialogue: 10,0:16:06.00,0:16:06.70,Default,,0,0,0,,Captain!
+Dialogue: 10,0:16:07.40,0:16:10.00,Default,,0,0,0,,Can the other ship sail as well?
+Dialogue: 10,0:16:10.00,0:16:11.23,Default,,0,0,0,,Yes!
+Dialogue: 10,0:16:11.23,0:16:13.24,Default,,0,0,0,,All right, then lift radio silence.
+Dialogue: 10,0:16:13.70,0:16:15.54,Default,,0,0,0,,Recall all the Walküren.
+Dialogue: 10,0:16:15.54,0:16:18.29,Default,,0,0,0,,Cut the anchors and have the other ship sail on its own.
+Dialogue: 10,0:16:24.92,0:16:25.55,Default,,0,0,0,,Sublieutenant!
+Dialogue: 10,0:16:46.54,0:16:47.71,Default,,0,0,0,,Hey!
+Dialogue: 10,0:16:49.28,0:16:50.50,Default,,0,0,0,,Together now!
+Dialogue: 10,0:17:07.42,0:17:09.68,Default,,0,0,0,,Looks like it underwent decompression.
+Dialogue: 10,0:17:09.68,0:17:12.67,Default,,0,0,0,,It was probably an airlock originally,\N wouldn't you say?
+Dialogue: 10,0:17:12.67,0:17:13.22,Default,,0,0,0,,Let's go.
+Dialogue: 10,0:17:17.77,0:17:21.88,Default,,0,0,0,,Several ships confirmed on radar, approaching from eleven o'clock!
+Dialogue: 10,0:17:21.88,0:17:24.52,Default,,0,0,0,,I believe it's the enemy patrol unit\N that was reported!
+Dialogue: 10,0:17:24.88,0:17:26.32,Default,,0,0,0,,Hurry with the preparations to withdraw.
+Dialogue: 10,0:17:34.83,0:17:36.95,Default,,0,0,0,,{\i1}They weren't ejected?
+Dialogue: 10,0:17:42.71,0:17:43.88,Default,,0,0,0,,What is it?
+Dialogue: 10,0:17:43.88,0:17:45.17,Default,,0,0,0,,He's dead.
+Dialogue: 10,0:17:50.88,0:17:53.09,Default,,0,0,0,,{\i1}Did they fail during the decompression?
+Dialogue: 10,0:17:53.54,0:17:56.04,Default,,0,0,0,,{\i1}In such a rush to escape, that...
+Dialogue: 10,0:17:59.35,0:18:00.58,Default,,0,0,0,,This one's alive!
+Dialogue: 10,0:18:01.48,0:18:02.98,Default,,0,0,0,,This pod is all right!
+Dialogue: 10,0:18:10.79,0:18:12.20,Default,,0,0,0,,Th-This is...
+Dialogue: 10,0:18:12.67,0:18:14.36,Default,,0,0,0,,Enemy ships, still approaching!
+Dialogue: 10,0:18:16.83,0:18:18.29,Default,,0,0,0,,Preparations are complete.
+Dialogue: 10,0:18:18.29,0:18:19.20,Default,,0,0,0,,Come about!
+Dialogue: 10,0:18:28.13,0:18:30.09,Default,,0,0,0,,Herxheimer is dead?
+Dialogue: 10,0:18:30.63,0:18:32.76,Default,,0,0,0,,He tried to flee in an escape pod,
+Dialogue: 10,0:18:32.76,0:18:34.76,Default,,0,0,0,,but it seems there was\N a decompression accident.
+Dialogue: 10,0:18:37.75,0:18:40.27,Default,,0,0,0,,This result leaves\N a bad aftertaste, doesn't it?
+Dialogue: 10,0:18:40.27,0:18:42.85,Default,,0,0,0,,It's still too early to comment\N on the end result.
+Dialogue: 10,0:18:42.85,0:18:45.13,Default,,0,0,0,,Our troubles have only just begun.
+Dialogue: 10,0:18:45.13,0:18:47.27,Default,,0,0,0,,The return trip shall be more difficult than the journey here. {往路より復路が難しい}
+Dialogue: 10,0:18:48.61,0:18:52.44,Default,,0,0,0,,Up until now, the enemy wasn't aware of our presence,
+Dialogue: 10,0:18:52.44,0:18:57.03,Default,,0,0,0,,but now they're pursuing us, and they may even arrange an ambush.
+Dialogue: 10,0:18:57.03,0:18:58.70,Default,,0,0,0,,That's correct.
+Dialogue: 10,0:18:58.70,0:18:59.49,Default,,0,0,0,,What of the enemy?
+Dialogue: 10,0:19:00.04,0:19:01.50,Default,,0,0,0,,Still closing on us.
+Dialogue: 10,0:19:01.87,0:19:04.12,Default,,0,0,0,,Withdraw at flank speed.
+Dialogue: 10,0:19:04.12,0:19:08.96,Default,,0,0,0,,I want us out of this sector before\N the enemy figures out what's going on.
+Dialogue: 10,0:19:08.96,0:19:10.92,Default,,0,0,0,,Can the other ship keep up with us?
+Dialogue: 10,0:19:11.34,0:19:13.30,Default,,0,0,0,,It should be fine,
+Dialogue: 10,0:19:13.30,0:19:16.30,Default,,0,0,0,,but we destroyed the communications and weaponry,
+Dialogue: 10,0:19:16.30,0:19:18.52,Default,,0,0,0,,so we shouldn't expect flawless sailing.
+Dialogue: 10,0:19:18.52,0:19:23.39,Default,,0,0,0,,If need be, we can retrieve the cargo in question and take the crew aboard.
+Dialogue: 10,0:19:23.92,0:19:25.25,Default,,0,0,0,,That's impossible for now.
+Dialogue: 10,0:19:25.25,0:19:28.11,Default,,0,0,0,,Let's pull away from the enemy temporarily and think it over.
+Dialogue: 10,0:19:28.11,0:19:31.82,Default,,0,0,0,,Sublieutenant Kircheis will take command of the other ship for the time being.
+Dialogue: 10,0:19:33.65,0:19:35.61,Default,,0,0,0,,What, do you disapprove?
+Dialogue: 10,0:19:36.36,0:19:37.63,Default,,0,0,0,,No, I...
+Dialogue: 10,0:19:38.25,0:19:42.29,Default,,0,0,0,,It's just that Lt. Commander Wendring\N is on the other ship.
+Dialogue: 10,0:19:45.04,0:19:48.88,Default,,0,0,0,,The lieutenant commander shall devote his attention to confirming the target item.
+Dialogue: 10,0:19:48.88,0:19:51.75,Default,,0,0,0,,Carrying out that work seems like it will be difficult, after all.
+Dialogue: 10,0:19:52.38,0:19:55.54,Default,,0,0,0,,If you disapprove of this, then tell me so.
+Dialogue: 10,0:19:56.00,0:19:56.51,Default,,0,0,0,,Aye, sir!
+Dialogue: 10,0:19:57.58,0:20:02.39,Default,,0,0,0,,{\i1}The Alliance defensive unit had rushed to the scene to investigate the explosion,
+Dialogue: 10,0:20:02.39,0:20:06.52,Default,,0,0,0,,{\i1}but at this time, they would not imagine that an Imperial ship had infiltrated.
+Dialogue: 10,0:20:06.92,0:20:11.06,Default,,0,0,0,,{\i1}They would arrive at the scene and investigate the wreckage of the destroyed escort ship.
+Dialogue: 10,0:20:11.06,0:20:14.53,Default,,0,0,0,,{\i1}By analyzing the circumstances, they would know that there was an attack.
+Dialogue: 10,0:20:15.24,0:20:19.53,Default,,0,0,0,,{\i1}At first, they would think it the work of space pirates or something to that effect.
+Dialogue: 10,0:20:19.53,0:20:21.95,Default,,0,0,0,,{\i1}Only after analyzing\N the debris and such in detail
+Dialogue: 10,0:20:21.95,0:20:25.45,Default,,0,0,0,,{\i1}would they finally sense\N the presence of an Imperial vessel.
+Dialogue: 10,0:20:25.45,0:20:27.83,Default,,0,0,0,,{\i1}However, there was still time until that would happen.
+Dialogue: 10,0:20:27.83,0:20:30.42,Default,,0,0,0,,{\i1}And in that time, he wished to gain at least a little distance.
+Dialogue: 10,0:20:30.42,0:20:32.83,Default,,0,0,0,,{\i1}Those were Reinhard's thoughts.
+Dialogue: 10,0:20:34.22,0:20:36.92,Default,,0,0,0,,{\i1}And those predictions were realized.
+Dialogue: 10,0:20:36.92,0:20:39.75,Default,,0,0,0,,{\i1}While the Alliance ships came running and stopped at the scene,
+Dialogue: 10,0:20:39.75,0:20:43.16,Default,,0,0,0,,{\i1}Reinhard succeeded in pulling away from the range of their sensors.
+Dialogue: 10,0:20:43.16,0:20:46.10,Default,,0,0,0,,{\i1}From the course data taken from Herxheimer's ship,
+Dialogue: 10,0:20:46.10,0:20:49.97,Default,,0,0,0,,{\i1}they found a group of comets thought to have resulted from one massive comet breaking apart,
+Dialogue: 10,0:20:49.97,0:20:53.19,Default,,0,0,0,,{\i1}and there they hid themselves and took temporary refuge.
+Dialogue: 10,0:21:04.37,0:21:05.79,Default,,0,0,0,,How is it?
+Dialogue: 10,0:21:05.79,0:21:07.41,Default,,0,0,0,,This is definitely it.
+Dialogue: 10,0:21:07.41,0:21:09.08,Default,,0,0,0,,However, there's an issue.
+Dialogue: 10,0:21:10.71,0:21:13.42,Default,,0,0,0,,We can produce the Seffle particles\N themselves just fine,
+Dialogue: 10,0:21:13.42,0:21:17.21,Default,,0,0,0,,but I can't access the crucial directional control program.
+Dialogue: 10,0:21:17.67,0:21:19.26,Default,,0,0,0,,Is it protected?
+Dialogue: 10,0:21:19.26,0:21:22.22,Default,,0,0,0,,Right, and the access code\N has been overwritten.
+Dialogue: 10,0:21:22.51,0:21:28.23,Default,,0,0,0,,Still, can't we simply take the time to have it analyzed once we take it back to the homeland?
+Dialogue: 10,0:21:28.56,0:21:33.15,Default,,0,0,0,,W-Well, that's true,\N but time is precious, isn't it?
+Dialogue: 10,0:21:33.15,0:21:37.53,Default,,0,0,0,,If Herxheimer were alive,\N then he'd of course know the code.
+Dialogue: 10,0:21:38.28,0:21:43.11,Default,,0,0,0,,Even if we couldn't secure him, if we could've at least gotten the keyword...
+Dialogue: 10,0:21:43.11,0:21:46.63,Default,,0,0,0,,Right, isn't there anyone else\N who might know it?
+Dialogue: 10,0:21:46.63,0:21:48.12,Default,,0,0,0,,Like the captain of the ship\N or something?
+Dialogue: 10,0:21:50.00,0:21:54.17,Default,,0,0,0,,It seems that the captain and the crew below him were simply chartered.
+Dialogue: 10,0:21:54.17,0:21:56.13,Default,,0,0,0,,What about Herxheimer's family?
+Dialogue: 10,0:21:56.55,0:21:58.75,Default,,0,0,0,,There's one left alive, but...
+Dialogue: 10,0:21:58.75,0:21:59.55,Default,,0,0,0,,Show me to them!
+Dialogue: 10,0:22:00.34,0:22:01.76,Default,,0,0,0,,I think it will be pointless.
+Dialogue: 10,0:22:02.80,0:22:04.97,Default,,0,0,0,,I'll decide whether it is or not.
+Dialogue: 10,0:22:18.02,0:22:18.63,Default,,0,0,0,,How is she?
+Dialogue: 10,0:22:18.63,0:22:19.86,Default,,0,0,0,,Still sleeping.
+Dialogue: 10,0:22:19.86,0:22:21.61,Default,,0,0,0,,What's the meaning of this?
+Dialogue: 10,0:22:21.61,0:22:23.15,Default,,0,0,0,,Why is there only one guard?
+Dialogue: 10,0:22:23.15,0:22:24.46,Default,,0,0,0,,Are we that shorthanded?
+Dialogue: 10,0:22:33.96,0:22:35.63,Default,,0,0,0,,Th-This is...
+Dialogue: 10,0:22:36.33,0:22:40.92,Default,,0,0,0,,Right, Ms. Margareta of\N Count Herxheimer's household,
+Dialogue: 10,0:22:40.92,0:22:43.38,Default,,0,0,0,,and its only survivor.
+Dialogue: 10,0:22:43.38,0:22:44.63,Default,,0,0,0,,She's a child, isn't she?!
+Dialogue: 10,0:22:47.47,0:22:49.64,Default,,0,0,0,,Who's there?!
+Dialogue: 10,0:22:50.13,0:22:52.86,Default,,0,0,0,,{\i1}Just as Reinhard had predicted,
+Dialogue: 10,0:22:52.86,0:22:55.31,Default,,0,0,0,,{\i1}the return trip was more difficult than the journey there.
+Dialogue: 10,0:22:56.26,0:22:59.56,Default,,0,0,0,,{\i1}And a problem no one had predicted
+Dialogue: 10,0:22:59.56,0:23:01.75,Default,,0,0,0,,{\i1}lay on the path ahead of them.
+Dialogue: 10,0:25:07.28,0:25:11.03,Default,,0,0,0,,While still unable to gain the access code from the survivor Margareta,
+Dialogue: 10,0:25:11.03,0:25:13.99,Default,,0,0,0,,the time comes for\N the Häßliche Entlein to return.
+Dialogue: 10,0:25:13.99,0:25:18.45,Default,,0,0,0,,The Alliance forces learn of their presence, and the pursuit begins.
+Dialogue: 10,0:25:19.37,0:25:22.79,Default,,0,0,0,,Furthermore, their route\N to Iserlohn is blocked.
+Dialogue: 10,0:25:24.07,0:25:26.46,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes Gaiden:
+Dialogue: 10,0:25:26.46,0:25:29.51,Default,,0,0,0,,The Retriever, Kapitel III.
+Dialogue: 10,0:25:29.51,0:25:33.33,Default,,0,0,0,,The path toward ambition\N is opened by your own hand.
+Dialogue: 0,0:00:22.54,0:00:28.97,Signs,,0,0,0,,{\pos(670,660)\fad(1000,1460)\blur0.5\fs36\bord2.2\c&H000000&\1a&HFF&\t(955,1000,\1a&H00&)\t(4970,5015,\1a&HFF&)}Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:00:22.54,0:00:28.97,Signs,,0,0,0,,{\pos(670,660)\fad(1000,1460)\blur0.5\fs36\bord0\shad0.1\4a&HFF&}Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:01:52.60,0:02:02.57,Signs,,0,0,0,,{\pos(478,505)\fad(2000,1430)\fnTheano Didot\bord0\fsp1.5\fs55\blur0.5\shad1}The Retriever
+Dialogue: 0,0:22:59.86,0:23:04.37,Signs,,0,0,0,,{\blur0.7\pos(544,586)\fad(500,500)\fnArial\fscy170\bord2.5\b0\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(4010,4055,\1a&HFF&)}To be continued next time.
+Dialogue: 1,0:22:59.86,0:23:04.37,Signs,,0,0,0,,{\blur0.7\pos(544,586)\fad(500,500)\fnArial\fscy170\bord0\b0\c&HD9DBDB&\shad0.1\4a&HFF&}To be continued next time.
+Dialogue: 0,0:25:05.48,0:25:10.49,Signs,,0,0,0,,{\pos(483,320)\bord4\blur0.6\fnAlexandria\fs76\b1\c&H000000&}NEXT EPISODE
+Dialogue: 1,0:25:05.48,0:25:10.49,Signs,,0,0,0,,{\pos(483,320)\bord0\c&HEFEFF0&\blur0.6\fnAlexandria\fs76\b1\shad0.1\4a&HFF&}NEXT EPISODE
+Dialogue: 0,0:25:25.51,0:25:35.51,Signs,,0,0,0,,{\pos(490,240)\blur0.7\bord3\c&H000000&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:25:25.51,0:25:35.51,Signs,,0,0,0,,{\pos(490,240)\blur0.7\bord0\c&HDFDFE0&\shad0.1\4a&HFF&}Next Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:25:25.51,0:25:35.51,Signs,,0,0,0,,{\blur0.7\pos(470,530)\bord3\fs42\c&H000000&}The Retriever, Kapitel III
+Dialogue: 1,0:25:25.51,0:25:35.51,Signs,,0,0,0,,{\blur0.7\pos(470,530)\bord0\c&HE0DFE0&\fs42\shad0.1\4a&HFF&}The Retriever, Kapitel III
+Dialogue: 0,0:23:19.88,0:23:23.84,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3500,3545,\1a&HFF&)}Are the stars somewhere
+Dialogue: 1,0:23:19.88,0:23:23.84,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}Are the stars somewhere
+Dialogue: 0,0:23:24.05,0:23:28.85,Ending-Lyrics,,160,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4340,4385,\1a&HFF&)}Gazing at
+Dialogue: 1,0:23:24.05,0:23:28.85,Ending-Lyrics,,160,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}Gazing at
+Dialogue: 0,0:23:29.39,0:23:33.35,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3500,3545,\1a&HFF&)}The future promised to us?
+Dialogue: 1,0:23:29.39,0:23:33.35,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}The future promised to us?
+Dialogue: 0,0:23:33.60,0:23:38.06,Ending-Lyrics,,65,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4000,4045,\1a&HFF&)}I will not count on
+Dialogue: 1,0:23:33.60,0:23:38.06,Ending-Lyrics,,65,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}I will not count on
+Dialogue: 0,0:23:38.19,0:23:43.36,Ending-Lyrics,,118,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4680,4725,\1a&HFF&)}Good fortune
+Dialogue: 1,0:23:38.19,0:23:43.36,Ending-Lyrics,,118,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}Good fortune
+Dialogue: 0,0:23:43.53,0:23:47.99,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4010,4055,\1a&HFF&)}I am prepared to shoulder
+Dialogue: 1,0:23:43.53,0:23:47.99,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}I am prepared to shoulder
+Dialogue: 0,0:23:48.03,0:23:52.08,Ending-Lyrics,,103,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3570,3615,\1a&HFF&)}The glorious burden
+Dialogue: 1,0:23:48.03,0:23:52.08,Ending-Lyrics,,103,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}The glorious burden
+Dialogue: 0,0:23:52.12,0:23:55.58,Ending-Lyrics,,80,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3000,3045,\1a&HFF&)}in my heart
+Dialogue: 1,0:23:52.12,0:23:55.58,Ending-Lyrics,,80,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}in my heart
+Dialogue: 0,0:23:57.92,0:24:00.38,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(1970,2015,\1a&HFF&)}I'll close off all escape paths
+Dialogue: 1,0:23:57.92,0:24:00.38,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}I'll close off all escape paths
+Dialogue: 0,0:24:00.38,0:24:02.55,Ending-Lyrics,,100,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(1730,1775,\1a&HFF&)}from being myself
+Dialogue: 1,0:24:00.38,0:24:02.55,Ending-Lyrics,,100,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}from being myself
+Dialogue: 0,0:24:02.59,0:24:06.34,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3270,3315,\1a&HFF&)}And go forth, shading my eyes
+Dialogue: 1,0:24:02.59,0:24:06.34,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}And go forth, shading my eyes
+Dialogue: 0,0:24:06.34,0:24:10.01,Ending-Lyrics,,65,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(3170,3215,\1a&HFF&)}from ambition
+Dialogue: 1,0:24:06.34,0:24:10.01,Ending-Lyrics,,65,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}from ambition
+Dialogue: 0,0:24:12.26,0:24:16.73,Ending-Lyrics,,75,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4000,4045,\1a&HFF&)}The future promised to us
+Dialogue: 1,0:24:12.26,0:24:16.73,Ending-Lyrics,,75,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}The future promised to us
+Dialogue: 0,0:24:16.77,0:24:21.23,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4000,4045,\1a&HFF&)}Is the tomorrow we will make
+Dialogue: 1,0:24:16.77,0:24:21.23,Ending-Lyrics,,50,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}Is the tomorrow we will make
+Dialogue: 0,0:24:21.61,0:24:26.07,Ending-Lyrics,,75,0,18,,{\an1\fad(470,470)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4000,4045,\1a&HFF&)}The future promised to us
+Dialogue: 1,0:24:21.61,0:24:26.07,Ending-Lyrics,,75,0,18,,{\an1\fad(470,470)\bord0\blur0.3\fs40\shad2\4a&HFF&}The future promised to us
+Dialogue: 0,0:24:26.11,0:24:32.20,Ending-Lyrics,,50,0,18,,{\an1\fad(470,940)\blur0.3\fs40\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(5130,5175,\1a&HFF&)}Is the tomorrow we will make
+Dialogue: 1,0:24:26.11,0:24:32.20,Ending-Lyrics,,50,0,18,,{\an1\fad(470,940)\bord0\blur0.3\fs40\shad2\4a&HFF&}Is the tomorrow we will make

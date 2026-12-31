@@ -1,0 +1,376 @@
+﻿[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 960
+PlayResY: 720
+LayoutResX: 960
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,43,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0.2,0,1,2.5,0.92,2,70,70,40,0
+Style: Signs,Quadraat-Bold,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,0.1,2,10,10,10,1
+Style: Ending-Lyrics,Corbel,42,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,18,0
+Style: Ending-Romaji,Corbel,42,&H00FFFFFF,&H000000FF,&H00000000,&HC8000000,-1,0,0,0,100,100,0,0,1,2,2,8,10,10,25,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+Dialogue: 10,0:02:03.54,0:02:07.91,Default,,0,0,0,,{\i1}Universal Calendar 788, November 10th:
+Dialogue: 10,0:02:07.91,0:02:12.32,Default,,0,0,0,,{\i1}Lt. Commander Yang Wen-li was caught up in a riot
+Dialogue: 10,0:02:12.32,0:02:16.58,Default,,0,0,0,,{\i1}soon after arriving for his new assignment at the prison on Econia.
+Dialogue: 10,0:02:17.58,0:02:24.29,Default,,0,0,0,,{\i1}This incident began when Vice Warden Commander Jennings and six Alliance soldiers
+Dialogue: 10,0:02:25.33,0:02:28.79,Default,,0,0,0,,{\i1}were taken hostage by the prisoners during their customary nighttime patrol.
+Dialogue: 10,0:02:46.37,0:02:47.71,Default,,0,0,0,,Lt. Commander Yang!
+Dialogue: 10,0:02:52.96,0:02:55.12,Default,,0,0,0,,{\i1}Is he mad that I'm late?
+Dialogue: 10,0:03:01.37,0:03:03.71,Default,,0,0,0,,Building East-17 has been occupied.
+Dialogue: 10,0:03:04.40,0:03:08.50,Default,,0,0,0,,There are eighty men participating in this escape drama at this time.
+Dialogue: 10,0:03:08.50,0:03:13.30,Default,,0,0,0,,But there's a possibility of it\N increasing greatly.
+Dialogue: 10,0:03:13.71,0:03:18.08,Default,,0,0,0,,{\i1}At most, it may swell up to 700-fold, right?
+Dialogue: 10,0:03:19.55,0:03:22.50,Default,,0,0,0,,This really seems to have turned into something ridiculous.
+Dialogue: 10,0:03:24.04,0:03:27.87,Default,,0,0,0,,{\i1}But there's no need to beat down fifteen prisoners alone just yet.
+Dialogue: 10,0:03:29.73,0:03:31.87,Default,,0,0,0,,{\i1}If we're going to suppress them,\N it needs to be soon.
+Dialogue: 10,0:03:32.96,0:03:37.11,Default,,0,0,0,,What about that shadow emperor,\N Captain Köfenhiller?
+Dialogue: 10,0:03:37.78,0:03:42.12,Default,,0,0,0,,Couldn't he reason with the guys plotting to break out?
+Dialogue: 10,0:03:42.79,0:03:45.91,Default,,0,0,0,,Köfenhiller is in that building.
+Dialogue: 10,0:03:46.62,0:03:48.54,Default,,0,0,0,,Has he been taken hostage?
+Dialogue: 10,0:03:49.21,0:03:50.71,Default,,0,0,0,,We don't know.
+Dialogue: 10,0:03:50.71,0:03:53.13,Default,,0,0,0,,But the possibility is high.
+Dialogue: 10,0:03:53.58,0:03:55.75,Default,,0,0,0,,{\i1}So, it's already...
+Dialogue: 10,0:03:57.83,0:03:59.26,Default,,0,0,0,,Lt. Commander Yang,
+Dialogue: 10,0:03:59.26,0:04:02.50,Default,,0,0,0,,take Lieutenant Patrichev and look into the situation.
+Dialogue: 10,0:04:24.75,0:04:28.12,Default,,0,0,0,,{\i1}Jeez, I'm not good at this sort of thing.
+Dialogue: 10,0:04:31.92,0:04:37.80,Default,,0,0,0,,It's apparently been some fifty years since there was a large-scale revolt in this prison.
+Dialogue: 10,0:04:37.80,0:04:40.71,Default,,0,0,0,,You seem to have picked\N a hell of a time to come here.
+Dialogue: 10,0:04:41.66,0:04:43.51,Default,,0,0,0,,A hell of a time, huh?
+Dialogue: 10,0:04:43.97,0:04:49.10,Default,,0,0,0,,Still, where are they intending to go after breaking out of the prison?
+Dialogue: 10,0:04:49.98,0:04:54.37,Default,,0,0,0,,They may be planning on a reverse Long March of 10,000 Light Years.
+Dialogue: 10,0:04:54.37,0:04:56.94,Default,,0,0,0,,Do you think that's possible?
+Dialogue: 10,0:04:57.62,0:05:02.57,Default,,0,0,0,,Apparently, a man named Ahle Heinessen succeeded at it more than 200 years ago.
+Dialogue: 10,0:05:05.08,0:05:10.58,Default,,0,0,0,,If it turns out like 200 years ago, will our names leave their mark in history too?
+Dialogue: 10,0:05:11.16,0:05:13.33,Default,,0,0,0,,As blockheaded villains, right?
+Dialogue: 10,0:05:14.66,0:05:18.50,Default,,0,0,0,,That's E-17, the building\N in question, up ahead.
+Dialogue: 10,0:05:33.54,0:05:37.71,Default,,0,0,0,,They seem to have guns, with night vision scopes attached too.
+Dialogue: 10,0:05:38.41,0:05:40.91,Default,,0,0,0,,How did they get their hands on those?
+Dialogue: 10,0:05:40.91,0:05:45.37,Default,,0,0,0,,Did they steal them from the weapons storehouse, or did they take them off the hostages?
+Dialogue: 10,0:05:45.37,0:05:48.16,Default,,0,0,0,,It's also possible that they came from a black market.
+Dialogue: 10,0:05:48.70,0:05:51.21,Default,,0,0,0,,There have been rumors of that for a while.
+Dialogue: 10,0:05:51.21,0:05:53.75,Default,,0,0,0,,Something definitely moved over here.
+Dialogue: 10,0:05:57.21,0:05:59.17,Default,,0,0,0,,That's enough, let's just stop!
+Dialogue: 10,0:05:59.66,0:06:01.16,Default,,0,0,0,,What's enough?!
+Dialogue: 10,0:06:01.16,0:06:03.03,Default,,0,0,0,,The enemy may be there!
+Dialogue: 10,0:06:03.03,0:06:04.59,Default,,0,0,0,,Let's give it up already!
+Dialogue: 10,0:06:04.59,0:06:07.18,Default,,0,0,0,,There's no way we'll pull this off!
+Dialogue: 10,0:06:07.18,0:06:08.75,Default,,0,0,0,,What did you say?
+Dialogue: 10,0:06:08.75,0:06:11.46,Default,,0,0,0,,Are you getting cold feet\N after coming this far?!
+Dialogue: 10,0:06:11.46,0:06:13.98,Default,,0,0,0,,I mean, this riot is pointless.
+Dialogue: 10,0:06:14.35,0:06:16.69,Default,,0,0,0,,Rather than doing something so dangerous,
+Dialogue: 10,0:06:16.69,0:06:20.74,Default,,0,0,0,,we could be released through a prisoner exchange as long as we stay patient!
+Dialogue: 10,0:06:20.74,0:06:23.65,Default,,0,0,0,,And how many years will {\i1}that{\i0} take?!
+Dialogue: 10,0:06:23.65,0:06:25.14,Default,,0,0,0,,But...
+Dialogue: 10,0:06:27.00,0:06:28.41,Default,,0,0,0,,Jeez...
+Dialogue: 10,0:06:28.41,0:06:30.00,Default,,0,0,0,,As if you could understand!
+Dialogue: 10,0:06:30.00,0:06:32.66,Default,,0,0,0,,My... My family are nobles!
+Dialogue: 10,0:06:32.66,0:06:35.83,Default,,0,0,0,,Do you think I can bear\N such a life of poverty?!
+Dialogue: 10,0:06:35.83,0:06:37.50,Default,,0,0,0,,After all, you're just a commoner!
+Dialogue: 10,0:06:37.50,0:06:39.75,Default,,0,0,0,,You're fine with a filthy place like this!
+Dialogue: 10,0:06:39.75,0:06:42.50,Default,,0,0,0,,But I'm different!
+Dialogue: 10,0:06:45.29,0:06:47.46,Default,,0,0,0,,I think that's enough.
+Dialogue: 10,0:06:47.46,0:06:48.79,Default,,0,0,0,,You're comrades, aren't you?
+Dialogue: 10,0:06:58.71,0:07:01.23,Default,,0,0,0,,Cut it out. That hurts.
+Dialogue: 10,0:07:15.62,0:07:17.79,Default,,0,0,0,,Excellent work, Lieutenant.
+Dialogue: 10,0:07:17.79,0:07:20.80,Default,,0,0,0,,No, he was just a weak opponent.
+Dialogue: 10,0:07:25.21,0:07:28.54,Default,,0,0,0,,{\i1}The lieutenant seems like he could handle fifteen men himself.
+Dialogue: 10,0:07:29.29,0:07:33.56,Default,,0,0,0,,Shall we pull back from here, so we can get some information out of these two?
+Dialogue: 10,0:07:36.71,0:07:38.54,Default,,0,0,0,,That sounds good.
+Dialogue: 10,0:07:39.83,0:07:44.65,Default,,0,0,0,,{\i1}Yang and Patrichev returned to the Central Control Room from the Sickbay
+Dialogue: 10,0:07:44.65,0:07:46.66,Default,,0,0,0,,{\i1}at 0358 hours.
+Dialogue: 10,0:07:47.50,0:07:49.35,Default,,0,0,0,,{\i1}After they received medical treatment,
+Dialogue: 10,0:07:49.35,0:07:52.03,Default,,0,0,0,,{\i1}they gained some modest information from the two prisoners.
+Dialogue: 10,0:07:52.37,0:07:57.04,Default,,0,0,0,,So, it seems the leader of the escapees\N is a Sublieutenant Preßburg.
+Dialogue: 10,0:07:57.04,0:08:01.96,Default,,0,0,0,,They said they'd release the hostages if you'd take their place, Warden.
+Dialogue: 10,0:08:03.75,0:08:05.05,Default,,0,0,0,,Don't be absurd!
+Dialogue: 10,0:08:05.75,0:08:11.08,Default,,0,0,0,,{\i1}Was that criticism of their demands, or of me?
+Dialogue: 10,0:08:12.87,0:08:14.81,Default,,0,0,0,,What shall we do?
+Dialogue: 10,0:08:17.16,0:08:19.33,Default,,0,0,0,,Start by getting the data on Preßburg.
+Dialogue: 10,0:08:22.00,0:08:24.02,Default,,0,0,0,,We came with that prepared.
+Dialogue: 10,0:08:28.79,0:08:30.62,Default,,0,0,0,,So, he's a pampered noble, huh?
+Dialogue: 10,0:08:32.08,0:08:34.63,Default,,0,0,0,,{\i1}Well, in a case like this,
+Dialogue: 10,0:08:34.63,0:08:38.84,Default,,0,0,0,,{\i1}I don't really feel like saying\N "I see, so he's a noble family's young lord?"
+Dialogue: 10,0:08:39.17,0:08:40.29,Default,,0,0,0,,Lt. Commander Yang...
+Dialogue: 10,0:08:41.25,0:08:45.30,Default,,0,0,0,,No, Counselor, you have an important decision to make now.
+Dialogue: 10,0:08:45.87,0:08:48.21,Default,,0,0,0,,Yes? What do you mean?
+Dialogue: 10,0:08:48.92,0:08:53.64,Default,,0,0,0,,If you make the wrong choice here, you may end up harming your future.
+Dialogue: 10,0:08:53.64,0:08:55.51,Default,,0,0,0,,That's what I mean.
+Dialogue: 10,0:08:57.08,0:09:02.41,Default,,0,0,0,,{\i1}In other words, he wants me to volunteer to be a hostage in his place, huh?
+Dialogue: 10,0:09:02.41,0:09:04.08,Default,,0,0,0,,{\i1}How transparent.
+Dialogue: 10,0:09:04.54,0:09:08.07,Default,,0,0,0,,So, what should I do?
+Dialogue: 10,0:09:10.87,0:09:14.87,Default,,0,0,0,,{\i1}He can't just come out and say\N "Be a hostage in my place," can he?
+Dialogue: 10,0:09:17.37,0:09:23.03,Default,,0,0,0,,Lt. Commander Yang, you should carry out your duties as counselor.
+Dialogue: 10,0:09:23.38,0:09:26.25,Default,,0,0,0,,The prisoners have delivered some unbelievable demands,
+Dialogue: 10,0:09:26.25,0:09:29.08,Default,,0,0,0,,but we cannot allow the warden to become a hostage, can we?
+Dialogue: 10,0:09:30.58,0:09:31.68,Default,,0,0,0,,And so...
+Dialogue: 10,0:09:32.29,0:09:35.22,Default,,0,0,0,,You'll become a hostage, right?
+Dialogue: 10,0:09:35.22,0:09:36.26,Default,,0,0,0,,How admirable.
+Dialogue: 10,0:09:36.62,0:09:38.12,Default,,0,0,0,,Ah, no...
+Dialogue: 10,0:09:39.54,0:09:41.04,Default,,0,0,0,,That was a joke.
+Dialogue: 10,0:09:41.79,0:09:46.27,Default,,0,0,0,,The only option is for me\N to take his place, isn't it?
+Dialogue: 10,0:09:48.91,0:09:50.86,Default,,0,0,0,,I'll join you.
+Dialogue: 10,0:09:55.33,0:09:57.83,Default,,0,0,0,,There's no need for you\N to come along, Lieutenant.
+Dialogue: 10,0:09:57.83,0:10:01.87,Default,,0,0,0,,No, since you're an important person to me, Lt. Commander.
+Dialogue: 10,0:10:01.87,0:10:03.00,Default,,0,0,0,,Lieutenant...
+Dialogue: 10,0:10:03.46,0:10:09.79,Default,,0,0,0,,After all, you're the only one on Econia who can beat me at 3D chess.
+Dialogue: 10,0:10:15.41,0:10:19.97,Default,,0,0,0,,Lt. Commander Yang and Lieutenant Patrichev are taking the warden's place.
+Dialogue: 10,0:10:19.97,0:10:20.81,Default,,0,0,0,,What do you think?
+Dialogue: 10,0:10:21.31,0:10:25.75,Default,,0,0,0,,Isn't that bastard of a warden discreetly getting rid of two eyesores?
+Dialogue: 10,0:10:26.21,0:10:27.19,Default,,0,0,0,,Eyesores?
+Dialogue: 10,0:10:27.65,0:10:30.61,Default,,0,0,0,,Lieutenant Patrichev is a physical eyesore.
+Dialogue: 10,0:10:30.61,0:10:33.37,Default,,0,0,0,,Lt. Commander Yang is a mental eyesore.
+Dialogue: 10,0:10:33.37,0:10:35.20,Default,,0,0,0,,Lt. Commander Yang is an eyesore, too?
+Dialogue: 10,0:10:36.37,0:10:39.33,Default,,0,0,0,,You just don't have enough imagination.
+Dialogue: 10,0:10:39.33,0:10:43.79,Default,,0,0,0,,When the warden was twenty-one,\N he was just a non-commissioned officer.
+Dialogue: 10,0:10:44.12,0:10:46.46,Default,,0,0,0,,On the other hand, you have the lieutenant commander.
+Dialogue: 10,0:10:46.46,0:10:48.12,Default,,0,0,0,,The warden can't be fond of that.
+Dialogue: 10,0:10:48.12,0:10:49.79,Default,,0,0,0,,Is that so?
+Dialogue: 10,0:11:15.79,0:11:17.78,Default,,0,0,0,,We won't kill you.
+Dialogue: 10,0:11:18.41,0:11:20.58,Default,,0,0,0,,You're our precious hostages, after all.
+Dialogue: 10,0:11:20.58,0:11:21.91,Default,,0,0,0,,And we won't abuse you either.
+Dialogue: 10,0:11:21.91,0:11:25.16,Default,,0,0,0,,We're honorable soldiers\N of the Galactic Empire.
+Dialogue: 10,0:11:25.16,0:11:26.33,Default,,0,0,0,,That's admirable.
+Dialogue: 10,0:11:29.37,0:11:31.96,Default,,0,0,0,,I know Lieutenant Patrichev.
+Dialogue: 10,0:11:31.96,0:11:34.30,Default,,0,0,0,,But is the other one {\i1}really{\i0} a lieutenant commander?
+Dialogue: 10,0:11:35.96,0:11:39.89,Default,,0,0,0,,Considering your age, I can't believe you're of a higher rank than I am.
+Dialogue: 10,0:11:39.89,0:11:42.26,Default,,0,0,0,,Take a look at my rank insignia.
+Dialogue: 10,0:11:42.26,0:11:43.62,Default,,0,0,0,,And my ID too.
+Dialogue: 10,0:11:44.08,0:11:45.60,Default,,0,0,0,,You don't need to tell me!
+Dialogue: 10,0:11:50.33,0:11:51.66,Default,,0,0,0,,It's true.
+Dialogue: 10,0:11:53.66,0:11:54.32,Default,,0,0,0,,All right!
+Dialogue: 10,0:11:55.66,0:11:57.32,Default,,0,0,0,,Release the hostages.
+Dialogue: 10,0:11:57.32,0:12:01.33,Default,,0,0,0,,We need to let those\N insubordinate republicans know
+Dialogue: 10,0:12:01.33,0:12:04.21,Default,,0,0,0,,that we Imperial soldiers don't break our promises!
+Dialogue: 10,0:12:09.66,0:12:13.21,Default,,0,0,0,,So, Counselor, just what military achievements do you have under your belt?
+Dialogue: 10,0:12:14.04,0:12:17.84,Default,,0,0,0,,If you're a lieutenant commander this young, you must have done something to earn it,
+Dialogue: 10,0:12:17.84,0:12:19.62,Default,,0,0,0,,or am I wrong?
+Dialogue: 10,0:12:19.62,0:12:20.96,Default,,0,0,0,,You're not wrong.
+Dialogue: 10,0:12:20.96,0:12:26.27,Default,,0,0,0,,Unlike your country, in ours, you can't get ahead just based on lineage and pedigree.
+Dialogue: 10,0:12:26.56,0:12:28.87,Default,,0,0,0,,Shut up, I wasn't asking you!
+Dialogue: 10,0:12:30.29,0:12:36.28,Default,,0,0,0,,I evacuated civilians being attacked by your forces in the El Facil star system.
+Dialogue: 10,0:12:36.65,0:12:39.28,Default,,0,0,0,,So, you didn't sink a battleship,
+Dialogue: 10,0:12:39.28,0:12:43.66,Default,,0,0,0,,or take out an enemy unit by yourself?
+Dialogue: 10,0:12:44.21,0:12:47.45,Default,,0,0,0,,I've always wanted\N to try something like that.
+Dialogue: 10,0:12:50.50,0:12:55.00,Default,,0,0,0,,{\i1}This rich kid seems to have\N a naive view of military heroism.
+Dialogue: 10,0:12:55.71,0:12:57.87,Default,,0,0,0,,Sorry for disappointing you.
+Dialogue: 10,0:13:12.25,0:13:14.58,Default,,0,0,0,,{\i1}Would it be strange to say "take care"?
+Dialogue: 10,0:13:21.50,0:13:23.50,Default,,0,0,0,,Is that all of the hostages?
+Dialogue: 10,0:13:23.50,0:13:24.37,Default,,0,0,0,,That's right.
+Dialogue: 10,0:13:24.37,0:13:30.50,Default,,0,0,0,,Do you think we'd use half-assed methods like releasing the hostages in small numbers?!
+Dialogue: 10,0:13:31.58,0:13:33.58,Default,,0,0,0,,No, that's not what I meant.
+Dialogue: 10,0:13:34.16,0:13:39.59,Default,,0,0,0,,I thought there might be prisoners who disagreed with you among them.
+Dialogue: 10,0:13:40.16,0:13:41.63,Default,,0,0,0,,There aren't any!
+Dialogue: 10,0:13:41.63,0:13:44.34,Default,,0,0,0,,We made anyone who was\N against the plan leave.
+Dialogue: 10,0:13:44.34,0:13:46.60,Default,,0,0,0,,We don't have any need\N for cowards, after all.
+Dialogue: 10,0:13:46.97,0:13:49.41,Default,,0,0,0,,{\i1}What about Captain Köfenhiller?
+Dialogue: 10,0:14:04.96,0:14:09.50,Default,,0,0,0,,So, now that you've taken us hostage, what do you plan on demanding next?
+Dialogue: 10,0:14:10.21,0:14:12.58,Default,,0,0,0,,A starship.
+Dialogue: 10,0:14:12.58,0:14:14.63,Default,,0,0,0,,And where do you intend to go with it?
+Dialogue: 10,0:14:14.63,0:14:17.21,Default,,0,0,0,,Back to our homeland, of course!
+Dialogue: 10,0:14:17.21,0:14:21.13,Default,,0,0,0,,I see, you can't walk there, so you need a spaceship.
+Dialogue: 10,0:14:21.54,0:14:25.51,Default,,0,0,0,,I won't allow any attempts to insult soldiers of the Galactic Empire!
+Dialogue: 10,0:14:26.16,0:14:29.10,Default,,0,0,0,,That wasn't exactly my intention.
+Dialogue: 10,0:14:29.10,0:14:32.94,Default,,0,0,0,,Is there anyone among you who can fly a spaceship?
+Dialogue: 10,0:14:33.41,0:14:34.52,Default,,0,0,0,,We've got one.
+Dialogue: 10,0:14:34.90,0:14:37.46,Default,,0,0,0,,What about an engineer? A navigator?
+Dialogue: 10,0:14:37.46,0:14:38.57,Default,,0,0,0,,A communications officer?
+Dialogue: 10,0:14:39.75,0:14:40.94,Default,,0,0,0,,Well...
+Dialogue: 10,0:14:41.83,0:14:44.00,Default,,0,0,0,,{\i1}He's surprisingly honest.
+Dialogue: 10,0:14:44.86,0:14:49.95,Default,,0,0,0,,We intend to ask for about fifty crew members along with the spaceship.
+Dialogue: 10,0:14:49.95,0:14:52.45,Default,,0,0,0,,And three months worth of food.
+Dialogue: 10,0:14:52.87,0:14:58.71,Default,,0,0,0,,Lt. Commander, apparently the two of us\N hold the same worth as a spaceship,
+Dialogue: 10,0:14:58.71,0:15:02.67,Default,,0,0,0,,fifty crew members,\N and three months of food!
+Dialogue: 10,0:15:03.12,0:15:04.46,Default,,0,0,0,,That's amazing!
+Dialogue: 10,0:15:04.46,0:15:07.96,Default,,0,0,0,,But I don't think our salary\N for our whole lives
+Dialogue: 10,0:15:07.96,0:15:11.06,Default,,0,0,0,,would be enough to buy a spaceship.
+Dialogue: 10,0:15:11.52,0:15:16.58,Default,,0,0,0,,I think there's something wrong with those economic calculations.
+Dialogue: 10,0:15:17.20,0:15:18.60,Default,,0,0,0,,Would you stop that?!
+Dialogue: 10,0:15:24.37,0:15:27.99,Default,,0,0,0,,{\i1}Well, he may have declared before that he wouldn't abuse us,
+Dialogue: 10,0:15:27.99,0:15:31.54,Default,,0,0,0,,{\i1}but it really is impressive that he isn't laying a hand on us even when he's angry.
+Dialogue: 10,0:15:31.54,0:15:34.71,Default,,0,0,0,,{\i1}Is that due to the good breeding of nobles?
+Dialogue: 10,0:15:35.66,0:15:40.83,Default,,0,0,0,,{\i1}But there are guys like the one from before,\N so there are all sorts of nobles, too.
+Dialogue: 10,0:15:41.25,0:15:43.42,Default,,0,0,0,,Should it be called\N an indomitable fighting spirit?
+Dialogue: 10,0:15:43.42,0:15:47.38,Default,,0,0,0,,Even I'll get caught up in that passion
+Dialogue: 10,0:15:47.38,0:15:50.08,Default,,0,0,0,,and want to cry "Long live the Empire!"
+Dialogue: 10,0:15:51.62,0:15:54.02,Default,,0,0,0,,If you're not caught up in it,\N what do you think?
+Dialogue: 10,0:15:54.45,0:15:55.83,Default,,0,0,0,,Right.
+Dialogue: 10,0:15:55.83,0:16:00.34,Default,,0,0,0,,I prefer a society where you can openly disparage useless and depraved politicians
+Dialogue: 10,0:16:00.34,0:16:05.50,Default,,0,0,0,,to one where you'll meet a terrible fate\N if you don't praise the Kaiser.
+Dialogue: 10,0:16:06.58,0:16:07.75,Default,,0,0,0,,Openly, huh?
+Dialogue: 10,0:16:07.75,0:16:09.62,Default,,0,0,0,,At least, that's the official stance.
+Dialogue: 10,0:16:10.12,0:16:12.46,Default,,0,0,0,,Still, that's quite a thing.
+Dialogue: 10,0:16:12.46,0:16:15.09,Default,,0,0,0,,As long as that's the official stance,\N as long as it's grounded,
+Dialogue: 10,0:16:15.09,0:16:17.44,Default,,0,0,0,,you can criticize the elites.
+Dialogue: 10,0:16:17.44,0:16:22.83,Default,,0,0,0,,I can't trust in people who mock that stance from the start.
+Dialogue: 10,0:16:26.00,0:16:27.87,Default,,0,0,0,,Sorry for sounding pompous.
+Dialogue: 10,0:16:27.87,0:16:31.04,Default,,0,0,0,,But well, that's how I really feel,
+Dialogue: 10,0:16:31.04,0:16:34.68,Default,,0,0,0,,and if it wasn't for that, I wouldn't have become a career soldier.
+Dialogue: 10,0:16:35.58,0:16:36.91,Default,,0,0,0,,That's admirable.
+Dialogue: 10,0:16:37.83,0:16:41.66,Default,,0,0,0,,{\i1}Lieutenant Patrichev seems to have a solid sense of values.
+Dialogue: 10,0:16:41.66,0:16:45.33,Default,,0,0,0,,{\i1}I thought he just had brute strength, but it seems I misread him.
+Dialogue: 10,0:16:48.62,0:16:53.37,Default,,0,0,0,,Still, will the warden really rescue us?
+Dialogue: 10,0:16:54.16,0:16:57.00,Default,,0,0,0,,Well, he'll at least give it a shot.
+Dialogue: 10,0:16:57.00,0:17:00.62,Default,,0,0,0,,At any rate, I seem to have somehow ended up famous,
+Dialogue: 10,0:17:00.62,0:17:04.83,Default,,0,0,0,,so if he just lets me die,\N that would hurt his own value.
+Dialogue: 10,0:17:06.64,0:17:10.98,Default,,0,0,0,,{\i1}He's probably trying to scare the greenhorn\N a little before rescuing him,
+Dialogue: 10,0:17:10.98,0:17:16.08,Default,,0,0,0,,{\i1}and make me owe him a favor while showing me\N the true strength of a self-made man, right?
+Dialogue: 10,0:17:16.91,0:17:20.08,Default,,0,0,0,,{\i1}But will things go his way?
+Dialogue: 10,0:17:24.00,0:17:25.52,Default,,0,0,0,,Who's there?!
+Dialogue: 10,0:17:26.29,0:17:27.53,Default,,0,0,0,,It's me.
+Dialogue: 10,0:17:41.46,0:17:43.88,Default,,0,0,0,,Why did you come here, Köfenhiller?!
+Dialogue: 10,0:17:48.75,0:17:50.92,Default,,0,0,0,,Y-You're despicable!
+Dialogue: 10,0:17:51.34,0:17:52.62,Default,,0,0,0,,What you're doing is—
+Dialogue: 10,0:17:52.62,0:17:55.29,Default,,0,0,0,,Something an Imperial soldier shouldn't do?
+Dialogue: 10,0:17:55.29,0:17:57.89,Default,,0,0,0,,Or how an Imperial noble shouldn't behave?
+Dialogue: 10,0:18:06.71,0:18:08.23,Default,,0,0,0,,'Scuse me.
+Dialogue: 10,0:18:09.75,0:18:10.24,Default,,0,0,0,,You...
+Dialogue: 10,0:18:13.25,0:18:16.25,Default,,0,0,0,,You just made an old man a hostage.
+Dialogue: 10,0:18:16.25,0:18:17.91,Default,,0,0,0,,It's nothing to shout about.
+Dialogue: 10,0:18:18.41,0:18:21.91,Default,,0,0,0,,Let's just take our time and talk together.
+Dialogue: 10,0:18:28.37,0:18:32.38,Default,,0,0,0,,It seems you've also become a hostage,\N but was that on a whim?
+Dialogue: 10,0:18:32.38,0:18:35.39,Default,,0,0,0,,Why did you really come here, Captain?
+Dialogue: 10,0:18:35.80,0:18:38.37,Default,,0,0,0,,You interest me.
+Dialogue: 10,0:18:38.37,0:18:42.56,Default,,0,0,0,,You could call it a little help,\N or some concern.
+Dialogue: 10,0:18:43.04,0:18:44.94,Default,,0,0,0,,Are you going to help us?
+Dialogue: 10,0:18:44.94,0:18:47.60,Default,,0,0,0,,I didn't say it was a rescue.
+Dialogue: 10,0:18:47.60,0:18:49.50,Default,,0,0,0,,I couldn't do that in this situation.
+Dialogue: 10,0:18:49.50,0:18:54.36,Default,,0,0,0,,But I can tell you two or three behind-the-scenes things that you don't know.
+Dialogue: 10,0:18:55.54,0:18:56.78,Default,,0,0,0,,Go ahead, then.
+Dialogue: 10,0:18:57.24,0:19:00.29,Default,,0,0,0,,The first thing is regarding\N Costea's expectations.
+Dialogue: 10,0:19:00.83,0:19:02.00,Default,,0,0,0,,Right.
+Dialogue: 10,0:19:02.50,0:19:07.63,Default,,0,0,0,,Warden Costea has been embezzling\N from the prison's budget for several years.
+Dialogue: 10,0:19:07.63,0:19:12.79,Default,,0,0,0,,It's like a small black hole has opened up in the prison's treasury.
+Dialogue: 10,0:19:13.87,0:19:15.43,Default,,0,0,0,,About how much?
+Dialogue: 10,0:19:15.97,0:19:19.04,Default,,0,0,0,,Let's see, as far as I know,
+Dialogue: 10,0:19:19.04,0:19:24.06,Default,,0,0,0,,somewhere between\N 3.5 and 3.6 million dinars.
+Dialogue: 10,0:19:24.06,0:19:25.23,Default,,0,0,0,,{\i1}That{\i0} much?
+Dialogue: 10,0:19:25.83,0:19:29.16,Default,,0,0,0,,Captain Costea received about 300,000 dinars in severance pay
+Dialogue: 10,0:19:29.16,0:19:32.00,Default,,0,0,0,,when he retired from military service.
+Dialogue: 10,0:19:32.00,0:19:37.24,Default,,0,0,0,,It seems Costea had too much business ability for a soldier.
+Dialogue: 10,0:19:37.86,0:19:38.70,Default,,0,0,0,,Do you have proof?
+Dialogue: 10,0:19:38.70,0:19:40.25,Default,,0,0,0,,You sure are being noisy!
+Dialogue: 10,0:19:40.78,0:19:42.66,Default,,0,0,0,,You're hostages!
+Dialogue: 10,0:19:42.66,0:19:44.66,Default,,0,0,0,,Mind your manners as hostages!
+Dialogue: 10,0:19:45.58,0:19:47.25,Default,,0,0,0,,Manners as hostages, huh?
+Dialogue: 10,0:19:47.87,0:19:52.71,Default,,0,0,0,,{\i1}Speaking of which, why isn't Preßburg taking action?
+Dialogue: 10,0:19:53.50,0:19:56.66,Default,,0,0,0,,{\i1}It looks like he's been waiting for something.
+Dialogue: 10,0:19:57.54,0:20:04.02,Default,,0,0,0,,Well then, Captain, what role have I been given in this drama?
+Dialogue: 10,0:20:04.02,0:20:08.85,Default,,0,0,0,,Following on from El Facil, Yang Wen-li will become a hero on Econia, as well.
+Dialogue: 10,0:20:09.48,0:20:12.07,Default,,0,0,0,,But this time, you'll be a dead hero.
+Dialogue: 10,0:20:12.58,0:20:15.75,Default,,0,0,0,,{\i1}This time it will be a special two-rank promotion, huh?
+Dialogue: 10,0:20:16.50,0:20:21.91,Default,,0,0,0,,{\i1}The only thing shared between El Facil and Econia is that they both start with the letter "E."
+Dialogue: 10,0:20:22.33,0:20:25.08,Default,,0,0,0,,Will I be a hero along with\N Lt. Commander Yang?
+Dialogue: 10,0:20:25.75,0:20:28.66,Default,,0,0,0,,Sorry, Lieutenant,\N but you won't become a hero.
+Dialogue: 10,0:20:28.66,0:20:31.66,Default,,0,0,0,,There's a different role for you.
+Dialogue: 10,0:20:32.88,0:20:38.51,Default,,0,0,0,,Lieutenant Patrichev will be blamed for the black hole in the treasury, right?
+Dialogue: 10,0:20:41.91,0:20:44.51,Default,,0,0,0,,I can't say that makes me\N particularly happy.
+Dialogue: 10,0:20:44.51,0:20:48.69,Default,,0,0,0,,"Here lies Fyodor Patrichev, embezzler of public funds,"
+Dialogue: 10,0:20:48.69,0:20:50.10,Default,,0,0,0,,is an epitaph I'd like to avoid.
+Dialogue: 10,0:20:50.60,0:20:53.69,Default,,0,0,0,,Well, big societies have big injustices,
+Dialogue: 10,0:20:53.69,0:20:56.74,Default,,0,0,0,,while small societies have small injustices.
+Dialogue: 10,0:20:57.27,0:20:59.62,Default,,0,0,0,,Even on a frontier prison planet,
+Dialogue: 10,0:20:59.62,0:21:04.46,Default,,0,0,0,,the second there's power to be had,\N corruption will set in.
+Dialogue: 10,0:21:05.08,0:21:09.39,Default,,0,0,0,,{\i1}This escape plan does seem impulsive, and definitely crude.
+Dialogue: 10,0:21:09.39,0:21:13.25,Default,,0,0,0,,{\i1}But that's just on the surface of the matter, and below it is...
+Dialogue: 10,0:21:13.87,0:21:16.21,Default,,0,0,0,,Well, there's also the issue we discussed last night,
+Dialogue: 10,0:21:16.21,0:21:21.57,Default,,0,0,0,,regarding Admirals Siegmeister\N and Michaelsen.
+Dialogue: 10,0:21:21.57,0:21:26.26,Default,,0,0,0,,There is one single bridge connecting those two incidents.
+Dialogue: 10,0:21:26.26,0:21:29.06,Default,,0,0,0,,Did you discover that, Captain?
+Dialogue: 10,0:21:29.64,0:21:33.06,Default,,0,0,0,,You can think of it as me discovering something that was hidden.
+Dialogue: 10,0:21:35.12,0:21:38.46,Default,,0,0,0,,But that's a matter involving the Empire,
+Dialogue: 10,0:21:38.46,0:21:41.29,Default,,0,0,0,,so it doesn't have anything\N to do with me after all.
+Dialogue: 10,0:21:43.20,0:21:47.29,Default,,0,0,0,,Then what about the theory regarding Admiral Bruce Ashbey's murder?
+Dialogue: 10,0:21:47.74,0:21:50.50,Default,,0,0,0,,You should have plenty of interest in that, I believe.
+Dialogue: 10,0:21:53.62,0:21:55.04,Default,,0,0,0,,I give up.
+Dialogue: 10,0:21:55.04,0:21:57.46,Default,,0,0,0,,Just what do you know, Captain?
+Dialogue: 10,0:21:57.93,0:22:02.46,Default,,0,0,0,,A grand conspiracy extending through both\N the Galactic Empire and the Free Planets Alliance.
+Dialogue: 10,0:22:03.13,0:22:08.66,Default,,0,0,0,,Were this a drama on TV, it would be called "The Plot of 10,000 Light Years."
+Dialogue: 10,0:22:09.43,0:22:14.10,Default,,0,0,0,,And how would you, here in this meager frontier prison,
+Dialogue: 10,0:22:14.10,0:22:16.25,Default,,0,0,0,,find out about this "grand conspiracy"?
+Dialogue: 10,0:22:16.25,0:22:19.03,Default,,0,0,0,,Plus, isn't that a matter\N of decades in the past?!
+Dialogue: 10,0:22:19.42,0:22:21.29,Default,,0,0,0,,The time and place don't matter.
+Dialogue: 10,0:22:21.29,0:22:24.76,Default,,0,0,0,,As long as you have countless bits of information and the ability for honest reasoning,
+Dialogue: 10,0:22:24.76,0:22:26.63,Default,,0,0,0,,you can arrive at the truth.
+Dialogue: 10,0:22:26.93,0:22:30.20,Default,,0,0,0,,It should be obvious, even for people who weren't around at the time of the incident.
+Dialogue: 10,0:22:34.54,0:22:37.21,Default,,0,0,0,,He's just being manipulated, isn't he?
+Dialogue: 10,0:22:39.71,0:22:42.37,Default,,0,0,0,,The letters about Admiral Bruce Ashbey's murder...
+Dialogue: 10,0:22:42.37,0:22:46.21,Default,,0,0,0,,You were the one who sent them to the military authorities, weren't you, Captain?
+Dialogue: 10,0:22:49.79,0:22:50.35,Default,,0,0,0,,Yes.
+Dialogue: 10,0:22:53.02,0:22:55.89,Default,,0,0,0,,{\i1}There was a sudden attack.
+Dialogue: 10,0:22:55.89,0:22:59.83,Default,,0,0,0,,{\i1}It hadn't even been two months since the evacuation of El Facil,
+Dialogue: 10,0:22:59.83,0:23:04.40,Default,,0,0,0,,{\i1\t(4219,4553,\c&H000000&\3c&H000000&\4c&H000000&)}and a threat to Yang Wen-li's life was once more closing in.
+Dialogue: 10,0:25:08.04,0:25:10.49,Default,,0,0,0,,With Köfenhiller's assistance,
+Dialogue: 10,0:25:10.49,0:25:13.78,Default,,0,0,0,,Yang and the others escape danger\N for the moment and plot a turnaround,
+Dialogue: 10,0:25:13.78,0:25:16.20,Default,,0,0,0,,leading the assault to Costea.
+Dialogue: 10,0:25:16.20,0:25:21.50,Default,,0,0,0,,However, that action brings with it the risk of being branded traitors.
+Dialogue: 10,0:25:21.50,0:25:23.94,Default,,0,0,0,,Next time, on Legend of the Galactic Heroes Gaiden,
+Dialogue: 10,0:25:23.94,0:25:26.80,Default,,0,0,0,,Spiral Labyrinth, Episode 10:
+Dialogue: 10,0:25:26.80,0:25:29.25,Default,,0,0,0,,"The Microscopic Insurrection".
+Dialogue: 10,0:25:29.25,0:25:34.08,Default,,0,0,0,,People make history, and in turn pass it on.
+Dialogue: 0,0:00:22.54,0:00:28.97,Signs,,0,0,0,,{\pos(670,660)\fad(1000,1460)\blur0.5\fs36\bord2.2\c&H000000&\1a&HFF&\t(955,1000,\1a&H00&)\t(4970,5015,\1a&HFF&)}Legend of the Galactic Heroes Gaiden
+Dialogue: 1,0:00:22.54,0:00:28.97,Signs,,0,0,0,,{\pos(670,660)\fad(1000,1460)\blur0.5\fs36\bord0\shad0.1\4a&HFF&}Legend of the Galactic Heroes Gaiden
+Dialogue: 0,0:23:01.40,0:23:04.33,Signs,,0,0,0,,{\blur0.5\pos(270,190)\fad(500,510)\fs44\c&H000000&\1a&HFF&\t(455,500,\1a&H00&)\t(2420,2465,\1a&HFF&)}Prisoners & Hostages
+Dialogue: 1,0:23:01.40,0:23:04.33,Signs,,0,0,0,,{\bord0\blur0.5\pos(270,190)\fad(500,510)\c&HE2E1E3&\fs44\shad0.1\4a&HFF&}Prisoners & Hostages
+Dialogue: 0,0:25:05.48,0:25:10.49,Signs,,0,0,0,,{\pos(483,320)\bord4\blur0.6\fnAlexandria\fs76\b1\c&H000000&}NEXT EPISODE
+Dialogue: 1,0:25:05.48,0:25:10.49,Signs,,0,0,0,,{\pos(483,320)\bord0\c&HEFEFF0&\blur0.6\fnAlexandria\fs76\b1\shad0.1\4a&HFF&}NEXT EPISODE
+Dialogue: 0,0:25:25.51,0:25:35.51,Signs,,0,0,0,,{\blur0.7\pos(490,270)\bord3\c&H000000&}Next Legend of the Galactic Heroes Gaiden\NSpiral Labyrinth
+Dialogue: 1,0:25:25.51,0:25:35.51,Signs,,0,0,0,,{\blur0.7\pos(490,270)\bord0\c&HE0DFE0&\shad0.1\4a&HFF&}Next Legend of the Galactic Heroes Gaiden\NSpiral Labyrinth
+Dialogue: 0,0:25:25.51,0:25:35.51,Signs,,0,0,0,,{\blur0.7\pos(485,478)\bord3\fs43\c&H000000&}The Microscopic Insurrection
+Dialogue: 1,0:25:25.51,0:25:35.51,Signs,,0,0,0,,{\blur0.7\pos(485,478)\bord0\c&HDFDEDF&\fs43\shad0.1\4a&HFF&}The Microscopic Insurrection
+Dialogue: 0,0:23:16.88,0:23:21.84,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4500,4545,\1a&HFF&)}With neither a chart nor a compass
+Dialogue: 1,0:23:16.88,0:23:21.84,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}With neither a chart nor a compass
+Dialogue: 0,0:23:22.21,0:23:26.84,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4180,4225,\1a&HFF&)}We set out upon our voyage
+Dialogue: 1,0:23:22.21,0:23:26.84,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}We set out upon our voyage
+Dialogue: 0,0:23:27.22,0:23:36.35,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(8680,8725,\1a&HFF&)}A voyage not to find something already there
+Dialogue: 1,0:23:27.22,0:23:36.35,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}A voyage not to find something already there
+Dialogue: 0,0:23:37.40,0:23:46.86,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(9010,9055,\1a&HFF&)}For it was a voyage to build a new world
+Dialogue: 1,0:23:37.40,0:23:46.86,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}For it was a voyage to build a new world
+Dialogue: 0,0:23:47.07,0:23:52.16,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4630,4675,\1a&HFF&)}The wake of where we've been
+Dialogue: 1,0:23:47.07,0:23:52.16,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}The wake of where we've been
+Dialogue: 0,0:23:52.16,0:23:57.04,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4400,4445,\1a&HFF&)}clearly floating on the waves
+Dialogue: 1,0:23:52.16,0:23:57.04,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}clearly floating on the waves
+Dialogue: 0,0:23:58.21,0:24:03.17,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4500,4545,\1a&HFF&)}Showing each and every moment
+Dialogue: 1,0:23:58.21,0:24:03.17,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Showing each and every moment
+Dialogue: 0,0:24:03.17,0:24:10.51,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(6840,6885,\1a&HFF&)}Was a lively, lively festival
+Dialogue: 1,0:24:03.17,0:24:10.51,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Was a lively, lively festival
+Dialogue: 0,0:24:22.82,0:24:27.86,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4570,4615,\1a&HFF&)}When we look back
+Dialogue: 1,0:24:22.82,0:24:27.86,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}When we look back
+Dialogue: 0,0:24:27.86,0:24:32.78,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4470,4515,\1a&HFF&)}and see our wake atop the waves
+Dialogue: 1,0:24:27.86,0:24:32.78,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}and see our wake atop the waves
+Dialogue: 0,0:24:33.83,0:24:39.00,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4700,4745,\1a&HFF&)}It sparkles like a voice, like a voice calling out
+Dialogue: 1,0:24:33.83,0:24:39.00,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}It sparkles like a voice, like a voice calling out
+Dialogue: 0,0:24:39.00,0:24:46.67,Ending-Lyrics,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(7210,7255,\1a&HFF&)}"Do your best, and be happy"
+Dialogue: 1,0:24:39.00,0:24:46.67,Ending-Lyrics,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}"Do your best, and be happy"
+Dialogue: 0,0:23:16.88,0:23:21.84,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4500,4545,\1a&HFF&)}Chizu mo naku rashinban mo motazu
+Dialogue: 1,0:23:16.88,0:23:21.84,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Chizu mo naku rashinban mo motazu
+Dialogue: 0,0:23:22.21,0:23:26.84,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4180,4225,\1a&HFF&)}Bokutachi wa koukai ni deta
+Dialogue: 1,0:23:22.21,0:23:26.84,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Bokutachi wa koukai ni deta
+Dialogue: 0,0:23:27.22,0:23:36.35,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(8680,8725,\1a&HFF&)}Sude ni aru nanika wo mitsukeru tabi de wa nakute
+Dialogue: 1,0:23:27.22,0:23:36.35,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Sude ni aru nanika wo mitsukeru tabi de wa nakute
+Dialogue: 0,0:23:37.40,0:23:46.86,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(9010,9055,\1a&HFF&)}Atarashii sekai wo tsukuru tabi datta kara
+Dialogue: 1,0:23:37.40,0:23:46.86,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Atarashii sekai wo tsukuru tabi datta kara
+Dialogue: 0,0:23:47.07,0:23:52.16,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4630,4675,\1a&HFF&)}Kore made no kouseki ga
+Dialogue: 1,0:23:47.07,0:23:52.16,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Kore made no kouseki ga
+Dialogue: 0,0:23:52.16,0:23:57.04,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4400,4445,\1a&HFF&)}kukkiri to ukabu
+Dialogue: 1,0:23:52.16,0:23:57.04,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}kukkiri to ukabu
+Dialogue: 0,0:23:58.21,0:24:03.17,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4500,4545,\1a&HFF&)}Kokuikkoku ga sorezore ni
+Dialogue: 1,0:23:58.21,0:24:03.17,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Kokuikkoku ga sorezore ni
+Dialogue: 0,0:24:03.17,0:24:10.51,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(6840,6885,\1a&HFF&)}Nigiyaka na nigiyaka na matsuri datta ne
+Dialogue: 1,0:24:03.17,0:24:10.51,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Nigiyaka na nigiyaka na matsuri datta ne
+Dialogue: 0,0:24:22.82,0:24:27.86,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4570,4615,\1a&HFF&)}Furimukeba kouseki wa
+Dialogue: 1,0:24:22.82,0:24:27.86,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Furimukeba kouseki wa
+Dialogue: 0,0:24:27.86,0:24:32.78,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4470,4515,\1a&HFF&)}nami tatte ukabu
+Dialogue: 1,0:24:27.86,0:24:32.78,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}nami tatte ukabu
+Dialogue: 0,0:24:33.83,0:24:39.00,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(4700,4745,\1a&HFF&)}Ganbatta ne to nagoyaka ni
+Dialogue: 1,0:24:33.83,0:24:39.00,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Ganbatta ne to nagoyaka ni
+Dialogue: 0,0:24:39.00,0:24:46.67,Ending-Romaji,,0,0,0,,{\fad(470,470)\blur0.3\c&H000000&\1a&HFF&\t(425,470,\1a&H00&)\t(7210,7255,\1a&HFF&)}Koe kakete koe kakete kiramekunda ne
+Dialogue: 1,0:24:39.00,0:24:46.67,Ending-Romaji,,0,0,0,,{\fad(470,470)\bord0\blur0.3\shad2\4a&HFF&}Koe kakete koe kakete kiramekunda ne
